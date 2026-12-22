@@ -62,6 +62,16 @@
   }
  },
  "instagram": {
+  "s104-light-speed": {
+   "postId": "e6e2fc22-258b-495d-b345-4336bb974156",
+   "src": "vidiq",
+   "when": "2027-01-08T00:00Z"
+  },
+  "s106-pisa-lean": {
+   "postId": "5f381460-bd30-4750-9350-651c5922594b",
+   "src": "vidiq",
+   "when": "2027-01-03T04:00Z"
+  },
   "s110-lake-peigneur": {
    "postId": "cf6190e8-c542-40b9-b390-25e191a8a3c3",
    "src": "seed",
@@ -199,6 +209,12 @@
    "src": "seed",
    "when": "2026-12-31T00:00Z"
   },
+  "s134-roman-concrete-heals": {
+   "postId": "058dd9c2-45ae-4676-a76d-f137d47ab829",
+   "src": "vidiq",
+   "videoId": "E7OgYth54sQ",
+   "when": "2027-01-02T00:00Z"
+  },
   "s19-otzi-murder": {
    "postId": "",
    "src": "seed",
@@ -288,12 +304,6 @@
    "postId": "c371d573-597f-4938-8a55-ca4fa9b4dbc0",
    "src": "seed",
    "when": "2026-12-22T00:00Z"
-  },
-  "s134-roman-concrete-heals": {
-   "when": "2027-01-02T00:00Z",
-   "postId": "058dd9c2-45ae-4676-a76d-f137d47ab829",
-   "videoId": "E7OgYth54sQ",
-   "src": "vidiq"
   }
  }
 }

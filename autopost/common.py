@@ -54,11 +54,10 @@ def slots_between(platform, start, end):
     return sorted(out)
 
 def slot_taken(P, platform, slot):
-    # YouTube/Instagram were booked ahead through vidIQ before this pipeline existed (the seed is incomplete):
-    # everything up to the last seeded booking counts as covered so nothing is posted twice.
-    if platform in ('youtube', 'instagram'):
-        seeded = [parse(v['when']) for v in P[platform].values() if v.get('src') == 'seed']
-        if seeded and slot <= max(seeded): return True
+    # Posts were booked ahead through vidIQ and Buffer before this pipeline existed (the seed is incomplete):
+    # everything up to the last seeded booking counts as covered so nothing is posted twice or doubled up.
+    seeded = [parse(v['when']) for v in P[platform].values() if v.get('src') == 'seed']
+    if seeded and slot <= max(seeded): return True
     return any(abs((parse(v['when']) - slot).total_seconds()) < 1800 for v in P[platform].values())
 
 def frontier(P, platform):

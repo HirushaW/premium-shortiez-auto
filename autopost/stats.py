@@ -15,11 +15,17 @@ def get(url, **k):
     except Exception as e: return {'error': str(e)}
 
 tok = E.get('META_PAGE_TOKEN')
+for name, node in (('instagram', E.get('IG_USER_ID')), ('facebook', E.get('FB_PAGE_ID'))):
+    if tok and node:
+        j = get(f'{PF.G}/{node}', params={'fields': 'followers_count', 'access_token': tok})
+        out[f'{name}_followers'] = j.get('followers_count')
+        if 'error' in j: out[f'{name}_followers_error'] = str(j['error'])[:300]
 if tok and E.get('IG_USER_ID'):
     j = get(f'{PF.G}/{E["IG_USER_ID"]}/media', params={'fields': 'id,caption,timestamp,like_count,comments_count,media_product_type', 'limit': 40, 'access_token': tok})
     if 'error' in j: out['instagram_error'] = str(j['error'])[:300]
     for m in j.get('data', []):
         ins = get(f'{PF.G}/{m["id"]}/insights', params={'metric': 'views,reach,saved,shares,ig_reels_avg_watch_time', 'access_token': tok})
+        if 'error' in ins: out['instagram_insights_error'] = str(ins['error'])[:300]
         vals = {i['name']: (i.get('values') or [{}])[0].get('value') for i in ins.get('data', [])}
         out['instagram'].append({'id': m['id'], 'short': short_for('instagram', m['id']), 'when': m.get('timestamp'), 'caption': (m.get('caption') or '')[:80], 'likes': m.get('like_count'), 'comments': m.get('comments_count'), **vals})
 if tok and E.get('FB_PAGE_ID'):

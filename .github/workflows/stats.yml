@@ -3,6 +3,7 @@ on:
   workflow_dispatch: {}
   schedule:
     - cron: "30 4 * * *"
+    - cron: "40 14 * * *"   # so the 9 PM Sri Lanka update has fresh numbers
 concurrency:
   group: state
   cancel-in-progress: false
