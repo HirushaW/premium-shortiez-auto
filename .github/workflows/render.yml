@@ -19,6 +19,7 @@ jobs:
     timeout-minutes: 300
     env:
       PS_WORK: /tmp/ps_work
+      PS_CONC: "2"
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
@@ -79,4 +80,4 @@ jobs:
               gh release upload media "videos/$i/video_cover.mp4#$i.mp4" "videos/$i/thumb.jpg#$i.jpg" --clobber
             fi
           done
-          grep -c RENDER_FAIL /tmp/render.log && echo "::warning::some renders failed" || true
+          if grep -q RENDER_FAIL /tmp/render.log; then echo "::error::some renders failed"; exit 1; fi

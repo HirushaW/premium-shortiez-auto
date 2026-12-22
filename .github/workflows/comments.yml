@@ -1,0 +1,37 @@
+name: comments
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: "20 3,9,15,21 * * *"
+concurrency:
+  group: state
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  comments:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      YT_CHANNEL_ID: ${{ vars.YT_CHANNEL_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - name: Post the replies drafted since last run
+        run: python3 autopost/comments.py send
+      - name: Collect new comments
+        run: python3 autopost/comments.py fetch
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "premium-shortiez-bot"; git config user.email "bot@users.noreply.github.com"
+          git add state && (git diff --cached --quiet || (git commit -qm "state: comments $(date -u +%FT%H:%MZ)" && git pull --rebase -q && git push -q))

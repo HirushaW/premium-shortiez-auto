@@ -13,7 +13,7 @@ Actions from triage: reply (good, answerable), like (heart only), skip (silent),
 State: /mnt/project-files/pipeline/ops/comments.json
 """
 import json, os, re, sys, tempfile, random, datetime as dt
-OPS = '/mnt/project-files/pipeline/ops'
+OPS = os.environ.get('PS_STATE', '/mnt/project-files/pipeline/ops')
 F = f'{OPS}/comments.json'
 LIMITS = {  # per UTC day: replies, likes. Low on purpose, new accounts get spam-filtered.
     'youtube': {'reply': 15, 'like': 40}, 'instagram': {'reply': 10, 'like': 40}, 'facebook': {'reply': 10, 'like': 40}}
@@ -109,4 +109,5 @@ def main(a):
         S['entries'].append({'ts': now().strftime('%Y-%m-%dT%H:%M:%SZ'), 'platform': plat, 'id': cid, 'action': act, **({'reply': a[4]} if len(a) > 4 else {})})
         S['entries'] = S['entries'][-3000:]; save(S); print('recorded'); return 0
     print(__doc__); return 2
-sys.exit(main(sys.argv[1:]))
+if __name__ == '__main__':
+    sys.exit(main(sys.argv[1:]))

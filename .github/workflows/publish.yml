@@ -1,0 +1,36 @@
+name: publish
+on:
+  workflow_dispatch: {}
+  schedule:
+    # slots (UTC): IG 00 04 08 12 16, YT 00, FB 15 19. Two tries per slot, 6 and 36 minutes after.
+    - cron: "6,36 0,4,8,12,15,16,19 * * *"
+concurrency:
+  group: state
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      YT_API_UPLOAD: ${{ vars.YT_API_UPLOAD }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - run: python3 autopost/publish.py
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "premium-shortiez-bot"; git config user.email "bot@users.noreply.github.com"
+          git add state && (git diff --cached --quiet || (git commit -qm "state: posts $(date -u +%FT%H:%MZ)" && git pull --rebase -q && git push -q))

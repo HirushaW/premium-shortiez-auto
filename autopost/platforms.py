@@ -1,0 +1,116 @@
+"""Official-API publishers: Facebook Page Reels, Instagram Reels (Facebook Login path), YouTube Data API.
+Only needs `requests`. Tokens come from environment variables (GitHub secrets). Nothing here uses a browser."""
+import os, time, json, requests
+GV = os.environ.get('META_GRAPH_VERSION', 'v24.0')
+G = f'https://graph.facebook.com/{GV}'
+RU = 'https://rupload.facebook.com'
+
+
+def _chk(r):
+    try: j = r.json()
+    except Exception: j = {'raw': r.text[:300]}
+    if r.status_code >= 400 or (isinstance(j, dict) and 'error' in j): raise RuntimeError(f'{r.request.method} {r.url.split("?")[0]} -> {r.status_code} {json.dumps(j)[:400]}')
+    return j
+
+
+# ---------- Facebook Page Reel ----------
+def fb_reel(page_id, token, mp4, description, title=''):
+    j = _chk(requests.post(f'{G}/{page_id}/video_reels', data={'upload_phase': 'start', 'access_token': token}, timeout=60))
+    vid = j['video_id']; size = os.path.getsize(mp4)
+    with open(mp4, 'rb') as f:
+        _chk(requests.post(f'{RU}/video-upload/{GV}/{vid}', data=f, timeout=900,
+                           headers={'Authorization': f'OAuth {token}', 'offset': '0', 'file_size': str(size)}))
+    _chk(requests.post(f'{G}/{page_id}/video_reels', timeout=120,
+                       data={'access_token': token, 'video_id': vid, 'upload_phase': 'finish', 'video_state': 'PUBLISHED',
+                             'description': description, 'title': title[:100]}))
+    for _ in range(20):  # wait until Facebook says the reel is live
+        st = _chk(requests.get(f'{G}/{vid}', params={'fields': 'status', 'access_token': token}, timeout=60)).get('status', {})
+        ps = (st.get('publishing_phase') or {}).get('status') or st.get('video_status')
+        if ps in ('complete', 'ready', 'published'): break
+        if ps == 'error': raise RuntimeError(f'facebook reel error {st}')
+        time.sleep(15)
+    return vid
+
+
+def fb_page_comments(page_id, token, since_ts):
+    """Recent comments on the Page's newest posts/reels: [{id, post, text, from_page}]"""
+    out = []
+    j = _chk(requests.get(f'{G}/{page_id}/posts', params={'fields': 'id,message,comments.limit(25){id,message,created_time,from}', 'limit': 12, 'access_token': token}, timeout=60))
+    for p in j.get('data', []):
+        for c in (p.get('comments') or {}).get('data', []):
+            out.append({'platform': 'facebook', 'id': c['id'], 'post': p['id'], 'text': c.get('message', ''), 'byOwner': (c.get('from') or {}).get('id') == page_id, 'created': c.get('created_time', '')})
+    return out
+
+
+def fb_reply(comment_id, token, text):
+    return _chk(requests.post(f'{G}/{comment_id}/comments', data={'message': text, 'access_token': token}, timeout=60))['id']
+
+
+# ---------- Instagram Reel ----------
+def ig_reel(ig_id, token, mp4, caption):
+    j = _chk(requests.post(f'{G}/{ig_id}/media', data={'media_type': 'REELS', 'upload_type': 'resumable', 'caption': caption, 'share_to_feed': 'true', 'access_token': token}, timeout=60))
+    cid = j['id']; size = os.path.getsize(mp4)
+    with open(mp4, 'rb') as f:
+        _chk(requests.post(f'{RU}/ig-api-upload/{GV}/{cid}', data=f, timeout=900,
+                           headers={'Authorization': f'OAuth {token}', 'offset': '0', 'file_size': str(size)}))
+    for _ in range(30):
+        st = _chk(requests.get(f'{G}/{cid}', params={'fields': 'status_code,status', 'access_token': token}, timeout=60))
+        if st.get('status_code') == 'FINISHED': break
+        if st.get('status_code') in ('ERROR', 'EXPIRED'): raise RuntimeError(f'instagram container {st}')
+        time.sleep(20)
+    else: raise RuntimeError('instagram container not FINISHED in time')
+    return _chk(requests.post(f'{G}/{ig_id}/media_publish', data={'creation_id': cid, 'access_token': token}, timeout=120))['id']
+
+
+def ig_comments(ig_id, token):
+    out = []
+    j = _chk(requests.get(f'{G}/{ig_id}/media', params={'fields': 'id,caption,comments.limit(25){id,text,timestamp,username}', 'limit': 12, 'access_token': token}, timeout=60))
+    for m in j.get('data', []):
+        for c in (m.get('comments') or {}).get('data', []):
+            out.append({'platform': 'instagram', 'id': c['id'], 'post': m['id'], 'text': c.get('text', ''), 'byOwner': False, 'created': c.get('timestamp', '')})
+    return out
+
+
+def ig_reply(comment_id, token, text):
+    return _chk(requests.post(f'{G}/{comment_id}/replies', data={'message': text, 'access_token': token}, timeout=60))['id']
+
+
+# ---------- YouTube Data API ----------
+def yt_access_token():
+    r = requests.post('https://oauth2.googleapis.com/token', timeout=60, data={
+        'client_id': os.environ['YT_CLIENT_ID'], 'client_secret': os.environ['YT_CLIENT_SECRET'],
+        'refresh_token': os.environ['YT_REFRESH_TOKEN'], 'grant_type': 'refresh_token'})
+    return _chk(r)['access_token']
+
+
+def yt_short(mp4, title, description, tags, thumb=None, publish_at=None):
+    """Resumable upload. NOTE: until the API project passes Google's audit, YouTube locks API uploads to private."""
+    at = yt_access_token(); h = {'Authorization': f'Bearer {at}'}
+    body = {'snippet': {'title': title[:100], 'description': description[:4900], 'tags': tags[:15], 'categoryId': '27'},
+            'status': {'privacyStatus': 'public' if not publish_at else 'private', 'selfDeclaredMadeForKids': False, 'containsSyntheticMedia': True}}
+    if publish_at: body['status']['publishAt'] = publish_at
+    r = requests.post('https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status', headers={**h, 'X-Upload-Content-Type': 'video/mp4', 'X-Upload-Content-Length': str(os.path.getsize(mp4))}, json=body, timeout=60)
+    if r.status_code >= 400: raise RuntimeError(f'youtube init {r.status_code} {r.text[:300]}')
+    with open(mp4, 'rb') as f:
+        j = _chk(requests.put(r.headers['Location'], data=f, headers={'Content-Type': 'video/mp4'}, timeout=1800))
+    vid = j['id']
+    if thumb:
+        try: _chk(requests.post(f'https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}', headers={**h, 'Content-Type': 'image/jpeg'}, data=open(thumb, 'rb'), timeout=120))
+        except Exception as e: print('thumbnail not set:', e)
+    return vid, j.get('status', {}).get('privacyStatus')
+
+
+def yt_comments(token_at, channel_id, max_threads=40):
+    r = requests.get('https://www.googleapis.com/youtube/v3/commentThreads', headers={'Authorization': f'Bearer {token_at}'},
+                     params={'part': 'snippet', 'allThreadsRelatedToChannelId': channel_id, 'maxResults': max_threads, 'order': 'time', 'textFormat': 'plainText'}, timeout=60)
+    out = []
+    for it in _chk(r).get('items', []):
+        top = it['snippet']['topLevelComment']; sn = top['snippet']
+        if it['snippet'].get('totalReplyCount', 0) > 0: continue  # already answered (by us or anyone)
+        out.append({'platform': 'youtube', 'id': top['id'], 'post': sn.get('videoId', ''), 'text': sn.get('textDisplay', ''), 'byOwner': (sn.get('authorChannelId') or {}).get('value') == channel_id, 'created': sn.get('publishedAt', '')})
+    return out
+
+
+def yt_reply(token_at, parent_id, text):
+    r = requests.post('https://www.googleapis.com/youtube/v3/comments?part=snippet', headers={'Authorization': f'Bearer {token_at}'}, json={'snippet': {'parentId': parent_id, 'textOriginal': text}}, timeout=60)
+    return _chk(r)['id']
