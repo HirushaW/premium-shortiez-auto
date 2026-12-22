@@ -1,0 +1,61 @@
+{
+ "id": "s58-pisa-lean",
+ "series": "FS",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "Why does the Leaning Tower of Pisa lean, and why hasn't it fallen?",
+   "pic": "ground_crack",
+   "words": [
+    "WHY DOES",
+    "!IT LEAN?"
+   ]
+  },
+  {
+   "say": "Building started in 1173. By the time workers reached the third floor, it was already tilting.",
+   "pic": "stone",
+   "words": [
+    "1173"
+   ]
+  },
+  {
+   "say": "The ground under it is soft clay and sand, and one side sank more than the other.",
+   "pic": "ground_crack",
+   "words": [
+    "SOFT",
+    "GROUND"
+   ]
+  },
+  {
+   "say": "Wars stopped the work for long stretches, which let the soil settle and probably saved it.",
+   "pic": "clock_820",
+   "words": [
+    "LONG",
+    "PAUSES"
+   ]
+  },
+  {
+   "say": "By 1990 the tilt was so bad that the tower was closed to visitors.",
+   "pic": "graph_down",
+   "words": [
+    "CLOSED",
+    "1990"
+   ]
+  },
+  {
+   "say": "Engineers carefully removed soil from under the high side. The tower straightened by about forty centimetres.",
+   "pic": "check_stamp",
+   "words": [
+    "~40 CM",
+    "STRAIGHTER"
+   ]
+  },
+  {
+   "say": "It still leans, on purpose now. Follow for more mysteries, finally solved.",
+   "pic": "check_stamp",
+   "words": [
+    "SOLVED"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "s75-life-on-mars",
+ "series": "WI",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "What if you woke up tomorrow on Mars?",
+   "pic": "desert",
+   "words": [
+    "LIFE ON",
+    "!MARS"
+   ]
+  },
+  {
+   "say": "First, you'd feel light. Mars gravity is only about thirty eight percent of Earth's.",
+   "pic": "scales",
+   "words": [
+    "38%",
+    "GRAVITY"
+   ]
+  },
+  {
+   "say": "A day there is about twenty four hours and forty minutes. Almost normal.",
+   "pic": "clock_820",
+   "words": [
+    "24H",
+    "40M"
+   ]
+  },
+  {
+   "say": "But a year lasts six hundred and eighty seven Earth days. Your birthday would come less often.",
+   "pic": "orbit_line",
+   "words": [
+    "687",
+    "DAYS"
+   ]
+  },
+  {
+   "say": "It's freezing. The average temperature is about minus sixty degrees Celsius.",
+   "pic": "earth_frozen",
+   "words": [
+    "!-60\u00b0C"
+   ]
+  },
+  {
+   "say": "And at sunset, the sky near the Sun turns blue, the opposite of Earth.",
+   "pic": "sun",
+   "words": [
+    "BLUE",
+    "SUNSETS"
+   ]
+  },
+  {
+   "say": "Light, cold and very far from home. Follow for more what ifs.",
+   "pic": "orbit_line",
+   "words": [
+    "WHAT",
+    "!IF?"
+   ]
+  }
+ ]
+}

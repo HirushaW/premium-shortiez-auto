@@ -1,0 +1,62 @@
+{
+ "id": "s133-fast-radio-burst",
+ "series": "FS",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "In 2007, astronomers found a flash of radio waves that lasted just a few thousandths of a second.",
+   "pic": "soundwave",
+   "words": [
+    "A FLASH",
+    "!2007"
+   ]
+  },
+  {
+   "say": "It came from billions of light years away, and nobody knew what made it.",
+   "pic": "galaxy",
+   "words": [
+    "BILLIONS",
+    "OF LY"
+   ]
+  },
+  {
+   "say": "They called it a fast radio burst, and soon found many more.",
+   "pic": "dish",
+   "words": [
+    "FAST",
+    "RADIO BURST"
+   ]
+  },
+  {
+   "say": "Some of them even repeat, again and again, from the same place in the sky.",
+   "pic": "orbit_line",
+   "words": [
+    "IT",
+    "REPEATS"
+   ]
+  },
+  {
+   "say": "In 2020, one burst was traced to a magnetar, a dead star with a super strong magnetic field, in our own galaxy.",
+   "pic": "sun",
+   "words": [
+    "A DEAD",
+    "STAR"
+   ]
+  },
+  {
+   "say": "But scientists still can't explain every burst, and some come from much farther away.",
+   "pic": "question",
+   "words": [
+    "NOT ALL",
+    "SOLVED"
+   ]
+  },
+  {
+   "say": "A flash across the universe, and we still don't fully know why.",
+   "pic": "galaxy",
+   "words": [
+    "WHY?"
+   ]
+  }
+ ]
+}

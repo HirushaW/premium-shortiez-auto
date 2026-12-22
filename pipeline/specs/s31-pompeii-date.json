@@ -1,0 +1,62 @@
+{
+ "id": "s31-pompeii-date",
+ "series": "HU",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "We might have had the date of Pompeii's destruction wrong for centuries.",
+   "pic": "volcano",
+   "words": [
+    "THE WRONG",
+    "!DATE?"
+   ]
+  },
+  {
+   "say": "In the year seventy nine, Mount Vesuvius erupted and buried the Roman town of Pompeii in ash.",
+   "pic": "volcano",
+   "words": [
+    "79 AD",
+    "VESUVIUS"
+   ]
+  },
+  {
+   "say": "For centuries, the date was given as the twenty fourth of August, based on a letter by Pliny the Younger, who watched it happen.",
+   "pic": "book_doyle",
+   "words": [
+    "24 AUGUST?"
+   ]
+  },
+  {
+   "say": "But people in the ruins wore warm clothes. And there were autumn fruits, like pomegranates.",
+   "pic": "amphora",
+   "words": [
+    "AUTUMN",
+    "CLUES"
+   ]
+  },
+  {
+   "say": "Then, in 2018, archaeologists found a charcoal scribble on a wall. It gives a date that works out as the seventeenth of October.",
+   "pic": "insula",
+   "words": [
+    "17",
+    "!OCTOBER"
+   ]
+  },
+  {
+   "say": "It was written before the eruption, so the disaster likely happened later. Most experts now favour the twenty fourth of October.",
+   "pic": "volcano",
+   "words": [
+    "LIKELY",
+    "24 OCTOBER"
+   ]
+  },
+  {
+   "say": "One charcoal note, and history moved by two months. Follow for more History Unboxed.",
+   "pic": "check_stamp",
+   "words": [
+    "2 MONTHS",
+    "LATER"
+   ]
+  }
+ ]
+}

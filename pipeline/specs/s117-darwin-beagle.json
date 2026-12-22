@@ -1,0 +1,63 @@
+{
+ "id": "s117-darwin-beagle",
+ "series": "HU",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "On the twenty seventh of December 1831, a seasick twenty two year old set sail.",
+   "pic": "ship",
+   "words": [
+    "27 DEC",
+    "!1831"
+   ]
+  },
+  {
+   "say": "His name was Charles Darwin, and the ship was HMS Beagle.",
+   "pic": "book_doyle",
+   "words": [
+    "CHARLES",
+    "DARWIN"
+   ]
+  },
+  {
+   "say": "The trip was meant to take two years. It took almost five.",
+   "pic": "compass",
+   "words": [
+    "ALMOST",
+    "5 YEARS"
+   ]
+  },
+  {
+   "say": "He was seasick for much of it, and spent most of the trip exploring on land.",
+   "pic": "tent",
+   "words": [
+    "ON",
+    "LAND"
+   ]
+  },
+  {
+   "say": "In 1835 he reached the Galapagos Islands, and saw mockingbirds and tortoises that differed from island to island.",
+   "pic": "house_fly",
+   "words": [
+    "GALAPAGOS",
+    "1835"
+   ]
+  },
+  {
+   "say": "Years later, he wrote On the Origin of Species, about how life changes over time.",
+   "pic": "book_doyle",
+   "words": [
+    "ORIGIN OF",
+    "!SPECIES"
+   ]
+  },
+  {
+   "say": "It all began with that ship leaving on the twenty seventh of December 1831.",
+   "pic": "ship",
+   "words": [
+    "27 DEC",
+    "1831"
+   ]
+  }
+ ]
+}

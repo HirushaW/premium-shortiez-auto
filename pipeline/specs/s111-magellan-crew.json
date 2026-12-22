@@ -1,0 +1,62 @@
+{
+ "id": "s111-magellan-crew",
+ "series": "HU",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "Be glad you weren't a sailor on Magellan's voyage around the world.",
+   "pic": "ship",
+   "words": [
+    "MAGELLAN",
+    "!1519"
+   ]
+  },
+  {
+   "say": "In 1519, five ships left Spain with about two hundred and seventy men.",
+   "pic": "compass",
+   "words": [
+    "5 SHIPS",
+    "~270 MEN"
+   ]
+  },
+  {
+   "say": "Crossing the Pacific took over three months, with no fresh food.",
+   "pic": "ship_ice",
+   "words": [
+    "3 MONTHS",
+    "NO FOOD"
+   ]
+  },
+  {
+   "say": "They ate leather soaked in seawater, sawdust, and rats.",
+   "pic": "dried_fish",
+   "words": [
+    "LEATHER",
+    "RATS"
+   ]
+  },
+  {
+   "say": "Scurvy killed many of them. Then Magellan himself was killed in the Philippines.",
+   "pic": "skeleton_dig",
+   "words": [
+    "SCURVY"
+   ]
+  },
+  {
+   "say": "Three years later, one ship made it back to Spain, with just eighteen of the men.",
+   "pic": "ship_wreck_plain",
+   "words": [
+    "1 SHIP",
+    "!18 MEN"
+   ]
+  },
+  {
+   "say": "Still want to be a sailor on Magellan's voyage?",
+   "pic": "ship",
+   "words": [
+    "STILL",
+    "WANT TO?"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "id": "s43-andromeda",
+ "series": "WI",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "If Andromeda were brighter, it would look about six times wider than the full Moon in our sky.",
+   "pic": "galaxy",
+   "words": [
+    "6\u00d7",
+    "!THE MOON"
+   ]
+  },
+  {
+   "say": "Andromeda is the nearest big galaxy to ours, about two and a half million light years away.",
+   "pic": "galaxy",
+   "words": [
+    "2.5 MILLION",
+    "LIGHT YEARS"
+   ]
+  },
+  {
+   "say": "You can see it with your own eyes from a dark place. But only its bright centre, as a faint smudge.",
+   "pic": "magnifier",
+   "words": [
+    "A FAINT",
+    "SMUDGE"
+   ]
+  },
+  {
+   "say": "It's coming towards us at about a hundred and ten kilometres every second.",
+   "pic": "speed_dial",
+   "words": [
+    "~110 KM",
+    "PER SECOND"
+   ]
+  },
+  {
+   "say": "For years, astronomers said it would crash into the Milky Way in about four and a half billion years.",
+   "pic": "explosion",
+   "words": [
+    "A CRASH?"
+   ]
+  },
+  {
+   "say": "But a 2025 study using Hubble and Gaia data found only about a fifty fifty chance of a merger in the next ten billion years.",
+   "pic": "galaxy",
+   "words": [
+    "!50/50"
+   ]
+  },
+  {
+   "say": "Either way, Earth will be long gone, or fine. Follow for more what ifs.",
+   "pic": "question",
+   "words": [
+    "MAYBE",
+    "NOT"
+   ]
+  }
+ ]
+}

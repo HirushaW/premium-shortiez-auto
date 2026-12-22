@@ -1,0 +1,62 @@
+{
+ "id": "s78-olympic-tug-of-war",
+ "series": "HU",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "Tug of war used to be an Olympic sport.",
+   "pic": "rope",
+   "words": [
+    "OLYMPIC",
+    "!TUG OF WAR"
+   ]
+  },
+  {
+   "say": "It was part of the Summer Olympics from 1900 to 1920.",
+   "pic": "rope",
+   "words": [
+    "1900",
+    "TO 1920"
+   ]
+  },
+  {
+   "say": "Two teams pulled on a rope, each trying to drag the other side six feet.",
+   "pic": "rope",
+   "words": [
+    "6 FEET",
+    "TO WIN"
+   ]
+  },
+  {
+   "say": "Britain won five medals, and police teams were the ones to beat.",
+   "pic": "family",
+   "words": [
+    "POLICE",
+    "TEAMS"
+   ]
+  },
+  {
+   "say": "The City of London Police team won gold in 1908 and again in 1920.",
+   "pic": "crown",
+   "words": [
+    "!GOLD",
+    "1908 + 1920"
+   ]
+  },
+  {
+   "say": "After 1920 it was dropped, along with several other sports, to slim down the Games.",
+   "pic": "graph_down",
+   "words": [
+    "DROPPED"
+   ]
+  },
+  {
+   "say": "A playground game with Olympic gold. Follow for more history, unboxed.",
+   "pic": "crown",
+   "words": [
+    "HISTORY",
+    "UNBOXED"
+   ]
+  }
+ ]
+}

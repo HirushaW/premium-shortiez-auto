@@ -1,0 +1,63 @@
+{
+ "id": "s86-hollywoodland",
+ "series": "EF",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "The Hollywood sign started as an advert for houses.",
+   "pic": "mountains",
+   "words": [
+    "HOLLYWOOD",
+    "!SIGN"
+   ]
+  },
+  {
+   "say": "In 1923, it went up on a hill in Los Angeles, and it read Hollywoodland.",
+   "pic": "mountains",
+   "words": [
+    "HOLLYWOOD",
+    "!LAND"
+   ]
+  },
+  {
+   "say": "It was built to sell homes in a new housing development, and it was only meant to last about a year and a half.",
+   "pic": "house_fly",
+   "words": [
+    "A HOUSING",
+    "ADVERT"
+   ]
+  },
+  {
+   "say": "Thousands of light bulbs made the letters flash at night.",
+   "pic": "sun",
+   "words": [
+    "FLASHING",
+    "LIGHTS"
+   ]
+  },
+  {
+   "say": "By then, Hollywood was the home of the movies, so the sign stayed.",
+   "pic": "film_roll",
+   "words": [
+    "IT",
+    "STAYED"
+   ]
+  },
+  {
+   "say": "In 1949, the last four letters were taken down, leaving just Hollywood.",
+   "pic": "newspaper",
+   "words": [
+    "1949",
+    "NO LAND"
+   ]
+  },
+  {
+   "say": "A property ad became a world famous landmark. Follow for more empire files.",
+   "pic": "graph_up",
+   "words": [
+    "AD TO",
+    "ICON"
+   ]
+  }
+ ]
+}

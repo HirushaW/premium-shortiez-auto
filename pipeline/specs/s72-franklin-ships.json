@@ -1,0 +1,62 @@
+{
+ "id": "s72-franklin-ships",
+ "series": "FS",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "In 1845, two British ships sailed into the Arctic and vanished.",
+   "pic": "ship_ice",
+   "words": [
+    "1845",
+    "VANISHED"
+   ]
+  },
+  {
+   "say": "Sir John Franklin led a hundred and twenty nine men on HMS Erebus and HMS Terror, hunting for the Northwest Passage.",
+   "pic": "ship",
+   "words": [
+    "129",
+    "MEN"
+   ]
+  },
+  {
+   "say": "The ships got trapped in sea ice. Not one man came home.",
+   "pic": "iceberg",
+   "words": [
+    "TRAPPED",
+    "IN ICE"
+   ]
+  },
+  {
+   "say": "For more than a hundred and sixty years, searchers couldn't find the ships.",
+   "pic": "magnifier",
+   "words": [
+    "160+",
+    "YEARS"
+   ]
+  },
+  {
+   "say": "Inuit stories had described the ships for generations. Searchers finally used them as a guide.",
+   "pic": "compass",
+   "words": [
+    "INUIT",
+    "KNEW"
+   ]
+  },
+  {
+   "say": "Erebus was found on the seabed in 2014. Terror turned up in 2016, after an Inuit hunter pointed the way.",
+   "pic": "anchor",
+   "words": [
+    "!FOUND",
+    "2014 + 2016"
+   ]
+  },
+  {
+   "say": "The answer was in the local stories all along. Follow for more mysteries, finally solved.",
+   "pic": "check_stamp",
+   "words": [
+    "SOLVED"
+   ]
+  }
+ ]
+}

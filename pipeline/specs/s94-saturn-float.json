@@ -1,0 +1,63 @@
+{
+ "id": "s94-saturn-float",
+ "series": "WI",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "What if you dropped Saturn into a giant bathtub?",
+   "pic": "laundry_tub",
+   "words": [
+    "SATURN IN",
+    "!A BATHTUB"
+   ]
+  },
+  {
+   "say": "Saturn is huge. Around seven hundred and sixty Earths could fit inside it.",
+   "pic": "orbit_line",
+   "words": [
+    "~760",
+    "EARTHS"
+   ]
+  },
+  {
+   "say": "But it's made mostly of hydrogen and helium, the lightest stuff there is.",
+   "pic": "galaxy",
+   "words": [
+    "MOSTLY",
+    "GAS"
+   ]
+  },
+  {
+   "say": "On average, Saturn is less dense than water.",
+   "pic": "scales",
+   "words": [
+    "LIGHTER",
+    "THAN WATER"
+   ]
+  },
+  {
+   "say": "So, in a bathtub big enough, it would float.",
+   "pic": "laundry_tub",
+   "words": [
+    "IT WOULD",
+    "!FLOAT"
+   ]
+  },
+  {
+   "say": "Of course, there's no tub that big, and the planet would leave a ring of its own.",
+   "pic": "question",
+   "words": [
+    "A BIG",
+    "RING"
+   ]
+  },
+  {
+   "say": "A planet that could float. Follow for more what ifs.",
+   "pic": "orbit_line",
+   "words": [
+    "WHAT",
+    "!IF?"
+   ]
+  }
+ ]
+}

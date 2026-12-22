@@ -1,0 +1,72 @@
+{
+ "id": "s19-otzi-murder",
+ "series": "HU",
+ "format": "9:16",
+ "look": {
+  "sheets": [
+   "teal",
+   "cream",
+   "ink",
+   "teal",
+   "vermilion",
+   "cream"
+  ]
+ },
+ "stations": [
+  {
+   "say": "Europe's oldest mummy was murdered. It took ten years to notice.",
+   "pic": "arrowhead",
+   "words": [
+    "EUROPE'S OLDEST",
+    "!MURDER"
+   ]
+  },
+  {
+   "say": "In 1991, two hikers in the Alps, near the border of Austria and Italy, found a body in the melting ice.",
+   "pic": "mountains",
+   "words": [
+    "1991",
+    "A BODY IN THE ICE"
+   ]
+  },
+  {
+   "say": "They thought he was a modern climber. He was about five thousand three hundred years old.",
+   "pic": "mountains",
+   "words": [
+    "!5,300",
+    "YEARS OLD"
+   ]
+  },
+  {
+   "say": "Scientists named him Otzi. He had a copper axe, a bow and arrows, and his last meal still in his stomach.",
+   "pic": "arrowhead",
+   "words": [
+    "COPPER AXE",
+    "+ ARROWS"
+   ]
+  },
+  {
+   "say": "For years, people assumed he froze to death in a storm.",
+   "pic": "mountains",
+   "words": [
+    "FROZE",
+    "TO DEATH?"
+   ]
+  },
+  {
+   "say": "Then, in 2001, an X-ray showed a stone arrowhead buried in his left shoulder.",
+   "pic": "xray",
+   "words": [
+    "AN ARROWHEAD",
+    "IN HIS SHOULDER"
+   ]
+  },
+  {
+   "say": "It had torn a major artery. He likely bled to death quickly. A five thousand year old murder. Follow for more History Unboxed.",
+   "pic": "arrowhead",
+   "words": [
+    "!MURDERED"
+   ]
+  }
+ ]
+}

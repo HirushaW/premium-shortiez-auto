@@ -1,0 +1,63 @@
+{
+ "id": "s120-point-nemo",
+ "series": "FS",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "This is the loneliest spot in the ocean. The nearest people are often in space.",
+   "pic": "rogue_wave",
+   "words": [
+    "POINT",
+    "!NEMO"
+   ]
+  },
+  {
+   "say": "Point Nemo is in the South Pacific, more than two thousand six hundred kilometres from any land.",
+   "pic": "compass",
+   "words": [
+    "2,688",
+    "KM"
+   ]
+  },
+  {
+   "say": "When the space station flies over, it's only about four hundred kilometres up.",
+   "pic": "orbit_line",
+   "words": [
+    "ISS",
+    "~400 KM UP"
+   ]
+  },
+  {
+   "say": "So the closest humans are often astronauts.",
+   "pic": "float_person",
+   "words": [
+    "CLOSEST",
+    "HUMANS"
+   ]
+  },
+  {
+   "say": "It's so empty that space agencies crash old spacecraft there on purpose.",
+   "pic": "fireball",
+   "words": [
+    "SPACECRAFT",
+    "!GRAVEYARD"
+   ]
+  },
+  {
+   "say": "Over two hundred and sixty spacecraft rest on the sea floor, including Russia's Mir station.",
+   "pic": "ship_wreck_plain",
+   "words": [
+    "260+",
+    "CRAFT"
+   ]
+  },
+  {
+   "say": "So if you're ever lost at Point Nemo, look up. The closest help is in space.",
+   "pic": "rogue_wave",
+   "words": [
+    "LOOK",
+    "UP"
+   ]
+  }
+ ]
+}

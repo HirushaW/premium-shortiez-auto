@@ -1,0 +1,63 @@
+{
+ "id": "s51-ikea-pens",
+ "series": "EF",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "Before IKEA sold furniture, it sold pens.",
+   "pic": "money",
+   "words": [
+    "IKEA SOLD",
+    "!PENS"
+   ]
+  },
+  {
+   "say": "Ingvar Kamprad started the company in Sweden in 1943, when he was just seventeen.",
+   "pic": "family",
+   "words": [
+    "1943",
+    "AGE 17"
+   ]
+  },
+  {
+   "say": "The name is his initials, I K, plus E for Elmtaryd, his family farm, and A for Agunnaryd, his village.",
+   "pic": "question",
+   "words": [
+    "I.K.",
+    "E.A."
+   ]
+  },
+  {
+   "say": "At first he sold small things by mail: pens, wallets, picture frames and watches.",
+   "pic": "newspaper",
+   "words": [
+    "PENS",
+    "WALLETS"
+   ]
+  },
+  {
+   "say": "Furniture arrived in 1948, and the first IKEA catalogue followed in 1951.",
+   "pic": "newspaper",
+   "words": [
+    "FURNITURE",
+    "1948"
+   ]
+  },
+  {
+   "say": "Flat packs came later, after an employee took the legs off a table so it would fit in a car.",
+   "pic": "last_store",
+   "words": [
+    "FLAT",
+    "!PACK"
+   ]
+  },
+  {
+   "say": "From pens to the world's biggest furniture brand. Follow for more empire files.",
+   "pic": "graph_up",
+   "words": [
+    "EMPIRE",
+    "FILES"
+   ]
+  }
+ ]
+}

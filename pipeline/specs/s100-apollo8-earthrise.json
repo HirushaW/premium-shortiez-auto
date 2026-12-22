@@ -1,0 +1,63 @@
+{
+ "id": "s100-apollo8-earthrise",
+ "series": "FS",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "On Christmas Eve 1968, three people saw the Earth rise over the Moon.",
+   "pic": "earth",
+   "words": [
+    "EARTH",
+    "!RISE"
+   ]
+  },
+  {
+   "say": "Apollo 8 carried Frank Borman, Jim Lovell and Bill Anders. The first humans ever to orbit the Moon.",
+   "pic": "moon_landing",
+   "words": [
+    "APOLLO 8",
+    "DEC 1968"
+   ]
+  },
+  {
+   "say": "On the fourth orbit, Earth came up over the grey lunar horizon.",
+   "pic": "moon_dark",
+   "words": [
+    "4TH",
+    "ORBIT"
+   ]
+  },
+  {
+   "say": "Anders grabbed a camera loaded with colour film and took the shot.",
+   "pic": "earth_half",
+   "words": [
+    "ONE",
+    "!PHOTO"
+   ]
+  },
+  {
+   "say": "That picture, Earthrise, became one of the most famous photos ever taken.",
+   "pic": "newspaper",
+   "words": [
+    "EARTH",
+    "RISE"
+   ]
+  },
+  {
+   "say": "They circled the Moon ten times before heading home.",
+   "pic": "moon_dark",
+   "words": [
+    "10",
+    "ORBITS"
+   ]
+  },
+  {
+   "say": "All because of what they saw on Christmas Eve 1968.",
+   "pic": "earth",
+   "words": [
+    "24 DEC",
+    "1968"
+   ]
+  }
+ ]
+}

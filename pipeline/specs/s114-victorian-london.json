@@ -1,0 +1,63 @@
+{
+ "id": "s114-victorian-london",
+ "series": "HU",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "Why you wouldn't survive a week in Victorian London.",
+   "pic": "city_ruin",
+   "words": [
+    "VICTORIAN",
+    "!LONDON"
+   ]
+  },
+  {
+   "say": "Toilets drained straight into the River Thames, and people drank that water.",
+   "pic": "laundry_tub",
+   "words": [
+    "DIRTY",
+    "WATER"
+   ]
+  },
+  {
+   "say": "In 1854, cholera killed over six hundred people around one street pump in Soho.",
+   "pic": "pump",
+   "words": [
+    "1854",
+    "!CHOLERA"
+   ]
+  },
+  {
+   "say": "A doctor, John Snow, mapped the deaths and had the pump handle taken off.",
+   "pic": "magnifier",
+   "words": [
+    "JOHN",
+    "SNOW"
+   ]
+  },
+  {
+   "say": "In the hot summer of 1858, the river smelled so bad it was called the Great Stink.",
+   "pic": "fumes",
+   "words": [
+    "THE GREAT",
+    "!STINK"
+   ]
+  },
+  {
+   "say": "Only then did London build huge new sewers, over a thousand miles of them.",
+   "pic": "ground_crack",
+   "words": [
+    "NEW",
+    "SEWERS"
+   ]
+  },
+  {
+   "say": "Until then, good luck surviving a week in Victorian London.",
+   "pic": "city_ruin",
+   "words": [
+    "GOOD",
+    "LUCK"
+   ]
+  }
+ ]
+}

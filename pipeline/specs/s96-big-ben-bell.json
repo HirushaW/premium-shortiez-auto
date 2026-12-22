@@ -1,0 +1,63 @@
+{
+ "id": "s96-big-ben-bell",
+ "series": "HU",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "Big Ben isn't the name of the clock tower in London.",
+   "pic": "clock_820",
+   "words": [
+    "BIG BEN",
+    "!ISN'T THE TOWER"
+   ]
+  },
+  {
+   "say": "Big Ben is the name of the giant bell inside it.",
+   "pic": "soundwave",
+   "words": [
+    "IT'S THE",
+    "BELL"
+   ]
+  },
+  {
+   "say": "The bell weighs nearly fourteen tonnes, and has rung out over London since 1859.",
+   "pic": "scales",
+   "words": [
+    "13.7",
+    "TONNES"
+   ]
+  },
+  {
+   "say": "It even has a crack. It cracked soon after it was installed, so it was turned, and given a lighter hammer.",
+   "pic": "ground_crack",
+   "words": [
+    "IT'S",
+    "CRACKED"
+   ]
+  },
+  {
+   "say": "The tower used to be called the Clock Tower. In 2012, it was renamed the Elizabeth Tower.",
+   "pic": "crown",
+   "words": [
+    "ELIZABETH",
+    "TOWER"
+   ]
+  },
+  {
+   "say": "That cracked bell is why Big Ben's famous bong sounds the way it does.",
+   "pic": "soundwave",
+   "words": [
+    "THE",
+    "!BONG"
+   ]
+  },
+  {
+   "say": "The bell, not the tower. Follow for more history, unboxed.",
+   "pic": "crown",
+   "words": [
+    "HISTORY",
+    "UNBOXED"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": "s46-drive-to-moon",
+ "series": "WI",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "What if you could drive a car straight up to the Moon?",
+   "pic": "moon_landing",
+   "words": [
+    "DRIVE TO",
+    "!THE MOON"
+   ]
+  },
+  {
+   "say": "The Moon is, on average, about three hundred and eighty four thousand kilometres away.",
+   "pic": "orbit_line",
+   "words": [
+    "384,400",
+    "KM"
+   ]
+  },
+  {
+   "say": "Now set your speed to a steady one hundred kilometres an hour, and never stop.",
+   "pic": "speed_dial",
+   "words": [
+    "100",
+    "KM/H"
+   ]
+  },
+  {
+   "say": "That's three thousand eight hundred hours of driving. About one hundred and sixty days.",
+   "pic": "stopwatch",
+   "words": [
+    "!160",
+    "DAYS"
+   ]
+  },
+  {
+   "say": "No toilet breaks, no sleep, no traffic. Just over five months behind the wheel.",
+   "pic": "clock_820",
+   "words": [
+    "5+",
+    "MONTHS"
+   ]
+  },
+  {
+   "say": "The Apollo astronauts did the same trip in about three days, travelling thousands of kilometres an hour.",
+   "pic": "moon_landing",
+   "words": [
+    "APOLLO:",
+    "~3 DAYS"
+   ]
+  },
+  {
+   "say": "So pack snacks. A lot of snacks. Follow for more what ifs.",
+   "pic": "earth",
+   "words": [
+    "WHAT",
+    "!IF?"
+   ]
+  }
+ ]
+}

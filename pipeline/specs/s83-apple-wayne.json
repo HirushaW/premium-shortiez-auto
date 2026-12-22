@@ -1,0 +1,62 @@
+{
+ "id": "s83-apple-wayne",
+ "series": "EF",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "Apple had a third founder. He sold his share for eight hundred dollars.",
+   "pic": "money",
+   "words": [
+    "THE 3RD",
+    "!FOUNDER"
+   ]
+  },
+  {
+   "say": "In April 1976, Steve Jobs, Steve Wozniak and Ronald Wayne signed the papers that started Apple Computer.",
+   "pic": "newspaper",
+   "words": [
+    "APRIL",
+    "1976"
+   ]
+  },
+  {
+   "say": "Wayne got ten percent. He also drew Apple's very first logo, Isaac Newton sitting under a tree.",
+   "pic": "fallen_trees",
+   "words": [
+    "10%",
+    "STAKE"
+   ]
+  },
+  {
+   "say": "Just twelve days later, worried about the risk and the debts, he sold his share back for eight hundred dollars.",
+   "pic": "handshake_no",
+   "words": [
+    "12 DAYS",
+    "LATER"
+   ]
+  },
+  {
+   "say": "Weeks later, he signed away any claim for another fifteen hundred dollars.",
+   "pic": "money",
+   "words": [
+    "+$1,500"
+   ]
+  },
+  {
+   "say": "Ten percent of Apple today would be worth hundreds of billions. Wayne has said he has no regrets.",
+   "pic": "graph_up",
+   "words": [
+    "NO",
+    "!REGRETS"
+   ]
+  },
+  {
+   "say": "The founder who walked away. Follow for more empire files.",
+   "pic": "question",
+   "words": [
+    "WOULD",
+    "YOU?"
+   ]
+  }
+ ]
+}

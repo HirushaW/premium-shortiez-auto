@@ -1,0 +1,63 @@
+{
+ "id": "s124-betelgeuse",
+ "series": "WI",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "What if the star Betelgeuse exploded tomorrow?",
+   "pic": "sun",
+   "words": [
+    "BETEL-",
+    "!GEUSE"
+   ]
+  },
+  {
+   "say": "It's a red supergiant in Orion, hundreds of light years away, and it is dying.",
+   "pic": "galaxy",
+   "words": [
+    "A DYING",
+    "STAR"
+   ]
+  },
+  {
+   "say": "In 2019 it suddenly dimmed, and the whole world wondered if it was about to blow.",
+   "pic": "graph_down",
+   "words": [
+    "2019",
+    "!DIMMED"
+   ]
+  },
+  {
+   "say": "Astronomers found the cause was a cloud of dust, thrown out by the star itself.",
+   "pic": "fumes",
+   "words": [
+    "DUST",
+    "CLOUD"
+   ]
+  },
+  {
+   "say": "But one day it will explode as a supernova. Experts say probably not for around a hundred thousand years.",
+   "pic": "stopwatch_plain",
+   "words": [
+    "100,000",
+    "YEARS?"
+   ]
+  },
+  {
+   "say": "When it does, it would shine in our sky, even in daytime, for months.",
+   "pic": "moon_dark",
+   "words": [
+    "SHINING",
+    "BY DAY"
+   ]
+  },
+  {
+   "say": "And it's far too distant to hurt us. Just one very bright goodbye.",
+   "pic": "earth",
+   "words": [
+    "SAFE",
+    "FOR US"
+   ]
+  }
+ ]
+}

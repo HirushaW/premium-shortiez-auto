@@ -1,0 +1,62 @@
+{
+ "id": "s60-mammoth-pyramids",
+ "series": "HU",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "When the Great Pyramid was being built, woolly mammoths were still alive.",
+   "pic": "pyramid",
+   "words": [
+    "PYRAMIDS",
+    "+ MAMMOTHS"
+   ]
+  },
+  {
+   "say": "Most mammoths died out around ten thousand years ago, at the end of the last ice age.",
+   "pic": "iceberg",
+   "words": [
+    "ICE AGE",
+    "ENDS"
+   ]
+  },
+  {
+   "say": "But a small group survived on Wrangel Island, in the Arctic Ocean off Siberia.",
+   "pic": "iceberg",
+   "words": [
+    "WRANGEL",
+    "!ISLAND"
+   ]
+  },
+  {
+   "say": "Remains show they lived there until about four thousand years ago.",
+   "pic": "skeleton_dig",
+   "words": [
+    "UNTIL",
+    "~4,000 YRS AGO"
+   ]
+  },
+  {
+   "say": "The Great Pyramid of Giza was finished around 2560 BC. That's about four and a half thousand years ago.",
+   "pic": "pyramid",
+   "words": [
+    "~2560 BC"
+   ]
+  },
+  {
+   "say": "So for centuries, pyramids and mammoths shared the same planet.",
+   "pic": "earth",
+   "words": [
+    "SAME",
+    "!PLANET"
+   ]
+  },
+  {
+   "say": "History is closer together than it feels. Follow for more history, unboxed.",
+   "pic": "pyramid",
+   "words": [
+    "HISTORY",
+    "UNBOXED"
+   ]
+  }
+ ]
+}

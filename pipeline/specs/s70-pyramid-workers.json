@@ -1,0 +1,63 @@
+{
+ "id": "s70-pyramid-workers",
+ "series": "HU",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "The pyramids were not built by slaves.",
+   "pic": "pyramid",
+   "words": [
+    "NOT",
+    "!SLAVES"
+   ]
+  },
+  {
+   "say": "In 1990, archaeologists found a cemetery of pyramid workers right next to the Giza pyramids.",
+   "pic": "skeleton_dig",
+   "words": [
+    "GIZA",
+    "1990"
+   ]
+  },
+  {
+   "say": "They were buried with honour, in their own tombs, close to the king's pyramid. Slaves would never get that.",
+   "pic": "pyramid",
+   "words": [
+    "BURIED",
+    "WITH HONOUR"
+   ]
+  },
+  {
+   "say": "Nearby, a whole workers' town turned up, with bakeries and the bones of cattle, sheep and goats.",
+   "pic": "city_ruin",
+   "words": [
+    "BREAD",
+    "AND MEAT"
+   ]
+  },
+  {
+   "say": "Work gangs even left graffiti with team names, like Friends of Khufu.",
+   "pic": "stone",
+   "words": [
+    "FRIENDS",
+    "OF KHUFU"
+   ]
+  },
+  {
+   "say": "Many were paid farmers and skilled builders, working in rotating crews.",
+   "pic": "family",
+   "words": [
+    "PAID",
+    "CREWS"
+   ]
+  },
+  {
+   "say": "Builders, not slaves. Follow for more history, unboxed.",
+   "pic": "crown",
+   "words": [
+    "MYTH",
+    "UNBOXED"
+   ]
+  }
+ ]
+}

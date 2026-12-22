@@ -1,0 +1,12 @@
+{"id": "s02-earth-stops", "series": "WI", "format": "9:16", "columns": 2,
+ "stations": [
+  {"say": "What if Earth stopped spinning, for just five seconds?", "pic": "earth", "words": ["WHAT IF EARTH", "!STOPPED", "FOR 5 SECONDS?"]},
+  {"say": "Right now, the ground at the equator is moving at about one thousand six hundred and seventy kilometres an hour. You don't feel it, because everything moves with you.", "pic": "speed_dial", "words": ["1,670 KM/H", "RIGHT NOW"]},
+  {"say": "If the planet suddenly stopped, you wouldn't. Neither would the air, the oceans, or anything not bolted down.", "pic": "earth", "words": ["BUT YOU", "!KEEP GOING"]},
+  {"say": "People, cars and loose buildings near the equator would be flung east, faster than a jet airliner.", "pic": "house_fly", "words": ["FASTER THAN", "A JET"]},
+  {"say": "The atmosphere keeps moving too. Winds faster than the speed of sound would scour the ground.", "pic": "wind", "words": ["WINDS FASTER", "THAN SOUND"]},
+  {"say": "Oceans would surge east, and pile up into walls of water against the coasts.", "pic": "tsunami", "words": ["OCEANS", "!SURGE"]},
+  {"say": "Then, five seconds later, Earth starts spinning again, and everything gets hit a second time.", "pic": "earth", "words": ["THEN IT", "STARTS AGAIN"]},
+  {"say": "The safest place to be? Right at the North or South Pole, where the ground barely moves at all.", "pic": "earth_frozen", "words": ["SAFEST SPOT:", "THE POLES"]},
+  {"say": "Good news: there's no known way this could happen. Follow Premium Shortiez for more what ifs.", "pic": "play_badge", "words": ["FOLLOW", "FOR MORE", "WHAT IFS"], "pause": 0.6}
+ ]}

@@ -1,0 +1,60 @@
+{
+ "id": "s33-excite-google",
+ "series": "EF",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "In 1999, someone could have bought Google for seven hundred and fifty thousand dollars. They said no.",
+   "pic": "search_box",
+   "words": [
+    "$750,000",
+    "!NO THANKS"
+   ]
+  },
+  {
+   "say": "Larry Page and Sergey Brin wanted to get back to their studies at Stanford. So they tried to sell their search engine.",
+   "pic": "search_box",
+   "words": [
+    "FOR SALE"
+   ]
+  },
+  {
+   "say": "They offered it to Excite, one of the biggest web portals of the time, for one million dollars.",
+   "pic": "money",
+   "words": [
+    "$1 MILLION"
+   ]
+  },
+  {
+   "say": "Vinod Khosla, an investor who backed Excite, talked them down to seven hundred and fifty thousand.",
+   "pic": "handshake_no",
+   "words": [
+    "$750K"
+   ]
+  },
+  {
+   "say": "Excite's chief executive, George Bell, still turned it down.",
+   "pic": "handshake_no",
+   "words": [
+    "TURNED",
+    "!DOWN"
+   ]
+  },
+  {
+   "say": "Excite went bankrupt in 2001. Google became one of the most valuable companies on Earth.",
+   "pic": "graph_up",
+   "words": [
+    "BANKRUPT",
+    "VS. GIANT"
+   ]
+  },
+  {
+   "say": "The best deal never made. Follow for more Empire Files.",
+   "pic": "check_stamp",
+   "words": [
+    "THE BEST",
+    "!DEAL NEVER MADE"
+   ]
+  }
+ ]
+}

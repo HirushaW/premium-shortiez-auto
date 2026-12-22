@@ -1,0 +1,63 @@
+{
+ "id": "s87-hannibal-elephants",
+ "series": "HU",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "Over two thousand years ago, an army marched war elephants over the Alps.",
+   "pic": "mountains",
+   "words": [
+    "ELEPHANTS",
+    "!OVER THE ALPS"
+   ]
+  },
+  {
+   "say": "In 218 BC, the general Hannibal led his army from Spain toward Italy to attack Rome.",
+   "pic": "compass",
+   "words": [
+    "218 BC",
+    "HANNIBAL"
+   ]
+  },
+  {
+   "say": "He brought about thirty seven elephants, according to ancient writers.",
+   "pic": "family",
+   "words": [
+    "~37",
+    "ELEPHANTS"
+   ]
+  },
+  {
+   "say": "Crossing the high mountain passes took about two weeks, through snow, cliffs and rockfalls.",
+   "pic": "avalanche",
+   "words": [
+    "SNOW",
+    "AND ICE"
+   ]
+  },
+  {
+   "say": "He lost a large part of his army on the way. Most of the elephants died within months.",
+   "pic": "graph_down",
+   "words": [
+    "HEAVY",
+    "LOSSES"
+   ]
+  },
+  {
+   "say": "But the surprise worked. Hannibal won battle after battle in Italy for years.",
+   "pic": "scutum",
+   "words": [
+    "ROME",
+    "STUNNED"
+   ]
+  },
+  {
+   "say": "The most daring march in ancient history. Follow for more history, unboxed.",
+   "pic": "crown",
+   "words": [
+    "HISTORY",
+    "UNBOXED"
+   ]
+  }
+ ]
+}

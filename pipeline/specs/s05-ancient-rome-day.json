@@ -1,0 +1,12 @@
+{"id": "s05-ancient-rome-day", "series": "HU", "format": "9:16",
+ "stations": [
+  {"say": "Could you survive one day in ancient Rome? Let's find out.", "pic": "toga_figure", "words": ["1 DAY IN", "!ANCIENT ROME"]},
+  {"say": "You wake up in an insula, a cramped apartment block. Many were badly built, and collapses and fires were common.", "pic": "insula", "words": ["COLLAPSES", "+ FIRES"]},
+  {"say": "There's no running water upstairs. Your toilet is a pot, and some people emptied theirs straight out of the window.", "pic": "amphora", "words": ["WATCH", "!YOUR HEAD"]},
+  {"say": "Rome even had laws about who pays if something thrown from a window hits you.", "pic": "scales", "words": ["THERE WAS", "A LAW"]},
+  {"say": "Public toilets were long shared benches, with no walls between the seats.", "pic": "toga_figure", "words": ["NO", "PRIVACY"]},
+  {"say": "To clean up, many historians think people used a sponge on a stick, rinsed and shared.", "pic": "sponge_stick", "words": ["A SPONGE", "ON A STICK"]},
+  {"say": "Your clothes go to the fullers, who washed them in stale urine, because its ammonia lifts out dirt.", "pic": "laundry_tub", "words": ["WASHED IN", "!URINE"]},
+  {"say": "Urine was so useful, Emperor Vespasian taxed it. That's where the saying money doesn't stink comes from.", "pic": "coin", "words": ["MONEY", "DOESN'T", "STINK"]},
+  {"say": "And at night, carts thundered through the streets, because they were banned in the city by day. Would you make it? Follow for more History Unboxed.", "pic": "helmet", "words": ["CARTS", "ALL NIGHT"], "pause": 0.6}
+ ]}

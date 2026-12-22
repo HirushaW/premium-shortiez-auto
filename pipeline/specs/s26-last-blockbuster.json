@@ -1,0 +1,73 @@
+{
+ "id": "s26-last-blockbuster",
+ "series": "EF",
+ "format": "9:16",
+ "look": {
+  "sheets": [
+   "indigo",
+   "marigold",
+   "cream",
+   "indigo",
+   "ink",
+   "marigold"
+  ]
+ },
+ "stations": [
+  {
+   "say": "There is one Blockbuster left on Earth.",
+   "pic": "last_store",
+   "words": [
+    "ONE",
+    "!LEFT"
+   ]
+  },
+  {
+   "say": "At its peak, Blockbuster was the biggest video rental chain in the world, with thousands of stores.",
+   "pic": "store_closed",
+   "words": [
+    "THOUSANDS",
+    "OF STORES"
+   ]
+  },
+  {
+   "say": "Then came DVDs by post, one dollar rental kiosks, and streaming. In 2010, Blockbuster went bankrupt.",
+   "pic": "tv_stream",
+   "words": [
+    "STREAMING",
+    "ARRIVED"
+   ]
+  },
+  {
+   "say": "The company-run stores were all gone by early 2014. But one franchise store refused to close.",
+   "pic": "store_closed",
+   "words": [
+    "ONE",
+    "REFUSED"
+   ]
+  },
+  {
+   "say": "It's in Bend, Oregon. Since 2019, it has been the last Blockbuster on the planet.",
+   "pic": "last_store",
+   "words": [
+    "BEND,",
+    "OREGON"
+   ]
+  },
+  {
+   "say": "It became a tourist attraction, and even the subject of a documentary.",
+   "pic": "popcorn",
+   "words": [
+    "A TOURIST",
+    "!ATTRACTION"
+   ]
+  },
+  {
+   "say": "Would you visit? Follow for more Empire Files.",
+   "pic": "question",
+   "words": [
+    "WOULD YOU",
+    "VISIT?"
+   ]
+  }
+ ]
+}

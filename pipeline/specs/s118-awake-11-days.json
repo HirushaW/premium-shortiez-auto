@@ -1,0 +1,63 @@
+{
+ "id": "s118-awake-11-days",
+ "series": "WI",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "What if you stayed awake for eleven days?",
+   "pic": "stopwatch_plain",
+   "words": [
+    "11 DAYS",
+    "!NO SLEEP"
+   ]
+  },
+  {
+   "say": "In the winter of 1963, a seventeen year old student in San Diego actually did it.",
+   "pic": "clock_820",
+   "words": [
+    "1963",
+    "AGE 17"
+   ]
+  },
+  {
+   "say": "Randy Gardner stayed awake for two hundred and sixty four hours.",
+   "pic": "stopwatch_plain",
+   "words": [
+    "264",
+    "HOURS"
+   ]
+  },
+  {
+   "say": "He grew moody, struggled to focus, and forgot things.",
+   "pic": "question",
+   "words": [
+    "MOODY",
+    "FORGETFUL"
+   ]
+  },
+  {
+   "say": "He even started seeing things that weren't there.",
+   "pic": "ghost_ship",
+   "words": [
+    "SEEING",
+    "!THINGS"
+   ]
+  },
+  {
+   "say": "When it ended, he slept for about fourteen hours. Today, record books won't accept attempts.",
+   "pic": "check_stamp",
+   "words": [
+    "14 HOUR",
+    "SLEEP"
+   ]
+  },
+  {
+   "say": "Too dangerous. So, would you stay awake for eleven days?",
+   "pic": "stopwatch_plain",
+   "words": [
+    "WOULD",
+    "YOU?"
+   ]
+  }
+ ]
+}

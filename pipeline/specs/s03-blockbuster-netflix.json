@@ -1,0 +1,12 @@
+{"id": "s03-blockbuster-netflix", "series": "EF", "format": "9:16",
+ "stations": [
+  {"say": "In the year 2000, the founders of a tiny DVD by mail company flew to Dallas with an offer.", "pic": "red_envelope", "words": ["2000:", "A TINY", "STARTUP"]},
+  {"say": "They offered to sell their company to the biggest video rental chain in the world, for fifty million dollars.", "pic": "money", "words": ["!$50 MILLION"]},
+  {"say": "The rental giant passed. By co-founder Marc Randolph's account, its boss was struggling not to laugh.", "pic": "handshake_no", "words": ["THEY", "!SAID NO"]},
+  {"say": "The startup was Netflix. The rental giant was Blockbuster.", "pic": "vhs", "words": ["NETFLIX", "vs BLOCKBUSTER"]},
+  {"say": "Blockbuster had around nine thousand stores at its peak, and made a fortune from late fees.", "pic": "store_closed", "words": ["9,000 STORES", "+ LATE FEES"]},
+  {"say": "But Netflix moved into streaming. Blockbuster moved too late, and filed for bankruptcy in 2010.", "pic": "graph_down", "words": ["BANKRUPT", "!2010"]},
+  {"say": "Today, Netflix is worth hundreds of billions of dollars.", "pic": "graph_up", "words": ["HUNDREDS OF", "BILLIONS"]},
+  {"say": "And just one Blockbuster store is still open, in Bend, Oregon.", "pic": "last_store", "words": ["1 STORE LEFT", "BEND, OREGON"]},
+  {"say": "The lesson? The biggest threat is often the one you laugh at. Follow for more Empire Files.", "pic": "play_badge", "words": ["FOLLOW FOR", "EMPIRE FILES"], "pause": 0.6}
+ ]}

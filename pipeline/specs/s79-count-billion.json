@@ -1,0 +1,63 @@
+{
+ "id": "s79-count-billion",
+ "series": "WI",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "What if you tried to count to one billion, out loud?",
+   "pic": "question",
+   "words": [
+    "COUNT TO",
+    "!1 BILLION"
+   ]
+  },
+  {
+   "say": "Say one number every second, with no breaks for food or sleep.",
+   "pic": "clock_820",
+   "words": [
+    "1 NUMBER",
+    "PER SECOND"
+   ]
+  },
+  {
+   "say": "Counting to a million would take about eleven and a half days.",
+   "pic": "graph_up",
+   "words": [
+    "MILLION:",
+    "11.5 DAYS"
+   ]
+  },
+  {
+   "say": "But one billion is a thousand millions. That's about thirty two years, nonstop.",
+   "pic": "orbit_line",
+   "words": [
+    "BILLION:",
+    "!32 YEARS"
+   ]
+  },
+  {
+   "say": "And a trillion? Around thirty two thousand years. Longer than all of written history.",
+   "pic": "pyramid",
+   "words": [
+    "TRILLION:",
+    "32,000 YEARS"
+   ]
+  },
+  {
+   "say": "So the gap between a million and a billion is a lot bigger than it sounds.",
+   "pic": "scales",
+   "words": [
+    "MILLION",
+    "\u2260 BILLION"
+   ]
+  },
+  {
+   "say": "Big numbers are bigger than they sound. Follow for more what ifs.",
+   "pic": "earth",
+   "words": [
+    "WHAT",
+    "!IF?"
+   ]
+  }
+ ]
+}

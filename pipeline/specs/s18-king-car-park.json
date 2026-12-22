@@ -1,0 +1,73 @@
+{
+ "id": "s18-king-car-park",
+ "series": "HU",
+ "format": "9:16",
+ "look": {
+  "sheets": [
+   "cream",
+   "vermilion",
+   "ink",
+   "cream",
+   "teal",
+   "marigold"
+  ]
+ },
+ "stations": [
+  {
+   "say": "A king of England was missing for five hundred years. He turned up under a car park.",
+   "pic": "car_park",
+   "words": [
+    "UNDER A",
+    "!CAR PARK"
+   ]
+  },
+  {
+   "say": "Richard the Third was killed at the Battle of Bosworth in 1485, the last English king to die in battle.",
+   "pic": "crown",
+   "words": [
+    "1485",
+    "RICHARD III"
+   ]
+  },
+  {
+   "say": "He was buried in a church in Leicester. Then the church was torn down, and the grave was lost.",
+   "pic": "crown",
+   "words": [
+    "THE GRAVE",
+    "!WAS LOST"
+   ]
+  },
+  {
+   "say": "Writer Philippa Langley was convinced he was still there. In 2012, a University of Leicester team started digging in a council car park.",
+   "pic": "car_park",
+   "words": [
+    "2012",
+    "THE DIG"
+   ]
+  },
+  {
+   "say": "On the very first day, they found human leg bones.",
+   "pic": "skeleton_dig",
+   "words": [
+    "DAY ONE:",
+    "!BONES"
+   ]
+  },
+  {
+   "say": "A curved spine. Battle wounds to the skull. And in 2013, DNA from living relatives confirmed it.",
+   "pic": "dna",
+   "words": [
+    "DNA",
+    "!MATCH"
+   ]
+  },
+  {
+   "say": "In 2015, he was reburied in Leicester Cathedral, right next to the car park. Follow for more History Unboxed.",
+   "pic": "crown",
+   "words": [
+    "REBURIED",
+    "2015"
+   ]
+  }
+ ]
+}

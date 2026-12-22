@@ -1,0 +1,63 @@
+{
+ "id": "s56-twitter-odeo",
+ "series": "EF",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "Twitter was a side project at a podcast company.",
+   "pic": "soundwave",
+   "words": [
+    "A PODCAST",
+    "!COMPANY"
+   ]
+  },
+  {
+   "say": "In 2005, a start-up called Odeo was building a podcast platform in San Francisco.",
+   "pic": "soundwave",
+   "words": [
+    "ODEO",
+    "2005"
+   ]
+  },
+  {
+   "say": "Then Apple added podcasts to iTunes, and Odeo's business suddenly looked doomed.",
+   "pic": "graph_down",
+   "words": [
+    "APPLE",
+    "MOVED IN"
+   ]
+  },
+  {
+   "say": "The team held brainstorms for new ideas. Jack Dorsey pitched sharing short status updates by text message.",
+   "pic": "smartphone",
+   "words": [
+    "STATUS",
+    "UPDATES"
+   ]
+  },
+  {
+   "say": "On the twenty first of March, 2006, he posted the first one: just setting up my twttr.",
+   "pic": "smartphone",
+   "words": [
+    "TWTTR",
+    "2006"
+   ]
+  },
+  {
+   "say": "The podcast company faded. The side project went global.",
+   "pic": "graph_up",
+   "words": [
+    "THE SIDE",
+    "!PROJECT"
+   ]
+  },
+  {
+   "say": "Sometimes your plan B is the real plan. Follow for more empire files.",
+   "pic": "smartphone",
+   "words": [
+    "PLAN B",
+    "WON"
+   ]
+  }
+ ]
+}

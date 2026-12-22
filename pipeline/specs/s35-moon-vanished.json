@@ -1,0 +1,63 @@
+{
+ "id": "s35-moon-vanished",
+ "series": "WI",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "What if the Moon vanished tonight?",
+   "pic": "moon_gone",
+   "words": [
+    "NO",
+    "!MOON"
+   ]
+  },
+  {
+   "say": "First, the nights would get much darker. No moonlight, ever.",
+   "pic": "moon_dark",
+   "words": [
+    "DARKER",
+    "NIGHTS"
+   ]
+  },
+  {
+   "say": "Then the tides. Most of the pull that makes ocean tides comes from the Moon. The Sun's pull is less than half as strong.",
+   "pic": "tidal_moon",
+   "words": [
+    "SMALLER",
+    "!TIDES"
+   ]
+  },
+  {
+   "say": "High and low tide would still happen, but far weaker. Coastlines and sea life adapted to big tides would change.",
+   "pic": "tsunami",
+   "words": [
+    "WEAKER",
+    "TIDES"
+   ]
+  },
+  {
+   "say": "And over very long periods, Earth's tilt could wobble far more, because the Moon helps keep it steady. That tilt is what gives us seasons.",
+   "pic": "earth",
+   "words": [
+    "A WOBBLY",
+    "!PLANET"
+   ]
+  },
+  {
+   "say": "Our days would also stop slowly getting longer, since the Moon is what brakes Earth's spin.",
+   "pic": "clock_820",
+   "words": [
+    "NO MORE",
+    "BRAKES"
+   ]
+  },
+  {
+   "say": "We'd survive. But Earth would never be quite the same. Follow for more what ifs.",
+   "pic": "question",
+   "words": [
+    "WE",
+    "SURVIVE"
+   ]
+  }
+ ]
+}

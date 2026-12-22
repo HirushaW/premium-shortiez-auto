@@ -1,0 +1,10 @@
+{"id": "s13-bootes-void", "series": "WI", "format": "9:16", "columns": 2,
+ "stations": [
+  {"say": "This is the emptiest place we know of in the universe. It's called the Bootes Void.", "pic": "void_bubble", "words": ["THE", "!BOOTES VOID"]},
+  {"say": "It's a roughly round region of space about three hundred and thirty million light years across.", "pic": "void_bubble", "words": ["330 MILLION", "LIGHT YEARS"]},
+  {"say": "Astronomers found it in 1981, while mapping galaxies in the direction of the constellation Bootes.", "pic": "dish", "words": ["FOUND", "1981"]},
+  {"say": "A patch of space that size would normally hold thousands of galaxies. This one has only about sixty.", "pic": "galaxy", "words": ["THOUSANDS?", "!ONLY ~60"]},
+  {"say": "One astronomer joked that if the Milky Way sat in the middle of it, we wouldn't have known other galaxies existed until the 1960s.", "pic": "galaxy", "words": ["ALONE", "IN THE DARK"]},
+  {"say": "So why is it empty? Most scientists think smaller voids merged into one giant bubble, as galaxies were pulled away towards denser regions.", "pic": "void_bubble", "words": ["VOIDS", "!MERGED"]},
+  {"say": "Not aliens. Just gravity, working for billions of years. Follow Premium Shortiez for more of the strange universe.", "pic": "play_badge", "words": ["FOLLOW", "FOR MORE"], "pause": 0.6}
+ ]}

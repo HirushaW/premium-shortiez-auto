@@ -1,0 +1,63 @@
+{
+ "id": "s68-scifi-last-library",
+ "series": "SF",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "In the year 2400, the last paper library on Earth had one worker: a robot called Page.",
+   "pic": "question",
+   "words": [
+    "THE LAST",
+    "!LIBRARY"
+   ]
+  },
+  {
+   "say": "Every morning, Page dusted two million books that nobody came to read.",
+   "pic": "newspaper",
+   "words": [
+    "2,000,000",
+    "BOOKS"
+   ]
+  },
+  {
+   "say": "For eighty years, the door never opened. Page kept dusting anyway.",
+   "pic": "clock_820",
+   "words": [
+    "80 YEARS",
+    "NO ONE"
+   ]
+  },
+  {
+   "say": "Then one rainy night, the door creaked. A traveller stood there, soaked, holding a dead tablet.",
+   "pic": "smartphone",
+   "words": [
+    "A",
+    "!VISITOR"
+   ]
+  },
+  {
+   "say": "The world's networks had crashed. Every digital file was gone.",
+   "pic": "graph_down",
+   "words": [
+    "ALL DATA",
+    "GONE"
+   ]
+  },
+  {
+   "say": "The traveller asked, quietly, do you have anything on how to grow food?",
+   "pic": "question",
+   "words": [
+    "HOW TO",
+    "GROW FOOD?"
+   ]
+  },
+  {
+   "say": "Page smiled, for the first time in eighty years. Aisle seven. Follow for more sci-fi tales.",
+   "pic": "newspaper",
+   "words": [
+    "AISLE",
+    "!7"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "s81-antikythera",
+ "series": "FS",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "Divers found a lump of corroded bronze in an ancient shipwreck. It turned out to be a computer.",
+   "pic": "amphora",
+   "words": [
+    "ANCIENT",
+    "!COMPUTER"
+   ]
+  },
+  {
+   "say": "Sponge divers found the wreck in 1900, off the Greek island of Antikythera.",
+   "pic": "anchor",
+   "words": [
+    "1900",
+    "GREECE"
+   ]
+  },
+  {
+   "say": "Among the statues and pots were broken pieces of a box with tiny bronze gear wheels.",
+   "pic": "magnifier",
+   "words": [
+    "TINY",
+    "GEARS"
+   ]
+  },
+  {
+   "say": "For decades, nobody could explain it. The gears were hidden inside the crusted metal.",
+   "pic": "question",
+   "words": [
+    "WHAT",
+    "IS IT?"
+   ]
+  },
+  {
+   "say": "In 2005, scientists used X-ray scans to see inside. They found writing and around thirty gears.",
+   "pic": "xray",
+   "words": [
+    "X-RAY",
+    "~30 GEARS"
+   ]
+  },
+  {
+   "say": "It tracked the Sun and Moon, the phases of the Moon, and predicted eclipses. And it's over two thousand years old.",
+   "pic": "moon_dark",
+   "words": [
+    "ECLIPSE",
+    "!PREDICTOR"
+   ]
+  },
+  {
+   "say": "The world's oldest known computer. Follow for more mysteries, finally solved.",
+   "pic": "check_stamp",
+   "words": [
+    "SOLVED"
+   ]
+  }
+ ]
+}

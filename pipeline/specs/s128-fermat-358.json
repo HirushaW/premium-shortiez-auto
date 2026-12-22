@@ -1,0 +1,63 @@
+{
+ "id": "s128-fermat-358",
+ "series": "FS",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "A maths problem sat unsolved for three hundred and fifty eight years.",
+   "pic": "cipher_grid",
+   "words": [
+    "358",
+    "!YEARS"
+   ]
+  },
+  {
+   "say": "In 1637, Pierre de Fermat scribbled a note in the margin of a book.",
+   "pic": "book_doyle",
+   "words": [
+    "FERMAT",
+    "1637"
+   ]
+  },
+  {
+   "say": "He said he had a wonderful proof, but the margin was too small to write it.",
+   "pic": "magnifier",
+   "words": [
+    "TOO",
+    "SMALL"
+   ]
+  },
+  {
+   "say": "He never wrote it down. And for centuries, the best mathematicians failed to find it.",
+   "pic": "question",
+   "words": [
+    "NO ONE",
+    "COULD"
+   ]
+  },
+  {
+   "say": "In 1994, Andrew Wiles finally proved it, after working in secret for about seven years.",
+   "pic": "check_stamp",
+   "words": [
+    "WILES",
+    "!1994"
+   ]
+  },
+  {
+   "say": "His proof used mathematics that didn't exist in Fermat's time. So Fermat's own proof was probably wrong.",
+   "pic": "scales",
+   "words": [
+    "NOT",
+    "FERMAT'S"
+   ]
+  },
+  {
+   "say": "A margin note, three and a half centuries, one answer.",
+   "pic": "stopwatch_plain",
+   "words": [
+    "SOLVED",
+    "AT LAST"
+   ]
+  }
+ ]
+}

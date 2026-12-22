@@ -1,0 +1,63 @@
+{
+ "id": "s69-nike-blue-ribbon",
+ "series": "EF",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "Nike didn't start as Nike. It started by selling someone else's shoes.",
+   "pic": "question",
+   "words": [
+    "BEFORE",
+    "!NIKE"
+   ]
+  },
+  {
+   "say": "In 1964, runner Phil Knight and his old coach Bill Bowerman started Blue Ribbon Sports.",
+   "pic": "family",
+   "words": [
+    "BLUE RIBBON",
+    "SPORTS"
+   ]
+  },
+  {
+   "say": "They imported running shoes from the Japanese company Onitsuka Tiger, and Knight sold them out of his car.",
+   "pic": "ship",
+   "words": [
+    "IMPORTED",
+    "SHOES"
+   ]
+  },
+  {
+   "say": "In 1971, they launched their own brand, named after Nike, the Greek goddess of victory.",
+   "pic": "crown",
+   "words": [
+    "GODDESS",
+    "OF VICTORY"
+   ]
+  },
+  {
+   "say": "The swoosh logo was drawn by a design student, Carolyn Davidson. She was paid thirty five dollars.",
+   "pic": "money",
+   "words": [
+    "!$35",
+    "LOGO"
+   ]
+  },
+  {
+   "say": "Years later, the company also gave her shares, as a thank you.",
+   "pic": "boston_heart",
+   "words": [
+    "A LATE",
+    "THANK YOU"
+   ]
+  },
+  {
+   "say": "From car-boot sales to a global giant. Follow for more empire files.",
+   "pic": "graph_up",
+   "words": [
+    "JUST",
+    "DID IT"
+   ]
+  }
+ ]
+}

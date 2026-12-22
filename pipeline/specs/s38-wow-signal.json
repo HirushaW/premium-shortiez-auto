@@ -1,0 +1,60 @@
+{
+ "id": "s38-wow-signal",
+ "series": "FS",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "In 1977, a telescope picked up a signal so strange, an astronomer wrote Wow! next to it.",
+   "pic": "wow_printout",
+   "words": [
+    "!WOW!"
+   ]
+  },
+  {
+   "say": "On the fifteenth of August, the Big Ear radio telescope in Ohio recorded a powerful burst lasting about seventy two seconds.",
+   "pic": "dish",
+   "words": [
+    "72",
+    "SECONDS"
+   ]
+  },
+  {
+   "say": "Jerry Ehman circled the numbers on the printout. Six E Q U J 5.",
+   "pic": "wow_printout",
+   "words": [
+    "6EQUJ5"
+   ]
+  },
+  {
+   "say": "It was never seen again. For decades, many wondered if it came from aliens.",
+   "pic": "question",
+   "words": [
+    "ALIENS?"
+   ]
+  },
+  {
+   "say": "In 2024, a team led by Abel Mendez, using old data from the Arecibo telescope, found similar but fainter signals from cold hydrogen clouds.",
+   "pic": "dish",
+   "words": [
+    "HYDROGEN",
+    "!CLOUDS"
+   ]
+  },
+  {
+   "say": "Their idea: a sudden flash from a star briefly made one of those clouds glow very brightly.",
+   "pic": "galaxy",
+   "words": [
+    "A COSMIC",
+    "FLASH"
+   ]
+  },
+  {
+   "say": "Not proven yet, but the best answer so far. Follow for more mysteries, finally solved.",
+   "pic": "check_stamp",
+   "words": [
+    "BEST",
+    "ANSWER YET"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{"id": "s10-gravity-off", "series": "WI", "format": "9:16", "columns": 2, "look": {"sheets": ["indigo", "cream", "ink", "marigold", "indigo", "cream"]},
+ "stations": [
+  {"say": "What if gravity switched off for just five seconds?", "pic": "float_person", "words": ["WHAT IF", "GRAVITY", "!SWITCHED OFF?"]},
+  {"say": "You might expect to fly straight into space. You wouldn't. Nothing would push you up. You'd just stop being pulled down.", "pic": "float_person", "words": ["NO PULL", "DOWN"]},
+  {"say": "But Earth is spinning, and the ground curves away beneath you. So you'd keep moving in a straight line, and slowly drift up off the floor.", "pic": "earth", "words": ["YOU'D", "!DRIFT"]},
+  {"say": "Anyone who happened to be jumping, or driving over a bump, would just keep going up.", "pic": "house_fly", "words": ["JUMPING?", "KEEP RISING"]},
+  {"say": "The air is held down by gravity too. Without it, the atmosphere would begin to spread out into space. Your ears would pop.", "pic": "wind", "words": ["THE AIR", "ESCAPES"]},
+  {"say": "And the planet itself is squeezed together by its own gravity. Release that, even for seconds, and the ground could heave and crack.", "pic": "ground_crack", "words": ["THE GROUND", "!HEAVES"]},
+  {"say": "Then, five seconds later, gravity snaps back. Everything that floated up comes crashing down.", "pic": "float_person", "words": ["THEN IT", "SNAPS BACK"]},
+  {"say": "Five seconds doesn't sound like much. For a planet, it would be a very bad day. Follow Premium Shortiez for more what ifs.", "pic": "play_badge", "words": ["FOLLOW", "FOR MORE"], "pause": 0.6}
+ ]}

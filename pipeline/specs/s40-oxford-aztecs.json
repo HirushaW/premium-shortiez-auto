@@ -1,0 +1,62 @@
+{
+ "id": "s40-oxford-aztecs",
+ "series": "HU",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "Oxford University is older than the Aztec Empire.",
+   "pic": "university",
+   "words": [
+    "OXFORD",
+    "!VS AZTECS"
+   ]
+  },
+  {
+   "say": "Teaching was already happening in Oxford by 1096, according to the university itself.",
+   "pic": "university",
+   "words": [
+    "1096"
+   ]
+  },
+  {
+   "say": "It grew fast after 1167, when English students were banned from studying in Paris.",
+   "pic": "book_doyle",
+   "words": [
+    "1167",
+    "GROWTH"
+   ]
+  },
+  {
+   "say": "The Aztec city of Tenochtitlan was founded in 1325. More than two hundred years later.",
+   "pic": "insula",
+   "words": [
+    "1325",
+    "TENOCHTITLAN"
+   ]
+  },
+  {
+   "say": "And the Aztec Empire, the Triple Alliance, only formed in 1428.",
+   "pic": "crown",
+   "words": [
+    "1428",
+    "!EMPIRE"
+   ]
+  },
+  {
+   "say": "Oxford is still teaching students today. The Aztec Empire fell in 1521.",
+   "pic": "university",
+   "words": [
+    "STILL",
+    "TEACHING"
+   ]
+  },
+  {
+   "say": "History overlaps in strange ways. Follow for more History Unboxed.",
+   "pic": "check_stamp",
+   "words": [
+    "OLDER",
+    "!THAN EMPIRES"
+   ]
+  }
+ ]
+}

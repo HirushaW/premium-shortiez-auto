@@ -1,0 +1,62 @@
+{
+ "id": "s62-dinosaur-impact",
+ "series": "FS",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "What really wiped out the dinosaurs? For decades, nobody knew.",
+   "pic": "skeleton_dig",
+   "words": [
+    "WHAT KILLED",
+    "THE DINOSAURS?"
+   ]
+  },
+  {
+   "say": "In 1980, Luis and Walter Alvarez found a thin layer of rare metal in rocks around the world, sixty six million years old.",
+   "pic": "stone",
+   "words": [
+    "66 MILLION",
+    "YEARS AGO"
+   ]
+  },
+  {
+   "say": "That metal is common in asteroids, but rare on Earth's surface. They proposed a giant impact.",
+   "pic": "fireball",
+   "words": [
+    "AN",
+    "!ASTEROID"
+   ]
+  },
+  {
+   "say": "The problem was, where was the crater?",
+   "pic": "magnifier",
+   "words": [
+    "WHERE",
+    "IS IT?"
+   ]
+  },
+  {
+   "say": "It turned up buried under Mexico's Yucatan Peninsula: the Chicxulub crater, about one hundred and eighty kilometres wide.",
+   "pic": "ground_crack",
+   "words": [
+    "CHICXULUB",
+    "~180 KM"
+   ]
+  },
+  {
+   "say": "The impact threw so much dust and debris into the sky that the climate collapsed.",
+   "pic": "explosion",
+   "words": [
+    "CLIMATE",
+    "COLLAPSE"
+   ]
+  },
+  {
+   "say": "A space rock about ten kilometres wide ended their era. Follow for more mysteries, finally solved.",
+   "pic": "check_stamp",
+   "words": [
+    "SOLVED"
+   ]
+  }
+ ]
+}

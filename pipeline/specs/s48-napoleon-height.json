@@ -1,0 +1,63 @@
+{
+ "id": "s48-napoleon-height",
+ "series": "HU",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "Napoleon wasn't short. History just got the units wrong.",
+   "pic": "crown",
+   "words": [
+    "NOT",
+    "!SHORT"
+   ]
+  },
+  {
+   "say": "After he died in 1821, his height was recorded as five feet two inches.",
+   "pic": "scales",
+   "words": [
+    "5 FT",
+    "2 IN"
+   ]
+  },
+  {
+   "say": "But those were French feet and inches, which were longer than English ones.",
+   "pic": "question",
+   "words": [
+    "FRENCH",
+    "INCHES"
+   ]
+  },
+  {
+   "say": "Converted properly, Napoleon stood about one metre sixty nine. Average, or a little taller, for a Frenchman of his time.",
+   "pic": "scales",
+   "words": [
+    "~1.69 M",
+    "AVERAGE"
+   ]
+  },
+  {
+   "say": "British cartoonists, like James Gillray, loved drawing him as a tiny, angry little man.",
+   "pic": "newspaper",
+   "words": [
+    "THE",
+    "!CARTOONS"
+   ]
+  },
+  {
+   "say": "And his nickname, the little corporal, was a term of affection from his soldiers, not a comment on his height.",
+   "pic": "helmet",
+   "words": [
+    "LITTLE",
+    "CORPORAL"
+   ]
+  },
+  {
+   "say": "A myth made of bad maths and good cartoons. Follow for more history, unboxed.",
+   "pic": "crown",
+   "words": [
+    "MYTH",
+    "UNBOXED"
+   ]
+  }
+ ]
+}

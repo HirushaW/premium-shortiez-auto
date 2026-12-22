@@ -1,0 +1,12 @@
+{"id": "s09-kodak-digital", "series": "EF", "format": "9:16", "look": {"sheets": ["marigold", "ink", "cream", "vermilion", "cream", "teal"]},
+ "stations": [
+  {"say": "The company that invented the digital camera was killed by the digital camera.", "pic": "camera_proto", "words": ["INVENTED IT.", "!KILLED BY IT."]},
+  {"say": "In the 1970s, Kodak ruled photography. Most of the film sold in America was Kodak film.", "pic": "film_roll", "words": ["KODAK", "RULED FILM"]},
+  {"say": "In 1975, a young Kodak engineer named Steven Sasson built the first self-contained digital camera.", "pic": "camera_proto", "words": ["1975", "STEVEN SASSON"]},
+  {"say": "It weighed about four kilos, took black and white pictures of just ten thousand pixels, and needed twenty three seconds to save each one to a cassette tape.", "pic": "camera_proto", "words": ["23 SECONDS", "PER PHOTO"]},
+  {"say": "Sasson showed it to Kodak's managers. As he later remembered it, the reaction was: that's cute, but don't tell anyone about it.", "pic": "quote_cute", "words": ["DON'T TELL", "!ANYONE"]},
+  {"say": "Film was where Kodak made its money. A camera that needed no film was a threat.", "pic": "money", "words": ["FILM =", "MONEY"]},
+  {"say": "Kodak did develop digital technology and earned a fortune from patents. But it never fully let go of film.", "pic": "film_roll", "words": ["NEVER", "LET GO"]},
+  {"say": "Then digital cameras, and then smartphones, took over. In January 2012, Kodak filed for bankruptcy.", "pic": "graph_down", "words": ["BANKRUPT", "!2012"]},
+  {"say": "The lesson: if you don't disrupt yourself, someone else will. Follow for more Empire Files.", "pic": "play_badge", "words": ["FOLLOW FOR", "EMPIRE FILES"], "pause": 0.6}
+ ]}

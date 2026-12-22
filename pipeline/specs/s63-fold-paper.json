@@ -1,0 +1,62 @@
+{
+ "id": "s63-fold-paper",
+ "series": "WI",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "What if you folded a sheet of paper in half forty two times?",
+   "pic": "newspaper",
+   "words": [
+    "FOLD IT",
+    "!42 TIMES"
+   ]
+  },
+  {
+   "say": "A normal sheet is about a tenth of a millimetre thick.",
+   "pic": "newspaper",
+   "words": [
+    "0.1 MM"
+   ]
+  },
+  {
+   "say": "Every fold doubles the thickness. Ten folds, and it's already about ten centimetres.",
+   "pic": "graph_up",
+   "words": [
+    "10 FOLDS",
+    "~10 CM"
+   ]
+  },
+  {
+   "say": "Twenty folds, and it's taller than a hundred metre skyscraper.",
+   "pic": "graph_up",
+   "words": [
+    "20 FOLDS",
+    "100 M+"
+   ]
+  },
+  {
+   "say": "Forty two folds, and the stack is about four hundred and forty thousand kilometres tall.",
+   "pic": "orbit_line",
+   "words": [
+    "42 FOLDS",
+    "440,000 KM"
+   ]
+  },
+  {
+   "say": "That's farther than the Moon. In real life, nobody has folded paper much past twelve times.",
+   "pic": "moon_landing",
+   "words": [
+    "PAST",
+    "!THE MOON"
+   ]
+  },
+  {
+   "say": "That's the power of doubling. Follow for more what ifs.",
+   "pic": "earth",
+   "words": [
+    "WHAT",
+    "!IF?"
+   ]
+  }
+ ]
+}

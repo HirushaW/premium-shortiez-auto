@@ -1,0 +1,73 @@
+{
+ "id": "s25-blockbuster-late-fees",
+ "series": "EF",
+ "format": "9:16",
+ "look": {
+  "sheets": [
+   "marigold",
+   "indigo",
+   "cream",
+   "marigold",
+   "ink",
+   "indigo"
+  ]
+ },
+ "stations": [
+  {
+   "say": "Blockbuster made around eight hundred million dollars a year from punishing its own customers.",
+   "pic": "late_fee",
+   "words": [
+    "~$800",
+    "!MILLION"
+   ]
+  },
+  {
+   "say": "Late fees. Return a tape or DVD late, and you paid extra.",
+   "pic": "late_fee",
+   "words": [
+    "LATE",
+    "!FEES"
+   ]
+  },
+  {
+   "say": "In 2000, late fees reportedly made up about sixteen percent of Blockbuster's revenue.",
+   "pic": "money",
+   "words": [
+    "16%",
+    "OF REVENUE"
+   ]
+  },
+  {
+   "say": "Customers hated them. And a small startup built its whole pitch around that hate.",
+   "pic": "family",
+   "words": [
+    "CUSTOMERS",
+    "HATED THEM"
+   ]
+  },
+  {
+   "say": "In 1999, Netflix switched to subscriptions: keep the DVDs as long as you like, and no late fees, ever.",
+   "pic": "red_envelope",
+   "words": [
+    "NO LATE FEES",
+    "!EVER"
+   ]
+  },
+  {
+   "say": "Blockbuster dropped late fees on many rentals at the start of 2005. By then, Netflix was already growing fast.",
+   "pic": "graph_up",
+   "words": [
+    "2005",
+    "TOO LATE?"
+   ]
+  },
+  {
+   "say": "In 2010, Blockbuster filed for bankruptcy. Follow for more Empire Files.",
+   "pic": "graph_down",
+   "words": [
+    "BANKRUPT",
+    "!2010"
+   ]
+  }
+ ]
+}

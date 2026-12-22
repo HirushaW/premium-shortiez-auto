@@ -1,0 +1,62 @@
+{
+ "id": "s54-scifi-time-capsule",
+ "series": "SF",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "In the year three thousand, a robot dug up a box with a note inside.",
+   "pic": "skeleton_dig",
+   "words": [
+    "YEAR",
+    "!3000"
+   ]
+  },
+  {
+   "say": "Dear future, the note said. We hope you still have trees, and music, and long summer evenings.",
+   "pic": "newspaper",
+   "words": [
+    "DEAR",
+    "FUTURE"
+   ]
+  },
+  {
+   "say": "The robot had never seen a tree. The forests had moved underground, long ago.",
+   "pic": "mountains",
+   "words": [
+    "NO",
+    "TREES"
+   ]
+  },
+  {
+   "say": "But it knew what music was. So it played the old recording tucked inside the box.",
+   "pic": "golden_record",
+   "words": [
+    "THE",
+    "!RECORDING"
+   ]
+  },
+  {
+   "say": "It was a child laughing, and somebody humming along, off key.",
+   "pic": "soundwave",
+   "words": [
+    "LAUGHTER"
+   ]
+  },
+  {
+   "say": "The robot saved the sound and sent it to every machine on the planet.",
+   "pic": "earth",
+   "words": [
+    "SEND",
+    "TO ALL"
+   ]
+  },
+  {
+   "say": "And the next morning, for the first time in centuries, the machines planted a tree. Follow for more sci-fi tales.",
+   "pic": "xmas_tree",
+   "words": [
+    "A NEW",
+    "!TREE"
+   ]
+  }
+ ]
+}

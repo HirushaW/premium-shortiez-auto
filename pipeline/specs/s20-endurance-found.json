@@ -1,0 +1,73 @@
+{
+ "id": "s20-endurance-found",
+ "series": "FS",
+ "format": "9:16",
+ "look": {
+  "sheets": [
+   "indigo",
+   "cream",
+   "ink",
+   "teal",
+   "indigo",
+   "cream"
+  ]
+ },
+ "stations": [
+  {
+   "say": "This ship sank in 1915, three kilometres under the Antarctic ice. In 2022, we found it.",
+   "pic": "ship_wreck",
+   "words": [
+    "LOST 1915",
+    "!FOUND 2022"
+   ]
+  },
+  {
+   "say": "Ernest Shackleton's ship, the Endurance, was trapped and crushed by sea ice in the Weddell Sea.",
+   "pic": "ship_ice",
+   "words": [
+    "TRAPPED",
+    "IN ICE"
+   ]
+  },
+  {
+   "say": "Incredibly, all twenty eight men survived, after one of the greatest survival journeys in history.",
+   "pic": "lifeboat",
+   "words": [
+    "ALL 28",
+    "!SURVIVED"
+   ]
+  },
+  {
+   "say": "Her captain, Frank Worsley, had recorded where she went down, using a sextant, the sun and the stars.",
+   "pic": "compass",
+   "words": [
+    "FRANK",
+    "WORSLEY"
+   ]
+  },
+  {
+   "say": "In 2022, the Endurance22 expedition sent underwater robots beneath the ice.",
+   "pic": "iceberg",
+   "words": [
+    "UNDERWATER",
+    "ROBOTS"
+   ]
+  },
+  {
+   "say": "They found her three thousand and eight metres down, about six kilometres from Worsley's position. Her name was still readable on the stern.",
+   "pic": "ship_wreck",
+   "words": [
+    "3,008 M",
+    "DOWN"
+   ]
+  },
+  {
+   "say": "The date? Exactly one hundred years after Shackleton's funeral. Follow for more mysteries, finally solved.",
+   "pic": "check_stamp",
+   "words": [
+    "100 YEARS",
+    "TO THE DAY"
+   ]
+  }
+ ]
+}

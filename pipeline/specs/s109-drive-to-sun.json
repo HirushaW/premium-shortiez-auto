@@ -1,0 +1,63 @@
+{
+ "id": "s109-drive-to-sun",
+ "series": "WI",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "What if you could drive to the Sun?",
+   "pic": "sun",
+   "words": [
+    "DRIVE",
+    "!TO THE SUN"
+   ]
+  },
+  {
+   "say": "The Sun is about one hundred and fifty million kilometres away.",
+   "pic": "orbit_line",
+   "words": [
+    "150 MILLION",
+    "KM"
+   ]
+  },
+  {
+   "say": "Driving at a hundred kilometres an hour, with no stops, takes about one hundred and seventy years.",
+   "pic": "speed_dial",
+   "words": [
+    "~170",
+    "!YEARS"
+   ]
+  },
+  {
+   "say": "Even a jet at a thousand kilometres an hour would need about seventeen years.",
+   "pic": "speed_dial",
+   "words": [
+    "JET:",
+    "~17 YEARS"
+   ]
+  },
+  {
+   "say": "Sunlight makes the same trip in about eight minutes and twenty seconds.",
+   "pic": "clock_820",
+   "words": [
+    "8 MIN",
+    "20 S"
+   ]
+  },
+  {
+   "say": "Walking, at five kilometres an hour, would take over three thousand years.",
+   "pic": "rubber_boot",
+   "words": [
+    "WALK:",
+    "~3,400 YEARS"
+   ]
+  },
+  {
+   "say": "So pack snacks. A lot of snacks, if you drive to the Sun.",
+   "pic": "sun",
+   "words": [
+    "PACK",
+    "SNACKS"
+   ]
+  }
+ ]
+}

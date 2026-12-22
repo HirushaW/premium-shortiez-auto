@@ -1,0 +1,63 @@
+{
+ "id": "s119-gladiator-life",
+ "series": "HU",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "Why you wouldn't last long as a Roman gladiator.",
+   "pic": "helmet",
+   "words": [
+    "GLADIATOR",
+    "!LIFE"
+   ]
+  },
+  {
+   "say": "Most gladiators were slaves, prisoners of war or criminals, sold to gladiator schools.",
+   "pic": "rope",
+   "words": [
+    "SLAVES",
+    "PRISONERS"
+   ]
+  },
+  {
+   "say": "They trained every day, and ate mostly barley and beans.",
+   "pic": "amphora",
+   "words": [
+    "BARLEY",
+    "BEANS"
+   ]
+  },
+  {
+   "say": "Their bones show they drank plant ash, likely to make their bones stronger.",
+   "pic": "skeleton_dig",
+   "words": [
+    "ASH",
+    "!DRINK"
+   ]
+  },
+  {
+   "say": "Not every fight ended in death. Trained fighters were too expensive to lose.",
+   "pic": "coin",
+   "words": [
+    "TOO",
+    "EXPENSIVE"
+   ]
+  },
+  {
+   "say": "But the crowd could still decide whether a beaten fighter lived or died.",
+   "pic": "scutum",
+   "words": [
+    "LIVE",
+    "OR DIE?"
+   ]
+  },
+  {
+   "say": "So, how long would you last as a Roman gladiator?",
+   "pic": "helmet",
+   "words": [
+    "HOW",
+    "LONG?"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{"id": "s12-legionary-kit", "series": "HU", "format": "9:16", "look": {"sheets": ["vermilion", "cream", "marigold", "ink", "cream", "teal"]},
+ "stations": [
+  {"say": "This is everything a Roman legionary carried on the march. Could you lift it?", "pic": "helmet", "words": ["A ROMAN", "!LEGIONARY"]},
+  {"say": "His helmet, and body armour that could weigh around nine kilos on its own.", "pic": "helmet", "words": ["ARMOUR", "~9 KG"]},
+  {"say": "A big curved shield, the scutum, made of layered wood and leather.", "pic": "scutum", "words": ["THE", "!SCUTUM"]},
+  {"say": "A short sword, a dagger, and javelins called pila.", "pic": "arrowhead", "words": ["SWORD", "+ JAVELINS"]},
+  {"say": "And on a pole over his shoulder: a cooking pot, a few days of grain, a water skin, a digging tool, and stakes for building a camp wall.", "pic": "pack_pole", "words": ["POT, GRAIN,", "TOOLS, STAKES"]},
+  {"say": "Soldiers were nicknamed Marius's mules, because of how much they carried.", "pic": "pack_pole", "words": ["MARIUS'S", "!MULES"]},
+  {"say": "The Roman writer Vegetius said recruits trained to march twenty Roman miles in five hours.", "pic": "mountains", "words": ["20 MILES", "5 HOURS"]},
+  {"say": "And at the end of the day? They dug a ditch and built a fortified camp, before they could sleep. Follow for more History Unboxed.", "pic": "scutum", "words": ["THEN BUILD", "A CAMP"], "pause": 0.6}
+ ]}

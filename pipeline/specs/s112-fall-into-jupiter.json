@@ -1,0 +1,63 @@
+{
+ "id": "s112-fall-into-jupiter",
+ "series": "WI",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "What if you jumped into Jupiter?",
+   "pic": "galaxy",
+   "words": [
+    "JUMP INTO",
+    "!JUPITER"
+   ]
+  },
+  {
+   "say": "There's nothing to land on. Jupiter is mostly hydrogen and helium gas, with no solid surface.",
+   "pic": "question",
+   "words": [
+    "NO",
+    "GROUND"
+   ]
+  },
+  {
+   "say": "It's so big that about thirteen hundred Earths could fit inside.",
+   "pic": "earth",
+   "words": [
+    "1,300",
+    "EARTHS"
+   ]
+  },
+  {
+   "say": "You'd fall through freezing clouds, in winds faster than four hundred kilometres an hour.",
+   "pic": "wind",
+   "words": [
+    "400+",
+    "KM/H"
+   ]
+  },
+  {
+   "say": "The deeper you go, the more the pressure crushes everything around you.",
+   "pic": "scales",
+   "words": [
+    "CRUSHING",
+    "!PRESSURE"
+   ]
+  },
+  {
+   "say": "Near the centre, it's thought to be hotter than the surface of the Sun.",
+   "pic": "sun",
+   "words": [
+    "HOTTER",
+    "THAN THE SUN"
+   ]
+  },
+  {
+   "say": "And you'd never hit the bottom. So, still want to jump into Jupiter?",
+   "pic": "question",
+   "words": [
+    "STILL",
+    "JUMPING?"
+   ]
+  }
+ ]
+}

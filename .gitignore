@@ -1,0 +1,7 @@
+videos/*/*.mp4
+videos/*/*.jpg
+videos/*/*.srt
+brand/thumbnails/out/
+node_modules/
+__pycache__/
+*.pyc

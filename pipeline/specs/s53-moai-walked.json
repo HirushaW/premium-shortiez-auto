@@ -1,0 +1,62 @@
+{
+ "id": "s53-moai-walked",
+ "series": "FS",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "How did Easter Island's giant statues get across the island? The islanders said they walked.",
+   "pic": "stone",
+   "words": [
+    "THE STATUES",
+    "!WALKED"
+   ]
+  },
+  {
+   "say": "The Rapa Nui people carved nearly a thousand statues, called moai, mostly from one volcanic quarry.",
+   "pic": "volcano",
+   "words": [
+    "~1,000",
+    "MOAI"
+   ]
+  },
+  {
+   "say": "Some weigh many tonnes, and the island had no wheels and no large animals to pull them.",
+   "pic": "stone",
+   "words": [
+    "NO",
+    "WHEELS"
+   ]
+  },
+  {
+   "say": "Rapa Nui stories said the moai walked to their platforms.",
+   "pic": "stone_trail",
+   "words": [
+    "THEY",
+    "WALKED"
+   ]
+  },
+  {
+   "say": "In 2012, archaeologists Carl Lipo and Terry Hunt tested it with a replica and a small team pulling ropes from each side.",
+   "pic": "rope",
+   "words": [
+    "ROPES",
+    "EACH SIDE"
+   ]
+  },
+  {
+   "say": "Rocked side to side, the statue waddled forward, upright. It really did look like it was walking.",
+   "pic": "stone_trail",
+   "words": [
+    "IT",
+    "!WADDLED"
+   ]
+  },
+  {
+   "say": "The legend was a description of the method. Follow for more mysteries, finally solved.",
+   "pic": "check_stamp",
+   "words": [
+    "SOLVED"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "s76-nessie-photo",
+ "series": "FS",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "The most famous photo of the Loch Ness Monster was a fake.",
+   "pic": "question",
+   "words": [
+    "NESSIE",
+    "!PHOTO"
+   ]
+  },
+  {
+   "say": "In April 1934, a London newspaper printed a picture of a long neck rising out of the loch.",
+   "pic": "newspaper",
+   "words": [
+    "1934",
+    "FRONT PAGE"
+   ]
+  },
+  {
+   "say": "It was credited to a respected doctor, so it became known as the surgeon's photograph.",
+   "pic": "photo_app",
+   "words": [
+    "THE SURGEON'S",
+    "PHOTO"
+   ]
+  },
+  {
+   "say": "For sixty years, it was the best evidence that Nessie was real.",
+   "pic": "magnifier",
+   "words": [
+    "60 YEARS",
+    "OF PROOF"
+   ]
+  },
+  {
+   "say": "Then in 1994, a man named Christian Spurling admitted he'd helped make it.",
+   "pic": "scales",
+   "words": [
+    "1994",
+    "CONFESSION"
+   ]
+  },
+  {
+   "say": "The monster was a toy submarine, with a sculpted head and neck stuck on top.",
+   "pic": "ship",
+   "words": [
+    "A TOY",
+    "!SUBMARINE"
+   ]
+  },
+  {
+   "say": "The world's most famous monster photo, solved. Follow for more mysteries, finally solved.",
+   "pic": "check_stamp",
+   "words": [
+    "SOLVED"
+   ]
+  }
+ ]
+}

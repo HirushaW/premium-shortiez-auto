@@ -1,0 +1,58 @@
+{"id": "l04-zodiac-340", "series": "FS", "format": "16:9", "columns": 3,
+ "chapters": [
+  {"title": "Intro", "stations": [
+   {"say": "In November 1969, a newspaper in San Francisco opened an envelope and found a page of three hundred and forty strange symbols.", "pic": "newspaper", "words": ["NOV 1969", "340 SYMBOLS"]},
+   {"say": "It came from a killer who called himself the Zodiac. And for fifty one years, nobody on Earth could read it.", "pic": "cipher_grid", "words": ["51 YEARS", "!UNREADABLE"]},
+   {"say": "Not the police. Not the FBI. Not professional codebreakers.", "pic": "magnifier", "words": ["NOT THE FBI", "NOT EXPERTS"]},
+   {"say": "In the end, it was cracked by three amateurs, working from three different countries. This is how they did it, and what the message said.", "pic": "family", "words": ["3 AMATEURS", "!CRACKED IT"]}
+  ]},
+  {"title": "Who was the Zodiac?", "stations": [
+   {"say": "Between 1968 and 1969, an unknown attacker struck in Northern California. Five people were killed, and two survived.", "pic": "question", "words": ["1968 TO 1969", "N. CALIFORNIA"]},
+   {"say": "What made the case different was what came next. The killer started writing letters to the newspapers.", "pic": "logbook", "words": ["HE WROTE", "!LETTERS"]},
+   {"say": "He signed them with a symbol, a circle with a cross through it, and he called himself the Zodiac.", "pic": "compass", "words": ["A CIRCLE", "AND A CROSS"]},
+   {"say": "And some of those letters came with codes, with a demand that the papers print them.", "pic": "newspaper", "words": ["PRINT", "!THE CODE"]}
+  ]},
+  {"title": "The first code", "stations": [
+   {"say": "The first cipher arrived in July 1969, split into three parts and sent to three different newspapers. Together it had four hundred and eight symbols.", "pic": "cipher_grid", "words": ["JULY 1969", "408 SYMBOLS"]},
+   {"say": "It was solved in about a week. Not by the government, but by a schoolteacher and his wife in Salinas, California: Donald and Bettye Harden.", "pic": "family", "words": ["A TEACHER", "AND HIS WIFE"]},
+   {"say": "The trick was simple: each letter of the alphabet could be written with several different symbols. Once you guess a few words, the rest falls into place.", "pic": "magnifier", "words": ["ONE LETTER", "MANY SYMBOLS"]},
+   {"say": "But the message did not reveal his name. So everyone waited for the next code.", "pic": "question", "words": ["NO NAME", "!YET"]}
+  ]},
+  {"title": "The impossible cipher", "stations": [
+   {"say": "That next code was the three hundred and forty. It arrived at the San Francisco Chronicle, postmarked the eighth of November, 1969.", "pic": "newspaper", "words": ["Z340", "NOV 8 1969"]},
+   {"say": "People tried the same trick that solved the first one. It didn't work. The letters came out as nonsense.", "pic": "cipher_grid", "words": ["SAME TRICK", "!NONSENSE"]},
+   {"say": "For decades, it became one of the most famous unsolved codes in the world. Some people decided it was random, a hoax with no message at all.", "pic": "question", "words": ["A HOAX?", "OR A MESSAGE?"]},
+   {"say": "Thousands of amateurs tried. Computers tried. Year after year, nothing.", "pic": "clock_820", "words": ["YEAR AFTER", "YEAR"]}
+  ]},
+  {"title": "Three amateurs", "stations": [
+   {"say": "Then, in the 2000s and 2010s, three people started working on it seriously.", "pic": "family", "words": ["THREE", "STRANGERS"]},
+   {"say": "David Oranchak, a software developer in Virginia, who had studied the cipher for years and made videos about it.", "pic": "laptop", "words": ["VIRGINIA", "USA"]},
+   {"say": "Sam Blake, an applied mathematician in Melbourne, Australia.", "pic": "laptop", "words": ["MELBOURNE", "AUSTRALIA"]},
+   {"say": "And Jarl Van Eycke, a warehouse operator in Belgium, who had written some of the best code breaking software in the world.", "pic": "laptop", "words": ["BELGIUM", "!CODE BREAKER"]}
+  ]},
+  {"title": "The breakthrough", "stations": [
+   {"say": "Their idea: maybe the symbols weren't just swapped. Maybe they had also been moved around, so the text wasn't written in normal order.", "pic": "cipher_grid", "words": ["SWAPPED", "!AND MOVED"]},
+   {"say": "Sam Blake worked out about six hundred and fifty thousand different ways the symbols could have been rearranged.", "pic": "speed_dial", "words": ["650,000", "WAYS"]},
+   {"say": "Van Eycke's software tested them, one after another. One pattern produced real words.", "pic": "laptop", "words": ["REAL", "!WORDS"]},
+   {"say": "The answer: the message was read diagonally, moving down one row and across two columns at a time, in sections.", "pic": "cipher_grid", "words": ["READ", "!DIAGONALLY"]},
+   {"say": "In early December 2020, after fifty one years, the code was finally readable.", "pic": "check_stamp", "words": ["DEC 2020", "!SOLVED"]}
+  ]},
+  {"title": "What it said", "stations": [
+   {"say": "So what did the most famous unsolved code in America say?", "pic": "newspaper", "words": ["WHAT DID", "IT SAY?"]},
+   {"say": "It was a taunt. The writer said he hoped people were having fun trying to catch him, and that he was not afraid of the gas chamber.", "pic": "logbook", "words": ["A", "!TAUNT"]},
+   {"say": "He also said that it wasn't him who called a television show, matching a real call to a San Francisco talk show in October 1969. That detail helped prove the solution was real.", "pic": "tv_stream", "words": ["MATCHED", "THE DATES"]},
+   {"say": "On the eleventh of December 2020, the FBI confirmed it. The solution was correct.", "pic": "check_stamp", "words": ["FBI", "!CONFIRMED"]}
+  ]},
+  {"title": "Still a mystery", "stations": [
+   {"say": "Here is the twist. The code was solved, but it did not contain his name.", "pic": "question", "words": ["NO", "!NAME"]},
+   {"say": "For decades, police focused on one main suspect. He was never charged, and he died in 1992.", "pic": "scales", "words": ["NEVER", "CHARGED"]},
+   {"say": "Two shorter Zodiac codes, one with thirteen symbols and one with thirty two, are still unsolved today. They are too short to crack with certainty.", "pic": "cipher_grid", "words": ["2 CODES", "!UNSOLVED"]},
+   {"say": "And the case is still officially open.", "pic": "magnifier", "words": ["CASE", "STILL OPEN"]}
+  ]},
+  {"title": "What did we learn?", "stations": [
+   {"say": "A code that beat experts for half a century fell to three people who never gave up, and who shared their work in the open.", "pic": "family", "words": ["NEVER", "!GAVE UP"]},
+   {"say": "Do you think the last two codes will ever be solved? Tell us in the comments.", "pic": "question", "words": ["WILL THEY", "EVER BE?"]},
+   {"say": "If you liked this, watch our video on seven mysteries that were finally solved. Subscribe to Premium Shortiez for more.", "pic": "play_badge", "words": ["SUBSCRIBE", "FOR MORE"]},
+   {"say": "", "hold": 3, "pic": "magnifier", "words": ["PREMIUM", "SHORTIEZ"]}
+  ]}
+ ]}

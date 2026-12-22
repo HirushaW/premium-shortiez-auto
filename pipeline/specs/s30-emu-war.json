@@ -1,0 +1,63 @@
+{
+ "id": "s30-emu-war",
+ "series": "HU",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "In 1932, Australia sent soldiers with machine guns to fight birds. The birds won.",
+   "pic": "emu",
+   "words": [
+    "THE BIRDS",
+    "!WON"
+   ]
+  },
+  {
+   "say": "After the First World War, many veterans farmed wheat in Western Australia.",
+   "pic": "emu",
+   "words": [
+    "WESTERN",
+    "AUSTRALIA"
+   ]
+  },
+  {
+   "say": "Then around twenty thousand emus arrived, eating and trampling the crops.",
+   "pic": "emu",
+   "words": [
+    "~20,000",
+    "!EMUS"
+   ]
+  },
+  {
+   "say": "The farmers asked for help. The army sent Major Meredith, two soldiers, and two Lewis machine guns.",
+   "pic": "helmet",
+   "words": [
+    "2 MACHINE",
+    "GUNS"
+   ]
+  },
+  {
+   "say": "But emus are fast, and they scattered in small groups. The guns kept jamming.",
+   "pic": "emu",
+   "words": [
+    "TOO",
+    "!FAST"
+   ]
+  },
+  {
+   "say": "Officially, nearly ten thousand rounds were fired. Fewer than a thousand emus were confirmed killed. The mission was called off.",
+   "pic": "graph_down",
+   "words": [
+    "9,860 ROUNDS",
+    "986 EMUS"
+   ]
+  },
+  {
+   "say": "History calls it the Great Emu War. Follow for more History Unboxed.",
+   "pic": "emu",
+   "words": [
+    "THE GREAT",
+    "!EMU WAR"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "s32-nintendo-cards",
+ "series": "EF",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "Nintendo is more than a hundred and thirty years old. It started out making playing cards.",
+   "pic": "hanafuda",
+   "words": [
+    "PLAYING",
+    "!CARDS"
+   ]
+  },
+  {
+   "say": "In 1889, Fusajiro Yamauchi opened a small shop in Kyoto, Japan, selling hand-made hanafuda cards.",
+   "pic": "hanafuda",
+   "words": [
+    "KYOTO",
+    "1889"
+   ]
+  },
+  {
+   "say": "The cards sold well for decades. But by the 1960s, the company needed something new.",
+   "pic": "graph_down",
+   "words": [
+    "NEED",
+    "SOMETHING NEW"
+   ]
+  },
+  {
+   "say": "Grandson Hiroshi Yamauchi tried almost everything: a taxi company, even instant rice. Most of it flopped.",
+   "pic": "question",
+   "words": [
+    "TAXIS?",
+    "INSTANT RICE?"
+   ]
+  },
+  {
+   "say": "Then an engineer named Gunpei Yokoi built a toy grabbing arm for fun. It sold over a million.",
+   "pic": "graph_up",
+   "words": [
+    "1,000,000+",
+    "!SOLD"
+   ]
+  },
+  {
+   "say": "Toys led to electronic games, and games led to Game Boy and Mario.",
+   "pic": "graph_up",
+   "words": [
+    "GAMES"
+   ]
+  },
+  {
+   "say": "And Nintendo still sells hanafuda cards today. Follow for more Empire Files.",
+   "pic": "hanafuda",
+   "words": [
+    "STILL",
+    "!SOLD TODAY"
+   ]
+  }
+ ]
+}

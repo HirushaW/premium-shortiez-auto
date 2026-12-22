@@ -1,0 +1,63 @@
+{
+ "id": "s122-lake-nyos",
+ "series": "FS",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "In 1986, a quiet lake in Cameroon killed about seventeen hundred people in one night.",
+   "pic": "fumes",
+   "words": [
+    "1986",
+    "!ONE NIGHT"
+   ]
+  },
+  {
+   "say": "Lake Nyos sits in an old volcanic crater, with a huge amount of carbon dioxide dissolved deep in its water.",
+   "pic": "volcano",
+   "words": [
+    "LAKE",
+    "NYOS"
+   ]
+  },
+  {
+   "say": "On the twenty first of August, the lake suddenly released that gas in one giant burst.",
+   "pic": "explosion",
+   "words": [
+    "21 AUG",
+    "!BURST"
+   ]
+  },
+  {
+   "say": "Carbon dioxide is heavier than air, so the cloud rolled down the valleys like water.",
+   "pic": "wind",
+   "words": [
+    "HEAVIER",
+    "THAN AIR"
+   ]
+  },
+  {
+   "say": "It travelled for kilometres, and people and animals in nearby villages simply stopped breathing.",
+   "pic": "tent",
+   "words": [
+    "VILLAGES",
+    "!SILENT"
+   ]
+  },
+  {
+   "say": "Scientists later worked out the cause, and put pipes in the lake to let the gas out slowly.",
+   "pic": "pump",
+   "words": [
+    "SLOW",
+    "RELEASE"
+   ]
+  },
+  {
+   "say": "A calm lake, a hidden gas, and no warning at all.",
+   "pic": "question",
+   "words": [
+    "NO",
+    "WARNING"
+   ]
+  }
+ ]
+}

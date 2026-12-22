@@ -1,0 +1,11 @@
+{"id": "s14-nokia", "series": "EF", "format": "9:16", "look": {"sheets": ["teal", "cream", "ink", "marigold", "cream", "vermilion"]},
+ "stations": [
+  {"say": "Nokia started in 1865, as a paper mill in Finland.", "pic": "paper_mill", "words": ["1865:", "!A PAPER MILL"]},
+  {"say": "Over the next century, it also made rubber boots, cables and electronics.", "pic": "rubber_boot", "words": ["RUBBER", "BOOTS?"]},
+  {"say": "Then it bet everything on mobile phones. By 2007, Nokia sold more phones than anyone else on Earth.", "pic": "phone_brick", "words": ["NUMBER 1", "IN PHONES"]},
+  {"say": "That same year, Apple launched the iPhone. A phone that was mostly a touchscreen, running apps.", "pic": "smartphone", "words": ["2007:", "THE IPHONE"]},
+  {"say": "Nokia stuck with its own software, called Symbian, which wasn't built for that kind of phone. Then Android arrived too.", "pic": "phone_brick", "words": ["STUCK WITH", "!SYMBIAN"]},
+  {"say": "In 2011, Nokia's boss wrote a famous memo, warning that the company was standing on a burning platform.", "pic": "fire", "words": ["A BURNING", "PLATFORM"]},
+  {"say": "It was too late. In 2013, Nokia agreed to sell its phone business to Microsoft, for about seven billion dollars.", "pic": "graph_down", "words": ["SOLD", "2013"]},
+  {"say": "But Nokia didn't die. Today it builds the network equipment that carries mobile data around the world. Follow for more Empire Files.", "pic": "play_badge", "words": ["STILL", "!ALIVE"], "pause": 0.6}
+ ]}

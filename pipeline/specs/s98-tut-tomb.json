@@ -1,0 +1,62 @@
+{
+ "id": "s98-tut-tomb",
+ "series": "FS",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "By 1922, many experts believed every royal tomb in Egypt's Valley of the Kings had been found. One man disagreed.",
+   "pic": "desert",
+   "words": [
+    "ONE MORE",
+    "!TOMB?"
+   ]
+  },
+  {
+   "say": "Howard Carter had spent years searching, paid for by the British aristocrat Lord Carnarvon.",
+   "pic": "magnifier",
+   "words": [
+    "YEARS OF",
+    "SEARCHING"
+   ]
+  },
+  {
+   "say": "Carnarvon was ready to stop. Carter persuaded him to fund one last season.",
+   "pic": "money",
+   "words": [
+    "ONE LAST",
+    "SEASON"
+   ]
+  },
+  {
+   "say": "On the fourth of November 1922, Carter's team uncovered a step cut into the rock.",
+   "pic": "skeleton_dig",
+   "words": [
+    "4 NOV",
+    "1922"
+   ]
+  },
+  {
+   "say": "It led to the tomb of the boy king, Tutankhamun, almost untouched for over three thousand years.",
+   "pic": "crown",
+   "words": [
+    "TUTANKH",
+    "!AMUN"
+   ]
+  },
+  {
+   "say": "Inside were more than five thousand objects, including his famous gold mask.",
+   "pic": "crown",
+   "words": [
+    "5,000+",
+    "TREASURES"
+   ]
+  },
+  {
+   "say": "The tomb nobody believed in. Follow for more mysteries, finally solved.",
+   "pic": "check_stamp",
+   "words": [
+    "SOLVED"
+   ]
+  }
+ ]
+}

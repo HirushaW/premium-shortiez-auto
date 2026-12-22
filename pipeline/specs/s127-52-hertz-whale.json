@@ -1,0 +1,63 @@
+{
+ "id": "s127-52-hertz-whale",
+ "series": "FS",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "In 1989, the navy heard a whale singing at a note no other whale used.",
+   "pic": "hydrophone",
+   "words": [
+    "1989",
+    "!52 HERTZ"
+   ]
+  },
+  {
+   "say": "Underwater microphones, built to track submarines, picked up a strange repeating call.",
+   "pic": "soundwave",
+   "words": [
+    "STRANGE",
+    "CALL"
+   ]
+  },
+  {
+   "say": "Most big whales call lower, somewhere between about ten and forty hertz.",
+   "pic": "graph_down",
+   "words": [
+    "OTHERS",
+    "LOWER"
+   ]
+  },
+  {
+   "say": "This one called at fifty two hertz, and scientists tracked it for years.",
+   "pic": "map_azores",
+   "words": [
+    "TRACKED",
+    "FOR YEARS"
+   ]
+  },
+  {
+   "say": "Because no other whale answered, the press called it the loneliest whale in the world.",
+   "pic": "ice_panes",
+   "words": [
+    "LONELY?",
+    "!WHALE"
+   ]
+  },
+  {
+   "say": "Scientists still can't say for sure what kind of whale it is.",
+   "pic": "question",
+   "words": [
+    "WHAT",
+    "KIND?"
+   ]
+  },
+  {
+   "say": "Is it lonely, or just singing its own song?",
+   "pic": "hydrophone",
+   "words": [
+    "LONELY",
+    "OR FREE?"
+   ]
+  }
+ ]
+}

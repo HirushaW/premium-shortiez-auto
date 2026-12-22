@@ -1,0 +1,63 @@
+{
+ "id": "s101-webb-launch",
+ "series": "FS",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "On Christmas Day 2021, a giant gold telescope left Earth.",
+   "pic": "galaxy",
+   "words": [
+    "25 DEC",
+    "!2021"
+   ]
+  },
+  {
+   "say": "The James Webb Space Telescope launched on an Ariane 5 rocket from French Guiana.",
+   "pic": "fireball",
+   "words": [
+    "JAMES",
+    "!WEBB"
+   ]
+  },
+  {
+   "say": "Its main mirror is six and a half metres wide, made of eighteen gold coated pieces.",
+   "pic": "sun",
+   "words": [
+    "18",
+    "MIRRORS"
+   ]
+  },
+  {
+   "say": "It had to unfold in space, behind a sunshield about the size of a tennis court.",
+   "pic": "orbit_line",
+   "words": [
+    "TENNIS",
+    "COURT"
+   ]
+  },
+  {
+   "say": "Then it flew about one and a half million kilometres from Earth to its spot in space.",
+   "pic": "earth",
+   "words": [
+    "1.5 MILLION",
+    "KM"
+   ]
+  },
+  {
+   "say": "It reached that spot about a month after launch.",
+   "pic": "orbit_line",
+   "words": [
+    "1 MONTH",
+    "LATER"
+   ]
+  },
+  {
+   "say": "Now it sees the oldest galaxies ever found. All from that Christmas Day launch.",
+   "pic": "galaxy",
+   "words": [
+    "25 DEC",
+    "2021"
+   ]
+  }
+ ]
+}

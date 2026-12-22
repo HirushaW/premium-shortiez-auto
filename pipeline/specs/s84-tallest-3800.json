@@ -1,0 +1,63 @@
+{
+ "id": "s84-tallest-3800",
+ "series": "HU",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "For almost four thousand years, the tallest building on Earth was the Great Pyramid.",
+   "pic": "pyramid",
+   "words": [
+    "TALLEST",
+    "!3,800 YEARS"
+   ]
+  },
+  {
+   "say": "It was finished around 2560 BC, for the pharaoh Khufu.",
+   "pic": "pyramid",
+   "words": [
+    "~2560 BC",
+    "KHUFU"
+   ]
+  },
+  {
+   "say": "It stood about one hundred and forty six metres tall, covered in smooth white limestone.",
+   "pic": "scales",
+   "words": [
+    "146",
+    "METRES"
+   ]
+  },
+  {
+   "say": "Empires rose and fell. Rome came and went. Nothing built by people was taller.",
+   "pic": "city_ruin",
+   "words": [
+    "NOTHING",
+    "TALLER"
+   ]
+  },
+  {
+   "say": "Then in 1311, England's Lincoln Cathedral got a new spire, about a hundred and sixty metres high.",
+   "pic": "crown",
+   "words": [
+    "1311",
+    "LINCOLN"
+   ]
+  },
+  {
+   "say": "That spire blew down in a storm in the 1500s. The pyramid is still standing.",
+   "pic": "wind",
+   "words": [
+    "THE PYRAMID",
+    "!WON"
+   ]
+  },
+  {
+   "say": "A record held for about thirty eight centuries. Follow for more history, unboxed.",
+   "pic": "crown",
+   "words": [
+    "HISTORY",
+    "UNBOXED"
+   ]
+  }
+ ]
+}

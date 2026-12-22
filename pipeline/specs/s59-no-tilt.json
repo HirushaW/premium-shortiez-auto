@@ -1,0 +1,62 @@
+{
+ "id": "s59-no-tilt",
+ "series": "WI",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "What if Earth stood perfectly straight, with no tilt at all?",
+   "pic": "earth_poles",
+   "words": [
+    "NO",
+    "!TILT"
+   ]
+  },
+  {
+   "say": "Right now, Earth leans about twenty three and a half degrees. That tilt is what gives us seasons.",
+   "pic": "earth",
+   "words": [
+    "23.5\u00b0"
+   ]
+  },
+  {
+   "say": "Straighten it up, and every day would get roughly the same sunlight all year round.",
+   "pic": "sun",
+   "words": [
+    "NO",
+    "!SEASONS"
+   ]
+  },
+  {
+   "say": "No summer holidays, no winter snow days. Each place would stay in one season forever.",
+   "pic": "xmas_tree",
+   "words": [
+    "ONE SEASON",
+    "FOREVER"
+   ]
+  },
+  {
+   "say": "The poles would stay cold all year, and the Sun would always sit on their horizon.",
+   "pic": "earth_frozen",
+   "words": [
+    "FROZEN",
+    "POLES"
+   ]
+  },
+  {
+   "say": "Day and night would be about twelve hours each, everywhere on the planet.",
+   "pic": "clock_820",
+   "words": [
+    "12 HOURS",
+    "12 HOURS"
+   ]
+  },
+  {
+   "say": "A steady, boring planet. Follow for more what ifs.",
+   "pic": "earth",
+   "words": [
+    "WHAT",
+    "!IF?"
+   ]
+  }
+ ]
+}

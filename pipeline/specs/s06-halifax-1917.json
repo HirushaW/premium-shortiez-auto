@@ -1,0 +1,13 @@
+{"id": "s06-halifax-1917", "series": "FS", "format": "9:16", "look": {"sheets": ["vermilion", "cream", "ink", "marigold", "cream", "teal"]},
+ "stations": [
+  {"say": "On the sixth of December, 1917, a ship packed with explosives caught fire in Halifax Harbour, Canada.", "pic": "munitions_ship", "words": ["6 DEC 1917", "!HALIFAX"]},
+  {"say": "The French cargo ship Mont-Blanc was carrying nearly three thousand tonnes of explosives for the First World War.", "pic": "munitions_ship", "words": ["~3,000 TONNES", "OF EXPLOSIVES"]},
+  {"say": "In the narrowest part of the harbour, it collided with a Norwegian ship, the Imo. A fire broke out.", "pic": "fire", "words": ["COLLISION", "+ FIRE"]},
+  {"say": "People gathered along the shore to watch the burning ship. Almost nobody knew what was on board.", "pic": "family", "words": ["THEY CAME", "TO WATCH"]},
+  {"say": "At four minutes past nine in the morning, it exploded.", "pic": "explosion", "words": ["9:04 AM", "!BOOM"]},
+  {"say": "It was the largest man-made explosion in history until the atomic bomb. Around two thousand people were killed, and nine thousand injured.", "pic": "city_ruin", "words": ["~2,000", "KILLED"]},
+  {"say": "Part of the ship's anchor, weighing over half a tonne, was found about three kilometres away.", "pic": "anchor", "words": ["HALF-TONNE", "ANCHOR", "3 KM AWAY"]},
+  {"say": "Train dispatcher Vince Coleman stayed at his post to telegraph a warning to an incoming passenger train. He died in the blast.", "pic": "telegraph", "words": ["VINCE", "!COLEMAN"]},
+  {"say": "Boston rushed doctors and supplies north. To this day, Nova Scotia sends Boston a giant Christmas tree every year, to say thank you.", "pic": "xmas_tree", "words": ["THANK YOU,", "!BOSTON"]},
+  {"say": "Follow Premium Shortiez for more true stories behind the strange.", "pic": "play_badge", "words": ["FOLLOW", "FOR MORE"], "pause": 0.6}
+ ]}

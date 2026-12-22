@@ -1,0 +1,12 @@
+{"id": "s08-scifi-last-signal", "series": "SF", "format": "9:16", "columns": 2,
+ "stations": [
+  {"say": "The last radio telescope on Earth was still listening, long after everyone had stopped expecting an answer.", "pic": "dish", "words": ["THE LAST", "!SIGNAL"]},
+  {"say": "Mara was its only keeper. Every night, she wrote the same word in the log. Nothing.", "pic": "logbook", "words": ["EVERY NIGHT:", "NOTHING"]},
+  {"say": "Then, at three twelve in the morning, the speakers crackled. Not static. A pattern.", "pic": "soundwave", "words": ["3:12 AM"]},
+  {"say": "Prime numbers. Two, three, five, seven. The way humans had always imagined saying hello.", "pic": "soundwave", "words": ["2, 3, 5, 7..."]},
+  {"say": "She traced the direction. It came from the path of Voyager One, the probe we launched in 1977 with a golden record on board.", "pic": "voyager", "words": ["VOYAGER", "ONE"]},
+  {"say": "The message decoded slowly. It was our golden record. Every song, every greeting, played back to us.", "pic": "golden_record", "words": ["OUR OWN", "!RECORD"]},
+  {"say": "Except for one new track at the very end. A single word, in a voice that was not human.", "pic": "question", "words": ["ONE", "NEW TRACK"]},
+  {"say": "Coming.", "pic": "dish", "words": ["!COMING."], "pause": 1.0},
+  {"say": "Mara's hand hovered over the transmit switch. Would you answer? Tell us below. More Sci-Fi Tales soon.", "pic": "play_badge", "words": ["WOULD YOU", "ANSWER?"], "pause": 0.6}
+ ]}

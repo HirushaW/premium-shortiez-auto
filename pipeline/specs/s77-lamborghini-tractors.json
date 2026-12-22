@@ -1,0 +1,62 @@
+{
+ "id": "s77-lamborghini-tractors",
+ "series": "EF",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "Lamborghini started by making tractors.",
+   "pic": "question",
+   "words": [
+    "LAMBORGHINI",
+    "!TRACTORS"
+   ]
+  },
+  {
+   "say": "After the Second World War, Ferruccio Lamborghini built tractors from leftover military parts in Italy.",
+   "pic": "speed_dial",
+   "words": [
+    "TRACTORS",
+    "ITALY"
+   ]
+  },
+  {
+   "say": "They sold well, and he became rich enough to buy sports cars, including Ferraris.",
+   "pic": "money",
+   "words": [
+    "RICH"
+   ]
+  },
+  {
+   "say": "The story goes, he complained to Enzo Ferrari about a faulty clutch, and Ferrari brushed him off.",
+   "pic": "handshake_no",
+   "words": [
+    "BRUSHED",
+    "OFF"
+   ]
+  },
+  {
+   "say": "So in 1963, Lamborghini started his own car company, to build a better grand tourer.",
+   "pic": "graph_up",
+   "words": [
+    "1963",
+    "NEW RIVAL"
+   ]
+  },
+  {
+   "say": "He was born under the sign of Taurus, which is why the badge shows a charging bull.",
+   "pic": "crown",
+   "words": [
+    "THE",
+    "!BULL"
+   ]
+  },
+  {
+   "say": "A tractor maker built a supercar legend. Follow for more empire files.",
+   "pic": "graph_up",
+   "words": [
+    "TRACTOR",
+    "TO SUPERCAR"
+   ]
+  }
+ ]
+}

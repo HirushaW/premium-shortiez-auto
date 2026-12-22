@@ -1,0 +1,62 @@
+{
+ "id": "s73-toyota-looms",
+ "series": "EF",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "Before Toyota made cars, it made weaving looms.",
+   "pic": "question",
+   "words": [
+    "TOYOTA",
+    "!LOOMS"
+   ]
+  },
+  {
+   "say": "Inventor Sakichi Toyoda built a loom that stopped itself the moment a thread broke.",
+   "pic": "magnifier",
+   "words": [
+    "SELF",
+    "STOPPING"
+   ]
+  },
+  {
+   "say": "His company, Toyoda Automatic Loom Works, opened in 1926.",
+   "pic": "graph_up",
+   "words": [
+    "1926"
+   ]
+  },
+  {
+   "say": "In 1929, the rights to his loom were sold to a British firm. That money helped start a car project.",
+   "pic": "money",
+   "words": [
+    "LOOM MONEY",
+    "CAR DREAM"
+   ]
+  },
+  {
+   "say": "His son, Kiichiro, set up a car division, and Toyota Motor Company followed in 1937.",
+   "pic": "speed_dial",
+   "words": [
+    "CARS",
+    "1937"
+   ]
+  },
+  {
+   "say": "The name changed from Toyoda to Toyota partly because it sounded clearer, and was written with a lucky eight strokes.",
+   "pic": "question",
+   "words": [
+    "TOYODA",
+    "!TOYOTA"
+   ]
+  },
+  {
+   "say": "From threads to the road. Follow for more empire files.",
+   "pic": "graph_up",
+   "words": [
+    "LOOMS",
+    "TO CARS"
+   ]
+  }
+ ]
+}

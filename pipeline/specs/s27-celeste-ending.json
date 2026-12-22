@@ -1,0 +1,71 @@
+{
+ "id": "s27-celeste-ending",
+ "series": "HU",
+ "format": "9:16",
+ "look": {
+  "sheets": [
+   "ink",
+   "cream",
+   "vermilion",
+   "ink",
+   "teal",
+   "cream"
+  ]
+ },
+ "stations": [
+  {
+   "say": "The ghost ship Mary Celeste didn't sink at sea. Her last captain crashed her on purpose.",
+   "pic": "ghost_ship",
+   "words": [
+    "CRASHED",
+    "!ON PURPOSE"
+   ]
+  },
+  {
+   "say": "After her crew vanished in 1872, she went back to work. Over twelve years she passed through a string of owners. Sailors said she was cursed.",
+   "pic": "ghost_ship",
+   "words": [
+    "CURSED?"
+   ]
+  },
+  {
+   "say": "In 1885, Captain Gilman Parker ran her onto a coral reef off Haiti.",
+   "pic": "map_azores",
+   "words": [
+    "1885",
+    "HAITI"
+   ]
+  },
+  {
+   "say": "The plan was insurance fraud. Claim a fortune for a cargo that was mostly worthless.",
+   "pic": "money",
+   "words": [
+    "!INSURANCE",
+    "FRAUD"
+   ]
+  },
+  {
+   "say": "It was discovered. Parker was put on trial, and died a few months later, before the case was settled.",
+   "pic": "scales",
+   "words": [
+    "CAUGHT"
+   ]
+  },
+  {
+   "say": "In 2001, a team said it found her wreck on that reef. Later tests on the wood suggest it came from a different ship, so it's disputed.",
+   "pic": "question",
+   "words": [
+    "WRECK",
+    "FOUND?"
+   ]
+  },
+  {
+   "say": "A ghost ship, ended by a con. Follow for more History Unboxed.",
+   "pic": "check_stamp",
+   "words": [
+    "A GHOST SHIP",
+    "ENDED BY A CON"
+   ]
+  }
+ ]
+}

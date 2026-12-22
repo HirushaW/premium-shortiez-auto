@@ -1,0 +1,63 @@
+{
+ "id": "s41-stonehenge-scotland",
+ "series": "FS",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "Stonehenge's biggest mystery stone came from Scotland, over seven hundred kilometres away.",
+   "pic": "stonehenge",
+   "words": [
+    "FROM",
+    "!SCOTLAND"
+   ]
+  },
+  {
+   "say": "The giant outer stones came from fairly nearby. But the smaller bluestones were hauled more than two hundred kilometres from the Preseli Hills in Wales.",
+   "pic": "map_britain",
+   "words": [
+    "BLUESTONES:",
+    "WALES"
+   ]
+  },
+  {
+   "say": "For a century, people assumed the Altar Stone, a six tonne slab at the centre, came from Wales too.",
+   "pic": "stonehenge",
+   "words": [
+    "THE",
+    "!ALTAR STONE"
+   ]
+  },
+  {
+   "say": "In 2024, a team led by Anthony Clarke dated tiny mineral grains inside it.",
+   "pic": "magnifier",
+   "words": [
+    "TINY",
+    "CRYSTALS"
+   ]
+  },
+  {
+   "say": "They matched rock from the Orcadian Basin in north east Scotland.",
+   "pic": "map_britain",
+   "words": [
+    "NORTH EAST",
+    "!SCOTLAND"
+   ]
+  },
+  {
+   "say": "That's the longest known journey for any Stonehenge stone. Nobody knows yet if it went by land or sea.",
+   "pic": "cannon_ship",
+   "words": [
+    "LAND",
+    "OR SEA?"
+   ]
+  },
+  {
+   "say": "One mystery solved, a bigger one opened. Follow for more mysteries, finally solved.",
+   "pic": "check_stamp",
+   "words": [
+    "SOLVED",
+    "(MOSTLY)"
+   ]
+  }
+ ]
+}

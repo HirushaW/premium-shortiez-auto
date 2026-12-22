@@ -1,0 +1,63 @@
+{
+ "id": "s88-walk-around-earth",
+ "series": "WI",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "What if you tried to walk all the way around the Earth?",
+   "pic": "earth",
+   "words": [
+    "WALK",
+    "!AROUND EARTH"
+   ]
+  },
+  {
+   "say": "The equator is about forty thousand kilometres long.",
+   "pic": "orbit_line",
+   "words": [
+    "40,075",
+    "KM"
+   ]
+  },
+  {
+   "say": "Walking at five kilometres an hour, nonstop, with no sleep, that's about three hundred and thirty days.",
+   "pic": "speed_dial",
+   "words": [
+    "NONSTOP:",
+    "~334 DAYS"
+   ]
+  },
+  {
+   "say": "Walk eight hours a day instead, and it takes nearly three years.",
+   "pic": "clock_820",
+   "words": [
+    "8 H A DAY:",
+    "!~3 YEARS"
+   ]
+  },
+  {
+   "say": "You'd wear out dozens of pairs of shoes along the way.",
+   "pic": "rubber_boot",
+   "words": [
+    "DOZENS",
+    "OF SHOES"
+   ]
+  },
+  {
+   "say": "Of course, nearly eighty percent of the equator crosses ocean, so you'd need a boat too.",
+   "pic": "ship",
+   "words": [
+    "~79%",
+    "OCEAN"
+   ]
+  },
+  {
+   "say": "A very long walk. Follow for more what ifs.",
+   "pic": "earth",
+   "words": [
+    "WHAT",
+    "!IF?"
+   ]
+  }
+ ]
+}

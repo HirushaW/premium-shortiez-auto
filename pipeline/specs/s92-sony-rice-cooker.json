@@ -1,0 +1,63 @@
+{
+ "id": "s92-sony-rice-cooker",
+ "series": "EF",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "Sony's first product was a rice cooker. It didn't work very well.",
+   "pic": "dish",
+   "words": [
+    "A RICE",
+    "!COOKER"
+   ]
+  },
+  {
+   "say": "In 1946, in bombed-out Tokyo, Masaru Ibuka and Akio Morita started a small electronics company.",
+   "pic": "city_ruin",
+   "words": [
+    "TOKYO",
+    "1946"
+   ]
+  },
+  {
+   "say": "One early idea was an electric rice cooker. It often burned the rice or left it undercooked.",
+   "pic": "fire",
+   "words": [
+    "BURNT",
+    "RICE"
+   ]
+  },
+  {
+   "say": "It never became a hit. So they moved on.",
+   "pic": "graph_down",
+   "words": [
+    "A",
+    "FLOP"
+   ]
+  },
+  {
+   "say": "In 1950, they made Japan's first tape recorder. Later came transistor radios and, in 1979, the Walkman.",
+   "pic": "soundwave",
+   "words": [
+    "TAPE",
+    "RECORDER"
+   ]
+  },
+  {
+   "say": "The company renamed itself Sony in 1958, from the Latin word sonus, meaning sound.",
+   "pic": "golden_record",
+   "words": [
+    "SONUS",
+    "= SOUND"
+   ]
+  },
+  {
+   "say": "From burnt rice to the Walkman. Follow for more empire files.",
+   "pic": "graph_up",
+   "words": [
+    "RICE TO",
+    "RADIOS"
+   ]
+  }
+ ]
+}

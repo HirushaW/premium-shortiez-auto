@@ -1,0 +1,62 @@
+{
+ "id": "s39-cleopatra-time",
+ "series": "HU",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid.",
+   "pic": "pyramid",
+   "words": [
+    "CLEOPATRA",
+    "!VS TIME"
+   ]
+  },
+  {
+   "say": "The Great Pyramid of Giza was built around 2560 BC.",
+   "pic": "pyramid",
+   "words": [
+    "~2560 BC"
+   ]
+  },
+  {
+   "say": "Cleopatra was born in 69 BC. So the pyramid was already about two and a half thousand years old.",
+   "pic": "crown",
+   "words": [
+    "69 BC",
+    "!2,500 YRS"
+   ]
+  },
+  {
+   "say": "To her, it was ancient history.",
+   "pic": "pyramid",
+   "words": [
+    "ANCIENT",
+    "TO HER"
+   ]
+  },
+  {
+   "say": "The first Moon landing was in 1969. That's about two thousand and forty years after she was born.",
+   "pic": "moon_landing",
+   "words": [
+    "1969",
+    "~2,040 YRS"
+   ]
+  },
+  {
+   "say": "So the gap between Cleopatra and Apollo 11 is about four hundred and fifty years shorter than the gap back to the pyramid.",
+   "pic": "moon_landing",
+   "words": [
+    "SHORTER",
+    "!GAP"
+   ]
+  },
+  {
+   "say": "Ancient Egypt lasted a very, very long time. Follow for more History Unboxed.",
+   "pic": "check_stamp",
+   "words": [
+    "MIND",
+    "!BLOWN"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+name: render
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Space separated Short ids to render (empty = whatever the plan needs)"
+        required: false
+        default: ""
+  schedule:
+    - cron: "17 21 * * *"   # daily, 21:17 UTC, ahead of the 00:00 UTC slots
+concurrency:
+  group: render
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      PS_WORK: /tmp/ps_work
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Map repo to the path the scripts expect
+        run: sudo mkdir -p /mnt && sudo ln -sfn "$GITHUB_WORKSPACE" /mnt/project-files
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: System packages
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter fonts-dejavu-core
+      - name: Python packages
+        run: pip install -q kokoro-onnx soundfile numpy pillow requests
+      - name: Kokoro model
+        uses: actions/cache@v4
+        id: tts
+        with: { path: /tmp/ps_work/tts, key: kokoro-v1.0-int8 }
+      - name: Download Kokoro files
+        if: steps.tts.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p /tmp/ps_work/tts
+          B=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          curl -fsSL -o /tmp/ps_work/tts/kokoro-q8.onnx $B/kokoro-v1.0.int8.onnx
+          curl -fsSL -o /tmp/ps_work/tts/voices.bin $B/voices-v1.0.bin
+      - name: Paper-collage engine
+        uses: actions/cache@v4
+        id: eng
+        with: { path: /tmp/ps_work/pc, key: engine-${{ hashFiles('engine/package.json') }} }
+      - name: Install engine
+        if: steps.eng.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p /tmp/ps_work && cp -r engine /tmp/ps_work/pc
+          cd /tmp/ps_work/pc && npm install --no-audit --no-fund
+      - name: Playwright (cover renderer)
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - name: Decide what to render
+        id: plan
+        run: |
+          if [ -n "${{ inputs.ids }}" ]; then echo "ids=${{ inputs.ids }}" >> $GITHUB_OUTPUT
+          else python3 autopost/plan.py render-list >> $GITHUB_OUTPUT; fi
+      - name: Render
+        run: |
+          echo "ids: ${{ steps.plan.outputs.ids }}"
+          for i in ${{ steps.plan.outputs.ids }}; do :; done
+          ./autopost/render.sh ${{ steps.plan.outputs.ids }} | tee /tmp/render.log
+      - name: Upload to the media release
+        run: |
+          gh release view media >/dev/null 2>&1 || gh release create media --title "rendered Shorts (temporary)" --notes "Rendered files waiting to be posted. Managed by the pipeline."
+          for i in ${{ steps.plan.outputs.ids }}; do
+            if grep -q "RENDER_OK $i" /tmp/render.log; then
+              gh release upload media "videos/$i/video_cover.mp4#$i.mp4" "videos/$i/thumb.jpg#$i.jpg" --clobber
+            fi
+          done
+          grep -c RENDER_FAIL /tmp/render.log && echo "::warning::some renders failed" || true

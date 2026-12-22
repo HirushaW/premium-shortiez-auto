@@ -1,0 +1,63 @@
+{
+ "id": "s82-neutron-spoon",
+ "series": "WI",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "What if you scooped up a sugar cube of neutron star?",
+   "pic": "galaxy",
+   "words": [
+    "NEUTRON",
+    "!STAR"
+   ]
+  },
+  {
+   "say": "A neutron star is what's left after a giant star explodes. Its core collapses, crushed down to the size of a city.",
+   "pic": "explosion",
+   "words": [
+    "A CITY-SIZED",
+    "STAR"
+   ]
+  },
+  {
+   "say": "It can hold more mass than our whole Sun, packed into a ball only about twenty kilometres wide.",
+   "pic": "sun",
+   "words": [
+    "MORE THAN",
+    "THE SUN"
+   ]
+  },
+  {
+   "say": "So the matter inside is unbelievably dense.",
+   "pic": "scales",
+   "words": [
+    "ULTRA",
+    "!DENSE"
+   ]
+  },
+  {
+   "say": "NASA says a sugar cube of it would weigh about a billion tonnes on Earth. About as much as a mountain.",
+   "pic": "mountains",
+   "words": [
+    "1 CUBE =",
+    "!1 BILLION T"
+   ]
+  },
+  {
+   "say": "You couldn't lift it. Nothing on Earth could.",
+   "pic": "question",
+   "words": [
+    "TOO",
+    "HEAVY"
+   ]
+  },
+  {
+   "say": "A spoonful heavier than a mountain. Follow for more what ifs.",
+   "pic": "galaxy",
+   "words": [
+    "WHAT",
+    "!IF?"
+   ]
+  }
+ ]
+}

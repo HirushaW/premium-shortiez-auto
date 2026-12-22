@@ -1,0 +1,63 @@
+{
+ "id": "s47-youtube-dating",
+ "series": "EF",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "YouTube didn't start as a place for cat videos. It started as a dating idea.",
+   "pic": "play_badge",
+   "words": [
+    "A DATING",
+    "!SITE?"
+   ]
+  },
+  {
+   "say": "In early 2005, three PayPal alumni, Chad Hurley, Steve Chen and Jawed Karim, started building it.",
+   "pic": "money",
+   "words": [
+    "2005",
+    "PAYPAL ALUMNI"
+   ]
+  },
+  {
+   "say": "The co-founders later said the first plan was a video dating site, where people would upload videos about themselves.",
+   "pic": "smartphone",
+   "words": [
+    "VIDEO",
+    "DATING"
+   ]
+  },
+  {
+   "say": "Almost nobody uploaded dating videos. So they opened the site to any video at all.",
+   "pic": "question",
+   "words": [
+    "NOBODY",
+    "CAME"
+   ]
+  },
+  {
+   "say": "The first video ever, Me at the zoo, went up on the twenty third of April, 2005. It's nineteen seconds long.",
+   "pic": "play_badge",
+   "words": [
+    "ME AT",
+    "!THE ZOO"
+   ]
+  },
+  {
+   "say": "Just eighteen months later, Google bought YouTube for one point six five billion dollars.",
+   "pic": "money",
+   "words": [
+    "!$1.65",
+    "BILLION"
+   ]
+  },
+  {
+   "say": "A failed dating site became the biggest video platform on Earth. Follow for more empire files.",
+   "pic": "graph_up",
+   "words": [
+    "PLAN B",
+    "WON"
+   ]
+  }
+ ]
+}

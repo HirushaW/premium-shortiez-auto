@@ -1,0 +1,62 @@
+{"id": "l03-earth-stops-spinning", "series": "WI", "format": "16:9", "columns": 3,
+ "chapters": [
+ {"title": "Intro", "stations": [
+  {"say": "Right now, you are moving incredibly fast. If you're near the equator, the ground under your feet is travelling at about one thousand six hundred and seventy kilometres an hour.", "pic": "speed_dial", "words": ["1,670 KM/H", "RIGHT NOW"]},
+  {"say": "You don't feel it, because everything around you, the air, the buildings, the oceans, is moving at the same speed.", "pic": "earth", "words": ["YOU DON'T", "FEEL IT"]},
+  {"say": "So what would happen if the Earth suddenly stopped spinning, for just five seconds? And what if it stopped forever?", "pic": "earth", "words": ["WHAT IF", "IT STOPPED?"]},
+  {"say": "Let's find out. And stay to the end, because Earth really is slowing down, right now.", "pic": "clock_820", "words": ["IT REALLY", "IS SLOWING"]}
+ ]},
+ {"title": "How fast are we spinning?", "stations": [
+  {"say": "Earth turns once on its axis roughly every twenty four hours. At the equator, that means covering about forty thousand kilometres in a day.", "pic": "earth", "words": ["40,000 KM", "PER DAY"]},
+  {"say": "That's why the equator moves fastest. Faster than the speed of sound, which is about one thousand two hundred and thirty kilometres an hour.", "pic": "speed_dial", "words": ["FASTER THAN", "!SOUND"]},
+  {"say": "Further from the equator, the circle you travel around gets smaller, so you move more slowly. In New York, it's around twelve hundred and sixty kilometres an hour.", "pic": "speed_dial", "words": ["NEW YORK:", "~1,260 KM/H"]},
+  {"say": "And at the North and South Poles, you're barely moving at all. You just turn on the spot, once a day.", "pic": "earth_frozen", "words": ["THE POLES:", "!ALMOST ZERO"]},
+  {"say": "Keep that in mind, because where you're standing decides everything that happens next.", "pic": "magnifier", "words": ["LOCATION", "IS EVERYTHING"]}
+ ]},
+ {"title": "The five-second stop", "stations": [
+  {"say": "Imagine the solid planet stops dead. Rock, soil and the buildings bolted to them, all suddenly still.", "pic": "earth", "words": ["THE PLANET", "!STOPS"]},
+  {"say": "But you aren't bolted down. Neither is the air, or the water. Everything loose keeps moving east, at the speed it was already going.", "pic": "house_fly", "words": ["EVERYTHING", "KEEPS GOING"]},
+  {"say": "Near the equator, that means being flung sideways faster than a jet airliner, and faster than a bullet from many handguns. For a human body, that's like a car crash at well over a thousand kilometres an hour.", "pic": "house_fly", "words": ["FASTER THAN", "A JET"]},
+  {"say": "Cars, trees, loose rocks and anything not anchored deep into bedrock would be swept along too.", "pic": "store_closed", "words": ["SWEPT", "AWAY"]},
+  {"say": "Then there's the air. The whole atmosphere keeps rushing east. Near the equator, that's a wind faster than the speed of sound, far stronger than any hurricane ever recorded.", "pic": "wind", "words": ["SUPERSONIC", "!WINDS"]},
+  {"say": "Winds like that would strip the ground bare, and the friction would heat the air and the surface.", "pic": "fire", "words": ["STRIPPED", "+ HEATED"]},
+  {"say": "And the oceans keep moving too. Water would slam into the eastern coasts of continents, piling up into waves far bigger than any tsunami in history.", "pic": "tsunami", "words": ["OCEANS", "!SURGE EAST"]}
+ ]},
+ {"title": "Then it starts again", "stations": [
+  {"say": "Now, the second part of the question. After five seconds, Earth starts spinning again, just as suddenly.", "pic": "earth", "words": ["5 SECONDS", "LATER"]},
+  {"say": "Whatever was flung east is now moving more slowly than the ground beneath it. So the ground slams into everything from the other direction.", "pic": "house_fly", "words": ["HIT", "!TWICE"]},
+  {"say": "The air and the oceans get jolted again, sloshing back the other way.", "pic": "tsunami", "words": ["SLOSHING", "BACK"]},
+  {"say": "Survival would depend on location. At the poles, the ground barely moves, so very little would change. The closer you were to the equator, the worse it would be.", "pic": "earth_frozen", "words": ["SAFEST:", "THE POLES"]},
+  {"say": "The good news? There is no known force that could stop a planet in five seconds. Earth carries an enormous amount of spin, and it can't just disappear.", "pic": "check_stamp", "words": ["IT CAN'T", "HAPPEN"]}
+ ]},
+ {"title": "What if Earth stopped forever?", "stations": [
+  {"say": "So let's try a gentler version. Imagine Earth slowed down gradually, over years, until it stopped spinning completely. Nobody gets flung anywhere. What changes?", "pic": "clock_820", "words": ["SLOWLY", "!STOPPING"]},
+  {"say": "First, the length of a day. Without spin, the only thing that changes the Sun's position in our sky is Earth's trip around it.", "pic": "orbit_line", "words": ["A NEW", "KIND OF DAY"]},
+  {"say": "So one day would last a whole year. About six months of daylight, then six months of night.", "pic": "earth_half", "words": ["1 DAY =", "!1 YEAR"]},
+  {"say": "The daytime side would bake under months of sunshine. The night side would freeze in months of darkness.", "pic": "earth_half", "words": ["BAKED", "+ FROZEN"]},
+  {"say": "Life could probably cling on near the edge between them, in a band of permanent twilight, but most of the planet would be very hard to live on.", "pic": "sun", "words": ["LIFE IN", "THE TWILIGHT"]}
+ ]},
+ {"title": "The oceans move to the poles", "stations": [
+  {"say": "Here's the strangest effect. Earth isn't a perfect ball. Its spin makes it bulge at the middle, so the distance to its centre is about twenty one kilometres greater at the equator than at the poles.", "pic": "earth", "words": ["21 KM", "!BULGE"]},
+  {"say": "The oceans bulge outward with it. Stop the spin, and that bulge of water no longer has anything holding it there.", "pic": "tsunami", "words": ["NOTHING", "HOLDS IT"]},
+  {"say": "Over time, the water would flow towards the poles, where it would now sit lowest.", "pic": "earth_poles", "words": ["WATER FLOWS", "TO THE POLES"]},
+  {"say": "A 2016 computer model by the mapping company Esri showed what that would look like: two huge oceans, one around each pole, and a single giant continent wrapped all the way around the middle of the planet.", "pic": "earth_poles", "words": ["ONE", "!GIANT CONTINENT"]},
+  {"say": "The deep ocean floor along the equator would be dry land, and the air would be thinner there too, because the atmosphere would also shift.", "pic": "mountains", "words": ["THIN AIR", "AT THE EQUATOR"]},
+  {"say": "And some scientists think a planet that doesn't spin could have a weaker magnetic field, which protects us from harmful particles coming from the Sun. That part is still uncertain.", "pic": "compass", "words": ["MAGNETIC", "SHIELD?"]}
+ ]},
+ {"title": "Earth really is slowing down", "stations": [
+  {"say": "Now for the true part. Earth's spin really is slowing, very gradually. The Moon is the reason.", "pic": "tidal_moon", "words": ["IT REALLY", "!IS SLOWING"]},
+  {"say": "The Moon's gravity raises tides in our oceans. As Earth turns, those tides rub against the sea floor, acting like a gentle brake.", "pic": "tidal_moon", "words": ["TIDES", "= BRAKES"]},
+  {"say": "The effect is tiny. Over a century, the day gets longer by roughly two thousandths of a second.", "pic": "clock_820", "words": ["~2 MS", "PER CENTURY"]},
+  {"say": "But over hundreds of millions of years, it adds up. A 2018 study estimated that about one point four billion years ago, a day on Earth lasted under nineteen hours.", "pic": "clock_820", "words": ["DAY =", "!<19 HOURS"]},
+  {"say": "The same process is slowly pushing the Moon away from us, by about three point eight centimetres every year. Roughly the speed your fingernails grow.", "pic": "tidal_moon", "words": ["3.8 CM", "PER YEAR"]},
+  {"say": "And it isn't perfectly smooth. Earthquakes, melting ice and movements in Earth's core can change the spin slightly. In 2020, scientists recorded some of the shortest days ever measured.", "pic": "speed_dial", "words": ["SHORTEST DAYS", "2020"]},
+  {"say": "So could Earth ever stop spinning? Not in any timescale that matters to us. Long before that, the Sun itself will have changed beyond recognition.", "pic": "sun", "words": ["NOT", "!ANY TIME SOON"]}
+ ]},
+ {"title": "What did we learn?", "stations": [
+  {"say": "So, if Earth stopped for five seconds: supersonic winds, giant waves, and a very bad day near the equator. If it stopped forever: year-long days, a giant equator continent, and oceans at the poles.", "pic": "earth", "words": ["5 SECONDS", "VS FOREVER"]},
+  {"say": "Which would you rather live through? Tell us in the comments.", "pic": "question", "words": ["WHICH", "WOULD YOU PICK?"]},
+  {"say": "And if you liked this, watch our Short on what would happen if the Sun vanished. Subscribe to Premium Shortiez for more what ifs.", "pic": "play_badge", "words": ["SUBSCRIBE", "FOR MORE"]},
+  {"say": "", "hold": 3, "pic": "earth", "words": ["PREMIUM", "SHORTIEZ"]}
+ ]}
+ ]}

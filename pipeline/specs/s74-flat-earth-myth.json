@@ -1,0 +1,63 @@
+{
+ "id": "s74-flat-earth-myth",
+ "series": "HU",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "People in the Middle Ages did not think the Earth was flat.",
+   "pic": "earth",
+   "words": [
+    "NOT",
+    "!FLAT"
+   ]
+  },
+  {
+   "say": "Over two thousand years ago, around 240 BC, the Greek scholar Eratosthenes measured the size of the round Earth, using shadows.",
+   "pic": "sun",
+   "words": [
+    "240 BC",
+    "SHADOWS"
+   ]
+  },
+  {
+   "say": "His answer came remarkably close to the real distance around the Earth.",
+   "pic": "scales",
+   "words": [
+    "REMARKABLY",
+    "CLOSE"
+   ]
+  },
+  {
+   "say": "Medieval scholars, like the English monk Bede, wrote about a round Earth in their books.",
+   "pic": "newspaper",
+   "words": [
+    "MEDIEVAL",
+    "BOOKS"
+   ]
+  },
+  {
+   "say": "And the idea that Columbus had to prove the Earth was round? A story, popularised in 1828 by the writer Washington Irving.",
+   "pic": "ship",
+   "words": [
+    "1828",
+    "A STORY"
+   ]
+  },
+  {
+   "say": "Columbus's real argument was about how big the Earth was. And he got that wrong.",
+   "pic": "question",
+   "words": [
+    "HE WAS",
+    "WRONG"
+   ]
+  },
+  {
+   "say": "They knew it was round. Follow for more history, unboxed.",
+   "pic": "crown",
+   "words": [
+    "MYTH",
+    "UNBOXED"
+   ]
+  }
+ ]
+}

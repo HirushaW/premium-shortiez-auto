@@ -1,0 +1,12 @@
+{"id": "s07-sun-vanished", "series": "WI", "format": "9:16", "columns": 2, "look": {"sheets": ["ink", "indigo", "cream", "ink", "marigold", "indigo"]},
+ "stations": [
+  {"say": "If the Sun vanished right now, you wouldn't know for eight minutes and twenty seconds.", "pic": "sun", "words": ["WHAT IF", "THE SUN", "!VANISHED?"]},
+  {"say": "That's how long sunlight takes to reach us. So the sky would stay bright, and nothing would seem wrong.", "pic": "clock_820", "words": ["8 MIN", "20 SEC"]},
+  {"say": "Gravity travels at the speed of light too. So Earth would keep circling an empty spot in space, for those same eight minutes.", "pic": "orbit_line", "words": ["STILL", "ORBITING"]},
+  {"say": "Then the lights go out, and Earth heads off in a straight line into deep space.", "pic": "sun_gone", "words": ["LIGHTS", "!OUT"]},
+  {"say": "The Moon would go dark too, because moonlight is just reflected sunlight.", "pic": "moon_dark", "words": ["NO", "MOONLIGHT"]},
+  {"say": "Within about a week, the average temperature at the surface would drop below minus eighteen degrees Celsius.", "pic": "earth_frozen", "words": ["-18°C", "IN A WEEK"]},
+  {"say": "Plants would stop making food from sunlight, and most life on the surface would follow.", "pic": "mountains", "words": ["NO SUNLIGHT", "NO FOOD"]},
+  {"say": "But the deep oceans, kept warm by heat from inside the Earth, would stay liquid for a very long time. Life around deep sea vents could carry on.", "pic": "hydrophone", "words": ["LIFE", "!HANGS ON"]},
+  {"say": "Relax. The Sun can't just vanish. Follow Premium Shortiez for more what ifs.", "pic": "play_badge", "words": ["FOLLOW", "FOR MORE"], "pause": 0.6}
+ ]}

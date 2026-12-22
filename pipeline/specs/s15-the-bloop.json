@@ -1,0 +1,71 @@
+{
+ "id": "s15-the-bloop",
+ "series": "FS",
+ "format": "9:16",
+ "look": {
+  "sheets": [
+   "ink",
+   "indigo",
+   "teal",
+   "ink",
+   "cream",
+   "indigo"
+  ]
+ },
+ "stations": [
+  {
+   "say": "In 1997, the ocean made a sound that nobody could explain.",
+   "pic": "hydrophone",
+   "words": [
+    "1997",
+    "!THE BLOOP"
+   ]
+  },
+  {
+   "say": "Underwater microphones in the Pacific picked it up. It was so loud that sensors more than five thousand kilometres apart all heard it.",
+   "pic": "soundwave",
+   "words": [
+    "HEARD",
+    "5,000 KM APART"
+   ]
+  },
+  {
+   "say": "Its pitch rose like a call from an animal. But it was far louder than any animal we know.",
+   "pic": "question",
+   "words": [
+    "LOUDER THAN",
+    "ANY ANIMAL"
+   ]
+  },
+  {
+   "say": "The internet decided it was a giant unknown sea monster. It even came from near where H. P. Lovecraft put his sunken monster city.",
+   "pic": "book_doyle",
+   "words": [
+    "A SEA",
+    "!MONSTER?"
+   ]
+  },
+  {
+   "say": "Scientists at NOAA kept listening for years. They recorded more sounds like it, and traced them to the ice around Antarctica.",
+   "pic": "iceberg",
+   "words": [
+    "TRACED TO",
+    "ANTARCTICA"
+   ]
+  },
+  {
+   "say": "The Bloop was an icequake: a giant iceberg cracking apart. A sound that big can cross an entire ocean.",
+   "pic": "iceberg",
+   "words": [
+    "!ICEQUAKE"
+   ]
+  },
+  {
+   "say": "Not a monster. Just Antarctica, breaking. Follow for more mysteries that were finally solved.",
+   "pic": "check_stamp",
+   "words": [
+    "SOLVED"
+   ]
+  }
+ ]
+}

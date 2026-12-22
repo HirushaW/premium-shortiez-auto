@@ -1,0 +1,63 @@
+{
+ "id": "s66-viking-horns",
+ "series": "HU",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "Vikings never wore horned helmets.",
+   "pic": "question",
+   "words": [
+    "NO",
+    "!HORNS"
+   ]
+  },
+  {
+   "say": "Only one fairly complete Viking age helmet has ever been found. It was dug up in Norway in 1943.",
+   "pic": "skeleton_dig",
+   "words": [
+    "NORWAY",
+    "1943"
+   ]
+  },
+  {
+   "say": "It's a simple, rounded iron cap with a guard around the eyes. No horns at all.",
+   "pic": "magnifier",
+   "words": [
+    "IRON",
+    "CAP"
+   ]
+  },
+  {
+   "say": "Horns would be useless in a fight. They're just something for an enemy's axe to catch.",
+   "pic": "question",
+   "words": [
+    "USELESS",
+    "IN BATTLE"
+   ]
+  },
+  {
+   "say": "The horned look really took off in 1876, when costume designer Carl Emil Doepler put horns on the singers in Wagner's opera, The Ring.",
+   "pic": "soundwave",
+   "words": [
+    "1876",
+    "OPERA"
+   ]
+  },
+  {
+   "say": "Painters, films and cartoons copied it, and the image stuck.",
+   "pic": "film_roll",
+   "words": [
+    "COPIED",
+    "EVERYWHERE"
+   ]
+  },
+  {
+   "say": "A costume from an opera rewrote a whole people. Follow for more history, unboxed.",
+   "pic": "crown",
+   "words": [
+    "MYTH",
+    "UNBOXED"
+   ]
+  }
+ ]
+}

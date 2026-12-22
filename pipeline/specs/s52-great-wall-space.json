@@ -1,0 +1,63 @@
+{
+ "id": "s52-great-wall-space",
+ "series": "HU",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "You can see the Great Wall of China from space. That's one of history's best known myths.",
+   "pic": "earth",
+   "words": [
+    "GREAT WALL",
+    "FROM SPACE?"
+   ]
+  },
+  {
+   "say": "The wall is long, but it's narrow, mostly only a few metres wide, and the same colour as the land around it.",
+   "pic": "mountains",
+   "words": [
+    "ONLY",
+    "METRES WIDE"
+   ]
+  },
+  {
+   "say": "From the Moon, it's completely invisible. You can't even pick out a single country's buildings.",
+   "pic": "moon_landing",
+   "words": [
+    "FROM THE MOON?",
+    "!NO"
+   ]
+  },
+  {
+   "say": "In 2003, Yang Liwei, China's first astronaut, said he looked for it and could not see it.",
+   "pic": "magnifier",
+   "words": [
+    "2003",
+    "YANG LIWEI"
+   ]
+  },
+  {
+   "say": "From low orbit, astronauts say it's extremely hard to spot without a camera zoom, and roads and airports are easier.",
+   "pic": "magnifier",
+   "words": [
+    "HARD",
+    "TO SPOT"
+   ]
+  },
+  {
+   "say": "The myth was printed long before anyone had actually been to space.",
+   "pic": "newspaper",
+   "words": [
+    "MYTH",
+    "FIRST"
+   ]
+  },
+  {
+   "say": "An amazing wall, just not a space landmark. Follow for more history, unboxed.",
+   "pic": "question",
+   "words": [
+    "MYTH",
+    "UNBOXED"
+   ]
+  }
+ ]
+}

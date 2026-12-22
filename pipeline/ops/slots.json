@@ -1,0 +1,46 @@
+{
+ "_comment": "Posting slots. UTC. vidIQ YouTube quota: 3 uploads/day, resets 08:00Z. Buffer free cap 10 scheduled per channel. Slots follow higgs-growth-strategy windows (23:30-01:00, 14-16, 18-20 UTC) and the existing Instagram Sri Lanka grid.",
+ "youtube": {
+  "via": "vidIQ",
+  "per_day": 1,
+  "times_utc": [
+   "00:00"
+  ],
+  "book_ahead_days": 11,
+  "max_new_per_run": 3
+ },
+ "instagram": {
+  "via": "vidIQ",
+  "per_day": 5,
+  "times_utc": [
+   "00:00",
+   "04:00",
+   "08:00",
+   "12:00",
+   "16:00"
+  ],
+  "book_ahead_days": 11,
+  "note": "= 05:30, 09:30, 13:30, 17:30, 21:30 Sri Lanka"
+ },
+ "facebook": {
+  "via": "Buffer",
+  "per_day": 2,
+  "times_utc": [
+   "15:00",
+   "19:00"
+  ],
+  "book_ahead_days": 6,
+  "buffer_cap": 10,
+  "note": "Buffer media upload was blocked 13-20 Dec; retest once per run"
+ },
+ "blocked_series": [
+  "EF",
+  "SF"
+ ],
+ "min_gap_days_same_topic": 21,
+ "min_frame0_luma": 100,
+ "duration_s": [
+  20,
+  60
+ ]
+}

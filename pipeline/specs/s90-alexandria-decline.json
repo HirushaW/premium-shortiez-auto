@@ -1,0 +1,63 @@
+{
+ "id": "s90-alexandria-decline",
+ "series": "HU",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "The Library of Alexandria didn't vanish in one great fire.",
+   "pic": "fire",
+   "words": [
+    "NOT ONE",
+    "!FIRE"
+   ]
+  },
+  {
+   "say": "Built in Egypt around 300 BC, it became the ancient world's most famous collection of scrolls.",
+   "pic": "newspaper",
+   "words": [
+    "~300 BC",
+    "SCROLLS"
+   ]
+  },
+  {
+   "say": "In 48 BC, Julius Caesar's fighting in Alexandria started a fire. Some scrolls burned, but the library carried on.",
+   "pic": "fire",
+   "words": [
+    "48 BC",
+    "DAMAGED"
+   ]
+  },
+  {
+   "say": "Over the following centuries, it lost funding, and scholars were driven out by politics and war.",
+   "pic": "graph_down",
+   "words": [
+    "SLOW",
+    "DECLINE"
+   ]
+  },
+  {
+   "say": "Papyrus scrolls also rot, so they had to be copied again and again. Fewer and fewer were.",
+   "pic": "question",
+   "words": [
+    "NOT",
+    "COPIED"
+   ]
+  },
+  {
+   "say": "By the late Roman period, the great library had faded away.",
+   "pic": "city_ruin",
+   "words": [
+    "FADED",
+    "AWAY"
+   ]
+  },
+  {
+   "say": "Not a sudden blaze, but centuries of neglect. Follow for more history, unboxed.",
+   "pic": "crown",
+   "words": [
+    "MYTH",
+    "UNBOXED"
+   ]
+  }
+ ]
+}

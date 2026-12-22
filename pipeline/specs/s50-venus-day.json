@@ -1,0 +1,63 @@
+{
+ "id": "s50-venus-day",
+ "series": "WI",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "What if you lived on Venus? Your birthday would come before tomorrow.",
+   "pic": "sun",
+   "words": [
+    "LIFE ON",
+    "!VENUS"
+   ]
+  },
+  {
+   "say": "Venus spins very slowly. One full turn takes two hundred and forty three Earth days.",
+   "pic": "stopwatch",
+   "words": [
+    "243",
+    "DAYS"
+   ]
+  },
+  {
+   "say": "But it goes around the Sun in only about two hundred and twenty five Earth days.",
+   "pic": "orbit_line",
+   "words": [
+    "YEAR:",
+    "225 DAYS"
+   ]
+  },
+  {
+   "say": "So a single spin of Venus lasts longer than its whole year.",
+   "pic": "clock_820",
+   "words": [
+    "DAY >",
+    "!YEAR"
+   ]
+  },
+  {
+   "say": "It also spins backwards, compared with most planets. On Venus, the Sun would rise in the west.",
+   "pic": "sun",
+   "words": [
+    "SUN RISES",
+    "IN THE WEST"
+   ]
+  },
+  {
+   "say": "Of course, with clouds this thick, you'd never actually see the sunrise.",
+   "pic": "earth_half",
+   "words": [
+    "NO",
+    "VIEW"
+   ]
+  },
+  {
+   "say": "A world where a day outlasts a year. Follow for more what ifs.",
+   "pic": "orbit_line",
+   "words": [
+    "WHAT",
+    "!IF?"
+   ]
+  }
+ ]
+}

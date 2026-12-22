@@ -1,0 +1,63 @@
+{
+ "id": "s131-yellowstone",
+ "series": "WI",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "What if the supervolcano under Yellowstone erupted?",
+   "pic": "volcano",
+   "words": [
+    "YELLOW-",
+    "!STONE"
+   ]
+  },
+  {
+   "say": "Yellowstone sits on a giant pool of hot rock, deep under the park in Wyoming.",
+   "pic": "ground_crack",
+   "words": [
+    "A HUGE",
+    "MAGMA POOL"
+   ]
+  },
+  {
+   "say": "It has had three huge eruptions, the last one about six hundred and thirty thousand years ago.",
+   "pic": "stopwatch_plain",
+   "words": [
+    "630,000",
+    "YEARS AGO"
+   ]
+  },
+  {
+   "say": "A big eruption would bury nearby land in ash, and cool the planet for a while.",
+   "pic": "fumes",
+   "words": [
+    "ASH",
+    "EVERYWHERE"
+   ]
+  },
+  {
+   "say": "But scientists say there's no sign it's about to happen.",
+   "pic": "check_stamp",
+   "words": [
+    "NO SIGN",
+    "OF IT"
+   ]
+  },
+  {
+   "say": "The odds of a huge eruption in any one year are about one in seven hundred thousand.",
+   "pic": "scales",
+   "words": [
+    "1 IN",
+    "730,000"
+   ]
+  },
+  {
+   "say": "A sleeping giant, watched every day.",
+   "pic": "volcano",
+   "words": [
+    "WATCHED",
+    "DAILY"
+   ]
+  }
+ ]
+}

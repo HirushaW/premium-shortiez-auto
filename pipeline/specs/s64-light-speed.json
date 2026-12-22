@@ -1,0 +1,63 @@
+{
+ "id": "s64-light-speed",
+ "series": "WI",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "What if you could travel at the speed of light?",
+   "pic": "sun",
+   "words": [
+    "LIGHT",
+    "!SPEED"
+   ]
+  },
+  {
+   "say": "Light moves at about three hundred thousand kilometres every second.",
+   "pic": "speed_dial",
+   "words": [
+    "300,000",
+    "KM/S"
+   ]
+  },
+  {
+   "say": "At that speed, you'd circle the Earth about seven and a half times in one second.",
+   "pic": "earth",
+   "words": [
+    "7.5 LAPS",
+    "1 SECOND"
+   ]
+  },
+  {
+   "say": "The Moon would be just over one second away. The Sun, about eight minutes and twenty seconds.",
+   "pic": "clock_820",
+   "words": [
+    "SUN:",
+    "!8 MIN 20"
+   ]
+  },
+  {
+   "say": "But the nearest star after the Sun, Proxima Centauri, would still take over four years.",
+   "pic": "galaxy",
+   "words": [
+    "4.2",
+    "YEARS"
+   ]
+  },
+  {
+   "say": "And crossing our galaxy, the Milky Way, would take about a hundred thousand years.",
+   "pic": "galaxy",
+   "words": [
+    "100,000",
+    "YEARS"
+   ]
+  },
+  {
+   "say": "Even at light speed, space is huge. Follow for more what ifs.",
+   "pic": "orbit_line",
+   "words": [
+    "WHAT",
+    "!IF?"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": "s108-pantheon-dome",
+ "series": "HU",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "A Roman dome built almost nineteen hundred years ago is still the biggest of its kind.",
+   "pic": "city_ruin",
+   "words": [
+    "STILL",
+    "!STANDING"
+   ]
+  },
+  {
+   "say": "The Pantheon in Rome was finished around 125 AD, under the emperor Hadrian.",
+   "pic": "toga_figure",
+   "words": [
+    "~125 AD",
+    "HADRIAN"
+   ]
+  },
+  {
+   "say": "Its dome is about forty three metres wide, made of concrete with no steel inside.",
+   "pic": "scales",
+   "words": [
+    "43 M",
+    "NO STEEL"
+   ]
+  },
+  {
+   "say": "The height to the top is the same as the width, so a giant ball would fit inside.",
+   "pic": "earth",
+   "words": [
+    "A PERFECT",
+    "SPHERE"
+   ]
+  },
+  {
+   "say": "At the top is an open hole, about eight metres wide, letting in sunlight and rain.",
+   "pic": "sun",
+   "words": [
+    "OPEN",
+    "!SKY"
+   ]
+  },
+  {
+   "say": "Its walls at the base are about six metres thick.",
+   "pic": "stone",
+   "words": [
+    "6 M",
+    "WALLS"
+   ]
+  },
+  {
+   "say": "It's still the world's largest unreinforced concrete dome, after almost nineteen hundred years.",
+   "pic": "crown",
+   "words": [
+    "~1,900",
+    "YEARS"
+   ]
+  }
+ ]
+}

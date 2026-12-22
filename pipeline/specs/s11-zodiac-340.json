@@ -1,0 +1,10 @@
+{"id": "s11-zodiac-340", "series": "FS", "format": "9:16", "look": {"sheets": ["ink", "cream", "vermilion", "cream", "teal", "ink"]},
+ "stations": [
+  {"say": "In November 1969, a San Francisco newspaper received a coded letter: three hundred and forty symbols, from a killer who called himself the Zodiac.", "pic": "newspaper", "words": ["1969", "340 SYMBOLS"]},
+  {"say": "Codebreakers, police and the FBI tried to crack it. For fifty one years, nobody could.", "pic": "cipher_grid", "words": ["51 YEARS", "!UNSOLVED"]},
+  {"say": "Then three amateurs teamed up online: David Oranchak, a web designer in Virginia, Sam Blake, a mathematician in Australia, and Jarl Van Eycke, a programmer in Belgium.", "pic": "family", "words": ["3 AMATEURS", "3 COUNTRIES"]},
+  {"say": "Van Eycke's software tested hundreds of thousands of ways to read the symbols. The breakthrough: the text wasn't written line by line. It ran diagonally.", "pic": "cipher_grid", "words": ["IT RAN", "!DIAGONALLY"]},
+  {"say": "In December 2020, they had it. The FBI confirmed the solution.", "pic": "check_stamp", "words": ["DEC 2020", "CRACKED"]},
+  {"say": "The message was the killer taunting police, saying he wasn't afraid of being caught.", "pic": "newspaper", "words": ["A TAUNT"]},
+  {"say": "The code was finally solved. The killer's name still isn't known. Follow for more mysteries, finally solved.", "pic": "question", "words": ["CODE SOLVED.", "KILLER?", "STILL UNKNOWN"], "pause": 0.6}
+ ]}

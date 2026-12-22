@@ -1,0 +1,89 @@
+{"id": "l02-mary-celeste", "series": "FS", "format": "16:9", "columns": 3, "look": {"sheets": ["indigo", "cream", "ink", "cream", "teal", "cream", "vermilion", "cream"]},
+ "chapters": [
+ {"title": "A ship with no one aboard", "stations": [
+  {"say": "On the fourth of December 1872, the crew of a small cargo ship spotted another vessel, drifting in the Atlantic Ocean between the Azores and Portugal.", "pic": "ghost_ship", "words": ["4 DEC 1872", "A DRIFTING", "SHIP"]},
+  {"say": "Something about her looked wrong. She was moving erratically. Some of her sails were set, some were torn, and nobody answered their signals.", "pic": "ghost_ship", "words": ["NOBODY", "ANSWERED"]},
+  {"say": "Three men rowed across and climbed aboard. They searched every cabin, every corner, and the cargo hold.", "pic": "magnifier", "words": ["THEY", "!SEARCHED"]},
+  {"say": "There was no one. Not a single person. The ship was the Mary Celeste, and ten people had vanished from her without a trace.", "pic": "family", "words": ["10 PEOPLE", "!VANISHED"]},
+  {"say": "For over a century, this has been called the greatest mystery of the sea. Ghosts, pirates, sea monsters and murder have all been blamed.", "pic": "question", "words": ["GHOSTS?", "PIRATES?", "MURDER?"]},
+  {"say": "But when you look at the evidence carefully, a much more human answer appears. Let's go through it, clue by clue.", "pic": "check_stamp", "words": ["CLUE", "BY CLUE"]}
+ ]},
+ {"title": "An unlucky ship", "stations": [
+  {"say": "The Mary Celeste didn't start with that name. She was built in 1861 at Spencer's Island, Nova Scotia, and launched as the Amazon.", "pic": "ship", "words": ["1861", "THE AMAZON"]},
+  {"say": "She got a reputation early. Her first captain fell ill and died within days of taking command.", "pic": "question", "words": ["AN UNLUCKY", "!START"]},
+  {"say": "In 1867, she was driven ashore in a storm off Cape Breton Island. She was salvaged, sold to American owners, repaired, and renamed the Mary Celeste.", "pic": "rope", "words": ["WRECKED", "THEN RENAMED"]},
+  {"say": "Sailors are superstitious about renaming a ship. Many believe it brings bad luck. Whatever you think of that, her next big voyage would make her famous.", "pic": "ghost_ship", "words": ["BAD LUCK?"]}
+ ]},
+ {"title": "The captain, his family and the crew", "stations": [
+  {"say": "In 1872, her captain was Benjamin Spooner Briggs, thirty seven years old, from Massachusetts. He was experienced, religious, and known as a careful sailor.", "pic": "compass", "words": ["CAPTAIN", "BENJAMIN BRIGGS"]},
+  {"say": "He also owned part of the ship. He had every reason to look after her.", "pic": "money", "words": ["PART", "OWNER"]},
+  {"say": "Briggs brought his wife, Sarah, and their two-year-old daughter, Sophia. Their seven-year-old son, Arthur, stayed at home to go to school.", "pic": "family", "words": ["SARAH", "+ SOPHIA, 2"]},
+  {"say": "The crew was seven men: first mate Albert Richardson, second mate Andrew Gilling, the cook Edward Head, and four German sailors. By every account, a reliable crew.", "pic": "family", "words": ["7 CREW", "RELIABLE"]},
+  {"say": "The cargo was one thousand seven hundred and one barrels of alcohol, bound from New York to Genoa, in Italy.", "pic": "barrel", "words": ["1,701", "BARRELS", "OF ALCOHOL"]},
+  {"say": "Keep that cargo in mind. It matters later.", "pic": "barrel", "words": ["REMEMBER", "!THIS"]}
+ ]},
+ {"title": "The voyage", "stations": [
+  {"say": "The Mary Celeste left New York on the seventh of November 1872, after waiting out bad weather.", "pic": "ship", "words": ["7 NOV 1872", "NEW YORK"]},
+  {"say": "About a week later, another ship left New York heading the same way: the Dei Gratia, a Canadian brigantine under Captain David Morehouse.", "pic": "ship", "words": ["THE", "!DEI GRATIA"]},
+  {"say": "The Mary Celeste's crossing was rough, with storms for much of the way. But she made good progress.", "pic": "rogue_wave", "words": ["STORMY", "CROSSING"]},
+  {"say": "On the morning of the twenty fifth of November, someone wrote the ship's position on the log slate. The island of Santa Maria, in the Azores, was about six miles away.", "pic": "logbook", "words": ["25 NOV", "8 AM"]},
+  {"say": "It was the last entry anyone ever made aboard the Mary Celeste.", "pic": "logbook", "words": ["THE LAST", "!ENTRY"]}
+ ]},
+ {"title": "What the boarding party found", "stations": [
+  {"say": "Nine days later, the Dei Gratia found her, still sailing on her own, hundreds of miles east of where that last entry was made.", "pic": "map_azores", "words": ["9 DAYS", "LATER"]},
+  {"say": "First mate Oliver Deveau led the boarding party. What he found has puzzled people ever since.", "pic": "magnifier", "words": ["OLIVER", "DEVEAU"]},
+  {"say": "The ship was wet, but sound. There was about three and a half feet of water in the hold. That sounds like a lot, but for a ship that size it was nowhere near enough to sink her.", "pic": "pump", "words": ["3.5 FEET", "OF WATER"]},
+  {"say": "There was six months' worth of food and fresh water on board.", "pic": "barrel", "words": ["6 MONTHS", "OF FOOD"]},
+  {"say": "The crew's belongings were still there: clothes, boots, even their pipes. Sailors don't leave their pipes behind unless they're in a hurry.", "pic": "family", "words": ["PIPES", "LEFT BEHIND"]},
+  {"say": "Two hatches were open. A sounding rod, used to measure water in the hold, was lying on the deck.", "pic": "rope", "words": ["A SOUNDING", "ROD"]},
+  {"say": "And a few things were missing. The ship's single lifeboat. The navigation instruments: the sextant and the chronometer. And most of the ship's papers.", "pic": "lifeboat", "words": ["LIFEBOAT", "!GONE"]},
+  {"say": "That's an important clue. Nobody grabs a sextant and the ship's papers during a massacre. Those are things a captain takes when he decides to leave.", "pic": "compass", "words": ["A PLANNED", "DEPARTURE?"]}
+ ]},
+ {"title": "The salvage trial", "stations": [
+  {"say": "Morehouse split his small crew and sailed both ships to Gibraltar. Under maritime law, saving an abandoned ship could earn a big reward.", "pic": "money", "words": ["A SALVAGE", "!REWARD"]},
+  {"say": "But the British attorney general in Gibraltar, Frederick Solly-Flood, smelled a crime.", "pic": "scales", "words": ["SOLLY-FLOOD", "SUSPECTS"]},
+  {"say": "He thought the crew might have broken into the alcohol, got drunk, and killed the captain's family. Or that the Dei Gratia's men had done it, to claim the ship.", "pic": "barrel", "words": ["MUTINY?", "MURDER?"]},
+  {"say": "He pointed to stains on a sword, and marks on the ship's rail. Tests showed the stains were not blood. The marks were ordinary damage.", "pic": "magnifier", "words": ["NOT", "!BLOOD"]},
+  {"say": "There was no sign of a fight anywhere on board. In the end, the court found no evidence of foul play, and the Dei Gratia's crew received around seventeen hundred pounds. Far less than they hoped.", "pic": "scales", "words": ["NO EVIDENCE", "OF A CRIME"]},
+  {"say": "When the cargo finally reached Genoa, one more detail came out. Nine of the one thousand seven hundred and one barrels were empty.", "pic": "barrel", "words": ["9 BARRELS", "!EMPTY"]}
+ ]},
+ {"title": "How a young writer created a legend", "stations": [
+  {"say": "The story might have faded away. Instead, in 1884, a young doctor published a short story about it in a London magazine.", "pic": "book_doyle", "words": ["1884", "A SHORT STORY"]},
+  {"say": "His name was Arthur Conan Doyle, and a few years later he would create Sherlock Holmes.", "pic": "book_doyle", "words": ["ARTHUR", "!CONAN DOYLE"]},
+  {"say": "Doyle renamed the ship the Marie Celeste, and added dramatic details that never happened: tea still warm in the cups, a half-eaten breakfast, a ship in perfect order.", "pic": "book_doyle", "words": ["WARM TEA?", "!INVENTED"]},
+  {"say": "The story was published without his name, and many readers took it as fact. Those invented details are still repeated today.", "pic": "question", "words": ["FICTION", "BECAME FACT"]},
+  {"say": "So if you've heard that the table was set for breakfast, that's Doyle, not the evidence. The real ship was wet, untidy, and abandoned in a hurry.", "pic": "check_stamp", "words": ["THE REAL SHIP", "WAS A MESS"]}
+ ]},
+ {"title": "The theories", "stations": [
+  {"say": "Over the years, people have suggested almost everything. Let's test the main theories against the clues.", "pic": "magnifier", "words": ["THE", "!THEORIES"]},
+  {"say": "Pirates? Pirates would have taken the cargo and the valuables. Nearly everything of value was still there.", "pic": "money", "words": ["PIRATES?", "NOTHING TAKEN"]},
+  {"say": "Mutiny? There was no sign of a struggle, and the crew were described as good, steady men. And a mutinous crew would have had nowhere to go in a tiny lifeboat.", "pic": "family", "words": ["MUTINY?", "NO STRUGGLE"]},
+  {"say": "A sea monster, or a waterspout? There's no damage that fits, and neither explains the missing instruments and papers.", "pic": "rogue_wave", "words": ["MONSTERS?", "NO DAMAGE"]},
+  {"say": "Now, the alcohol. One popular idea is that fumes leaked from the barrels, there was a small explosion or a rumble in the hold, and Briggs feared the whole ship would blow up.", "pic": "fumes", "words": ["ALCOHOL", "!FUMES?"]},
+  {"say": "In 2006, chemist Andrea Sella tested the idea with a model of the hold. The vapour burned in a sudden flash, with a pressure wave, that left no scorch marks behind.", "pic": "flame_box", "words": ["A FLASH", "NO SCORCH MARKS"]},
+  {"say": "It's possible. Those nine empty barrels were made of red oak, which is more porous than white oak, so some alcohol had leaked. But there's no direct evidence of any explosion.", "pic": "barrel", "words": ["POSSIBLE", "BUT UNPROVEN"]}
+ ]},
+ {"title": "The most likely answer", "stations": [
+  {"say": "In 2007, researcher Anne MacGregor took a fresh look at the evidence for a documentary. Two small details stood out.", "pic": "magnifier", "words": ["ANNE", "MACGREGOR"]},
+  {"say": "First, the ship's pump had been taken apart. That suggests it was blocked, perhaps by debris from her previous cargoes. Without a working pump, the crew couldn't easily tell how much water they were taking on.", "pic": "pump", "words": ["THE PUMP", "!WAS BROKEN"]},
+  {"say": "Remember the sounding rod on the deck? It looks like someone had been measuring the water in the hold by hand.", "pic": "rope", "words": ["MEASURING", "THE WATER"]},
+  {"say": "Second, the chronometer, the clock used to work out longitude, may have been wrong. If it was, Briggs was further west than he thought, and may have believed he was running out of sea room before he reached land.", "pic": "map_azores", "words": ["A FAULTY", "CHRONOMETER?"]},
+  {"say": "Now put it together. A stormy crossing. A broken pump. Water in the hold, and no way to know how fast it was rising. And land in sight: the island of Santa Maria.", "pic": "map_azores", "words": ["LAND", "!IN SIGHT"]},
+  {"say": "A careful captain, with his wife and baby daughter on board, makes a decision: get everyone into the lifeboat, take the sextant, the chronometer and the papers, and head for shore.", "pic": "lifeboat", "words": ["ABANDON", "!SHIP"]},
+  {"say": "One more clue fits. A heavy rope, the main peak halyard, was found broken and trailing in the water behind the ship. The crew may have used it to tie the lifeboat to the Mary Celeste, so they could climb back aboard if the ship didn't sink.", "pic": "rope", "words": ["A BROKEN", "TOW ROPE?"]},
+  {"say": "If that rope snapped in rough seas, the ship would sail away on her own, and leave ten people in a tiny open boat in the Atlantic.", "pic": "lifeboat", "words": ["THE ROPE", "!SNAPPED"]},
+  {"say": "The terrible irony is that the Mary Celeste never sank. She sailed on, empty, for another nine days. The lifeboat, and everyone in it, was never seen again.", "pic": "ghost_ship", "words": ["SHE NEVER", "SANK"]},
+  {"say": "We'll never know for certain. But a frightened captain making a reasonable decision on bad information fits every clue we have. No monsters required.", "pic": "check_stamp", "words": ["THE MOST", "LIKELY ANSWER"]}
+ ]},
+ {"title": "The ship's strange ending", "stations": [
+  {"say": "And the Mary Celeste herself? She went back into service, and over the next twelve years passed through a string of owners. Sailors thought she was cursed.", "pic": "ghost_ship", "words": ["CURSED?"]},
+  {"say": "In 1885, her last captain, Gilman Parker, deliberately ran her onto a coral reef off Haiti. The plan was to claim insurance on a cargo that was mostly worthless.", "pic": "money", "words": ["1885", "!INSURANCE FRAUD"]},
+  {"say": "The fraud was discovered, and Parker was put on trial. He died a few months later, before the case was settled.", "pic": "scales", "words": ["CAUGHT"]},
+  {"say": "In 2001, a team led by the author Clive Cussler said it had found her wreck on that reef. But tests on the wood later suggested it came from trees still growing years after she sank, so the find is disputed.", "pic": "question", "words": ["WRECK", "FOUND?"]}
+ ]},
+ {"title": "What do you think?", "stations": [
+  {"say": "So what happened aboard the Mary Celeste? We think it was a broken pump, a wrong clock, and a captain who chose to save his family. What do you think? Tell us in the comments.", "pic": "question", "words": ["WHAT DO", "YOU THINK?"]},
+  {"say": "If you liked this, watch our video on seven mysteries that were finally solved. And subscribe to Premium Shortiez, for the true story behind the strange.", "pic": "play_badge", "words": ["SUBSCRIBE", "FOR MORE"]},
+  {"say": "", "hold": 3, "pic": "ghost_ship", "words": ["PREMIUM", "SHORTIEZ"]}
+ ]}
+ ]}

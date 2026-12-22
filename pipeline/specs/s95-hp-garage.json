@@ -1,0 +1,63 @@
+{
+ "id": "s95-hp-garage",
+ "series": "EF",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "A garage, five hundred and thirty eight dollars, and a deal with Disney.",
+   "pic": "house_fly",
+   "words": [
+    "$538",
+    "GARAGE"
+   ]
+  },
+  {
+   "say": "In 1939, Bill Hewlett and David Packard started a company in a garage in Palo Alto, California.",
+   "pic": "house_fly",
+   "words": [
+    "1939",
+    "PALO ALTO"
+   ]
+  },
+  {
+   "say": "They tossed a coin to decide whose name would go first. Hewlett won.",
+   "pic": "coin",
+   "words": [
+    "COIN",
+    "!TOSS"
+   ]
+  },
+  {
+   "say": "Their first product was an audio oscillator, a machine for testing sound equipment.",
+   "pic": "soundwave",
+   "words": [
+    "SOUND",
+    "TESTER"
+   ]
+  },
+  {
+   "say": "One of their first big customers was Walt Disney's studio, which bought eight of them to work on the sound for Fantasia.",
+   "pic": "film_roll",
+   "words": [
+    "DISNEY",
+    "BOUGHT 8"
+   ]
+  },
+  {
+   "say": "Today that garage is a California historic landmark, often called the birthplace of Silicon Valley.",
+   "pic": "graph_up",
+   "words": [
+    "SILICON",
+    "VALLEY"
+   ]
+  },
+  {
+   "say": "It started in a garage. Follow for more empire files.",
+   "pic": "money",
+   "words": [
+    "HP",
+    "BEGAN HERE"
+   ]
+  }
+ ]
+}

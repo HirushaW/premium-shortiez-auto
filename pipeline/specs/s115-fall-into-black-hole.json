@@ -1,0 +1,63 @@
+{
+ "id": "s115-fall-into-black-hole",
+ "series": "WI",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "What if you fell into a black hole?",
+   "pic": "black_hole",
+   "words": [
+    "INTO A",
+    "!BLACK HOLE"
+   ]
+  },
+  {
+   "say": "Past its edge, called the event horizon, nothing can escape. Not even light.",
+   "pic": "void_bubble",
+   "words": [
+    "NO",
+    "ESCAPE"
+   ]
+  },
+  {
+   "say": "Near a small black hole, gravity pulls your feet much harder than your head.",
+   "pic": "black_hole",
+   "words": [
+    "FEET",
+    "FIRST"
+   ]
+  },
+  {
+   "say": "You'd be stretched out like spaghetti. Scientists really call it spaghettification.",
+   "pic": "rope",
+   "words": [
+    "SPAGHETTI-",
+    "!FICATION"
+   ]
+  },
+  {
+   "say": "But a giant black hole is gentler. You could cross the edge without feeling a thing.",
+   "pic": "galaxy",
+   "words": [
+    "GIANT",
+    "= GENTLE"
+   ]
+  },
+  {
+   "say": "To someone watching from far away, you'd seem to slow down, turn red and fade.",
+   "pic": "stopwatch_plain",
+   "words": [
+    "SLOWING",
+    "DOWN"
+   ]
+  },
+  {
+   "say": "They'd never see you go in. So, still want to fall into a black hole?",
+   "pic": "question",
+   "words": [
+    "STILL",
+    "WANT TO?"
+   ]
+  }
+ ]
+}

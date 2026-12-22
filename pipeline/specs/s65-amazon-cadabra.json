@@ -1,0 +1,62 @@
+{
+ "id": "s65-amazon-cadabra",
+ "series": "EF",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "Amazon almost had a very different name: Cadabra.",
+   "pic": "question",
+   "words": [
+    "CADABRA",
+    "!.COM?"
+   ]
+  },
+  {
+   "say": "Jeff Bezos started the company in 1994, working out of a garage near Seattle.",
+   "pic": "money",
+   "words": [
+    "1994",
+    "A GARAGE"
+   ]
+  },
+  {
+   "say": "He picked Cadabra, as in abracadabra. But his lawyer misheard it on the phone as cadaver.",
+   "pic": "smartphone",
+   "words": [
+    "CADAVER?"
+   ]
+  },
+  {
+   "say": "So he looked for a new name, and chose the Amazon, the biggest river on Earth.",
+   "pic": "compass",
+   "words": [
+    "THE",
+    "!AMAZON"
+   ]
+  },
+  {
+   "say": "The site went live in July 1995, selling only one thing: books.",
+   "pic": "newspaper",
+   "words": [
+    "ONLY",
+    "BOOKS"
+   ]
+  },
+  {
+   "say": "Within a month, it had shipped orders to all fifty US states and dozens of other countries.",
+   "pic": "ship",
+   "words": [
+    "50 STATES",
+    "1 MONTH"
+   ]
+  },
+  {
+   "say": "A garage bookshop became an online giant. Follow for more empire files.",
+   "pic": "graph_up",
+   "words": [
+    "FROM BOOKS",
+    "TO EVERYTHING"
+   ]
+  }
+ ]
+}

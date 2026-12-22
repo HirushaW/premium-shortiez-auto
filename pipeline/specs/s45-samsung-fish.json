@@ -1,0 +1,63 @@
+{
+ "id": "s45-samsung-fish",
+ "series": "EF",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "Samsung started out selling dried fish.",
+   "pic": "dried_fish",
+   "words": [
+    "DRIED",
+    "!FISH"
+   ]
+  },
+  {
+   "say": "In 1938, Lee Byung-chul opened a small trading company in Daegu, Korea, with around forty employees.",
+   "pic": "hours_trade",
+   "words": [
+    "1938",
+    "DAEGU"
+   ]
+  },
+  {
+   "say": "It sold dried fish, groceries and noodles, and shipped goods to Manchuria and Beijing.",
+   "pic": "dried_fish",
+   "words": [
+    "FISH",
+    "NOODLES"
+   ]
+  },
+  {
+   "say": "He called it Samsung, meaning three stars. Big, numerous, and powerful, everlasting.",
+   "pic": "sun",
+   "words": [
+    "SAMSUNG =",
+    "!THREE STARS"
+   ]
+  },
+  {
+   "say": "After the Korean War, it moved into sugar, textiles and insurance.",
+   "pic": "graph_up",
+   "words": [
+    "SUGAR",
+    "TEXTILES"
+   ]
+  },
+  {
+   "say": "In 1969, it started Samsung Electronics, making black and white TVs.",
+   "pic": "tv_stream",
+   "words": [
+    "1969",
+    "!ELECTRONICS"
+   ]
+  },
+  {
+   "say": "From dried fish to phones in your pocket. Follow for more Empire Files.",
+   "pic": "smartphone",
+   "words": [
+    "FISH \u2192",
+    "!PHONES"
+   ]
+  }
+ ]
+}

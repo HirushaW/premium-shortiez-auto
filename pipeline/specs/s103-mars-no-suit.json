@@ -1,0 +1,62 @@
+{
+ "id": "s103-mars-no-suit",
+ "series": "WI",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "What if you stepped onto Mars without a spacesuit?",
+   "pic": "question",
+   "words": [
+    "NO",
+    "!SPACESUIT"
+   ]
+  },
+  {
+   "say": "The air is so thin, it's less than one percent of the pressure on Earth.",
+   "pic": "scales",
+   "words": [
+    "<1%",
+    "PRESSURE"
+   ]
+  },
+  {
+   "say": "At that pressure, the water on your tongue would start to boil, even in freezing cold.",
+   "pic": "fire",
+   "words": [
+    "BOILING",
+    "TONGUE"
+   ]
+  },
+  {
+   "say": "And the average temperature is about minus sixty degrees Celsius.",
+   "pic": "earth_frozen",
+   "words": [
+    "-60\u00b0C"
+   ]
+  },
+  {
+   "say": "With almost no oxygen, you'd pass out in about fifteen seconds.",
+   "pic": "float_person",
+   "words": [
+    "~15",
+    "!SECONDS"
+   ]
+  },
+  {
+   "say": "Your blood wouldn't boil, though. Your body keeps it under pressure.",
+   "pic": "xray",
+   "words": [
+    "BLOOD",
+    "OK"
+   ]
+  },
+  {
+   "say": "So, still want to step onto Mars without a spacesuit?",
+   "pic": "question",
+   "words": [
+    "STILL",
+    "WANT TO?"
+   ]
+  }
+ ]
+}

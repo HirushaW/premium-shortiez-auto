@@ -1,0 +1,63 @@
+{
+ "id": "s132-violet-jessop",
+ "series": "HU",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "She survived the Titanic. And she survived two more ships that were also sinking.",
+   "pic": "ship",
+   "words": [
+    "3 SHIPS",
+    "!SURVIVED"
+   ]
+  },
+  {
+   "say": "Violet Jessop was a stewardess on the giant ocean liner Olympic, in 1911.",
+   "pic": "compass",
+   "words": [
+    "VIOLET",
+    "JESSOP"
+   ]
+  },
+  {
+   "say": "The Olympic collided with a warship, but stayed afloat, and she was fine.",
+   "pic": "cannon_ship",
+   "words": [
+    "1911",
+    "COLLISION"
+   ]
+  },
+  {
+   "say": "In 1912 she was on the Titanic. She got into a lifeboat as it sank.",
+   "pic": "lifeboat",
+   "words": [
+    "TITANIC",
+    "!1912"
+   ]
+  },
+  {
+   "say": "In 1916 she was a nurse on the Britannic, a hospital ship that struck a mine.",
+   "pic": "munitions_ship",
+   "words": [
+    "BRITANNIC",
+    "1916"
+   ]
+  },
+  {
+   "say": "The Britannic sank in under an hour, and she survived that one too.",
+   "pic": "anchor",
+   "words": [
+    "SURVIVED",
+    "AGAIN"
+   ]
+  },
+  {
+   "say": "Three ships, three disasters, and she lived. Would you have stepped onto another ship?",
+   "pic": "question",
+   "words": [
+    "WOULD YOU",
+    "SAIL?"
+   ]
+  }
+ ]
+}

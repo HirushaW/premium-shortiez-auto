@@ -1,0 +1,63 @@
+{"id": "l05-blockbuster-netflix", "series": "EF", "format": "16:9", "columns": 3,
+ "chapters": [
+ {"title": "The meeting", "stations": [
+  {"say": "In the year 2000, two men from a small, money-losing startup walked into the headquarters of the biggest video rental company in the world, in Dallas, Texas.", "pic": "store_closed", "words": ["DALLAS", "2000"]},
+  {"say": "They had one offer. Buy us, for fifty million dollars, and we'll run your business online.", "pic": "money", "words": ["!$50 MILLION"]},
+  {"say": "The giant said no. Ten years later, it was bankrupt. And the startup went on to change how the whole world watches films.", "pic": "graph_down", "words": ["10 YEARS", "LATER..."]},
+  {"say": "This is the story of Blockbuster and Netflix, and the most expensive no in business history. And it's not quite as simple as you've heard.", "pic": "handshake_no", "words": ["THE MOST", "EXPENSIVE NO"]}
+ ]},
+ {"title": "The rise of Blockbuster", "stations": [
+  {"say": "Blockbuster opened its first store in Dallas in October 1985. Its founder, David Cook, had been running a computer business for the oil and gas industry.", "pic": "store_closed", "words": ["1985", "THE FIRST STORE"]},
+  {"say": "Most video shops back then were small and cramped. Cook's idea was a huge, bright store with thousands of tapes, tracked by computers and barcodes, so customers could find what they wanted.", "pic": "vhs", "words": ["THOUSANDS", "OF TAPES"]},
+  {"say": "In 1987, the businessman Wayne Huizenga took control, and Blockbuster expanded at a ferocious pace across America and then the world.", "pic": "graph_up", "words": ["EXPANSION", "!EVERYWHERE"]},
+  {"say": "In 1994, the media giant Viacom bought Blockbuster for about eight point four billion dollars.", "pic": "money", "words": ["$8.4 BILLION", "1994"]},
+  {"say": "Friday night meant a trip to Blockbuster: the blue and yellow sign, the new releases wall, popcorn and sweets at the till.", "pic": "popcorn", "words": ["FRIDAY", "!NIGHT"]},
+  {"say": "And then, there were the late fees.", "pic": "late_fee", "words": ["LATE", "!FEES"]}
+ ]},
+ {"title": "The late fee machine", "stations": [
+  {"say": "If you returned a tape or DVD late, you paid extra. For Blockbuster, that wasn't a small side business.", "pic": "late_fee", "words": ["PAY", "FOR BEING LATE"]},
+  {"say": "In 2000, late fees reportedly brought in around eight hundred million dollars, about sixteen percent of its revenue.", "pic": "money", "words": ["~$800 MILLION", "IN LATE FEES"]},
+  {"say": "Customers hated them. And one of those annoyed customers would become Blockbuster's biggest problem.", "pic": "family", "words": ["CUSTOMERS", "!HATED THEM"]}
+ ]},
+ {"title": "The birth of Netflix", "stations": [
+  {"say": "Netflix was founded in 1997 by Reed Hastings and Marc Randolph, in California.", "pic": "laptop", "words": ["1997", "NETFLIX"]},
+  {"say": "Hastings later told a famous story: he got a forty dollar late fee for the film Apollo 13, and that gave him the idea. Randolph has said the real origin was much less dramatic, and came from months of brainstorming.", "pic": "late_fee", "words": ["THE $40", "ORIGIN STORY?"]},
+  {"say": "Their bet was on a new format: the DVD. It was light and thin enough to post in an envelope.", "pic": "red_envelope", "words": ["DVDS", "BY POST"]},
+  {"say": "In 1999, they switched to a subscription. Pay a monthly fee, keep the discs as long as you like, and no late fees, ever.", "pic": "red_envelope", "words": ["NO LATE FEES", "!EVER"]},
+  {"say": "Customers loved it. But Netflix was still small, and burning cash. When the dot-com bubble burst in 2000, the founders went looking for help.", "pic": "graph_down", "words": ["LOSING", "MONEY"]}
+ ]},
+ {"title": "The fifty million dollar no", "stations": [
+  {"say": "So in 2000, Hastings and Randolph flew to Dallas to meet Blockbuster's chief executive, John Antioco.", "pic": "store_closed", "words": ["MEETING", "JOHN ANTIOCO"]},
+  {"say": "The pitch: Blockbuster buys Netflix for fifty million dollars. Netflix runs Blockbuster's brand online, and Blockbuster promotes Netflix in its stores.", "pic": "handshake_no", "words": ["THE", "!PITCH"]},
+  {"say": "In his memoir, Randolph wrote that Antioco was struggling not to laugh.", "pic": "quote_cute", "words": ["TRYING", "NOT TO LAUGH"]},
+  {"say": "To be fair to Blockbuster, it wasn't a crazy decision at the time. Netflix was losing money, DVDs were still new, and Blockbuster made billions from its stores.", "pic": "scales", "words": ["NOT CRAZY", "AT THE TIME"]},
+  {"say": "But it meant Netflix had to survive on its own. And it did. In 2002, Netflix went public on the stock market.", "pic": "graph_up", "words": ["2002", "NETFLIX IPO"]}
+ ]},
+ {"title": "Blockbuster fights back", "stations": [
+  {"say": "Here's the part most people don't know. Blockbuster did fight back, and for a while, it was winning.", "pic": "scutum", "words": ["BLOCKBUSTER", "!FIGHTS BACK"]},
+  {"say": "In 2004, it launched its own online rental service. And at the start of 2005, it scrapped late fees on many rentals, giving up hundreds of millions of dollars.", "pic": "laptop", "words": ["ONLINE", "+ NO LATE FEES"]},
+  {"say": "Then in 2006 came Total Access. Rent online, and return the disc in a store for a free rental on the spot. Netflix couldn't match that.", "pic": "red_envelope", "words": ["TOTAL", "!ACCESS"]},
+  {"say": "Subscribers poured in. Reed Hastings later admitted Blockbuster had Netflix worried.", "pic": "graph_up", "words": ["NETFLIX", "WORRIED"]},
+  {"say": "But the strategy was expensive, and some shareholders hated it. After a boardroom fight, Antioco left the company in 2007.", "pic": "graph_down", "words": ["ANTIOCO", "OUT"]}
+ ]},
+ {"title": "The fall", "stations": [
+  {"say": "The new boss, Jim Keyes, pulled back from online, and focused on the stores again.", "pic": "store_closed", "words": ["BACK TO", "THE STORES"]},
+  {"say": "In 2008, he said that neither Redbox nor Netflix was even on the radar screen in terms of competition.", "pic": "quote_cute", "words": ["NOT ON", "!THE RADAR"]},
+  {"say": "Meanwhile, Netflix had launched streaming in 2007. No discs. No envelopes. Just press play.", "pic": "tv_stream", "words": ["2007:", "!STREAMING"]},
+  {"say": "And cheap rental kiosks were taking the rest of Blockbuster's customers, at a dollar a night.", "pic": "money", "words": ["$1 KIOSKS"]},
+  {"say": "In September 2010, Blockbuster filed for bankruptcy. The next year, what was left was sold to Dish Network for a few hundred million dollars.", "pic": "graph_down", "words": ["BANKRUPT", "!2010"]},
+  {"say": "Thousands of stores closed. The company-run stores were gone by early 2014.", "pic": "store_closed", "words": ["THE LIGHTS", "GO OUT"]}
+ ]},
+ {"title": "The last Blockbuster", "stations": [
+  {"say": "But not quite all of them. One franchise store survived, in Bend, Oregon.", "pic": "last_store", "words": ["BEND,", "OREGON"]},
+  {"say": "Since 2019, it has been the last Blockbuster on Earth. It became a tourist attraction, and even a documentary.", "pic": "last_store", "words": ["THE LAST", "!BLOCKBUSTER"]},
+  {"say": "Today, Netflix has more than three hundred million paying subscribers, and is worth hundreds of billions of dollars.", "pic": "tv_stream", "words": ["300 MILLION+", "SUBSCRIBERS"]}
+ ]},
+ {"title": "The real lesson", "stations": [
+  {"say": "So was turning down Netflix the mistake? Not exactly. Blockbuster's real mistake came later: it found the answer, and then walked away from it.", "pic": "magnifier", "words": ["THE REAL", "!MISTAKE"]},
+  {"say": "It fought a winning online battle, then retreated to the business it knew, while the world moved on.", "pic": "graph_down", "words": ["RETREATED", "TO THE PAST"]},
+  {"say": "Do you remember going to Blockbuster? Tell us your best memory in the comments.", "pic": "popcorn", "words": ["YOUR", "MEMORIES?"]},
+  {"say": "And if you like stories like this, subscribe to Premium Shortiez for more Empire Files: the rise and fall of the world's biggest businesses.", "pic": "play_badge", "words": ["SUBSCRIBE", "EMPIRE FILES"]},
+  {"say": "", "hold": 3, "pic": "vhs", "words": ["PREMIUM", "SHORTIEZ"]}
+ ]}
+ ]}

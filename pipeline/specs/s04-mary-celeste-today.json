@@ -1,0 +1,12 @@
+{"id": "s04-mary-celeste-today", "series": "FS", "format": "9:16", "look": {"sheets": ["indigo", "cream", "ink", "cream", "teal", "cream"]},
+ "stations": [
+  {"say": "On the fourth of December, 1872, one hundred and fifty four years ago today, sailors spotted a ship drifting in the Atlantic.", "pic": "ghost_ship", "words": ["4 DEC 1872", "!154 YEARS", "AGO TODAY"]},
+  {"say": "Her name was the Mary Celeste. Some sails were set, but nobody was at the wheel.", "pic": "ship", "words": ["MARY", "!CELESTE"]},
+  {"say": "They climbed aboard. No crew. No captain. No captain's wife, and no two-year-old daughter.", "pic": "family", "words": ["NO ONE", "ON BOARD"]},
+  {"say": "Yet there was six months of food and water. Belongings were left behind. The cargo of alcohol was almost untouched.", "pic": "barrel", "words": ["6 MONTHS", "OF FOOD", "LEFT BEHIND"]},
+  {"say": "The only lifeboat was gone. The last log entry was written nine days earlier, near the Azores.", "pic": "logbook", "words": ["LIFEBOAT", "!GONE"]},
+  {"say": "Pirates? Mutiny? A sea monster? None of them fit the evidence.", "pic": "question", "words": ["PIRATES?", "MUTINY?", "MONSTERS?"]},
+  {"say": "The most likely answer: the captain believed the ship was sinking, and ordered everyone into the lifeboat.", "pic": "lifeboat", "words": ["THEY", "ABANDONED", "SHIP"]},
+  {"say": "But the ship stayed afloat. The lifeboat, and all ten people, were never seen again.", "pic": "ghost_ship", "words": ["NEVER", "!SEEN AGAIN"]},
+  {"say": "Why would a captain abandon a perfectly good ship? The full story is on our channel.", "pic": "play_badge", "words": ["FULL STORY", "ON OUR", "CHANNEL"], "pause": 0.6}
+ ]}

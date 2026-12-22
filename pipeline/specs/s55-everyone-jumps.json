@@ -1,0 +1,63 @@
+{
+ "id": "s55-everyone-jumps",
+ "series": "WI",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "What if every person on Earth jumped at the exact same moment?",
+   "pic": "family",
+   "words": [
+    "EVERYONE",
+    "!JUMPS"
+   ]
+  },
+  {
+   "say": "That's about eight billion people. Together we weigh somewhere around four hundred million tonnes.",
+   "pic": "scales",
+   "words": [
+    "8 BILLION",
+    "PEOPLE"
+   ]
+  },
+  {
+   "say": "Sounds like a lot. But Earth weighs about six thousand billion billion tonnes.",
+   "pic": "earth",
+   "words": [
+    "EARTH:",
+    "!HUGE"
+   ]
+  },
+  {
+   "say": "When we push off, Earth moves the other way, but by far less than the width of an atom.",
+   "pic": "float_person",
+   "words": [
+    "LESS THAN",
+    "AN ATOM"
+   ]
+  },
+  {
+   "say": "And when we all land, we push it right back to where it was.",
+   "pic": "earth",
+   "words": [
+    "NET",
+    "!ZERO"
+   ]
+  },
+  {
+   "say": "No earthquake, no orbit change. Just a lot of very tired people.",
+   "pic": "graph_down",
+   "words": [
+    "NOTHING",
+    "HAPPENS"
+   ]
+  },
+  {
+   "say": "The planet would not even notice. Follow for more what ifs.",
+   "pic": "earth",
+   "words": [
+    "WHAT",
+    "!IF?"
+   ]
+  }
+ ]
+}

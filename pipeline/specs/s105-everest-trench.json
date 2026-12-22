@@ -1,0 +1,62 @@
+{
+ "id": "s105-everest-trench",
+ "series": "WI",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "What if you dropped Mount Everest into the deepest part of the ocean?",
+   "pic": "mountains",
+   "words": [
+    "EVEREST",
+    "!IN THE SEA"
+   ]
+  },
+  {
+   "say": "Everest stands about eight thousand eight hundred and fifty metres tall.",
+   "pic": "mountains",
+   "words": [
+    "8,849",
+    "METRES"
+   ]
+  },
+  {
+   "say": "The Challenger Deep, in the Mariana Trench, goes down nearly eleven thousand metres.",
+   "pic": "ship",
+   "words": [
+    "~10,900",
+    "METRES"
+   ]
+  },
+  {
+   "say": "So the whole mountain would sink out of sight.",
+   "pic": "scales",
+   "words": [
+    "GONE"
+   ]
+  },
+  {
+   "say": "Its peak would still be about two kilometres under the waves.",
+   "pic": "rogue_wave",
+   "words": [
+    "2 KM",
+    "!UNDER"
+   ]
+  },
+  {
+   "say": "Only a handful of submarines have ever reached the bottom.",
+   "pic": "ship",
+   "words": [
+    "A FEW",
+    "DIVES"
+   ]
+  },
+  {
+   "say": "That's how deep the ocean gets. Deeper than Everest is tall.",
+   "pic": "mountains",
+   "words": [
+    "DEEPER",
+    "THAN EVEREST"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": "s126-voyager-edge",
+ "series": "FS",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "A spacecraft from 1977 is still talking to us, from outside our solar system.",
+   "pic": "voyager",
+   "words": [
+    "1977",
+    "!STILL ON"
+   ]
+  },
+  {
+   "say": "Voyager 1 launched in 1977 to visit Jupiter and Saturn, then kept going.",
+   "pic": "orbit_line",
+   "words": [
+    "VOYAGER",
+    "1"
+   ]
+  },
+  {
+   "say": "In 2012 it crossed the edge of the Sun's bubble, and entered interstellar space.",
+   "pic": "sun",
+   "words": [
+    "2012",
+    "!THE EDGE"
+   ]
+  },
+  {
+   "say": "Its instruments sensed the space around it change, with denser gas and different waves.",
+   "pic": "soundwave",
+   "words": [
+    "SPACE",
+    "CHANGED"
+   ]
+  },
+  {
+   "say": "It's now more than twenty four billion kilometres from Earth.",
+   "pic": "galaxy",
+   "words": [
+    "24 BILLION",
+    "KM"
+   ]
+  },
+  {
+   "say": "A message takes about a day to reach it, and about a day for the reply to return.",
+   "pic": "stopwatch_plain",
+   "words": [
+    "1 DAY",
+    "ONE WAY"
+   ]
+  },
+  {
+   "say": "And it carries a golden record, in case anyone ever finds it.",
+   "pic": "golden_record",
+   "words": [
+    "GOLDEN",
+    "RECORD"
+   ]
+  }
+ ]
+}

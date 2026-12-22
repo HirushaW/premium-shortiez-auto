@@ -1,0 +1,63 @@
+{
+ "id": "s37-sun-black-hole",
+ "series": "WI",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "What if the Sun turned into a black hole, with exactly the same mass?",
+   "pic": "black_hole",
+   "words": [
+    "SUN \u2192",
+    "!BLACK HOLE"
+   ]
+  },
+  {
+   "say": "It would shrink to about six kilometres across. Smaller than many cities.",
+   "pic": "black_hole",
+   "words": [
+    "~6 KM",
+    "ACROSS"
+   ]
+  },
+  {
+   "say": "But here's the surprise: Earth's orbit would not change at all. Same mass, same gravity at our distance.",
+   "pic": "orbit_line",
+   "words": [
+    "SAME",
+    "!ORBIT"
+   ]
+  },
+  {
+   "say": "We wouldn't be sucked in. We'd keep circling, once a year, as always.",
+   "pic": "earth",
+   "words": [
+    "NOT",
+    "SUCKED IN"
+   ]
+  },
+  {
+   "say": "For about eight minutes, nothing would seem wrong, because sunlight takes that long to reach us.",
+   "pic": "clock_820",
+   "words": [
+    "8 MIN",
+    "20 SEC"
+   ]
+  },
+  {
+   "say": "Then the sky would go dark, and Earth would slowly freeze.",
+   "pic": "earth_frozen",
+   "words": [
+    "DARK",
+    "!+ FROZEN"
+   ]
+  },
+  {
+   "say": "Gravity would be fine. Light is what we'd lose. Follow for more what ifs.",
+   "pic": "sun_gone",
+   "words": [
+    "NO",
+    "LIGHT"
+   ]
+  }
+ ]
+}

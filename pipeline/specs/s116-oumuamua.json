@@ -1,0 +1,63 @@
+{
+ "id": "s116-oumuamua",
+ "series": "FS",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "In 2017, something from another star flew right through our solar system.",
+   "pic": "galaxy",
+   "words": [
+    "NOT FROM",
+    "!HERE"
+   ]
+  },
+  {
+   "say": "A telescope in Hawaii spotted it, and named it Oumuamua. Hawaiian for scout.",
+   "pic": "magnifier",
+   "words": [
+    "OUMUAMUA",
+    "SCOUT"
+   ]
+  },
+  {
+   "say": "It was the first object ever seen visiting from outside our solar system.",
+   "pic": "orbit_line",
+   "words": [
+    "1ST",
+    "VISITOR"
+   ]
+  },
+  {
+   "say": "It was long and thin, and it tumbled end over end.",
+   "pic": "stone",
+   "words": [
+    "LONG",
+    "AND THIN"
+   ]
+  },
+  {
+   "say": "Then, as it left, it sped up. With no tail of gas anyone could see.",
+   "pic": "speed_dial",
+   "words": [
+    "IT SPED",
+    "!UP"
+   ]
+  },
+  {
+   "say": "Some even asked if it was an alien probe. Most scientists think it was gas from ice, too faint to see.",
+   "pic": "question",
+   "words": [
+    "ALIEN",
+    "PROBE?"
+   ]
+  },
+  {
+   "say": "It's gone now, heading back out to the stars it came from.",
+   "pic": "galaxy",
+   "words": [
+    "GONE",
+    "FOREVER"
+   ]
+  }
+ ]
+}

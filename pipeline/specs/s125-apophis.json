@@ -1,0 +1,63 @@
+{
+ "id": "s125-apophis",
+ "series": "WI",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "On the thirteenth of April 2029, a huge asteroid will fly closer than our satellites.",
+   "pic": "fireball",
+   "words": [
+    "13 APRIL",
+    "!2029"
+   ]
+  },
+  {
+   "say": "It's called Apophis, and it's about three hundred and forty metres wide.",
+   "pic": "stone",
+   "words": [
+    "APOPHIS",
+    "340 M"
+   ]
+  },
+  {
+   "say": "When it was found in 2004, early estimates said it might hit Earth.",
+   "pic": "question",
+   "words": [
+    "WILL IT",
+    "HIT?"
+   ]
+  },
+  {
+   "say": "Better measurements ruled out an impact in 2029, and NASA now says no risk for at least a hundred years.",
+   "pic": "check_stamp",
+   "words": [
+    "NO",
+    "IMPACT"
+   ]
+  },
+  {
+   "say": "It will pass about thirty two thousand kilometres from the surface, closer than the highest satellites.",
+   "pic": "orbit_line",
+   "words": [
+    "32,000",
+    "KM"
+   ]
+  },
+  {
+   "say": "You'll even be able to see it with your own eyes, in parts of the world.",
+   "pic": "magnifier",
+   "words": [
+    "NAKED",
+    "EYE"
+   ]
+  },
+  {
+   "say": "A giant rock, passing close enough to wave at.",
+   "pic": "earth",
+   "words": [
+    "CLOSE",
+    "BUT SAFE"
+   ]
+  }
+ ]
+}

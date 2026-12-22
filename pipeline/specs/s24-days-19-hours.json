@@ -1,0 +1,73 @@
+{
+ "id": "s24-days-19-hours",
+ "series": "WI",
+ "format": "9:16",
+ "look": {
+  "sheets": [
+   "ink",
+   "indigo",
+   "cream",
+   "teal",
+   "ink",
+   "indigo"
+  ]
+ },
+ "stations": [
+  {
+   "say": "A day on Earth used to be less than nineteen hours long.",
+   "pic": "clock_820",
+   "words": [
+    "DAY =",
+    "!<19 HOURS"
+   ]
+  },
+  {
+   "say": "Earth's spin is slowing down, very gradually. The Moon is the reason.",
+   "pic": "tidal_moon",
+   "words": [
+    "THE MOON",
+    "IS THE BRAKE"
+   ]
+  },
+  {
+   "say": "The Moon's gravity raises tides. As Earth turns, those tides drag against the sea floor, like a gentle brake.",
+   "pic": "tidal_moon",
+   "words": [
+    "TIDES",
+    "= BRAKES"
+   ]
+  },
+  {
+   "say": "It's tiny: about two thousandths of a second longer per century. But over hundreds of millions of years, it adds up.",
+   "pic": "clock_820",
+   "words": [
+    "~2 MS",
+    "PER CENTURY"
+   ]
+  },
+  {
+   "say": "A 2018 study estimated that about one point four billion years ago, a day lasted under nineteen hours.",
+   "pic": "clock_820",
+   "words": [
+    "1.4 BILLION",
+    "YEARS AGO"
+   ]
+  },
+  {
+   "say": "And the Moon is drifting away from us, about three point eight centimetres a year. About as fast as your fingernails grow.",
+   "pic": "tidal_moon",
+   "words": [
+    "3.8 CM",
+    "!PER YEAR"
+   ]
+  },
+  {
+   "say": "Follow Premium Shortiez for more of the strange universe.",
+   "pic": "earth",
+   "words": [
+    "STRANGE",
+    "SPACE"
+   ]
+  }
+ ]
+}

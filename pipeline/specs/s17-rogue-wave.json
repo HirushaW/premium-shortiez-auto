@@ -1,0 +1,71 @@
+{
+ "id": "s17-rogue-wave",
+ "series": "FS",
+ "format": "9:16",
+ "look": {
+  "sheets": [
+   "indigo",
+   "ink",
+   "teal",
+   "indigo",
+   "cream",
+   "ink"
+  ]
+ },
+ "stations": [
+  {
+   "say": "For centuries, sailors swore giant waves came out of nowhere. Scientists said they were exaggerating.",
+   "pic": "rogue_wave",
+   "words": [
+    "SAILORS'",
+    "!TALL TALES?"
+   ]
+  },
+  {
+   "say": "Their maths said waves that big should almost never happen.",
+   "pic": "question",
+   "words": [
+    "ALMOST",
+    "IMPOSSIBLE"
+   ]
+  },
+  {
+   "say": "Then, on the first of January 1995, a laser on the Draupner gas platform, in the North Sea off Norway, was measuring a storm.",
+   "pic": "oil_platform",
+   "words": [
+    "1 JAN 1995",
+    "DRAUPNER"
+   ]
+  },
+  {
+   "say": "Most waves were about twelve metres high.",
+   "pic": "oil_platform",
+   "words": [
+    "~12 METRES"
+   ]
+  },
+  {
+   "say": "Then one hit at twenty five point six metres. About as tall as an eight storey building.",
+   "pic": "rogue_wave",
+   "words": [
+    "!25.6 METRES"
+   ]
+  },
+  {
+   "say": "It was the first hard proof that rogue waves are real. Satellites have since shown they're more common than anyone thought.",
+   "pic": "check_stamp",
+   "words": [
+    "HARD",
+    "PROOF"
+   ]
+  },
+  {
+   "say": "The sailors were right all along. Follow for more mysteries, finally solved.",
+   "pic": "ship",
+   "words": [
+    "THE SAILORS",
+    "!WERE RIGHT"
+   ]
+  }
+ ]
+}

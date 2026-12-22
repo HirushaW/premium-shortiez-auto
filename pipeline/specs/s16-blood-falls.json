@@ -1,0 +1,73 @@
+{
+ "id": "s16-blood-falls",
+ "series": "FS",
+ "format": "9:16",
+ "look": {
+  "sheets": [
+   "cream",
+   "vermilion",
+   "teal",
+   "ink",
+   "cream",
+   "vermilion"
+  ]
+ },
+ "stations": [
+  {
+   "say": "In Antarctica, there's a glacier that looks like it's bleeding.",
+   "pic": "blood_falls",
+   "words": [
+    "A BLEEDING",
+    "!GLACIER"
+   ]
+  },
+  {
+   "say": "Geologist Griffith Taylor found it in 1911: a red stream pouring out of white ice. It's called Blood Falls.",
+   "pic": "blood_falls",
+   "words": [
+    "1911",
+    "BLOOD FALLS"
+   ]
+  },
+  {
+   "say": "Early explorers blamed red algae. Sensible guess. Wrong answer.",
+   "pic": "question",
+   "words": [
+    "RED ALGAE?",
+    "NOPE"
+   ]
+  },
+  {
+   "say": "Under the glacier is a pool of ancient, super salty water, sealed in for well over a million years. It's so salty it stays liquid below freezing.",
+   "pic": "iceberg",
+   "words": [
+    "SEALED",
+    "1,000,000+ YEARS"
+   ]
+  },
+  {
+   "say": "That water is full of iron. When it seeps out and touches the air, the iron reacts with oxygen. It rusts.",
+   "pic": "blood_falls",
+   "words": [
+    "IT",
+    "!RUSTS"
+   ]
+  },
+  {
+   "say": "And something lives in there: microbes, surviving in the dark, salty water with almost no oxygen.",
+   "pic": "dna",
+   "words": [
+    "LIFE",
+    "IN THE DARK"
+   ]
+  },
+  {
+   "say": "Not blood. Rust, with life inside it. Follow for more mysteries, finally solved.",
+   "pic": "check_stamp",
+   "words": [
+    "NOT BLOOD",
+    "!RUST"
+   ]
+  }
+ ]
+}

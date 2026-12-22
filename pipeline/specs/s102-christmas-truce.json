@@ -1,0 +1,62 @@
+{
+ "id": "s102-christmas-truce",
+ "series": "HU",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "On Christmas 1914, soldiers stopped fighting and met in the middle.",
+   "pic": "xmas_tree",
+   "words": [
+    "CHRISTMAS",
+    "!1914"
+   ]
+  },
+  {
+   "say": "It was the first winter of World War One, on the Western Front.",
+   "pic": "map_britain",
+   "words": [
+    "WESTERN",
+    "FRONT"
+   ]
+  },
+  {
+   "say": "On Christmas Eve, some soldiers lit candles on small trees and sang carols across the lines.",
+   "pic": "xmas_tree",
+   "words": [
+    "CAROLS",
+    "AT NIGHT"
+   ]
+  },
+  {
+   "say": "On Christmas Day, men climbed out and swapped food, buttons and cigarettes.",
+   "pic": "family",
+   "words": [
+    "SWAPPED",
+    "!GIFTS"
+   ]
+  },
+  {
+   "say": "In some places, they even kicked a football around.",
+   "pic": "question",
+   "words": [
+    "A GAME?"
+   ]
+  },
+  {
+   "say": "In a few places, the quiet lasted for days.",
+   "pic": "family",
+   "words": [
+    "DAYS",
+    "OF QUIET"
+   ]
+  },
+  {
+   "say": "Commanders made sure it never happened again. Not after Christmas 1914.",
+   "pic": "newspaper",
+   "words": [
+    "NEVER",
+    "AGAIN"
+   ]
+  }
+ ]
+}

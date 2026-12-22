@@ -1,0 +1,63 @@
+{
+ "id": "s129-trial-by-ordeal",
+ "series": "HU",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "Why you wouldn't want to be accused of a crime in medieval Europe.",
+   "pic": "toga_figure",
+   "words": [
+    "ACCUSED",
+    "!1000 AD"
+   ]
+  },
+  {
+   "say": "Without strong evidence, courts sometimes let God decide, with a test called an ordeal.",
+   "pic": "scales",
+   "words": [
+    "TRIAL",
+    "BY ORDEAL"
+   ]
+  },
+  {
+   "say": "In the ordeal by hot iron, you carried a red-hot bar a few steps.",
+   "pic": "fire",
+   "words": [
+    "RED-HOT",
+    "IRON"
+   ]
+  },
+  {
+   "say": "Your hand was bandaged, and after three days a priest checked the burn.",
+   "pic": "rope",
+   "words": [
+    "3 DAYS",
+    "LATER"
+   ]
+  },
+  {
+   "say": "If it was healing, you were innocent. If it was infected, you were guilty.",
+   "pic": "check_stamp",
+   "words": [
+    "HEALING",
+    "= FREE"
+   ]
+  },
+  {
+   "say": "In the water ordeal, if you floated you were guilty. If you sank, you were innocent.",
+   "pic": "laundry_tub",
+   "words": [
+    "FLOAT?",
+    "!GUILTY"
+   ]
+  },
+  {
+   "say": "The Church banned priests from joining these ordeals in 1215. Be glad you live now.",
+   "pic": "crown",
+   "words": [
+    "BANNED",
+    "!1215"
+   ]
+  }
+ ]
+}

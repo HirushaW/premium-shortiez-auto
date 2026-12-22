@@ -1,0 +1,62 @@
+{
+ "id": "s91-kola-hole",
+ "series": "WI",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "What if you tried to dig a hole to the centre of the Earth?",
+   "pic": "earth_tunnel",
+   "words": [
+    "DIG TO",
+    "!THE CORE"
+   ]
+  },
+  {
+   "say": "Scientists actually tried. In 1970, they started drilling on the Kola Peninsula, in the far north of Russia.",
+   "pic": "ground_crack",
+   "words": [
+    "1970",
+    "KOLA"
+   ]
+  },
+  {
+   "say": "After about nineteen years, they reached just over twelve kilometres down. Still the deepest hole ever drilled.",
+   "pic": "ground_crack",
+   "words": [
+    "12,262",
+    "METRES"
+   ]
+  },
+  {
+   "say": "Down there, the rock was about a hundred and eighty degrees Celsius, too hot to keep going.",
+   "pic": "fire",
+   "words": [
+    "180\u00b0C"
+   ]
+  },
+  {
+   "say": "The hole is only about twenty three centimetres wide. Today it's sealed with a metal cap.",
+   "pic": "question",
+   "words": [
+    "23 CM",
+    "WIDE"
+   ]
+  },
+  {
+   "say": "And the Earth's centre is about six thousand four hundred kilometres down. They went about point two percent of the way.",
+   "pic": "earth_tunnel",
+   "words": [
+    "ONLY",
+    "!0.2%"
+   ]
+  },
+  {
+   "say": "The deepest hole on Earth barely scratched it. Follow for more what ifs.",
+   "pic": "earth",
+   "words": [
+    "WHAT",
+    "!IF?"
+   ]
+  }
+ ]
+}

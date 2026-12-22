@@ -1,0 +1,61 @@
+{
+ "id": "s99-scifi-europa",
+ "series": "SF",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "In the year 2091, a robot drilled through the ice of Jupiter's moon Europa.",
+   "pic": "ice_panes",
+   "words": [
+    "EUROPA",
+    "2091"
+   ]
+  },
+  {
+   "say": "Twenty kilometres down, it broke into a dark, hidden ocean.",
+   "pic": "moon_dark",
+   "words": [
+    "A HIDDEN",
+    "!OCEAN"
+   ]
+  },
+  {
+   "say": "Its microphone picked up a sound. A slow, steady pulse.",
+   "pic": "soundwave",
+   "words": [
+    "A",
+    "PULSE"
+   ]
+  },
+  {
+   "say": "Back on Earth, the team leaned in. Was something alive down there?",
+   "pic": "question",
+   "words": [
+    "ALIVE?"
+   ]
+  },
+  {
+   "say": "The pulse got closer, and closer, until the camera finally lit it up.",
+   "pic": "magnifier",
+   "words": [
+    "CLOSER"
+   ]
+  },
+  {
+   "say": "It was another drill, with a flag nobody on Earth had ever seen.",
+   "pic": "question",
+   "words": [
+    "ANOTHER",
+    "!DRILL"
+   ]
+  },
+  {
+   "say": "We weren't the first ones there. Follow for more sci-fi tales.",
+   "pic": "galaxy",
+   "words": [
+    "NOT",
+    "ALONE"
+   ]
+  }
+ ]
+}

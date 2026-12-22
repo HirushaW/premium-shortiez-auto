@@ -1,0 +1,62 @@
+{
+ "id": "s42-shortest-war",
+ "series": "HU",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "The shortest war in history lasted under an hour.",
+   "pic": "stopwatch",
+   "words": [
+    "UNDER",
+    "!1 HOUR"
+   ]
+  },
+  {
+   "say": "On the twenty fifth of August 1896, the Sultan of Zanzibar died, and his cousin Khalid seized the palace.",
+   "pic": "crown",
+   "words": [
+    "ZANZIBAR",
+    "1896"
+   ]
+  },
+  {
+   "say": "Britain backed a different heir, and gave Khalid an ultimatum: leave by nine in the morning on the twenty seventh.",
+   "pic": "clock_820",
+   "words": [
+    "9:00 AM",
+    "DEADLINE"
+   ]
+  },
+  {
+   "say": "He didn't. At nine, British warships opened fire on the palace.",
+   "pic": "cannon_ship",
+   "words": [
+    "9:02",
+    "!FIRE"
+   ]
+  },
+  {
+   "say": "Within about forty minutes, the palace was in ruins and the flag came down.",
+   "pic": "city_ruin",
+   "words": [
+    "~40",
+    "!MINUTES"
+   ]
+  },
+  {
+   "say": "Sources put it between thirty eight and forty five minutes. Either way, it's the shortest war on record.",
+   "pic": "stopwatch",
+   "words": [
+    "38-45 MIN"
+   ]
+  },
+  {
+   "say": "A war you could fit in a lunch break. Follow for more History Unboxed.",
+   "pic": "check_stamp",
+   "words": [
+    "SHORTEST",
+    "!EVER"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": "s85-iss-day",
+ "series": "WI",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "What if you lived on the International Space Station?",
+   "pic": "orbit_line",
+   "words": [
+    "LIFE ON",
+    "!THE ISS"
+   ]
+  },
+  {
+   "say": "You'd be about four hundred kilometres above Earth, moving at around twenty eight thousand kilometres an hour.",
+   "pic": "speed_dial",
+   "words": [
+    "28,000",
+    "KM/H"
+   ]
+  },
+  {
+   "say": "At that speed, you circle the whole planet about every ninety minutes.",
+   "pic": "earth",
+   "words": [
+    "1 LAP",
+    "~90 MIN"
+   ]
+  },
+  {
+   "say": "That means around sixteen sunrises and sixteen sunsets, every single day.",
+   "pic": "sun",
+   "words": [
+    "!16",
+    "SUNRISES"
+   ]
+  },
+  {
+   "say": "Your body floats, so your muscles and bones weaken. Astronauts exercise about two hours a day.",
+   "pic": "float_person",
+   "words": [
+    "2 HOURS",
+    "EXERCISE"
+   ]
+  },
+  {
+   "say": "And with no up or down, you sleep strapped into a sleeping bag on the wall.",
+   "pic": "question",
+   "words": [
+    "SLEEP ON",
+    "THE WALL"
+   ]
+  },
+  {
+   "say": "Sixteen sunrises a day. Follow for more what ifs.",
+   "pic": "earth",
+   "words": [
+    "WHAT",
+    "!IF?"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": "s123-krakatoa-sound",
+ "series": "FS",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "In 1883, a volcano made a sound that was heard almost five thousand kilometres away.",
+   "pic": "soundwave",
+   "words": [
+    "HEARD",
+    "!4,800 KM"
+   ]
+  },
+  {
+   "say": "Krakatoa is a volcanic island in Indonesia. On the twenty seventh of August, it blew itself apart.",
+   "pic": "volcano",
+   "words": [
+    "KRAKATOA",
+    "!1883"
+   ]
+  },
+  {
+   "say": "People on Rodrigues Island, near Mauritius, wrote that they heard it like distant gunfire.",
+   "pic": "cannon_ship",
+   "words": [
+    "LIKE",
+    "GUNFIRE"
+   ]
+  },
+  {
+   "say": "The blast sent a pressure wave around the whole planet, and instruments recorded it again and again.",
+   "pic": "earth",
+   "words": [
+    "AROUND",
+    "THE WORLD"
+   ]
+  },
+  {
+   "say": "The eruption also caused huge tsunamis that killed over thirty thousand people.",
+   "pic": "tsunami",
+   "words": [
+    "30,000+",
+    "LOST"
+   ]
+  },
+  {
+   "say": "It is often called the loudest sound in recorded history.",
+   "pic": "hydrophone",
+   "words": [
+    "LOUDEST",
+    "EVER"
+   ]
+  },
+  {
+   "say": "And a whole island vanished with it.",
+   "pic": "volcano",
+   "words": [
+    "ISLAND",
+    "GONE"
+   ]
+  }
+ ]
+}

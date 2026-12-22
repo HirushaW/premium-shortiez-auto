@@ -1,0 +1,63 @@
+{
+ "id": "s44-scifi-lighthouse",
+ "series": "SF",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "At the edge of the galaxy, there's a lighthouse. And Ilo keeps it lit.",
+   "pic": "lighthouse",
+   "words": [
+    "THE LAST",
+    "!LIGHTHOUSE"
+   ]
+  },
+  {
+   "say": "No ship has passed in three hundred years. Ilo polishes the lamp anyway.",
+   "pic": "lighthouse",
+   "words": [
+    "300 YEARS",
+    "NO SHIPS"
+   ]
+  },
+  {
+   "say": "Every night, it sends the same message into the dark. You are not lost. Come home.",
+   "pic": "soundwave",
+   "words": [
+    "YOU ARE",
+    "!NOT LOST"
+   ]
+  },
+  {
+   "say": "Tonight, something answers. A tiny ship, damaged, drifting towards the light.",
+   "pic": "voyager",
+   "words": [
+    "A SHIP",
+    "!ANSWERS"
+   ]
+  },
+  {
+   "say": "Inside is a child of a people who left long ago. The ship's log has one line, repeated. Follow the light.",
+   "pic": "logbook",
+   "words": [
+    "FOLLOW",
+    "THE LIGHT"
+   ]
+  },
+  {
+   "say": "Ilo finally understands. The lighthouse was never for ships passing by. It was for whoever came back.",
+   "pic": "lighthouse",
+   "words": [
+    "FOR WHOEVER",
+    "!CAME BACK"
+   ]
+  },
+  {
+   "say": "This is a fictional story. Follow Premium Shortiez for more sci-fi tales.",
+   "pic": "check_stamp",
+   "words": [
+    "FICTION",
+    "TALE"
+   ]
+  }
+ ]
+}

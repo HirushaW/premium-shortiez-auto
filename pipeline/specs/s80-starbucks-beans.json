@@ -1,0 +1,63 @@
+{
+ "id": "s80-starbucks-beans",
+ "series": "EF",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "The first Starbucks didn't sell coffee drinks at all.",
+   "pic": "question",
+   "words": [
+    "NO",
+    "!LATTES"
+   ]
+  },
+  {
+   "say": "It opened in Seattle in 1971, selling coffee beans and coffee equipment.",
+   "pic": "money",
+   "words": [
+    "SEATTLE",
+    "1971"
+   ]
+  },
+  {
+   "say": "Its name comes from Starbuck, a sailor in the novel Moby-Dick.",
+   "pic": "ship",
+   "words": [
+    "MOBY",
+    "DICK"
+   ]
+  },
+  {
+   "say": "In 1983, a manager called Howard Schultz visited Milan, and fell in love with Italian espresso bars.",
+   "pic": "compass",
+   "words": [
+    "MILAN",
+    "1983"
+   ]
+  },
+  {
+   "say": "The owners didn't want to sell drinks. So he left, and opened his own coffee bars.",
+   "pic": "handshake_no",
+   "words": [
+    "HE",
+    "LEFT"
+   ]
+  },
+  {
+   "say": "In 1987, he bought Starbucks and turned it into a coffee house chain.",
+   "pic": "graph_up",
+   "words": [
+    "1987",
+    "HE BOUGHT IT"
+   ]
+  },
+  {
+   "say": "A bean shop became a global habit. Follow for more empire files.",
+   "pic": "money",
+   "words": [
+    "BEANS",
+    "TO BILLIONS"
+   ]
+  }
+ ]
+}

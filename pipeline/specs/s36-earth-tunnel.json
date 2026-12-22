@@ -1,0 +1,62 @@
+{
+ "id": "s36-earth-tunnel",
+ "series": "WI",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "If you dug a tunnel straight through Earth and jumped in, how long would the fall take?",
+   "pic": "earth_tunnel",
+   "words": [
+    "JUMP",
+    "!THROUGH EARTH"
+   ]
+  },
+  {
+   "say": "Ignore the heat and the air. Just gravity.",
+   "pic": "earth_tunnel",
+   "words": [
+    "JUST",
+    "GRAVITY"
+   ]
+  },
+  {
+   "say": "You'd speed up all the way to the centre, then slow down as you climbed towards the other side.",
+   "pic": "earth_tunnel",
+   "words": [
+    "FASTER",
+    "THEN SLOWER"
+   ]
+  },
+  {
+   "say": "The classic textbook answer is about forty two minutes.",
+   "pic": "stopwatch",
+   "words": [
+    "42 MIN?"
+   ]
+  },
+  {
+   "say": "But Earth's core is much denser than its crust. In 2015, physicist Alexander Klotz used real data on Earth's density.",
+   "pic": "earth",
+   "words": [
+    "A DENSER",
+    "!CORE"
+   ]
+  },
+  {
+   "say": "His answer: about thirty eight minutes. You'd arrive just as you stopped, at the other side of the planet.",
+   "pic": "stopwatch",
+   "words": [
+    "~38",
+    "!MINUTES"
+   ]
+  },
+  {
+   "say": "Then you'd fall straight back. Forever, without air. Follow for more what ifs.",
+   "pic": "question",
+   "words": [
+    "THEN",
+    "BACK AGAIN"
+   ]
+  }
+ ]
+}

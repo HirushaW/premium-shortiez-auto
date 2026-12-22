@@ -1,0 +1,62 @@
+{
+ "id": "s61-bubble-wrap",
+ "series": "EF",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "Bubble wrap was supposed to be wallpaper.",
+   "pic": "question",
+   "words": [
+    "BUBBLE",
+    "!WALLPAPER"
+   ]
+  },
+  {
+   "say": "In 1957, two engineers, Al Fielding and Marc Chavannes, sealed two shower curtains together, trapping air bubbles.",
+   "pic": "magnifier",
+   "words": [
+    "1957"
+   ]
+  },
+  {
+   "say": "They hoped people would want textured wallpaper. Almost nobody did.",
+   "pic": "graph_down",
+   "words": [
+    "NOBODY",
+    "WANTED IT"
+   ]
+  },
+  {
+   "say": "They tried selling it as greenhouse insulation. That flopped too.",
+   "pic": "graph_down",
+   "words": [
+    "FLOP",
+    "#2"
+   ]
+  },
+  {
+   "say": "Then IBM needed a way to protect its new computers during shipping.",
+   "pic": "ship",
+   "words": [
+    "IBM",
+    "CALLED"
+   ]
+  },
+  {
+   "say": "Their company, Sealed Air, became a packaging giant, and bubble wrap ended up everywhere.",
+   "pic": "graph_up",
+   "words": [
+    "SEALED",
+    "!AIR"
+   ]
+  },
+  {
+   "say": "A failed wallpaper that everyone loves to pop. Follow for more empire files.",
+   "pic": "money",
+   "words": [
+    "POP",
+    "POP"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "s49-bermuda-triangle",
+ "series": "FS",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "Ships and planes vanish in the Bermuda Triangle. Or do they?",
+   "pic": "ship",
+   "words": [
+    "THE BERMUDA",
+    "!TRIANGLE"
+   ]
+  },
+  {
+   "say": "The legend grew after the fifth of December, 1945, when five US Navy bombers, Flight 19, disappeared on a training flight.",
+   "pic": "compass",
+   "words": [
+    "FLIGHT",
+    "!19"
+   ]
+  },
+  {
+   "say": "Radio messages show the flight leader got lost, flew the wrong way, and the planes ran out of fuel over the open sea.",
+   "pic": "compass",
+   "words": [
+    "LOST",
+    "NO FUEL"
+   ]
+  },
+  {
+   "say": "The area is one of the busiest stretches of ocean in the world, with storms that build fast.",
+   "pic": "rogue_wave",
+   "words": [
+    "BUSY",
+    "STORMY"
+   ]
+  },
+  {
+   "say": "The US Coast Guard and the insurer Lloyd's of London have both said it is not unusually dangerous.",
+   "pic": "scales",
+   "words": [
+    "NO MORE",
+    "DANGEROUS"
+   ]
+  },
+  {
+   "say": "More traffic means more accidents. Not monsters, not magnets, not lost cities.",
+   "pic": "question",
+   "words": [
+    "NO",
+    "MAGIC"
+   ]
+  },
+  {
+   "say": "Just a busy, stormy sea. Follow for more mysteries, finally solved.",
+   "pic": "check_stamp",
+   "words": [
+    "SOLVED"
+   ]
+  }
+ ]
+}

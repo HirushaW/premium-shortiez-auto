@@ -1,0 +1,63 @@
+{
+ "id": "s34-instagram-13",
+ "series": "EF",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "Thirteen employees. One billion dollars.",
+   "pic": "photo_app",
+   "words": [
+    "13 PEOPLE",
+    "!$1 BILLION"
+   ]
+  },
+  {
+   "say": "Kevin Systrom first built an app called Burbn, for checking in to places. It was cluttered and confusing.",
+   "pic": "smartphone",
+   "words": [
+    "FIRST:",
+    "BURBN"
+   ]
+  },
+  {
+   "say": "With Mike Krieger, he cut it down to one thing people actually used: sharing photos.",
+   "pic": "photo_app",
+   "words": [
+    "JUST",
+    "!PHOTOS"
+   ]
+  },
+  {
+   "say": "They launched Instagram in October 2010. Twenty five thousand people signed up on the first day.",
+   "pic": "graph_up",
+   "words": [
+    "25,000",
+    "ON DAY ONE"
+   ]
+  },
+  {
+   "say": "Eighteen months later, in April 2012, Facebook bought it for one billion dollars.",
+   "pic": "money",
+   "words": [
+    "APRIL 2012",
+    "!$1 BILLION"
+   ]
+  },
+  {
+   "say": "At the time, Instagram had just thirteen employees.",
+   "pic": "family",
+   "words": [
+    "13",
+    "!EMPLOYEES"
+   ]
+  },
+  {
+   "say": "Sometimes the best move is to delete most of your idea. Follow for more Empire Files.",
+   "pic": "check_stamp",
+   "words": [
+    "LESS",
+    "IS MORE"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "s23-oceans-to-poles",
+ "series": "WI",
+ "format": "9:16",
+ "look": {
+  "sheets": [
+   "indigo",
+   "teal",
+   "ink",
+   "indigo",
+   "cream",
+   "teal"
+  ]
+ },
+ "stations": [
+  {
+   "say": "If Earth slowly stopped spinning, the oceans would move to the poles.",
+   "pic": "earth_poles",
+   "words": [
+    "OCEANS",
+    "!TO THE POLES"
+   ]
+  },
+  {
+   "say": "Earth's spin makes it bulge at the middle. The distance to its centre is about twenty one kilometres greater at the equator.",
+   "pic": "earth",
+   "words": [
+    "21 KM",
+    "!BULGE"
+   ]
+  },
+  {
+   "say": "The oceans bulge out with it. Stop the spin, and nothing holds that water there any more.",
+   "pic": "tsunami",
+   "words": [
+    "NOTHING",
+    "HOLDS IT"
+   ]
+  },
+  {
+   "say": "So the water drains towards the poles, where it now sits lowest.",
+   "pic": "earth_poles",
+   "words": [
+    "WATER",
+    "FLOWS NORTH + SOUTH"
+   ]
+  },
+  {
+   "say": "A computer model by the mapping company Esri showed the result: two huge polar oceans, and one giant continent wrapped around the middle of the planet.",
+   "pic": "earth_poles",
+   "words": [
+    "ONE",
+    "!GIANT CONTINENT"
+   ]
+  },
+  {
+   "say": "And one day would last a whole year: six months of daylight, then six months of night.",
+   "pic": "earth_half",
+   "words": [
+    "1 DAY =",
+    "!1 YEAR"
+   ]
+  },
+  {
+   "say": "Would you live on the giant continent? Follow Premium Shortiez for more what ifs.",
+   "pic": "question",
+   "words": [
+    "WOULD YOU",
+    "LIVE THERE?"
+   ]
+  }
+ ]
+}

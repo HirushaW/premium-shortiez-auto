@@ -1,0 +1,63 @@
+{
+ "id": "s89-google-backrub",
+ "series": "EF",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "Google's first name was BackRub.",
+   "pic": "question",
+   "words": [
+    "GOOGLE WAS",
+    "!BACKRUB"
+   ]
+  },
+  {
+   "say": "In 1996, two Stanford students, Larry Page and Sergey Brin, built a search engine that ranked pages by the links pointing to them.",
+   "pic": "magnifier",
+   "words": [
+    "1996",
+    "STANFORD"
+   ]
+  },
+  {
+   "say": "They called it BackRub, because it read the web's backlinks.",
+   "pic": "graph_up",
+   "words": [
+    "BACK",
+    "LINKS"
+   ]
+  },
+  {
+   "say": "In 1997 they renamed it Google, a play on googol, the number one followed by a hundred zeros.",
+   "pic": "question",
+   "words": [
+    "1 + 100",
+    "ZEROS"
+   ]
+  },
+  {
+   "say": "The idea was to organise a huge amount of information on the web.",
+   "pic": "newspaper",
+   "words": [
+    "HUGE",
+    "AMOUNTS"
+   ]
+  },
+  {
+   "say": "Google was founded as a company in September 1998, in a rented garage in California.",
+   "pic": "house_fly",
+   "words": [
+    "1998",
+    "A GARAGE"
+   ]
+  },
+  {
+   "say": "From BackRub to a verb. Follow for more empire files.",
+   "pic": "graph_up",
+   "words": [
+    "JUST",
+    "GOOGLE IT"
+   ]
+  }
+ ]
+}

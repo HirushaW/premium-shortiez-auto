@@ -1,0 +1,63 @@
+{
+ "id": "s130-mummy-70-days",
+ "series": "HU",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "If you were a mummy-maker in ancient Egypt, here's your job for the next seventy days.",
+   "pic": "pyramid",
+   "words": [
+    "70",
+    "!DAYS"
+   ]
+  },
+  {
+   "say": "Embalmers made a mummy slowly, and the whole process took around seventy days.",
+   "pic": "stopwatch_plain",
+   "words": [
+    "ABOUT",
+    "70 DAYS"
+   ]
+  },
+  {
+   "say": "They pulled the brain out through the nose, using a long hook.",
+   "pic": "magnifier",
+   "words": [
+    "THROUGH",
+    "THE NOSE"
+   ]
+  },
+  {
+   "say": "The liver, lungs, stomach and intestines were removed and stored in special jars.",
+   "pic": "amphora",
+   "words": [
+    "ORGANS",
+    "IN JARS"
+   ]
+  },
+  {
+   "say": "The heart was usually left inside, because Egyptians believed you'd need it in the afterlife.",
+   "pic": "boston_heart",
+   "words": [
+    "KEEP",
+    "THE HEART"
+   ]
+  },
+  {
+   "say": "The body was packed with natron salt to dry it, then wrapped in linen.",
+   "pic": "desert",
+   "words": [
+    "NATRON",
+    "!SALT"
+   ]
+  },
+  {
+   "say": "Still want that job?",
+   "pic": "question",
+   "words": [
+    "STILL",
+    "WANT IT?"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "id": "s21-celeste-warm-tea",
+ "series": "FS",
+ "format": "9:16",
+ "look": {
+  "sheets": [
+   "cream",
+   "ink",
+   "marigold",
+   "cream",
+   "vermilion",
+   "ink"
+  ]
+ },
+ "stations": [
+  {
+   "say": "The most famous detail of the Mary Celeste ghost ship never happened.",
+   "pic": "ghost_ship",
+   "words": [
+    "IT NEVER",
+    "!HAPPENED"
+   ]
+  },
+  {
+   "say": "You've probably heard it: tea still warm in the cups, breakfast on the table, as if the crew vanished mid-meal.",
+   "pic": "book_doyle",
+   "words": [
+    "WARM TEA?",
+    "BREAKFAST?"
+   ]
+  },
+  {
+   "say": "That comes from a short story, published in 1884 without the author's name.",
+   "pic": "book_doyle",
+   "words": [
+    "1884",
+    "A SHORT STORY"
+   ]
+  },
+  {
+   "say": "The writer was a young doctor named Arthur Conan Doyle. A few years later, he created Sherlock Holmes.",
+   "pic": "book_doyle",
+   "words": [
+    "ARTHUR",
+    "!CONAN DOYLE"
+   ]
+  },
+  {
+   "say": "Many readers took his story as fact. The invented details stuck.",
+   "pic": "question",
+   "words": [
+    "FICTION",
+    "BECAME FACT"
+   ]
+  },
+  {
+   "say": "The real ship was wet, untidy, and abandoned in a hurry. Her lifeboat and navigation instruments were gone.",
+   "pic": "lifeboat",
+   "words": [
+    "THE REAL SHIP",
+    "WAS A MESS"
+   ]
+  },
+  {
+   "say": "So, no warm tea. Just a mystery that a famous writer made even stranger. Follow for more.",
+   "pic": "check_stamp",
+   "words": [
+    "NO",
+    "!WARM TEA"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "id": "s110-lake-peigneur",
+ "series": "FS",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "In 1980, a whole lake in Louisiana drained down a hole in just a few hours.",
+   "pic": "ground_crack",
+   "words": [
+    "LAKE",
+    "!GONE"
+   ]
+  },
+  {
+   "say": "An oil rig was drilling in Lake Peigneur. Right under it was a salt mine.",
+   "pic": "oil_platform",
+   "words": [
+    "OIL RIG",
+    "SALT MINE"
+   ]
+  },
+  {
+   "say": "The drill punched through the roof of the mine, and the lake started pouring in.",
+   "pic": "ground_crack",
+   "words": [
+    "DRILL",
+    "!THROUGH"
+   ]
+  },
+  {
+   "say": "A giant whirlpool pulled down the rig, eleven barges and a tugboat.",
+   "pic": "anchor",
+   "words": [
+    "11",
+    "BARGES"
+   ]
+  },
+  {
+   "say": "Every miner underground got out alive. And nine barges later popped back up.",
+   "pic": "check_stamp",
+   "words": [
+    "ALL",
+    "ESCAPED"
+   ]
+  },
+  {
+   "say": "The canal to the sea ran backwards, making a waterfall about fifty metres tall.",
+   "pic": "mountains",
+   "words": [
+    "50 M",
+    "!WATERFALL"
+   ]
+  },
+  {
+   "say": "The lake refilled, now with salt water. A lake that once drained down a hole.",
+   "pic": "question",
+   "words": [
+    "DOWN",
+    "A HOLE"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{"id": "l01-7-mysteries-solved", "series": "FS", "format": "16:9", "columns": 3,
+ "chapters": [
+ {"title": "Intro", "stations": [
+  {"say": "Some mysteries last for centuries. Rocks that move on their own. Monster waves. A sound from the deep that nobody could explain.", "pic": "question", "words": ["MYSTERIES", "THAT LASTED", "CENTURIES"]},
+  {"say": "But every so often, someone finally finds the answer.", "pic": "magnifier", "words": ["THEN SOMEONE", "!SOLVED THEM"]},
+  {"say": "Here are seven mysteries that were finally solved. And in most cases, the answer is stranger than the legend.", "pic": "check_stamp", "words": ["!7 MYSTERIES", "FINALLY SOLVED"]}
+ ]},
+ {"title": "7. The sailing stones of Death Valley", "stations": [
+  {"say": "Number seven. The rocks that move by themselves.", "words": ["!#7", "ROCKS THAT", "MOVE"], "props": [{"type": "icon", "kind": "star", "d": 90, "x": 1500, "y": 760, "rt": 0.4}]},
+  {"say": "In Death Valley, California, there's a dried-up lake bed called Racetrack Playa. It's flat, cracked, and almost perfectly empty.", "pic": "desert", "words": ["RACETRACK", "PLAYA"]},
+  {"say": "Except for the rocks. Hundreds of them, some heavier than a person, each with a long trail behind it, as if it had been dragged across the mud.", "pic": "stone_trail", "words": ["ROCKS", "WITH TRAILS"]},
+  {"say": "Some trails run straight. Others curve, zigzag, or run side by side, as if the rocks were travelling together.", "pic": "stone_trail", "words": ["CURVES", "ZIGZAGS", "SIDE BY SIDE"]},
+  {"say": "For most of the twentieth century, people argued about it. Magnetic fields. Hurricane winds. Pranksters. Even aliens.", "pic": "question", "words": ["MAGNETS?", "PRANKS?", "ALIENS?"]},
+  {"say": "The problem was simple. In all those years, nobody had ever seen one move.", "pic": "magnifier", "words": ["NOBODY", "SAW ONE MOVE"]},
+  {"say": "In 2011, a team led by cousins Richard and James Norris set out to change that. With the park's permission, they placed rocks fitted with GPS trackers on the playa, along with a weather station and time-lapse cameras.", "pic": "stone", "words": ["GPS", "+ CAMERAS"]},
+  {"say": "They thought it might take years. Instead, on the twentieth of December 2013, they got lucky.", "pic": "desert", "words": ["20 DEC", "!2013"]},
+  {"say": "Rain and snowmelt had formed a shallow pond on the playa. On cold nights, its surface froze into a sheet of ice just a few millimetres thick.", "pic": "ice_panes", "words": ["A FEW MM", "OF ICE"]},
+  {"say": "On sunny mornings, the ice cracked into large floating panes. And a light breeze, nothing like a hurricane, pushed those panes across the water.", "pic": "wind", "words": ["A LIGHT", "!BREEZE"]},
+  {"say": "The panes shoved the rocks across the soft mud underneath, at a few metres per minute. Over that winter, some rocks travelled more than two hundred metres.", "pic": "stone_trail", "words": ["200+ METRES"]},
+  {"say": "The study was published in 2014. The answer wasn't magic. It was ice, sun and wind, all lining up just right.", "pic": "check_stamp", "words": ["ICE + SUN", "+ WIND"]}
+ ]},
+ {"title": "6. The Bloop", "stations": [
+  {"say": "Number six. The Bloop.", "words": ["!#6", "THE BLOOP"], "props": [{"type": "icon", "kind": "dot", "d": 70, "x": 1450, "y": 780, "rt": 0.4}]},
+  {"say": "In 1997, underwater microphones in the Pacific Ocean picked up a sound unlike anything scientists had heard before.", "pic": "hydrophone", "words": ["1997", "A SOUND FROM", "THE DEEP"]},
+  {"say": "It was extremely loud and very low, and it was picked up by sensors more than five thousand kilometres apart.", "pic": "soundwave", "words": ["HEARD", "5,000 KM", "APART"]},
+  {"say": "Scientists at the US agency NOAA gave it a nickname. The Bloop.", "pic": "soundwave", "words": ["!THE BLOOP"]},
+  {"say": "Its pitch rose quickly, a little like sounds made by animals. But it was far louder than any animal known.", "pic": "question", "words": ["LOUDER THAN", "ANY ANIMAL"]},
+  {"say": "The internet filled in the gaps. A giant unknown sea creature, maybe. Some fans even noticed it came from not far from where the horror writer H. P. Lovecraft placed his sunken monster city.", "pic": "book_doyle", "words": ["A SEA", "!MONSTER?"]},
+  {"say": "The real answer took years of listening. NOAA's team recorded more sounds like it, and traced them to the ice around Antarctica.", "pic": "iceberg", "words": ["TRACED TO", "ANTARCTICA"]},
+  {"say": "The Bloop was an icequake: a huge iceberg cracking and breaking apart. When ice that big fractures, the sound can travel across an entire ocean.", "pic": "iceberg", "words": ["!ICEQUAKE"]},
+  {"say": "Not a monster. Just the sound of Antarctica's ice, breaking.", "pic": "check_stamp", "words": ["SOLVED"]}
+ ]},
+ {"title": "5. Blood Falls", "stations": [
+  {"say": "Number five. Blood Falls.", "words": ["!#5", "BLOOD FALLS"], "props": [{"type": "icon", "kind": "dot", "d": 70, "x": 1450, "y": 780, "rt": 0.4}]},
+  {"say": "In 1911, a geologist exploring Antarctica found something shocking: a red stream pouring out of a white glacier.", "pic": "blood_falls", "words": ["1911", "A RED", "WATERFALL"]},
+  {"say": "His name was Griffith Taylor, and the glacier was later named after him. The red stain became known as Blood Falls.", "pic": "blood_falls", "words": ["!BLOOD FALLS"]},
+  {"say": "Early explorers guessed that red algae were colouring the ice. It was a sensible guess. It was also wrong.", "pic": "question", "words": ["RED ALGAE?", "NOPE"]},
+  {"say": "The real source is hidden under the glacier: a pool of ancient, salty water, sealed beneath the ice for well over a million years.", "pic": "iceberg", "words": ["SEALED", "1,000,000+", "YEARS"]},
+  {"say": "It's so salty that it stays liquid far below freezing. And it's loaded with iron.", "pic": "blood_falls", "words": ["SALTY", "+ IRON"]},
+  {"say": "When that water seeps out and meets the air, the iron reacts with oxygen. In other words, it rusts. That's the red.", "pic": "blood_falls", "words": ["IT", "!RUSTS"]},
+  {"say": "In 2017, radar surveys traced the salty water's path through the glacier. And in 2023, researchers found the iron is carried in tiny particles, far smaller than a red blood cell.", "pic": "magnifier", "words": ["MAPPED", "BY RADAR"]},
+  {"say": "Even stranger, microbes live in that dark, salty water, with no sunlight and very little oxygen. The waterfall of blood is really a waterfall of rust, with life inside it.", "pic": "dna", "words": ["LIFE", "IN THE DARK"]}
+ ]},
+ {"title": "4. The monster waves", "stations": [
+  {"say": "Number four. The monster waves.", "words": ["!#4", "MONSTER WAVES"], "props": [{"type": "icon", "kind": "dot", "d": 70, "x": 1450, "y": 780, "rt": 0.4}]},
+  {"say": "For centuries, sailors told stories of giant waves that came out of nowhere: walls of water on otherwise ordinary days.", "pic": "rogue_wave", "words": ["GIANT", "!WAVES"]},
+  {"say": "Scientists were sceptical. Their models said waves that big should almost never happen. Many assumed the sailors were exaggerating.", "pic": "question", "words": ["JUST", "SAILORS' TALES?"]},
+  {"say": "Then came the first of January 1995, at the Draupner gas platform in the North Sea, off the coast of Norway.", "pic": "oil_platform", "words": ["1 JAN 1995", "DRAUPNER"]},
+  {"say": "A laser on the platform was measuring waves during a storm. Most of the waves around it were about twelve metres high.", "pic": "oil_platform", "words": ["~12 METRE", "WAVES"]},
+  {"say": "Then one wave hit that was twenty five point six metres tall. About as high as an eight storey building.", "pic": "rogue_wave", "words": ["!25.6 METRES"]},
+  {"say": "The platform survived with only minor damage. And for the first time, there was hard proof that rogue waves are real.", "pic": "check_stamp", "words": ["HARD", "PROOF"]},
+  {"say": "Since then, satellites have shown they're more common than anyone thought, and they may explain some ships that vanished without a trace.", "pic": "ship", "words": ["MORE COMMON", "THAN WE THOUGHT"]}
+ ]},
+ {"title": "3. The king under the car park", "stations": [
+  {"say": "Number three. The king under the car park.", "words": ["!#3", "THE LOST KING"], "props": [{"type": "icon", "kind": "dot", "d": 70, "x": 1450, "y": 780, "rt": 0.4}]},
+  {"say": "In 1485, King Richard the Third of England was killed at the Battle of Bosworth. He was the last English king to die in battle.", "pic": "crown", "words": ["1485", "RICHARD III"]},
+  {"say": "His body was taken to Leicester and buried in a friary church. Decades later the friary was torn down, and the grave was lost.", "pic": "crown", "words": ["THE GRAVE", "!WAS LOST"]},
+  {"say": "For more than five hundred years, nobody knew where the king lay. One story even claimed his bones had been thrown into a river.", "pic": "question", "words": ["500+ YEARS", "MISSING"]},
+  {"say": "Then a writer named Philippa Langley became convinced he was still there, under a council car park in Leicester.", "pic": "car_park", "words": ["UNDER A", "!CAR PARK"]},
+  {"say": "As she tells it, she stood near a letter R painted on the tarmac and felt certain. In 2012, a University of Leicester team began to dig.", "pic": "car_park", "words": ["R MARKS", "THE SPOT?"]},
+  {"say": "On the very first day, they found human leg bones.", "pic": "skeleton_dig", "words": ["DAY ONE:", "!BONES"]},
+  {"say": "The skeleton had a strongly curved spine, and wounds to the skull that fit death in battle.", "pic": "skeleton_dig", "words": ["CURVED SPINE", "BATTLE WOUNDS"]},
+  {"say": "In 2013, DNA compared with living descendants of Richard's family confirmed it. The lost king had been found.", "pic": "dna", "words": ["DNA", "!MATCH"]},
+  {"say": "In 2015, he was reburied in Leicester Cathedral, right next to the car park where he had lain for five centuries.", "pic": "crown", "words": ["REBURIED", "2015"]}
+ ]},
+ {"title": "2. The iceman's last day", "stations": [
+  {"say": "Number two. The iceman's last day.", "words": ["!#2", "THE ICEMAN"], "props": [{"type": "icon", "kind": "dot", "d": 70, "x": 1450, "y": 780, "rt": 0.4}]},
+  {"say": "In September 1991, two hikers in the Alps, near the border between Austria and Italy, spotted a body in the melting ice.", "pic": "mountains", "words": ["1991", "A BODY", "IN THE ICE"]},
+  {"say": "They assumed it was a climber who had died recently. He turned out to be about five thousand three hundred years old.", "pic": "mountains", "words": ["!5,300", "YEARS OLD"]},
+  {"say": "Scientists named him Otzi, after the Otztal Alps where he was found. He is Europe's oldest known natural mummy.", "pic": "mountains", "words": ["OTZI", "THE ICEMAN"]},
+  {"say": "He had a copper axe, a bow and arrows, his clothes, and even his last meal still in his stomach. But how did he die?", "pic": "arrowhead", "words": ["COPPER AXE", "+ ARROWS"]},
+  {"say": "For ten years, many assumed he had simply frozen to death, caught out by a mountain storm.", "pic": "mountains", "words": ["FROZE", "TO DEATH?"]},
+  {"say": "Then, in 2001, an X-ray revealed something everyone had missed: a stone arrowhead buried in his left shoulder.", "pic": "xray", "words": ["AN ARROWHEAD", "IN HIS SHOULDER"]},
+  {"say": "It had torn a major artery. He likely bled to death quickly. Europe's oldest mummy was the victim of a five thousand year old murder.", "pic": "arrowhead", "words": ["!MURDERED"]}
+ ]},
+ {"title": "1. The lost ship Endurance", "stations": [
+  {"say": "And number one. The lost ship Endurance.", "words": ["!#1", "ENDURANCE"], "props": [{"type": "icon", "kind": "star", "d": 90, "x": 1450, "y": 780, "rt": 0.4}]},
+  {"say": "In 1915, the explorer Ernest Shackleton's ship, the Endurance, was trapped and crushed by sea ice in Antarctica's Weddell Sea.", "pic": "ship_ice", "words": ["1915", "TRAPPED", "IN ICE"]},
+  {"say": "She sank in November 1915. Incredibly, all twenty eight men survived, after one of the greatest survival journeys in history.", "pic": "lifeboat", "words": ["ALL 28", "!SURVIVED"]},
+  {"say": "But the ship was gone, about three kilometres down, under some of the most ice-choked water on Earth. Many said she would never be found.", "pic": "ship_ice", "words": ["3 KM DOWN", "UNDER THE ICE"]},
+  {"say": "Her captain, Frank Worsley, had recorded where she sank, using a sextant and the sun and stars.", "pic": "compass", "words": ["FRANK", "WORSLEY"]},
+  {"say": "In 2022, the Endurance22 expedition sent underwater robots beneath the ice to search.", "pic": "iceberg", "words": ["2022", "UNDERWATER", "ROBOTS"]},
+  {"say": "On the fifth of March 2022, they found her, three thousand and eight metres down, only about six kilometres from Worsley's position.", "pic": "ship_wreck", "words": ["!FOUND", "3,008 M DOWN"]},
+  {"say": "She was in remarkable condition. The name, Endurance, was still clear across her stern.", "pic": "ship_wreck", "words": ["NAME", "STILL READABLE"]},
+  {"say": "And the date she was found? Exactly one hundred years after Shackleton's funeral.", "pic": "check_stamp", "words": ["100 YEARS", "TO THE DAY"]}
+ ]},
+ {"title": "The truth is stranger", "stations": [
+  {"say": "Seven mysteries. Seven real answers. And almost every time, the truth was stranger than the legend.", "pic": "check_stamp", "words": ["THE TRUTH", "IS STRANGER"]},
+  {"say": "Which one surprised you most? Tell us in the comments.", "pic": "question", "words": ["WHICH ONE?", "COMMENT BELOW"]},
+  {"say": "And if you want the full story of the most famous ghost ship of all, the Mary Celeste, that's our next video. Subscribe to Premium Shortiez so you don't miss it.", "pic": "ghost_ship", "words": ["NEXT:", "!MARY CELESTE"]},
+  {"say": "", "hold": 3, "pic": "play_badge", "words": ["SUBSCRIBE"]}
+ ]}
+ ]}

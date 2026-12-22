@@ -1,0 +1,73 @@
+{
+ "id": "s22-celeste-answer",
+ "series": "FS",
+ "format": "9:16",
+ "look": {
+  "sheets": [
+   "ink",
+   "teal",
+   "cream",
+   "indigo",
+   "ink",
+   "cream"
+  ]
+ },
+ "stations": [
+  {
+   "say": "Ten people vanished from the Mary Celeste in 1872. Here's the most likely reason.",
+   "pic": "ghost_ship",
+   "words": [
+    "10 PEOPLE",
+    "!VANISHED"
+   ]
+  },
+  {
+   "say": "The ship's pump had been taken apart. It was probably blocked, so the crew couldn't easily tell how much water they were taking on.",
+   "pic": "pump",
+   "words": [
+    "THE PUMP",
+    "!WAS BROKEN"
+   ]
+  },
+  {
+   "say": "A sounding rod lay on deck, as if someone had been measuring the water by hand. And land was in sight: the island of Santa Maria.",
+   "pic": "map_azores",
+   "words": [
+    "LAND",
+    "IN SIGHT"
+   ]
+  },
+  {
+   "say": "So the captain, with his wife and baby daughter aboard, took the sextant, the clock and the papers, and put everyone in the lifeboat.",
+   "pic": "lifeboat",
+   "words": [
+    "ABANDON",
+    "!SHIP"
+   ]
+  },
+  {
+   "say": "A heavy rope was found broken, trailing behind the ship. It may have tied the lifeboat to the Mary Celeste.",
+   "pic": "rope",
+   "words": [
+    "A BROKEN",
+    "TOW ROPE?"
+   ]
+  },
+  {
+   "say": "If it snapped in rough seas, the ship sailed away without them. She never sank. They were never seen again.",
+   "pic": "ghost_ship",
+   "words": [
+    "SHE NEVER",
+    "SANK"
+   ]
+  },
+  {
+   "say": "No monsters. Just a terrible decision on bad information. Full story on our channel.",
+   "pic": "check_stamp",
+   "words": [
+    "THE MOST",
+    "LIKELY ANSWER"
+   ]
+  }
+ ]
+}

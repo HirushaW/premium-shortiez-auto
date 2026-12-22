@@ -1,0 +1,62 @@
+{
+ "id": "s97-pharos-found",
+ "series": "FS",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "One of the Seven Wonders of the Ancient World vanished into the sea. Then divers found it.",
+   "pic": "lighthouse",
+   "words": [
+    "A LOST",
+    "!WONDER"
+   ]
+  },
+  {
+   "say": "The Lighthouse of Alexandria, in Egypt, was built around 280 BC. It may have stood over a hundred metres tall.",
+   "pic": "lighthouse",
+   "words": [
+    "~280 BC",
+    "100 M+"
+   ]
+  },
+  {
+   "say": "For centuries it guided ships into the harbour.",
+   "pic": "ship",
+   "words": [
+    "GUIDING",
+    "SHIPS"
+   ]
+  },
+  {
+   "say": "Then a series of earthquakes damaged it, and by the 1300s, it had fallen into ruin.",
+   "pic": "ground_crack",
+   "words": [
+    "EARTH",
+    "QUAKES"
+   ]
+  },
+  {
+   "say": "Where did it go? In 1994, French archaeologists diving in Alexandria's harbour found huge stone blocks and statues on the seabed.",
+   "pic": "magnifier",
+   "words": [
+    "1994",
+    "DIVERS"
+   ]
+  },
+  {
+   "say": "Many are thought to be pieces of the lighthouse, lying where they fell.",
+   "pic": "anchor",
+   "words": [
+    "ON THE",
+    "!SEABED"
+   ]
+  },
+  {
+   "say": "A lost wonder, found under water. Follow for more mysteries, finally solved.",
+   "pic": "check_stamp",
+   "words": [
+    "SOLVED"
+   ]
+  }
+ ]
+}

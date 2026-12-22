@@ -1,0 +1,63 @@
+{
+ "id": "s71-sun-basketball",
+ "series": "WI",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "What if the Sun was shrunk down to the size of a basketball?",
+   "pic": "sun",
+   "words": [
+    "SUN =",
+    "!BASKETBALL"
+   ]
+  },
+  {
+   "say": "The Sun is about a hundred and nine times wider than Earth.",
+   "pic": "earth",
+   "words": [
+    "109x",
+    "WIDER"
+   ]
+  },
+  {
+   "say": "So next to a basketball Sun, Earth would be a tiny dot, about two millimetres across.",
+   "pic": "earth",
+   "words": [
+    "EARTH:",
+    "~2 MM"
+   ]
+  },
+  {
+   "say": "And you'd have to put that dot about twenty six metres away.",
+   "pic": "orbit_line",
+   "words": [
+    "26",
+    "METRES"
+   ]
+  },
+  {
+   "say": "Jupiter would be the size of a big marble, more than a hundred and thirty metres away.",
+   "pic": "orbit_line",
+   "words": [
+    "JUPITER:",
+    "130 M+"
+   ]
+  },
+  {
+   "say": "The nearest star? Another basketball about seven thousand kilometres away.",
+   "pic": "galaxy",
+   "words": [
+    "NEXT STAR:",
+    "!7,000 KM"
+   ]
+  },
+  {
+   "say": "Space is mostly empty space. Follow for more what ifs.",
+   "pic": "earth",
+   "words": [
+    "WHAT",
+    "!IF?"
+   ]
+  }
+ ]
+}

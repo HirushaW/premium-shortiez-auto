@@ -1,0 +1,62 @@
+{
+ "id": "s28-tunguska",
+ "series": "FS",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "In 1908, something flattened eighty million trees in Siberia. And left no crater.",
+   "pic": "fallen_trees",
+   "words": [
+    "80 MILLION",
+    "!TREES"
+   ]
+  },
+  {
+   "say": "On the morning of the thirtieth of June, a huge explosion lit up the sky over the Tunguska River.",
+   "pic": "fireball",
+   "words": [
+    "30 JUNE",
+    "1908"
+   ]
+  },
+  {
+   "say": "Trees were knocked flat across more than two thousand square kilometres, all pointing away from one spot.",
+   "pic": "fallen_trees",
+   "words": [
+    "2,000+ KM\u00b2",
+    "FLATTENED"
+   ]
+  },
+  {
+   "say": "The first scientific expedition, led by Leonid Kulik, only reached the site in 1927. He expected a giant crater. There was none.",
+   "pic": "magnifier",
+   "words": [
+    "NO",
+    "!CRATER"
+   ]
+  },
+  {
+   "say": "Today, most scientists agree: a space rock, an asteroid or a comet, exploded in the air, several kilometres above the ground.",
+   "pic": "fireball",
+   "words": [
+    "AN",
+    "!AIRBURST"
+   ]
+  },
+  {
+   "say": "The blast hit the forest, but the rock itself broke apart before it ever touched the ground.",
+   "pic": "fallen_trees",
+   "words": [
+    "IT NEVER",
+    "HIT THE GROUND"
+   ]
+  },
+  {
+   "say": "The biggest impact event in recorded history, and almost nobody saw it. Follow for more mysteries, finally solved.",
+   "pic": "check_stamp",
+   "words": [
+    "SOLVED"
+   ]
+  }
+ ]
+}

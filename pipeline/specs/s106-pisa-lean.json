@@ -1,0 +1,60 @@
+{
+ "id": "s106-pisa-lean",
+ "series": "HU",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "The Leaning Tower of Pisa started leaning before it was even finished.",
+   "pic": "city_ruin",
+   "words": [
+    "PISA",
+    "!LEANS"
+   ]
+  },
+  {
+   "say": "Work began in 1173. By the third floor, the soft ground under one side was sinking.",
+   "pic": "ground_crack",
+   "words": [
+    "SOFT",
+    "GROUND"
+   ]
+  },
+  {
+   "say": "Wars stopped the building for almost a hundred years, which let the soil settle.",
+   "pic": "ground_crack",
+   "words": [
+    "~100 YEAR",
+    "PAUSE"
+   ]
+  },
+  {
+   "say": "It was finished in 1372, still leaning, and it kept tilting for centuries.",
+   "pic": "scales",
+   "words": [
+    "1372"
+   ]
+  },
+  {
+   "say": "By 1990 it leaned about five and a half degrees.",
+   "pic": "scales",
+   "words": [
+    "5.5\u00b0"
+   ]
+  },
+  {
+   "say": "In 1990 it closed. Engineers removed soil from under the high side and pulled it back about forty five centimetres.",
+   "pic": "magnifier",
+   "words": [
+    "-45 CM"
+   ]
+  },
+  {
+   "say": "So it still leans. It just won't fall, not for a long time.",
+   "pic": "city_ruin",
+   "words": [
+    "STILL",
+    "LEANING"
+   ]
+  }
+ ]
+}

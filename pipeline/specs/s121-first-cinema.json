@@ -1,0 +1,63 @@
+{
+ "id": "s121-first-cinema",
+ "series": "HU",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "On the twenty eighth of December 1895, people paid to watch a movie for the first time.",
+   "pic": "film_roll",
+   "words": [
+    "28 DEC",
+    "!1895"
+   ]
+  },
+  {
+   "say": "The Lumiere brothers rented a room under a cafe in Paris.",
+   "pic": "popcorn",
+   "words": [
+    "LUMIERE",
+    "BROTHERS"
+   ]
+  },
+  {
+   "say": "Their machine, the Cinematographe, was a camera and a projector in one box.",
+   "pic": "camera_plain",
+   "words": [
+    "CAMERA +",
+    "PROJECTOR"
+   ]
+  },
+  {
+   "say": "They showed ten short films. Each was less than a minute long.",
+   "pic": "stopwatch_plain",
+   "words": [
+    "10 FILMS",
+    "<1 MIN"
+   ]
+  },
+  {
+   "say": "The first showed workers walking out of their factory.",
+   "pic": "family",
+   "words": [
+    "WORKERS",
+    "LEAVING"
+   ]
+  },
+  {
+   "say": "Only a few dozen people came that night. Within weeks, crowds queued down the street.",
+   "pic": "graph_up",
+   "words": [
+    "HUGE",
+    "!QUEUES"
+   ]
+  },
+  {
+   "say": "Every film you watch goes back to that night, the twenty eighth of December 1895.",
+   "pic": "film_roll",
+   "words": [
+    "28 DEC",
+    "1895"
+   ]
+  }
+ ]
+}

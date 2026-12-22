@@ -1,0 +1,63 @@
+{
+ "id": "s107-lego-near-bankrupt",
+ "series": "EF",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "In 2003, LEGO was losing so much money it nearly went bankrupt.",
+   "pic": "graph_down",
+   "words": [
+    "LEGO",
+    "!IN TROUBLE"
+   ]
+  },
+  {
+   "say": "The company started in 1932, when a Danish carpenter made wooden toys in Billund.",
+   "pic": "house_fly",
+   "words": [
+    "1932",
+    "BILLUND"
+   ]
+  },
+  {
+   "say": "The name comes from leg godt. Danish for play well.",
+   "pic": "family",
+   "words": [
+    "LEG",
+    "GODT"
+   ]
+  },
+  {
+   "say": "In 1949 it started making plastic bricks.",
+   "pic": "family",
+   "words": [
+    "1949",
+    "BRICKS"
+   ]
+  },
+  {
+   "say": "But by the early 2000s, it had too many products and theme parks, and the losses piled up.",
+   "pic": "money",
+   "words": [
+    "HUGE",
+    "LOSSES"
+   ]
+  },
+  {
+   "say": "A new boss cut back and went back to the bricks.",
+   "pic": "check_stamp",
+   "words": [
+    "BACK TO",
+    "!BRICKS"
+   ]
+  },
+  {
+   "say": "About ten years later, it was the biggest toy company in the world. After nearly going bankrupt.",
+   "pic": "graph_up",
+   "words": [
+    "#1",
+    "TOY MAKER"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "s113-carrington-event",
+ "series": "FS",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "In 1859, the Sun hit Earth so hard that telegraph wires threw sparks.",
+   "pic": "sun",
+   "words": [
+    "1859",
+    "!SOLAR STORM"
+   ]
+  },
+  {
+   "say": "On the first of September, astronomer Richard Carrington saw a blinding flash on the Sun.",
+   "pic": "magnifier",
+   "words": [
+    "A FLASH",
+    "ON THE SUN"
+   ]
+  },
+  {
+   "say": "The next day, a huge storm from the Sun slammed into Earth's magnetic field.",
+   "pic": "earth_poles",
+   "words": [
+    "THE NEXT",
+    "DAY"
+   ]
+  },
+  {
+   "say": "Northern lights glowed as far south as the Caribbean.",
+   "pic": "galaxy",
+   "words": [
+    "AURORA",
+    "CARIBBEAN"
+   ]
+  },
+  {
+   "say": "Telegraph operators got electric shocks. Some lines kept working with the batteries unplugged.",
+   "pic": "telegraph",
+   "words": [
+    "SPARKS",
+    "!SHOCKS"
+   ]
+  },
+  {
+   "say": "A storm that big today could knock out power grids and satellites.",
+   "pic": "graph_down",
+   "words": [
+    "TODAY?",
+    "BLACKOUTS"
+   ]
+  },
+  {
+   "say": "And scientists say it will happen again. Just like 1859.",
+   "pic": "sun",
+   "words": [
+    "AGAIN?"
+   ]
+  }
+ ]
+}

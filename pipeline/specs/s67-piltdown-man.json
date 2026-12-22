@@ -1,0 +1,62 @@
+{
+ "id": "s67-piltdown-man",
+ "series": "FS",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "For forty years, scientists believed in a missing link that never existed.",
+   "pic": "skeleton_dig",
+   "words": [
+    "THE MISSING",
+    "!LINK"
+   ]
+  },
+  {
+   "say": "In 1912, Charles Dawson announced skull pieces and a jaw from a gravel pit at Piltdown, in England.",
+   "pic": "stone",
+   "words": [
+    "PILTDOWN",
+    "1912"
+   ]
+  },
+  {
+   "say": "It looked like a human brain case with an ape-like jaw. Many experts called it an early human.",
+   "pic": "question",
+   "words": [
+    "HUMAN",
+    "OR APE?"
+   ]
+  },
+  {
+   "say": "But as more real fossils turned up around the world, Piltdown fitted with none of them.",
+   "pic": "magnifier",
+   "words": [
+    "IT DIDN'T",
+    "FIT"
+   ]
+  },
+  {
+   "say": "In 1953, scientists tested it properly. The skull was human, the jaw came from an orangutan, and the teeth had been filed down and stained to look old.",
+   "pic": "magnifier",
+   "words": [
+    "A",
+    "!FAKE"
+   ]
+  },
+  {
+   "say": "A 2016 study found the pieces were most likely faked by one person, Dawson himself.",
+   "pic": "scales",
+   "words": [
+    "DAWSON",
+    "DID IT"
+   ]
+  },
+  {
+   "say": "One of science's biggest hoaxes. Follow for more mysteries, finally solved.",
+   "pic": "check_stamp",
+   "words": [
+    "SOLVED"
+   ]
+  }
+ ]
+}

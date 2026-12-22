@@ -1,0 +1,63 @@
+{
+ "id": "s29-dyatlov-pass",
+ "series": "FS",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "In 1959, nine hikers died in the Ural Mountains. Their tent was cut open from the inside.",
+   "pic": "tent",
+   "words": [
+    "CUT FROM",
+    "!THE INSIDE"
+   ]
+  },
+  {
+   "say": "The group, led by Igor Dyatlov, camped on a snowy slope on the night of the first of February.",
+   "pic": "mountains",
+   "words": [
+    "FEB",
+    "1959"
+   ]
+  },
+  {
+   "say": "Searchers later found the tent abandoned. The hikers had fled into the freezing dark, many without shoes.",
+   "pic": "tent",
+   "words": [
+    "NO",
+    "SHOES"
+   ]
+  },
+  {
+   "say": "For sixty years, people blamed everything: aliens, secret weapons, even a yeti.",
+   "pic": "question",
+   "words": [
+    "ALIENS?",
+    "A YETI?"
+   ]
+  },
+  {
+   "say": "In 2021, scientists Johan Gaume and Alexander Puzrin modelled the slope. They showed a small slab of snow could have broken loose and hit the tent.",
+   "pic": "avalanche",
+   "words": [
+    "A SLAB",
+    "!AVALANCHE"
+   ]
+  },
+  {
+   "say": "Fearing a bigger avalanche, the hikers cut their way out and ran downhill, into a night that was far too cold to survive.",
+   "pic": "avalanche",
+   "words": [
+    "THEY",
+    "RAN"
+   ]
+  },
+  {
+   "say": "No yeti. A small avalanche, and a terrible night. Follow for more mysteries, finally solved.",
+   "pic": "check_stamp",
+   "words": [
+    "THE MOST",
+    "LIKELY ANSWER"
+   ]
+  }
+ ]
+}

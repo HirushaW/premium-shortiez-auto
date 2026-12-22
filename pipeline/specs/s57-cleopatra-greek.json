@@ -1,0 +1,62 @@
+{
+ "id": "s57-cleopatra-greek",
+ "series": "HU",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "Cleopatra ruled Egypt. But her family wasn't Egyptian.",
+   "pic": "crown",
+   "words": [
+    "NOT",
+    "!EGYPTIAN"
+   ]
+  },
+  {
+   "say": "She came from the Ptolemies, a Greek speaking dynasty from Macedonia.",
+   "pic": "amphora",
+   "words": [
+    "THE",
+    "PTOLEMIES"
+   ]
+  },
+  {
+   "say": "They took over Egypt after Alexander the Great died, in 323 BC.",
+   "pic": "scutum",
+   "words": [
+    "323 BC"
+   ]
+  },
+  {
+   "say": "For about three hundred years, the royal family spoke Greek and ran Egypt from Alexandria.",
+   "pic": "city_ruin",
+   "words": [
+    "GREEK",
+    "SPEAKERS"
+   ]
+  },
+  {
+   "say": "The ancient writer Plutarch says Cleopatra was the first of her family to learn the Egyptian language.",
+   "pic": "book_doyle",
+   "words": [
+    "THE FIRST",
+    "TO LEARN"
+   ]
+  },
+  {
+   "say": "She was also the last ruler of the dynasty. After her death in 30 BC, Egypt became part of Rome.",
+   "pic": "crown",
+   "words": [
+    "THE",
+    "!LAST"
+   ]
+  },
+  {
+   "say": "Egypt's most famous queen, and a Greek. Follow for more history, unboxed.",
+   "pic": "pyramid",
+   "words": [
+    "HISTORY",
+    "UNBOXED"
+   ]
+  }
+ ]
+}

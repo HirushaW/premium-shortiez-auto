@@ -1,0 +1,12 @@
+{"id": "s01-sailing-stones", "series": "FS", "format": "9:16",
+ "stations": [
+  {"say": "These rocks crawl across a dry lake bed in Death Valley, leaving trails longer than a football field.", "pic": "stone_trail", "words": ["ROCKS THAT", "!MOVE", "BY THEMSELVES?"]},
+  {"say": "For decades, nobody ever saw one move. People blamed magnetism, freak winds, even aliens.", "pic": "question", "words": ["NOBODY", "SAW IT"], "note": "magnetism? aliens?"},
+  {"say": "So in 2011, two cousins, Richard and James Norris, fitted rocks with GPS trackers, and waited.", "pic": "stone", "words": ["GPS", "TRACKERS"]},
+  {"say": "On December the twentieth, 2013, they finally saw it happen.", "pic": "desert", "words": ["20 DEC", "!2013"]},
+  {"say": "Rain had made a shallow pond, and at night it froze into a sheet of ice just a few millimetres thick.", "pic": "ice_panes", "words": ["PAPER-THIN", "ICE"]},
+  {"say": "When the morning sun cracked it, a light breeze pushed huge floating panes of ice into the rocks.", "pic": "wind", "words": ["SUN", "+ LIGHT", "BREEZE"]},
+  {"say": "And the rocks slid, a few metres a minute. Too slow to notice, unless you were watching.", "pic": "stone_trail", "words": ["A FEW METRES", "A MINUTE"]},
+  {"say": "No aliens. Just ice, sun and wind. Mystery, finally solved.", "pic": "check_stamp", "words": ["FINALLY", "!SOLVED"]},
+  {"say": "Six more mysteries with real answers are in our full video. Follow Premium Shortiez for more.", "pic": "play_badge", "words": ["FOLLOW", "PREMIUM", "SHORTIEZ"], "pause": 0.6}
+ ]}
