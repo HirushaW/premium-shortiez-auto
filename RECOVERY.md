@@ -56,18 +56,18 @@ They only talk through files in `state/`. No laptop is involved.
 
 ## Go back to the stable version
 
-Stable versions are under **Releases** and never change: `stable-v1.0` is the first. This brings back the code but keeps `state/` and all Shorts written since:
+Stable versions are under **Releases** and never change: `stable-v1.1` is the newest (new look, picture posts, 3 Shorts a day); `stable-v1.0` is older and still has the old posting numbers. This brings back the code but keeps `state/` and all Shorts written since:
 
 ```bash
 git clone https://github.com/HirushaW/premium-shortiez-auto && cd premium-shortiez-auto
-git checkout stable-v1.0 -- .github autopost engine brand package.json package-lock.json requirements.txt BRAIN.md
-git checkout stable-v1.0 -- pipeline/build.py pipeline/ops pipeline/lib pipeline/v2   # from stable-v1.1 on, also pipeline/posts
-git commit -m "Back to stable-v1.0" && git push
+git checkout stable-v1.1 -- .github autopost engine brand package.json package-lock.json requirements.txt BRAIN.md
+git checkout stable-v1.1 -- pipeline/build.py pipeline/ops pipeline/lib pipeline/v2 pipeline/posts
+git commit -m "Back to stable-v1.1" && git push
 ```
 
 `git checkout <tag> -- folder` does not remove newer files, so newer scripts stay. A newer script that uses a scene added later may then fail to render; the brain has to rewrite it.
 
-**Mark a new stable version:** after a `render` run on main has passed and you have looked at the videos, open Actions > `snapshot` > Run workflow, and give it the next name, for example `stable-v1.1`.
+**Mark a new stable version:** after a `render` run on main has passed and you have looked at the videos, open Actions > `snapshot` > Run workflow, and give it the next name, for example `stable-v1.2`.
 
 ## Start the jobs by hand
 
