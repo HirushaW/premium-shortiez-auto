@@ -1,0 +1,52 @@
+{
+ "id": "s140-moon-drifting-away",
+ "series": "WI",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "The Moon is slowly leaving us, and we can measure it.",
+   "pic": "moon_dark",
+   "words": [
+    "IT'S",
+    "LEAVING"
+   ]
+  },
+  {
+   "say": "Astronauts left mirrors on the Moon. Scientists bounce lasers off them to time the trip.",
+   "pic": "moon_landing",
+   "words": [
+    "LASERS",
+    "AND MIRRORS"
+   ]
+  },
+  {
+   "say": "The answer: the Moon drifts away about three point eight centimetres every year.",
+   "pic": "orbit_line",
+   "words": [
+    "3.8 CM",
+    "A YEAR"
+   ]
+  },
+  {
+   "say": "That is roughly how fast your fingernails grow.",
+   "pic": "hanafuda",
+   "words": [
+    "FINGERNAILS"
+   ]
+  },
+  {
+   "say": "The push comes from ocean tides, which slowly steal energy from the Moon's orbit.",
+   "pic": "tidal_moon",
+   "words": [
+    "TIDES"
+   ]
+  },
+  {
+   "say": "So every total eclipse is a little rarer than the last. Look up while you can.",
+   "pic": "earth",
+   "words": [
+    "LOOK UP"
+   ]
+  }
+ ]
+}

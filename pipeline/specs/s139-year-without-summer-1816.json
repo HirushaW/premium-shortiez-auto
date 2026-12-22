@@ -1,0 +1,52 @@
+{
+ "id": "s139-year-without-summer-1816",
+ "series": "HU",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "Eighteen sixteen. Snow fell across New England in June.",
+   "pic": "iceberg",
+   "words": [
+    "SNOW IN",
+    "JUNE"
+   ]
+  },
+  {
+   "say": "Crops froze in the field. Harvests failed across Europe and North America.",
+   "pic": "wind",
+   "words": [
+    "HARVESTS",
+    "FAILED"
+   ]
+  },
+  {
+   "say": "The cause was a volcano on the other side of the planet.",
+   "pic": "volcano",
+   "words": [
+    "TAMBORA"
+   ]
+  },
+  {
+   "say": "Mount Tambora erupted in April eighteen fifteen, the biggest eruption in recorded history.",
+   "pic": "explosion",
+   "words": [
+    "APRIL",
+    "1815"
+   ]
+  },
+  {
+   "say": "Its ash and gas dimmed the sunlight, and global temperatures dropped by about half a degree.",
+   "pic": "sun_gone",
+   "words": [
+    "-0.5 DEGREES"
+   ]
+  },
+  {
+   "say": "That gloomy summer, a young writer named Mary Shelley stayed indoors and began Frankenstein.",
+   "pic": "book_doyle",
+   "words": [
+    "FRANKENSTEIN"
+   ]
+  }
+ ]
+}

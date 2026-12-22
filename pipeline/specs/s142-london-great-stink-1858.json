@@ -1,0 +1,54 @@
+{
+ "id": "s142-london-great-stink-1858",
+ "series": "HU",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "London, summer eighteen fifty eight. The Thames was an open sewer, and a heatwave cooked it.",
+   "pic": "ship",
+   "words": [
+    "LONDON",
+    "1858"
+   ]
+  },
+  {
+   "say": "The smell was so bad that Parliament hung soaked curtains over the windows.",
+   "pic": "telegraph",
+   "words": [
+    "PARLIAMENT",
+    "FLED"
+   ]
+  },
+  {
+   "say": "Lawmakers finally agreed to act, passing a sewer bill in just a few weeks.",
+   "pic": "scales",
+   "words": [
+    "ACTION"
+   ]
+  },
+  {
+   "say": "Engineer Joseph Bazalgette built hundreds of miles of sewers, using over three hundred million bricks.",
+   "pic": "pump",
+   "words": [
+    "300 MILLION",
+    "BRICKS"
+   ]
+  },
+  {
+   "say": "The sewers carried waste downriver, away from the city, and cleaner water came back.",
+   "pic": "newspaper",
+   "words": [
+    "CLEANER",
+    "RIVER"
+   ]
+  },
+  {
+   "say": "Parts of his system still work today.",
+   "pic": "city_ruin",
+   "words": [
+    "STILL",
+    "WORKING"
+   ]
+  }
+ ]
+}

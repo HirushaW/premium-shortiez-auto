@@ -1,0 +1,53 @@
+{
+ "id": "s134-roman-concrete-heals",
+ "series": "FS",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "Modern concrete lasts about a century. Roman concrete is still standing after two thousand years.",
+   "pic": "city_ruin",
+   "words": [
+    "2000",
+    "YEARS"
+   ]
+  },
+  {
+   "say": "For centuries nobody knew why. Everyone blamed a special volcanic ash.",
+   "pic": "stone",
+   "words": [
+    "THE ASH?"
+   ]
+  },
+  {
+   "say": "Then in twenty twenty three, an MIT team looked closer and found white chunks of lime inside the mix.",
+   "pic": "magnifier",
+   "words": [
+    "WHITE",
+    "LIME CHUNKS"
+   ]
+  },
+  {
+   "say": "Those chunks were not mistakes. The Romans mixed quicklime in hot.",
+   "pic": "fire",
+   "words": [
+    "HOT",
+    "MIXING"
+   ]
+  },
+  {
+   "say": "When a crack opens, water seeps in, dissolves the lime, and it hardens into new stone. The wall heals itself.",
+   "pic": "ground_crack",
+   "words": [
+    "SELF",
+    "HEALING"
+   ]
+  },
+  {
+   "say": "The recipe was never lost. We just misread it for two thousand years.",
+   "pic": "toga_figure",
+   "words": [
+    "SOLVED"
+   ]
+  }
+ ]
+}

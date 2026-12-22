@@ -1,0 +1,53 @@
+{
+ "id": "s143-pitch-drop-experiment",
+ "series": "HU",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "In nineteen twenty seven, a physicist poured hot pitch into a glass funnel and walked away.",
+   "pic": "stopwatch_plain",
+   "words": [
+    "1927"
+   ]
+  },
+  {
+   "say": "Pitch looks like a solid, but it is a liquid, roughly two hundred billion times thicker than water.",
+   "pic": "ice_panes",
+   "words": [
+    "SOLID?",
+    "LIQUID?"
+   ]
+  },
+  {
+   "say": "Three years later he cut the stem, and the pitch began to ooze. One drop falls about every decade.",
+   "pic": "pump",
+   "words": [
+    "1 DROP",
+    "PER DECADE"
+   ]
+  },
+  {
+   "say": "The ninth drop fell in April twenty fourteen. The experiment is now nearly a hundred years old.",
+   "pic": "hours_trade",
+   "words": [
+    "9TH DROP"
+   ]
+  },
+  {
+   "say": "And here is the twist. In all that time, no person has ever seen a drop actually fall.",
+   "pic": "camera_plain",
+   "words": [
+    "NEVER",
+    "SEEN"
+   ]
+  },
+  {
+   "say": "The most patient experiment on Earth keeps waiting.",
+   "pic": "magnifier",
+   "words": [
+    "STILL",
+    "WATCHING"
+   ]
+  }
+ ]
+}

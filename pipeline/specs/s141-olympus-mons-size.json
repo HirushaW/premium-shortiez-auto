@@ -1,0 +1,54 @@
+{
+ "id": "s141-olympus-mons-size",
+ "series": "WI",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "Mount Everest is about nine kilometres above sea level.",
+   "pic": "mountains",
+   "words": [
+    "EVEREST",
+    "9 KM"
+   ]
+  },
+  {
+   "say": "On Mars sits a volcano about twenty two kilometres high. That is nearly two and a half Everests.",
+   "pic": "volcano",
+   "words": [
+    "OLYMPUS",
+    "MONS"
+   ]
+  },
+  {
+   "say": "It is also huge sideways, about six hundred kilometres wide. That is roughly the size of Arizona.",
+   "pic": "desert",
+   "words": [
+    "600 KM",
+    "WIDE"
+   ]
+  },
+  {
+   "say": "Its slopes are so gentle you could walk up and barely notice you were climbing.",
+   "pic": "stone_trail",
+   "words": [
+    "GENTLE",
+    "SLOPE"
+   ]
+  },
+  {
+   "say": "So from the base you would never see the summit. The curve of the planet hides it.",
+   "pic": "earth",
+   "words": [
+    "HIDDEN",
+    "SUMMIT"
+   ]
+  },
+  {
+   "say": "It is the tallest known volcano in our solar system.",
+   "pic": "galaxy",
+   "words": [
+    "NUMBER 1"
+   ]
+  }
+ ]
+}

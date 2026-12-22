@@ -1,0 +1,54 @@
+{
+ "id": "s138-boston-molasses-wave",
+ "series": "HU",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "January fifteenth, nineteen nineteen. Boston's North End. A huge steel tank sat by the harbour.",
+   "pic": "barrel",
+   "words": [
+    "BOSTON",
+    "1919"
+   ]
+  },
+  {
+   "say": "It held about two point three million gallons of molasses.",
+   "pic": "pump",
+   "words": [
+    "2.3 MILLION",
+    "GALLONS"
+   ]
+  },
+  {
+   "say": "At lunchtime the tank burst with a bang. A wave about twenty five feet high rolled down the street.",
+   "pic": "tsunami",
+   "words": [
+    "25 FT",
+    "WAVE"
+   ]
+  },
+  {
+   "say": "It moved at roughly thirty five miles an hour, fast enough to knock buildings off their foundations.",
+   "pic": "wind",
+   "words": [
+    "35 MPH"
+   ]
+  },
+  {
+   "say": "Twenty one people died and about a hundred and fifty were hurt.",
+   "pic": "newspaper",
+   "words": [
+    "21",
+    "LOST"
+   ]
+  },
+  {
+   "say": "Cold molasses is thick and slow. That January morning it was neither.",
+   "pic": "rubber_boot",
+   "words": [
+    "STICKY",
+    "DISASTER"
+   ]
+  }
+ ]
+}

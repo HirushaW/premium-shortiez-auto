@@ -1,0 +1,53 @@
+{
+ "id": "s137-dancing-plague-1518",
+ "series": "HU",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "Strasbourg, July fifteen eighteen. A woman steps into the street and starts to dance.",
+   "pic": "float_person",
+   "words": [
+    "JULY",
+    "1518"
+   ]
+  },
+  {
+   "say": "Her name was Frau Troffea. She danced for days, with no music and no joy.",
+   "pic": "family",
+   "words": [
+    "FRAU",
+    "TROFFEA"
+   ]
+  },
+  {
+   "say": "Within a month, records say about four hundred people had joined her.",
+   "pic": "newspaper",
+   "words": [
+    "400",
+    "DANCERS"
+   ]
+  },
+  {
+   "say": "The city did not call a doctor. It built a stage and hired musicians.",
+   "pic": "tent",
+   "words": [
+    "A STAGE?"
+   ]
+  },
+  {
+   "say": "Historians still argue about the cause. Stress, hunger and fear are the leading ideas.",
+   "pic": "hours_trade",
+   "words": [
+    "STRESS",
+    "HUNGER"
+   ]
+  },
+  {
+   "say": "Be glad you were not there when the music started.",
+   "pic": "ghost_ship",
+   "words": [
+    "WHY?"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "s135-voynich-manuscript-age",
+ "series": "FS",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "There is a book in Yale's library that no one on Earth can read.",
+   "pic": "book_doyle",
+   "words": [
+    "NO ONE",
+    "CAN READ IT"
+   ]
+  },
+  {
+   "say": "It is called the Voynich manuscript. About two hundred and forty pages of strange plants and star charts.",
+   "pic": "magnifier",
+   "words": [
+    "240",
+    "PAGES"
+   ]
+  },
+  {
+   "say": "Some said it was a modern fake. So in two thousand nine, scientists tested the vellum.",
+   "pic": "stopwatch_plain",
+   "words": [
+    "TESTED"
+   ]
+  },
+  {
+   "say": "Radiocarbon dating put the pages between fourteen oh four and fourteen thirty eight.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "So it is real, and it is over five hundred years old. Its writing matches no known language.",
+   "pic": "cipher_grid",
+   "words": [
+    "NO KNOWN",
+    "LANGUAGE"
+   ]
+  },
+  {
+   "say": "We know when it was made. We still do not know what it says.",
+   "pic": "question",
+   "words": [
+    "STILL",
+    "UNREAD"
+   ]
+  }
+ ]
+}

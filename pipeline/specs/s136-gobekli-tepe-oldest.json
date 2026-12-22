@@ -1,0 +1,53 @@
+{
+ "id": "s136-gobekli-tepe-oldest",
+ "series": "FS",
+ "format": "9:16",
+ "stations": [
+  {
+   "say": "On a hill in Turkey, a shepherd's field hid giant carved stone pillars.",
+   "pic": "desert",
+   "words": [
+    "TURKEY"
+   ]
+  },
+  {
+   "say": "Some stand up to five metres tall, covered in foxes, snakes and birds.",
+   "pic": "stone",
+   "words": [
+    "5 METRES",
+    "TALL"
+   ]
+  },
+  {
+   "say": "They are about eleven thousand five hundred years old. Stonehenge is only about five thousand.",
+   "pic": "stonehenge",
+   "words": [
+    "11,500",
+    "YEARS OLD"
+   ]
+  },
+  {
+   "say": "Here is the shock. No farms had been invented yet. Hunters carved these.",
+   "pic": "skeleton_dig",
+   "words": [
+    "BEFORE",
+    "FARMING"
+   ]
+  },
+  {
+   "say": "Experts used to think big projects came after farming. This place flipped that idea.",
+   "pic": "scales",
+   "words": [
+    "FLIPPED"
+   ]
+  },
+  {
+   "say": "And we have dug up only a small part of it.",
+   "pic": "earth",
+   "words": [
+    "MORE",
+    "BURIED"
+   ]
+  }
+ ]
+}
