@@ -11,7 +11,7 @@ REPO = 'HirushaW/premium-shortiez-auto'
 JOBS = {  # UTC times; keep the same as the cron lines in .github/workflows and the table in site/api/clock.js
     'publish.yml': ['00:06', '04:06', '08:06', '12:06', '15:06', '19:06'],
     'comments.yml': ['04:06', '12:06', '19:06'],
-    'stats.yml': ['04:06', '15:06', '15:27'],
+    'stats.yml': ['04:06', '15:06'],
     'render.yml': ['19:06'],
 }
 

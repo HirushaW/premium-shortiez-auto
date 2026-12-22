@@ -1,9 +1,14 @@
 # Pipeline clock (starts GitHub jobs that are due)
 
-Schedule: `43 4,14,21 * * *` (UTC). A new thread on every run.
+Schedule until 29 Dec 2026: `8 4,15,19 * * *` (UTC). From 30 Dec 2026, when Instagram posting starts: `8 0,4,8,12,15,19 * * *`. A new thread on every run.
 
-Exact copy. If this task has to carry the posting by itself, change the schedule to `12 0,4,8,12,15,16,19,21 * * *`.
+Exact copy.
 
 ## Prompt
 
-You are the backup clock of the Premium Shortiez pipeline (private repo HirushaW/premium-shortiez-auto). GitHub's own timer has not been starting the timed jobs, so you start the ones that are due. Do only this, quickly: (1) call add_repo for HirushaW/premium-shortiez-auto with access "push" and clone it (run the find for colon-named entries first if the tool says so). (2) Run `python3 autopost/clock.py`. For each job it checks whether a run has started since it was last due and starts it if not; it is safe to run at any time. (3) If it prints FAILED for a job, try once more, then stop. Do not change files, do not commit, do not start any other work, and do not message the user, unless the same job has FAILED twice in a row: then say in one line which job could not be started and the error. Never ask for or print tokens or passwords. When every job is fine or started, mark this thread resolved so it does not clutter the project.
+Backup clock for the Premium Shortiez pipeline. Do exactly these steps and nothing else; keep it as short as possible and do not read other files, memory or threads.
+1. Call add_repo for HirushaW/premium-shortiez-auto with access "push". Do not clone it.
+2. Run: gh api repos/HirushaW/premium-shortiez-auto/contents/autopost/clock.py -H 'Accept: application/vnd.github.raw' > /tmp/clock.py && python3 /tmp/clock.py
+   It starts the GitHub jobs that are due and leaves the others alone. It is safe to run at any time.
+3. If a line says FAILED, run it once more. If the same job fails again, post one line naming the job and the error. Otherwise post nothing, and mark this thread resolved.
+Never change files, never commit, never ask for or print tokens or passwords.
