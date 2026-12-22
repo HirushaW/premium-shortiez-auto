@@ -81,9 +81,11 @@ def eligible(P, platform, fid, slot, extra=()):
 
 def candidates(P, platform):
     """Order in which Shorts are used. YouTube/Instagram: only Shorts newer than what is already booked there.
-    Facebook (empty since 13 Dec): everything not posted there yet, oldest first."""
+    Facebook: everything not posted there yet, Shorts in the new look (style v2) first, then the older ones to fill the gaps."""
     fr = SLOTS['facebook']['min_id'] - 1 if platform == 'facebook' else frontier(P, platform)
-    return [i for i in spec_ids() if num(i) > fr and i not in P[platform]]
+    ids = [i for i in spec_ids() if num(i) > fr and i not in P[platform]]
+    if platform == 'facebook': ids.sort(key=lambda i: spec(i).get('style') != 'v2')  # stable sort: each group stays oldest first
+    return ids
 
 def assign(P, platform, slots):
     """Deterministic fill of the given slots with candidates -> [(slot, id)]."""
