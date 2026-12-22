@@ -1,14 +1,12 @@
 name: v2-sample
 # Test render of the new "paper theatre" look. Never posts anything and never touches the media release.
+# Checks that a v2 Short renders on the free 2-core runner and how long it takes. The file is not kept (artifact storage on the free plan is full).
 on:
   workflow_dispatch:
     inputs:
       id:
         description: "Short id with a pipeline/v2 spec"
         default: "s138-boston-molasses-wave"
-  push:
-    branches: ["claude/project-thread-vwymj8"]
-    paths: ["pipeline/v2/**", ".github/workflows/v2-sample.yml"]
 concurrency:
   group: v2-sample
   cancel-in-progress: true
@@ -44,5 +42,3 @@ jobs:
           curl -fsSL -o /tmp/ps_work/tts/voices.bin $B/voices-v1.0.bin
       - name: Render
         run: nproc && time python3 pipeline/v2/build2.py "pipeline/v2/specs/$ID.json" --out /tmp/out
-      - uses: actions/upload-artifact@v4
-        with: { name: v2-sample, path: /tmp/out/video.mp4, retention-days: 7 }
