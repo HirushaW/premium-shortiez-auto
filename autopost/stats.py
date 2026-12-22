@@ -1,0 +1,41 @@
+#!/usr/bin/env python3
+"""Daily performance snapshot -> state/stats.json (feeds the strategy loop in BRAIN.md). Missing credentials/metrics are skipped, never fatal."""
+import os, sys, json
+sys.path.insert(0, os.path.dirname(__file__))
+import requests
+from common import ROOT, now, iso, load_posted
+import platforms as PF
+E = os.environ; out = {'at': iso(now()), 'facebook': [], 'instagram': [], 'youtube': []}
+P = load_posted()
+def short_for(platform, pid):
+    for sid, v in P[platform].items():
+        if v.get('postId') and v['postId'] == pid: return sid
+def get(url, **k):
+    try: return requests.get(url, timeout=60, **k).json()
+    except Exception as e: return {'error': str(e)}
+
+tok = E.get('META_PAGE_TOKEN')
+if tok and E.get('IG_USER_ID'):
+    j = get(f'{PF.G}/{E["IG_USER_ID"]}/media', params={'fields': 'id,caption,timestamp,like_count,comments_count,media_product_type', 'limit': 40, 'access_token': tok})
+    for m in j.get('data', []):
+        ins = get(f'{PF.G}/{m["id"]}/insights', params={'metric': 'views,reach,saved,shares,ig_reels_avg_watch_time', 'access_token': tok})
+        vals = {i['name']: (i.get('values') or [{}])[0].get('value') for i in ins.get('data', [])}
+        out['instagram'].append({'id': m['id'], 'short': short_for('instagram', m['id']), 'when': m.get('timestamp'), 'caption': (m.get('caption') or '')[:80], 'likes': m.get('like_count'), 'comments': m.get('comments_count'), **vals})
+if tok and E.get('FB_PAGE_ID'):
+    j = get(f'{PF.G}/{E["FB_PAGE_ID"]}/video_reels', params={'fields': 'id,description,created_time,likes.summary(true).limit(0),comments.summary(true).limit(0),video_insights', 'limit': 40, 'access_token': tok})
+    for m in j.get('data', []):
+        ins = {i['name']: (i.get('values') or [{}])[0].get('value') for i in (m.get('video_insights') or {}).get('data', [])}
+        out['facebook'].append({'id': m['id'], 'short': short_for('facebook', m['id']), 'when': m.get('created_time'), 'caption': (m.get('description') or '')[:80],
+                                'likes': (m.get('likes') or {}).get('summary', {}).get('total_count'), 'comments': (m.get('comments') or {}).get('summary', {}).get('total_count'), **ins})
+if E.get('YT_REFRESH_TOKEN'):
+    try:
+        h = {'Authorization': f'Bearer {PF.yt_access_token()}'}
+        ch = get('https://www.googleapis.com/youtube/v3/channels', headers=h, params={'part': 'contentDetails,statistics', 'mine': 'true'})
+        out['youtube_channel'] = ch['items'][0]['statistics']
+        up = ch['items'][0]['contentDetails']['relatedPlaylists']['uploads']
+        ids = [i['contentDetails']['videoId'] for i in get('https://www.googleapis.com/youtube/v3/playlistItems', headers=h, params={'part': 'contentDetails', 'playlistId': up, 'maxResults': 50}).get('items', [])]
+        for v in get('https://www.googleapis.com/youtube/v3/videos', headers=h, params={'part': 'snippet,statistics', 'id': ','.join(ids)}).get('items', []):
+            s = v['statistics']; out['youtube'].append({'id': v['id'], 'short': short_for('youtube', v['id']), 'when': v['snippet']['publishedAt'], 'caption': v['snippet']['title'], 'views': int(s.get('viewCount', 0)), 'likes': int(s.get('likeCount', 0)), 'comments': int(s.get('commentCount', 0))})
+    except Exception as e: out['youtube_error'] = str(e)
+json.dump(out, open(f'{ROOT}/state/stats.json', 'w'), indent=1)
+print({k: len(v) for k, v in out.items() if isinstance(v, list)})

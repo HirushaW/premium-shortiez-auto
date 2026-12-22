@@ -7,6 +7,13 @@ It never touches tokens. Everything it produces is a commit to this repo. Work s
 `git pull`; `python3 autopost/plan.py status` shows, per platform, how many usable (not yet posted, rule-passing) Shorts are left.
 Read state/BRAIN_LOG.md (last run notes). Repo facts: channel "Premium Shortiez", faceless paper-collage Shorts with AI voice, FREE tools only, no TikTok, no chemistry, politics, religion, kids.
 
+## 0.5 Read the results and adjust the strategy (the feedback loop)
+`state/stats.json` is refreshed daily by Actions (views, likes, comments, watch time per post on each platform; `short` links a post to its Short id when known; match the rest by caption). Before writing anything:
+- Rank the last 30 days by views per platform. Name the 3 best and 3 worst, and which series (FS/WI/HU), formula (F1-F7), hook type, and length each belongs to. An outlier is a post at >= 3x the account median.
+- Update `state/STRATEGY.md` (keep it under 40 lines): current series mix (move at most 10 points per week toward what wins, never below 15% for any series), the 3 hook patterns to copy, the patterns to stop, posting-time notes, and one experiment for the week (e.g. one-number hook vs question hook). Read it at the start of every run and apply it in section 1.
+- Also scan niche outliers with the vidIQ connector (vidiq_outliers / trending, free credits only) twice a week and add new formula ideas to STRATEGY.md. If views are flat 14 days after a change, revert it. Respect the spam rules: never reuse a topic within 21 days on a platform; slow volume if reach drops.
+- Reviews on 14 Dec / 30 Dec have passed; monetisation gates: YouTube 1,000 subs + 10M Shorts views/90 days or 4,000 watch hours; Facebook Page 30 days old. Record progress in BRAIN_LOG.md.
+
 ## 1. Keep the backlog full (most important)
 Instagram posts 5 Shorts/day, YouTube 1/day, Facebook 2/day, all from the same pool, so we need about 5 new Shorts a day.
 Target: usable backlog for **instagram >= 20**. If lower, write up to 10 new Shorts this run (never more; the render queue is limited).
