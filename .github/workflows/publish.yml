@@ -16,8 +16,9 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
-      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
-      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID || '1468225873041192' }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID || '17841461189500263' }}
+      META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
@@ -28,6 +29,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q requests
+      - run: python3 autopost/metatoken.py
       - run: python3 autopost/publish.py
       - name: Save state
         if: always()
