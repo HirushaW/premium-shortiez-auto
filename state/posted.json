@@ -107,11 +107,6 @@
    "src": "vidiq",
    "when": "2027-01-04T19:00Z"
   },
-  "s113-carrington-event": {
-   "postId": "cb5d611a-f07b-4cc7-9bfd-0993ca89cec4",
-   "src": "vidiq",
-   "when": "2026-12-26T19:00Z"
-  },
   "s114-victorian-london": {
    "postId": "052a6caa-5b3f-458e-8ff4-85ddaa509fcf",
    "src": "vidiq",
@@ -201,6 +196,11 @@
    "postId": "1eb87798-d63a-4928-9d7d-1f81a77b298e",
    "src": "vidiq",
    "when": "2026-12-26T15:00Z"
+  },
+  "s506-girl-who-fell-3km": {
+   "postId": "34f4ff5f-316d-498f-a94b-58c7ce536db3",
+   "src": "vidiq",
+   "when": "2026-12-26T19:00Z"
   },
   "s64-light-speed": {
    "postId": "",
