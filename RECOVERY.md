@@ -25,7 +25,7 @@ They only talk through files in `state/`. No laptop is involved.
 | Job (Actions tab) | Does | Times in UTC |
 |---|---|---|
 | `render` | makes the Shorts needed for the next 44 hours | 19:06 |
-| `publish` | posts what is due, and the daily designed post (04:00 slot) | 00:06, 04:06, 15:06, 19:06 |
+| `publish` | posts what is due, and the two daily designed posts (04:00 and 17:00 slots) | 00:06, 04:06, 15:06, 17:06, 19:06 |
 | `comments` | sends drafted replies, collects new comments | 04:06, 15:06, 19:06 |
 | `stats` | views, likes, followers, token health | 04:06, 15:06 |
 | `snapshot` | by hand: marks a stable version | |
@@ -38,7 +38,7 @@ They only talk through files in `state/`. No laptop is involved.
 | `BRAIN.md` | rules for the daily Claude task |
 | `autopost/` | planner, posting, comments, statistics, `newshort.py`, `clock.py` |
 | `pipeline/v2/` | the "paper theatre" look: scenes, cast, sound, fonts, all scripts written in it |
-| `pipeline/posts/` | the daily designed picture post for Facebook and Instagram: layouts and all posts written |
+| `pipeline/posts/` | the designed picture posts (two a day) for Facebook and Instagram: layouts and all posts written |
 | `pipeline/specs/`, `pipeline/build.py`, `engine/` | scripts of every Short and the older look |
 | `pipeline/lib/` | picture library. Music and sound effects are made by code (`pipeline/v2/sfx.py`, `pipeline/build.py`) |
 | `brand/` | logo, banner, covers, cover rules |
@@ -78,12 +78,14 @@ Actions tab > pick the job > **Run workflow**. Or, on a computer with `gh` signe
 GitHub's own timer did not start one single job in this repo's first 7 hours on 22 Dec 2026. Others report the same for private repos on the free plan, and GitHub gives no guarantee. So there are three clocks, and they do not get in each other's way:
 
 1. GitHub's own timer (the `cron` lines in the workflows). Check with Actions > filter "Event: schedule".
-2. The scheduled Claude task "Pipeline clock" (`docs/tasks/pipeline-clock.md`). **This is the one doing the work now.** The job times are grouped so that 4 short runs a day are enough (00:08, 04:08, 15:08, 19:08). If the Claude limit is reached, a run is skipped and the next one catches up (a post can wait up to 9 hours, then its slot is skipped).
+2. The scheduled Claude task "Pipeline clock" (`docs/tasks/pipeline-clock.md`). **This is the one doing the work now.** The job times are grouped so that 5 short runs a day are enough (00:08, 04:08, 15:08, 17:08, 19:08). If the Claude limit is reached, a run is skipped and the next one catches up (a post can wait up to 9 hours, then its slot is skipped).
 3. The Vercel clock, `site/api/clock.js`, once an hour. It needs a key called `GH_CLOCK_TOKEN`. Without it, https://premium-shortiez-hirusha-s-projects1.vercel.app/api/clock answers "no key yet". After saving the key, `site/` must be deployed again (ask Claude: "the clock key is in Vercel, switch it on"). Then the Claude clock task can be turned off.
 
 If the times change, change them in the workflow, in `autopost/clock.py` and in `site/api/clock.js`.
 
-## The daily designed post
+## The two daily designed posts
+
+On Facebook and Instagram at 04:00 and 17:00 UTC (9:30 AM and 10:30 PM in Sri Lanka), in the gaps between the Shorts. A missed one is caught up for 12 hours. The daily brain keeps 8 waiting.
 
 Pause it: set `"times_utc": []` under `posts` in `pipeline/ops/slots.json`. Test one without publishing: Actions > `publish` > Run workflow, and give the post's id. The pictures go to Facebook first as hidden photos and Instagram reads them from there.
 
@@ -122,4 +124,4 @@ Fixed ids, not secret, written in the workflows: Facebook Page 1468225873041192,
 
 ## Posting plan (Hirusha's permanent setting, 22 Dec 2026)
 
-3 Shorts a day on each of YouTube, Facebook and Instagram, from 24 Dec 2026, at 00:00, 15:00 and 19:00 UTC (5:30 AM, 8:30 PM and 12:30 AM in Sri Lanka). The picture post on Facebook and Instagram is extra. The numbers live in `pipeline/ops/slots.json`; `state/posted.json` lists every booking, so one missing there can be posted twice. YouTube goes through vidIQ, which allows exactly 3 uploads a day, until Google approves the project; Buffer is the spare route.
+3 Shorts a day on each of YouTube, Facebook and Instagram, from 24 Dec 2026, at 00:00, 15:00 and 19:00 UTC (5:30 AM, 8:30 PM and 12:30 AM in Sri Lanka). The two picture posts a day on Facebook and Instagram are extra. The numbers live in `pipeline/ops/slots.json`; `state/posted.json` lists every booking, so one missing there can be posted twice. YouTube goes through vidIQ, which allows exactly 3 uploads a day, until Google approves the project; Buffer is the spare route.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""One designed picture post a day on Facebook and Instagram (specs in pipeline/posts/specs, record in state/posts.json).
+"""The designed picture posts (two a day, times in pipeline/ops/slots.json) on Facebook and Instagram (specs in pipeline/posts/specs, record in state/posts.json).
   dailypost.py status             how many finished posts are waiting
   dailypost.py render             draw the pictures the next 44 h need and store them in the release "media" (render workflow)
   dailypost.py keep               release files that must not be cleaned up yet
@@ -24,7 +24,8 @@ def files(pid): return [f'{pid}.{n}.jpg' for n in range(1, len(spec(pid)['slides
 def caption(sp): return f"{sp['cap']}\n\n{sp['src']}"
 
 def todo(S, t):
-    """What to post now: an unfinished post from the last hours, or the next waiting one if today's slot has passed."""
+    """What to post now: an unfinished post from the last hours, or the next waiting one if a slot has passed.
+    The two slots are 13 h apart, more than WINDOW_H, so a missed one can never push two posts out in the same run."""
     recent = [(i, v) for i, v in S.items() if parse(v['when']) > t - dt.timedelta(hours=WINDOW_H)]
     for i, v in recent:
         if any(p not in v for p in BOTH) and v.get('tries', 0) < TRIES: return i, v
@@ -93,4 +94,4 @@ if __name__ == '__main__':
     elif a[0] == 'check': check(a[1])
     else:
         last = max(S.items(), key=lambda x: x[1]['when'], default=None)
-        print(f'daily post at {SLOTS["posts"]["times_utc"]} UTC, posted={len(S)}, waiting={len(waiting(S))}', waiting(S), '| last:', last)
+        print(f'daily posts at {SLOTS["posts"]["times_utc"]} UTC, posted={len(S)}, waiting={len(waiting(S))}', waiting(S), '| last:', last)

@@ -8,8 +8,8 @@ on:
         required: false
         default: ""
   schedule:
-    # slots (UTC): IG 00 04 08 12 15, YT 00, FB 15 19. One try per slot, 6 minutes after (saves Actions minutes).
-    - cron: "6 0,4,15,19 * * *"
+    # slots (UTC): Shorts 00 15 19, designed picture posts 04 17. One try per slot, 6 minutes after (saves Actions minutes).
+    - cron: "6 0,4,15,17,19 * * *"
 concurrency:
   group: state
   cancel-in-progress: false

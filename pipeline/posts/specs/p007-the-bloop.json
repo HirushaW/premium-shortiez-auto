@@ -1,0 +1,92 @@
+{
+ "id": "p007-the-bloop",
+ "kind": "article",
+ "from": "s15-the-bloop",
+ "why": "443 views on YouTube and 21 likes on Facebook, our best there.",
+ "cap": "What was the Bloop, the sound that crossed an ocean?\n\nIn 1997, underwater microphones in the Pacific picked up something louder than any known animal. Many people hoped for a sea monster. The real answer took years of listening, and it came from Antarctica.\n\nWhat did you think it was?\n\n#thebloop #oceanmystery #antarctica #deepsea",
+ "src": "Sources: NOAA Pacific Marine Environmental Laboratory, Acoustics Program; NOAA Ocean Service.",
+ "slides": [
+  {
+   "layout": "article",
+   "alt": "A magazine page. Headline: The sound that crossed an ocean. Picture of a cracked iceberg at sea.",
+   "date": "Summer 1997",
+   "title": "The sound that crossed an ocean",
+   "stand": "It was louder than any animal we know. For years, nobody could say what made it.",
+   "crop": 760,
+   "scene": {
+    "set": "ocean",
+    "mood": "night",
+    "sunx": -0.7,
+    "actors": [
+     {
+      "what": "iceberg",
+      "x": 0,
+      "h": 0.2,
+      "z": 3000
+     }
+    ]
+   },
+   "body": [
+    "NOAA had microphones in the Pacific to listen for *undersea volcanoes*. In 1997 they caught a sound that rose in pitch, almost like a call.",
+    "Sensors more than *5,000 kilometres* apart heard it. They named it the Bloop.",
+    "Was something enormous alive down there?"
+   ]
+  },
+  {
+   "layout": "versus",
+   "alt": "Two columns, the monster theory and what the scientists found about the Bloop.",
+   "head": [
+    "MONSTER OR ICE?"
+   ],
+   "sides": [
+    "The theory",
+    "The evidence"
+   ],
+   "rows": [
+    [
+     "It rose like the call of an animal.",
+     "Cracking ice makes *the same kind of sound*."
+    ],
+    [
+     "Only a giant could be so loud.",
+     "Icequakes are heard over *5,000 km* away."
+    ],
+    [
+     "It was never explained.",
+     "NOAA matched it to *icebergs breaking* near Antarctica."
+    ]
+   ],
+   "scene": {
+    "set": "deep",
+    "mood": "night",
+    "sunx": 0.6,
+    "actors": []
+   }
+  },
+  {
+   "layout": "scene",
+   "alt": "A cracked iceberg in a stormy sea. Question: are you happy with that answer?",
+   "head": [
+    "CASE CLOSED"
+   ],
+   "say": "In 2008 scientists tracked a breaking iceberg by sounds like this one. Are you happy with that answer?",
+   "scene": {
+    "set": "ocean",
+    "mood": "storm",
+    "sunx": -0.6,
+    "actors": [
+     {
+      "what": "iceberg",
+      "x": 0,
+      "h": 0.24,
+      "z": 2700
+     }
+    ]
+   },
+   "choice": [
+    "Yes, ice",
+    "Monster!"
+   ]
+  }
+ ]
+}

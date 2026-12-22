@@ -1,0 +1,161 @@
+{
+ "id": "p008-sun-vanished",
+ "kind": "story",
+ "from": "s07-sun-vanished",
+ "why": "599 views on YouTube, third best of all our Shorts.",
+ "cap": "What if the Sun vanished right now?\n\nYou would not notice for 8 minutes and 20 seconds, the time its light needs to reach us. After that it gets cold fast, but one group of living things would hardly care. (Relax, the Sun cannot really vanish.)\n\nWhat would you do in the last 8 minutes?\n\n#whatif #sun #space #astronomy",
+ "src": "Sources: NASA (light travel time); Live Science; Popular Science (2013).",
+ "slides": [
+  {
+   "layout": "scene",
+   "alt": "Paper-cut Sun and a small Earth in space. Text: What if the Sun vanished?",
+   "head": [
+    "WHAT IF THE SUN",
+    "VANISHED?"
+   ],
+   "say": "For *8 minutes and 20 seconds*, nothing would change. You would still see it in the sky.",
+   "scene": {
+    "set": "space",
+    "actors": [
+     {
+      "what": "sun",
+      "x": -0.35,
+      "h": 0.34,
+      "z": "mid",
+      "y": 0.47
+     },
+     {
+      "what": "earth",
+      "x": 0.68,
+      "h": 0.085,
+      "z": "mid",
+      "y": 0.52
+     }
+    ]
+   }
+  },
+  {
+   "layout": "scene",
+   "alt": "Earth and a dark Moon alone in space. Text: Then, lights out.",
+   "head": [
+    "THEN: LIGHTS OUT"
+   ],
+   "say": "The Moon goes dark too, because it only *reflects* sunlight. Earth stops circling and flies off in a straight line.",
+   "scene": {
+    "set": "space",
+    "actors": [
+     {
+      "what": "earth",
+      "x": -0.1,
+      "h": 0.24,
+      "z": "mid",
+      "y": 0.45,
+      "rot": -0.2
+     },
+     {
+      "what": "darkmoon",
+      "x": 0.62,
+      "h": 0.09,
+      "z": "mid",
+      "y": 0.36
+     }
+    ]
+   }
+  },
+  {
+   "layout": "scene",
+   "alt": "A town under snow with one person. Text: One week later, minus 18 degrees Celsius.",
+   "head": [
+    "ONE WEEK",
+    "-18°C"
+   ],
+   "say": "By then the *average* for the whole planet would be colder than that. Most plants would die within weeks.",
+   "scene": {
+    "set": "town",
+    "mood": "night",
+    "sunx": 3,
+    "actors": [
+     {
+      "what": "tree",
+      "x": -0.7,
+      "h": 0.2,
+      "z": 1500,
+      "pine": true
+     },
+     {
+      "what": "tree",
+      "x": 0.75,
+      "h": 0.22,
+      "z": 1500,
+      "pine": true
+     },
+     {
+      "what": "man",
+      "x": 0,
+      "h": 0.12,
+      "z": "mid",
+      "era": "modern",
+      "seed": 1
+     }
+    ],
+    "fx": [
+     {
+      "type": "snow"
+     }
+    ]
+   }
+  },
+  {
+   "layout": "scene",
+   "alt": "An underwater vent on the dark sea floor. Text: Who survives?",
+   "head": [
+    "WHO SURVIVES?"
+   ],
+   "say": "Life around *deep-sea vents*. It lives on what the hot water brings up, not on sunlight. The oceans could stay liquid for years.",
+   "scene": {
+    "set": "deep",
+    "actors": [
+     {
+      "what": "volcano",
+      "x": -0.1,
+      "h": 0.2,
+      "z": "mid",
+      "y": 0.6
+     }
+    ],
+    "fx": [
+     {
+      "type": "embers"
+     }
+    ]
+   }
+  },
+  {
+   "layout": "scene",
+   "alt": "One person in front of a low Sun. Question: what do you do with 8 minutes?",
+   "head": [
+    "8 MINUTES LEFT"
+   ],
+   "say": "You know, and nobody else does. What do you do?",
+   "scene": {
+    "set": "plain",
+    "mood": "dusk",
+    "sunx": 0,
+    "actors": [
+     {
+      "what": "man",
+      "x": 0,
+      "h": 0.15,
+      "z": "mid",
+      "era": "modern",
+      "seed": 2
+     }
+    ]
+   },
+   "choice": [
+    "Run",
+    "Watch"
+   ]
+  }
+ ]
+}
