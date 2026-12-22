@@ -10,7 +10,7 @@ B = 'https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v
 
 def setup():
     try: import kokoro_onnx, soundfile, numpy, PIL  # noqa
-    except ImportError: subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', 'kokoro-onnx', 'soundfile', 'numpy', 'pillow'], check=True)
+    except ImportError: subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', '-r', os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../requirements.txt')], check=True)
     os.makedirs(f'{W}/tts', exist_ok=True)
     for name, src in (('kokoro-q8.onnx', 'kokoro-v1.0.int8.onnx'), ('voices.bin', 'voices-v1.0.bin')):
         p = f'{W}/tts/{name}'
