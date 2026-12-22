@@ -18,19 +18,23 @@ def have(platform):
             'youtube': bool(e.get('YT_REFRESH_TOKEN') and e.get('YT_CLIENT_ID') and e.get('YT_API_UPLOAD') == '1')}[platform]
 
 def assets():
-    r = sh('gh', 'release', 'view', 'media', '--json', 'assets', check=False)
-    if r.returncode: return set()
-    return {a['name'] for a in json.loads(r.stdout)['assets']}
+    """File name -> release: "media" holds what render.yml made, "series" the finished animated series."""
+    out = {}
+    for rel in ('media', 'series'):
+        r = sh('gh', 'release', 'view', rel, '--json', 'assets', check=False)
+        if r.returncode == 0: out.update({a['name']: rel for a in json.loads(r.stdout)['assets']})
+    return out
 
-def fetch(fid):
-    sh('gh', 'release', 'download', 'media', '-p', f'{fid}.*', '-D', MEDIA, '--clobber')
+def fetch(fid, release):
+    sh('gh', 'release', 'download', release, '-p', f'{fid}.*', '-D', MEDIA, '--clobber')
     return f'{MEDIA}/{fid}.mp4', f'{MEDIA}/{fid}.jpg'
 
-def post(platform, fid, slot):
-    m = meta(fid); mp4, jpg = fetch(fid)
-    cap = m['cap'] + '\n\nAI-narrated, original paper-collage art. #premiumshortiez'
+def post(platform, fid, release):
+    m = meta(fid); mp4, jpg = fetch(fid, release)
+    note = '\n\nAI-narrated. ' + m.get('credit', 'Original paper-collage art.')
+    cap = m['cap'] + note + ' #premiumshortiez'
     if DRY: return 'dry-run'
-    if platform == 'facebook': return PF.fb_reel(os.environ['FB_PAGE_ID'], os.environ['META_PAGE_TOKEN'], mp4, m['cap'] + '\n\nAI-narrated, original paper-collage art.', m['title'].replace('#shorts', '').strip())
+    if platform == 'facebook': return PF.fb_reel(os.environ['FB_PAGE_ID'], os.environ['META_PAGE_TOKEN'], mp4, m['cap'] + note, m['title'].replace('#shorts', '').strip())
     if platform == 'instagram': return PF.ig_reel(os.environ['IG_USER_ID'], os.environ['META_PAGE_TOKEN'], mp4, cap)
     vid, priv = PF.yt_short(mp4, m['title'], m['description'], m.get('tags', []), jpg)
     if priv != 'public': print(f'::warning::YouTube stored {fid} as {priv} (API project not audited yet)')
@@ -45,7 +49,7 @@ def main():
             ok = [f for f in candidates(P, p, s) if eligible(P, p, f, s) and f'{f}.mp4' in have_assets]
             if not ok: print(f'{p} {iso(s)}: nothing rendered and eligible, skipped (plan.py render-list shows what is needed)'); continue
             fid = ok[0]
-            try: pid = post(p, fid, s)
+            try: pid = post(p, fid, have_assets[f'{fid}.mp4'])
             except Exception as e:
                 print(f'::error::{p} {fid}: {e}'); continue
             P[p][fid] = {'when': iso(s), 'postId': pid, 'src': 'api', 'postedAt': iso(now())}

@@ -12,7 +12,7 @@ def needed(hours=44):
     for p in PLATFORMS:
         sl = [s for s in slots_between(p, t - dt.timedelta(hours=6), t + dt.timedelta(hours=hours)) if not slot_taken(P, p, s)]
         for s, fid in assign(P, p, sl):
-            if fid not in ids: ids.append(fid)
+            if fid not in ids and spec(fid).get('style') != 'series': ids.append(fid)   # series Shorts arrive finished
     return ids
 
 if __name__ == '__main__':
@@ -30,4 +30,4 @@ if __name__ == '__main__':
         for p in PLATFORMS:
             fut = sorted(v['when'] for v in P[p].values() if parse(v['when']) > t)
             fresh = [i for i in candidates(P, p) if eligible(P, p, i, t)]
-            print(f'{p:10} posted/booked={len(P[p])} booked-through={fut[-1] if fut else "-"} usable backlog={len(fresh)} new look waiting={sum(spec(i).get("style") == "v2" for i in fresh)}')
+            print(f'{p:10} posted/booked={len(P[p])} booked-through={fut[-1] if fut else "-"} usable backlog={len(fresh)} series waiting={sum(spec(i).get("style") == "series" for i in fresh)} new look waiting={sum(spec(i).get("style") == "v2" for i in fresh)}')

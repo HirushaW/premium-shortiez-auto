@@ -1,0 +1,48 @@
+name: series
+run-name: "series ${{ inputs.id }}"
+# Takes in a finished Short of an animated series from the branch ready/<id>. Started by autopost/addseries.py.
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Id of the finished Short, for example s501-orphan-tsunami"
+        required: true
+      test:
+        description: "yes = only check the files, change nothing"
+        required: false
+        default: ""
+concurrency:
+  group: state
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  series:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ID: ${{ inputs.id }}
+      TEST: ${{ inputs.test }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get and check the files
+        run: |
+          [[ "$ID" =~ ^s[0-9]+-[a-z0-9-]+$ ]] || { echo "::error::bad id"; exit 1; }
+          command -v ffprobe >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
+          mkdir -p /tmp/in && git fetch -q --depth 1 origin "ready/$ID"
+          git archive FETCH_HEAD | tar -x -C /tmp/in
+          [ "$(python3 -c 'import json; print(json.load(open("/tmp/in/meta.json"))["id"])')" = "$ID" ] || { echo "::error::meta.json has another id"; exit 1; }
+          python3 autopost/addseries.py /tmp/in --check
+      - name: Store the video and add the Short
+        if: ${{ !inputs.test }}
+        run: |
+          gh release view series >/dev/null 2>&1 || gh release create series --latest=false --title "animated series" --notes "Finished videos of the animated series. Kept, because the pipeline cannot render them again."
+          mv /tmp/in/video.mp4 "/tmp/in/$ID.mp4"; mv /tmp/in/thumb.jpg "/tmp/in/$ID.jpg"
+          gh release upload series "/tmp/in/$ID.mp4" "/tmp/in/$ID.jpg" --clobber
+          ln -s "$ID.mp4" /tmp/in/video.mp4; ln -s "$ID.jpg" /tmp/in/thumb.jpg
+          python3 autopost/addseries.py /tmp/in --add
+          git config user.name "premium-shortiez-bot"; git config user.email "bot@users.noreply.github.com"
+          git add pipeline/specs videos && git commit -qm "series: $ID is ready" && git pull --rebase -q && git push -q
+      - name: Remove the branch
+        run: git push -q origin --delete "ready/$ID"
