@@ -14,8 +14,8 @@ jobs:
     timeout-minutes: 30
     env:
       META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
-      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID || '1468225873041192' }}
-      IG_USER_ID: ${{ secrets.IG_USER_ID || '17841461189500263' }}
+      FB_PAGE_ID: ${{ '1468225873041192' }}
+      IG_USER_ID: ${{ '17841461189500263' }}
       META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
