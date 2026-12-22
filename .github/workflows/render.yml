@@ -25,9 +25,11 @@ jobs:
       - name: Map repo to the path the scripts expect
         run: sudo mkdir -p /mnt && sudo ln -sfn "$GITHUB_WORKSPACE" /mnt/project-files
       - uses: actions/setup-node@v4
-        with: { node-version: 22 }
+        with:
+          node-version: 22
       - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
+        with:
+          python-version: "3.12"
       - name: System packages
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter fonts-dejavu-core
       - name: Python packages
@@ -35,7 +37,9 @@ jobs:
       - name: Kokoro model
         uses: actions/cache@v4
         id: tts
-        with: { path: /tmp/ps_work/tts, key: kokoro-v1.0-int8 }
+        with:
+          path: /tmp/ps_work/tts
+          key: kokoro-v1.0-int8
       - name: Download Kokoro files
         if: steps.tts.outputs.cache-hit != 'true'
         run: |
@@ -46,7 +50,9 @@ jobs:
       - name: Paper-collage engine
         uses: actions/cache@v4
         id: eng
-        with: { path: /tmp/ps_work/pc, key: engine-${{ hashFiles('engine/package.json') }} }
+        with:
+          path: /tmp/ps_work/pc
+          key: engine-${{ hashFiles('engine/package.json') }}
       - name: Install engine
         if: steps.eng.outputs.cache-hit != 'true'
         run: |
@@ -64,7 +70,6 @@ jobs:
       - name: Render
         run: |
           echo "ids: ${{ steps.plan.outputs.ids }}"
-          for i in ${{ steps.plan.outputs.ids }}; do :; done
           ./autopost/render.sh ${{ steps.plan.outputs.ids }} | tee /tmp/render.log
       - name: Upload to the media release
         run: |
