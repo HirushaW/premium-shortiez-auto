@@ -1,0 +1,55 @@
+{
+ "id": "p005-draupner-wave",
+ "kind": "number",
+ "from": "s17-rogue-wave",
+ "why": "315 views on YouTube and 2 comments, one of the best of its week.",
+ "cap": "25.6 metres. The rogue wave that proved the sailors right.\n\nOn 1 January 1995 a laser on the Draupner gas platform in the North Sea measured one wave more than twice as tall as the big waves around it. Later, satellites found more than ten giant waves over 25 metres in just three weeks of data.\n\nWould you go out to sea in winter?\n\n#roguewave #draupnerwave #northsea #ocean",
+ "src": "Sources: Haver, Draupner wave measurement (2004); European Space Agency, MaxWave project (2004); APS News (2018).",
+ "slides": [
+  {
+   "layout": "depth",
+   "alt": "True-scale drawing of two waves and a person. The big waves of the storm were about 12 metres, the Draupner wave was 25.6 metres.",
+   "head": [
+    "ONE WAVE:",
+    "25.6 METRES"
+   ],
+   "tick": 5,
+   "unit": " m",
+   "dir": "up",
+   "sky": [
+    "#22303A",
+    "#93A39B"
+   ],
+   "items": [
+    {
+     "label": "You",
+     "value": 1.7,
+     "shape": "none"
+    },
+    {
+     "label": "The big waves in that storm",
+     "value": 12,
+     "shape": "wave",
+     "text": "12 m"
+    },
+    {
+     "label": "The Draupner wave, 1995",
+     "value": 25.6,
+     "shape": "wave",
+     "main": true,
+     "color": "#1D4E59"
+    }
+   ],
+   "on": [
+    {
+     "what": "man",
+     "item": 0,
+     "px": 46,
+     "era": "modern",
+     "seed": 2
+    }
+   ],
+   "say": "All three are drawn to the *same scale*."
+  }
+ ]
+}

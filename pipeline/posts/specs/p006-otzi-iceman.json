@@ -1,0 +1,150 @@
+{
+ "id": "p006-otzi-iceman",
+ "kind": "story",
+ "from": "s19-otzi-murder",
+ "why": "288 views on YouTube, in our top ten.",
+ "cap": "Ötzi the Iceman was murdered 5,300 years ago. It took ten years to notice.\n\nHe had a healing cut on his right hand, so there was probably a fight days before. His copper axe, worth a lot in his time, was still lying next to him. So it does not look like a robbery.\n\nWas it revenge?\n\n#otzi #iceman #archaeology #unsolvedmysteries",
+ "src": "Sources: South Tyrol Museum of Archaeology; National Geographic; Live Science.",
+ "slides": [
+  {
+   "layout": "scene",
+   "alt": "Two hikers stand on snow in the Alps. Text: Murdered 5,300 years ago.",
+   "head": [
+    "MURDERED",
+    "5,300 YEARS AGO"
+   ],
+   "say": "In September 1991, two hikers in the Alps found a body in the ice. People thought it was a *lost climber*.",
+   "scene": {
+    "set": "mountains",
+    "mood": "snow",
+    "sunx": 0.7,
+    "actors": [
+     {
+      "what": "man",
+      "x": -0.12,
+      "h": 0.13,
+      "z": "mid",
+      "era": "modern",
+      "seed": 1
+     },
+     {
+      "what": "man",
+      "x": 0.2,
+      "h": 0.13,
+      "z": "mid",
+      "era": "modern",
+      "seed": 2,
+      "flip": true
+     }
+    ]
+   }
+  },
+  {
+   "layout": "scene",
+   "alt": "A paper-cut copper axe with a wooden handle. Text: His axe gave it away.",
+   "head": [
+    "HIS AXE GAVE",
+    "IT AWAY"
+   ],
+   "say": "The blade was almost *pure copper*. He had lived around 3300 BC, before Stonehenge got its big stones.",
+   "scene": {
+    "set": "rays",
+    "mood": "day",
+    "sunx": 0.6,
+    "actors": [
+     {
+      "what": "axe",
+      "x": 0,
+      "h": 0.31,
+      "z": "mid",
+      "y": 0.525,
+      "rot": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "layout": "scene",
+   "alt": "A paper-cut flint arrowhead. Text: 2001, the X-ray.",
+   "head": [
+    "2001: THE",
+    "X-RAY"
+   ],
+   "say": "There was a *flint arrowhead* in his left shoulder. It had cut an artery. He bled to death within minutes.",
+   "scene": {
+    "set": "rays",
+    "mood": "night",
+    "sunx": 0.6,
+    "actors": [
+     {
+      "what": "arrowhead",
+      "x": 0,
+      "h": 0.27,
+      "z": "mid",
+      "y": 0.535,
+      "rot": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "layout": "scene",
+   "alt": "Two Stone Age figures in the mountains, one far behind the other. Text: Shot from behind.",
+   "head": [
+    "SHOT FROM",
+    "BEHIND"
+   ],
+   "say": "The wound is in his *back*. Hours before, he ate ibex, red deer and wheat. He may not have seen it coming.",
+   "scene": {
+    "set": "mountains",
+    "mood": "dusk",
+    "sunx": -0.4,
+    "actors": [
+     {
+      "what": "man",
+      "x": -0.62,
+      "h": 0.09,
+      "z": 2300,
+      "era": "stone",
+      "seed": 1
+     },
+     {
+      "what": "man",
+      "x": 0.35,
+      "h": 0.17,
+      "z": "mid",
+      "era": "stone",
+      "seed": 2
+     }
+    ]
+   }
+  },
+  {
+   "layout": "scene",
+   "alt": "A lone Stone Age figure in the mountains at night. Question: why was he killed?",
+   "head": [
+    "WHO DID IT?"
+   ],
+   "say": "His valuable axe was *not taken*. So why was he killed?",
+   "scene": {
+    "set": "mountains",
+    "mood": "night",
+    "sunx": 0.6,
+    "actors": [
+     {
+      "what": "man",
+      "x": 0,
+      "h": 0.15,
+      "z": "mid",
+      "era": "stone",
+      "seed": 2
+     }
+    ]
+   },
+   "choice": [
+    "Revenge",
+    "Money"
+   ]
+  }
+ ]
+}

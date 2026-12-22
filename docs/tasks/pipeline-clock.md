@@ -1,6 +1,6 @@
 # Pipeline clock (starts GitHub jobs that are due)
 
-Schedule: `8 0,4,15,19 * * *` (UTC), a few minutes after each posting time. A new thread on every run.
+Schedule: `8 0,4,15,17,19 * * *` (UTC), a few minutes after each posting time. A new thread on every run.
 
 Exact copy.
 

@@ -49,7 +49,7 @@ def slots_between(platform, start, end):
         for t in c['times_utc']:
             h, m = map(int, t.split(':'))
             s = d + dt.timedelta(hours=h, minutes=m)
-            if start < s <= end and ('from' not in c or s >= parse(c['from'])): out.append(s)
+            if start < s <= end and all(s >= parse(f) for f in (c.get('from'), c.get('time_from', {}).get(t)) if f): out.append(s)
         d += dt.timedelta(days=1)
     return sorted(out)
 

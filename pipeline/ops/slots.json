@@ -81,11 +81,15 @@
  },
  "posts": {
   "via": "Graph API, Facebook and Instagram",
-  "per_day": 1,
+  "per_day": 2,
   "times_utc": [
-   "04:00"
+   "04:00",
+   "17:00"
   ],
-  "note": "the designed picture post, = 09:30 Sri Lanka; no Facebook Short at this time, and an existing publish run (04:06) carries it"
+  "time_from": {
+   "17:00": "2026-12-24T00:00Z"
+  },
+  "note": "the designed picture posts, = 09:30 and 22:30 Sri Lanka, in the two gaps between the 3 Shorts (Hirusha, 22 Dec 2026). time_from = first day of a time that was added later"
  },
  "blocked_series": [
   "EF",

@@ -62,9 +62,7 @@ jobs:
           mkdir -p /tmp/ps_work && cp -r engine /tmp/ps_work/pc
           cd /tmp/ps_work/pc && npm ci --no-audit --no-fund
       - name: Playwright (cover renderer)
-        run: |
-          npm ci --no-audit --no-fund
-          npx playwright install --with-deps chromium
+        run: bash autopost/browser.sh
       - name: Daily picture posts
         continue-on-error: true   # a broken picture must not stop the Shorts
         run: |

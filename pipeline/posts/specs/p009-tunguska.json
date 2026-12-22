@@ -1,0 +1,89 @@
+{
+ "id": "p009-tunguska",
+ "kind": "number",
+ "from": "s28-tunguska",
+ "why": "17 likes on Facebook, second best there.",
+ "cap": "The Tunguska event flattened about 80 million trees and left no crater.\n\nOn 30 June 1908 a space rock exploded in the air above Siberia, several kilometres up. The first scientists to reach the place came 19 years later. They looked for a crater and found none, only a ruined forest.\n\nHad you heard of it before?\n\n#tunguska #asteroid #space #siberia",
+ "src": "Sources: NASA History, 115 Years Ago: The Tunguska Asteroid Impact Event (2023); NASA Science (2008).",
+ "slides": [
+  {
+   "layout": "scene",
+   "alt": "A fireball over a forest with all the trees knocked flat. Text: 80 million trees.",
+   "head": [
+    "80 MILLION",
+    "TREES"
+   ],
+   "say": "All flattened on one morning in 1908, across *2,150 square kilometres*. The rock blew up in the air, so there was no crater.",
+   "scene": {
+    "set": "plain",
+    "mood": "dusk",
+    "sunx": -0.8,
+    "actors": [
+     {
+      "what": "fireball",
+      "x": 0.32,
+      "h": 0.105,
+      "z": "mid",
+      "y": 0.505,
+      "rot": 0.4
+     },
+     {
+      "what": "fallen",
+      "x": -0.62,
+      "h": 0.062,
+      "z": "mid"
+     },
+     {
+      "what": "fallen",
+      "x": 0.05,
+      "h": 0.06,
+      "z": 1250
+     },
+     {
+      "what": "fallen",
+      "x": 0.66,
+      "h": 0.062,
+      "z": "mid"
+     },
+     {
+      "what": "fallen",
+      "x": -0.3,
+      "h": 0.05,
+      "z": 1500
+     },
+     {
+      "what": "fallen",
+      "x": 0.4,
+      "h": 0.05,
+      "z": 1500
+     },
+     {
+      "what": "fallen",
+      "x": -0.72,
+      "h": 0.042,
+      "z": 1900
+     },
+     {
+      "what": "fallen",
+      "x": 0.05,
+      "h": 0.042,
+      "z": 1900
+     },
+     {
+      "what": "fallen",
+      "x": 0.8,
+      "h": 0.042,
+      "z": 1900
+     },
+     {
+      "what": "tree",
+      "x": -0.95,
+      "h": 0.13,
+      "z": 2300,
+      "pine": true
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -31,7 +31,7 @@ function note(sl, html, box, o = {}) {
 }
 /* head lines in cut-out letters; returns the y under them */
 function head(sl, lines, y, side, o = {}) {
-  lines.forEach((s, k) => { const gold = k % 2 === 1, h = board(sl.g, s, PW / 2, y + (o.size || (k ? 170 : 200)) * .5, T0, { size: o.size || (k ? 170 : 200), maxW: 960, fill: gold ? '#FFC23C' : '#F6EDDA', side: gold ? '#5a1a08' : side, seed: k + 3 + sl.n * 5 }); sl.boxes.push({ x: 60, w: 960, y: y + h * .15, h: h * .7, t: s }); y += h * .92 + 14; }); return y;
+  lines.forEach((s, k) => { const gold = k % 2 === 1, h = board(sl.g, s, PW / 2, y + (o.size || (k ? 170 : 200)) * .5, T0, { size: o.size || (k ? 170 : 200), maxW: 960, fill: gold ? '#FFC23C' : '#F6EDDA', side: gold ? '#5a1a08' : side, seed: k + 3 + sl.n * 5 }); for (const q of sl.boxes) if (y + h * .15 < q.y + q.h - 8 && q.y < y + h * .85 - 8) problems.push(`slide ${sl.n}: "${q.t}" covers the big letters "${s}"`); sl.boxes.push({ x: 60, w: 960, y: y + h * .15, h: h * .7, t: s }); y += h * .92 + 14; }); return y;
 }
 function rope(g, a, b, sag = 40) { for (const [w, c, d] of [[13, 'rgba(24,8,2,.3)', 7], [11, '#6B4A26', 0], [6, '#D9B477', 0]]) { g.strokeStyle = c; g.lineWidth = w; g.lineCap = 'round'; g.beginPath(); g.moveTo(a[0] + d, a[1] + d); g.quadraticCurveTo((a[0] + b[0]) / 2 + d, (a[1] + b[1]) / 2 + sag + d, b[0] + d, b[1] + d); g.stroke(); } }
 function theatre(g, i, crop, ropes = []) { const sh = SH[i]; g.save(); g.translate(0, -crop); stage(g, sh, T0, .5); ropes.forEach(([a, b, k]) => rope(g, [540 + a[0] * 540, a[1] * H], [540 + b[0] * 540, b[1] * H], k)); g.restore(); }
@@ -47,7 +47,7 @@ const LAYOUT = {
   },
   /* things hanging down from (or standing on) one line, all on one true scale */
   depth(sl, s) {
-    const g = sl.g, up = s.dir === 'up', max = Math.max(...s.items.map(q => q.value)), top = 440, bot = up ? 1130 : 1035, k = (bot - top) / max, base = up ? bot : top;
+    const g = sl.g, up = s.dir === 'up', max = Math.max(...s.items.map(q => q.value)), top = up ? 575 : 440, bot = up ? 1130 : 1035, k = (bot - top) / max, base = up ? bot : top;
     g.drawImage(sky(...(s.sky || ['#4E8C8B', '#F0D9A4'])), 0, 0);
     if (!up) ['#A97B42', '#8F6536', '#74492B', '#5F3A26', '#4B2C22', '#38201C'].forEach((c, i) => { const y = top + i * (PH - top) / 6; put(g, once('st' + i, () => paper(1300, 1000, q => { q.fillStyle = c; q.beginPath(); q.moveTo(0, 1000); for (let x = 0; x <= 1300; x += 14) q.lineTo(x, i ? 10 + 9 * Math.sin(x * .008 + i * 2) + 5 * rnd(x + i) : 6 + 5 * rnd(x)); q.lineTo(1300, 1000); q.fill(); q.globalCompositeOperation = 'source-atop'; for (let j = 0; j < 40; j++) { q.fillStyle = j % 3 ? 'rgba(0,0,0,.16)' : 'rgba(255,230,180,.16)'; q.beginPath(); q.ellipse(rnd(j + i) * 1300, 30 + rnd(j + i + 50) * 150, 8 + 22 * rnd(j), 5 + 9 * rnd(j + 4), rnd(j) * 3, 0, TAU); q.fill(); } }, { rim: 5, shadow: 24, light: 0 })), PW / 2, y, { ay: 0 }); });
     const n = s.items.length, step = 800 / n;
@@ -58,8 +58,10 @@ const LAYOUT = {
       const x = 215 + step * (i + .5), h = q.value * k, y = up ? base - h : base, P = new Path2D(), col = q.color || ['#7FA6A8', '#2B7F93', '#231512', '#C98A2E'][i % 4];
       if (q.shape === 'peak') { const w = step * .47; P.moveTo(x - w, base); [[-.78, .14], [-.62, .36], [-.5, .42], [-.34, .64], [-.2, .74], [-.1, .93], [0, 1], [.12, .86], [.2, .7], [.36, .6], [.46, .42], [.64, .3], [.8, .12]].forEach(([a, b]) => P.lineTo(x + a * w, base + (up ? -1 : 1) * h * b)); P.lineTo(x + w, base); P.closePath(); }
       else if (q.shape === 'trench') { const w = step * .46; P.moveTo(x - w, base); P.quadraticCurveTo(x - w * .3, base + h * .35, x - w * .12, base + h); P.lineTo(x + w * .12, base + h); P.quadraticCurveTo(x + w * .3, base + h * .35, x + w, base); P.closePath(); }
+      else if (q.shape === 'none') P.rect(0, 0, 0, 0);
+      else if (q.shape === 'wave') { const w = step * .5, Y = v => base - h * v; P.moveTo(x - w, base); P.bezierCurveTo(x - w * .55, base, x - w * .45, Y(.72), x - w * .08, Y(.94)); P.bezierCurveTo(x + w * .18, Y(1.06), x + w * .52, Y(.9), x + w * .5, Y(.66)); P.bezierCurveTo(x + w * .36, Y(.8), x + w * .12, Y(.78), x + w * .16, Y(.5)); P.bezierCurveTo(x + w * .22, Y(.2), x + w * .6, base, x + w, base); P.closePath(); }
       else { const w = q.width || step * .3; P.rect(x - w / 2, y, w, h); }
-      cut(g, P, col, { rim: 6, sh: .5 });
+      if (q.shape !== 'none') cut(g, P, col, { rim: 6, sh: .5 });
       if (q.shape === 'peak') { g.save(); g.clip(P); g.fillStyle = '#FBF7EE'; g.beginPath(); const e = base + (up ? -1 : 1) * h * .72, z = base + (up ? -1 : 1) * h * 1.02; g.moveTo(x - step, z); for (let k = 0; k <= 12; k++) g.lineTo(x - 60 + k * 10, e + (k % 2 ? 16 : -16)); g.lineTo(x + step, z); g.fill(); g.restore(); }
       if (q.shape === 'drill') { const b = new Path2D(), by = base + h; b.moveTo(x - 30, by - 34); b.lineTo(x + 30, by - 34); b.lineTo(x, by + 22); b.closePath(); cut(g, b, '#FFC23C', { rim: 5, sh: .5 }); }
       const ly = up ? base - h - 18 : q.shape === 'drill' ? base + h * .45 : base + h + 16, lw = q.labelW || step + 6;

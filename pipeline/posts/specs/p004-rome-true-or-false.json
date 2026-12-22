@@ -1,0 +1,255 @@
+{
+ "id": "p004-rome-true-or-false",
+ "kind": "quiz",
+ "from": "s05-ancient-rome-day",
+ "why": "Our most watched Short on YouTube: 1,341 views.",
+ "cap": "How well do you know daily life in ancient Rome?\n\nThree claims, and one of them is a famous myth. The other two are backed by a Roman law book and a Roman historian. Pick your answers before you swipe.\n\nHow many did you get right?\n\n#ancientrome #romanhistory #historyquiz #historyfacts",
+ "src": "Sources: Digest of Justinian 9.3; Suetonius, Life of Vespasian 23; Scientific American on the vomitorium.",
+ "slides": [
+  {
+   "layout": "scene",
+   "alt": "Paper-cut picture of a Roman street with tall blocks of flats and a temple. Three claims about ancient Rome to judge.",
+   "head": [
+    "ANCIENT ROME",
+    "TRUE OR FALSE?"
+   ],
+   "say": "*1.* A law about things thrown from windows. *2.* A special room for throwing up. *3.* A tax on urine. *Which one is a myth?*",
+   "scene": {
+    "set": "plain",
+    "mood": "day",
+    "sunx": 0.6,
+    "actors": [
+     {
+      "what": "insula",
+      "x": -0.68,
+      "h": 0.3,
+      "z": 1500
+     },
+     {
+      "what": "insula",
+      "x": 0.72,
+      "h": 0.27,
+      "z": 1700
+     },
+     {
+      "what": "temple",
+      "x": 0,
+      "h": 0.16,
+      "z": 2700
+     },
+     {
+      "what": "man",
+      "x": -0.1,
+      "h": 0.12,
+      "z": "mid",
+      "era": "ancient",
+      "seed": 1
+     },
+     {
+      "what": "man",
+      "x": 0.22,
+      "h": 0.12,
+      "z": "mid",
+      "era": "ancient",
+      "seed": 3,
+      "flip": true
+     }
+    ]
+   }
+  },
+  {
+   "layout": "scene",
+   "alt": "A jar falls from a Roman block of flats while a man runs away below. Text: 1, true.",
+   "head": [
+    "1. TRUE"
+   ],
+   "say": "If something thrown from your window did damage, you paid *double*. If it killed a free man, the fine was *50 gold coins*.",
+   "scene": {
+    "set": "plain",
+    "mood": "dusk",
+    "sunx": 0.6,
+    "actors": [
+     {
+      "what": "insula",
+      "x": 0.55,
+      "h": 0.2,
+      "z": 3000
+     },
+     {
+      "what": "insula",
+      "x": 0.95,
+      "h": 0.22,
+      "z": 2700
+     },
+     {
+      "what": "insula",
+      "x": -0.45,
+      "h": 0.42,
+      "z": 1300
+     },
+     {
+      "what": "jar",
+      "x": 0.12,
+      "h": 0.06,
+      "z": "mid",
+      "y": 0.5,
+      "rot": 0.6
+     },
+     {
+      "what": "runner",
+      "x": 0.5,
+      "h": 0.125,
+      "z": "mid",
+      "era": "ancient",
+      "seed": 2
+     }
+    ]
+   }
+  },
+  {
+   "layout": "scene",
+   "alt": "People stream out of the arches of a Roman amphitheatre. Text: 2, false.",
+   "head": [
+    "2. FALSE"
+   ],
+   "say": "A *vomitorium* was a way in and out of a theatre or stadium. The crowd poured through it. Nobody went there to be sick.",
+   "scene": {
+    "set": "plain",
+    "mood": "day",
+    "sunx": 0.6,
+    "actors": [
+     {
+      "what": "arch",
+      "x": 0,
+      "h": 0.25,
+      "z": 2700
+     },
+     {
+      "what": "runner",
+      "x": -0.55,
+      "h": 0.11,
+      "z": "mid",
+      "era": "ancient",
+      "seed": 1,
+      "flip": true
+     },
+     {
+      "what": "runner",
+      "x": 0.1,
+      "h": 0.11,
+      "z": "mid",
+      "era": "ancient",
+      "seed": 3
+     },
+     {
+      "what": "runner",
+      "x": 0.6,
+      "h": 0.11,
+      "z": "mid",
+      "era": "ancient",
+      "seed": 2
+     }
+    ]
+   }
+  },
+  {
+   "layout": "scene",
+   "alt": "Clay jars on a Roman street next to a man. Text: 3, true.",
+   "head": [
+    "3. TRUE"
+   ],
+   "say": "Launderers cleaned clothes with old urine, so Emperor Vespasian *taxed it*. His son complained. He held up a coin and asked if it smelled.",
+   "scene": {
+    "set": "plain",
+    "mood": "green",
+    "sunx": 0.6,
+    "actors": [
+     {
+      "what": "insula",
+      "x": 0.45,
+      "h": 0.2,
+      "z": 3000
+     },
+     {
+      "what": "jar",
+      "x": -0.62,
+      "h": 0.13,
+      "z": "mid"
+     },
+     {
+      "what": "jar",
+      "x": -0.28,
+      "h": 0.16,
+      "z": "mid"
+     },
+     {
+      "what": "jar",
+      "x": 0.06,
+      "h": 0.12,
+      "z": "mid"
+     },
+     {
+      "what": "man",
+      "x": 0.5,
+      "h": 0.17,
+      "z": "mid",
+      "era": "ancient",
+      "seed": 2
+     },
+     {
+      "what": "insula",
+      "x": 0.85,
+      "h": 0.24,
+      "z": 2300
+     }
+    ]
+   }
+  },
+  {
+   "layout": "scene",
+   "alt": "A Roman street at night with one man. Question: could you live there for one day?",
+   "head": [
+    "YOUR SCORE?"
+   ],
+   "say": "Roman law, a Roman historian, and one modern myth. Could you live there for *one day*?",
+   "scene": {
+    "set": "plain",
+    "mood": "night",
+    "sunx": 0.6,
+    "actors": [
+     {
+      "what": "temple",
+      "x": 0,
+      "h": 0.13,
+      "z": 3000
+     },
+     {
+      "what": "insula",
+      "x": -0.6,
+      "h": 0.3,
+      "z": 1500
+     },
+     {
+      "what": "insula",
+      "x": 0.66,
+      "h": 0.3,
+      "z": 1500,
+      "flip": true
+     },
+     {
+      "what": "man",
+      "x": 0,
+      "h": 0.12,
+      "z": "mid",
+      "era": "ancient",
+      "seed": 0
+     }
+    ]
+   },
+   "choice": [
+    "Yes",
+    "No way"
+   ]
+  }
+ ]
+}

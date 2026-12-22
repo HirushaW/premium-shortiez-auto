@@ -8,10 +8,10 @@ on:
         required: false
         default: ""
   schedule:
-    # slots (UTC): IG 00 04 08 12 15, YT 00, FB 15 19. One try per slot, 6 minutes after (saves Actions minutes).
-    - cron: "6 0,4,15,19 * * *"
+    # slots (UTC): Shorts 00 15 19, designed picture posts 04 17. One try per slot, 6 minutes after (saves Actions minutes).
+    - cron: "6 0,4,15,17,19 * * *"
 concurrency:
-  group: state
+  group: ${{ inputs.check_post && 'post-test' || 'state' }}   # a test never holds up real posting
   cancel-in-progress: false
 permissions:
   contents: write
@@ -41,7 +41,7 @@ jobs:
         env:
           POST: ${{ inputs.check_post }}
         run: |
-          npm ci --no-audit --no-fund && npx playwright install --with-deps chromium
+          bash autopost/browser.sh
           python3 autopost/dailypost.py check "$POST"
       - run: python3 autopost/publish.py
         if: ${{ !inputs.check_post }}
