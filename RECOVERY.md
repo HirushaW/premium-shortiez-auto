@@ -25,7 +25,7 @@ They only talk through files in `state/`. No laptop is involved.
 | Job (Actions tab) | Does | Times in UTC |
 |---|---|---|
 | `render` | makes the Shorts needed for the next 44 hours | 19:06 |
-| `publish` | posts what is due | 00:06, 04:06, 08:06, 12:06, 15:06, 19:06 |
+| `publish` | posts what is due, and the daily designed post (04:00 slot) | 00:06, 04:06, 08:06, 12:06, 15:06, 19:06 |
 | `comments` | sends drafted replies, collects new comments | 04:06, 12:06, 19:06 |
 | `stats` | views, likes, followers, token health | 04:06, 15:06 |
 | `snapshot` | by hand: marks a stable version | |
@@ -38,6 +38,7 @@ They only talk through files in `state/`. No laptop is involved.
 | `BRAIN.md` | rules for the daily Claude task |
 | `autopost/` | planner, posting, comments, statistics, `newshort.py`, `clock.py` |
 | `pipeline/v2/` | the "paper theatre" look: scenes, cast, sound, fonts, all scripts written in it |
+| `pipeline/posts/` | the daily designed picture post for Facebook and Instagram: layouts and all posts written |
 | `pipeline/specs/`, `pipeline/build.py`, `engine/` | scripts of every Short and the older look |
 | `pipeline/lib/` | picture library. Music and sound effects are made by code (`pipeline/v2/sfx.py`, `pipeline/build.py`) |
 | `brand/` | logo, banner, covers, cover rules |
@@ -60,7 +61,7 @@ Stable versions are under **Releases** and never change: `stable-v1.0` is the fi
 ```bash
 git clone https://github.com/HirushaW/premium-shortiez-auto && cd premium-shortiez-auto
 git checkout stable-v1.0 -- .github autopost engine brand package.json package-lock.json requirements.txt BRAIN.md
-git checkout stable-v1.0 -- pipeline/build.py pipeline/ops pipeline/lib pipeline/v2
+git checkout stable-v1.0 -- pipeline/build.py pipeline/ops pipeline/lib pipeline/v2   # from stable-v1.1 on, also pipeline/posts
 git commit -m "Back to stable-v1.0" && git push
 ```
 
@@ -81,6 +82,10 @@ GitHub's own timer did not start one single job in this repo's first 7 hours on 
 3. The Vercel clock, `site/api/clock.js`, once an hour. It needs a key called `GH_CLOCK_TOKEN`. Without it, https://premium-shortiez-hirusha-s-projects1.vercel.app/api/clock answers "no key yet". After saving the key, `site/` must be deployed again (ask Claude: "the clock key is in Vercel, switch it on"). Then the Claude clock task can be turned off.
 
 If the times change, change them in the workflow, in `autopost/clock.py` and in `site/api/clock.js`.
+
+## The daily designed post
+
+Pause it: set `"times_utc": []` under `posts` in `pipeline/ops/slots.json`. Test one without publishing: Actions > `publish` > Run workflow, and give the post's id. The pictures go to Facebook first as hidden photos and Instagram reads them from there.
 
 ## Keys: names only, and how to renew them
 

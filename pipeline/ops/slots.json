@@ -34,6 +34,14 @@
   "note": "Buffer media upload was blocked 13-20 Dec; retest once per run",
   "min_id": 39
  },
+ "posts": {
+  "via": "Graph API, Facebook and Instagram",
+  "per_day": 1,
+  "times_utc": [
+   "04:00"
+  ],
+  "note": "the designed picture post, = 09:30 Sri Lanka; no Facebook Short at this time, and an existing publish run (04:06) carries it"
+ },
  "blocked_series": [
   "EF",
   "SF"

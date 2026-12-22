@@ -75,6 +75,50 @@ def ig_reply(comment_id, token, text):
     return _chk(requests.post(f'{G}/{comment_id}/replies', data={'message': text, 'access_token': token}, timeout=60))['id']
 
 
+# ---------- picture posts (one picture or a carousel) ----------
+def fb_photos(page_id, token, jpgs, alts):
+    """Upload pictures to the Page without showing them -> [{id, url}]. Unused ones are removed by Facebook after about a day."""
+    out = []
+    for f, alt in zip(jpgs, alts):
+        with open(f, 'rb') as h:
+            pid = _chk(requests.post(f'{G}/{page_id}/photos', data={'published': 'false', 'alt_text_custom': alt, 'access_token': token}, files={'source': ('post.jpg', h, 'image/jpeg')}, timeout=180))['id']
+        im = _chk(requests.get(f'{G}/{pid}', params={'fields': 'images', 'access_token': token}, timeout=60))['images']
+        out.append({'id': pid, 'url': max(im, key=lambda i: i['width'])['source']})
+    return out
+
+
+def fb_photo_post(page_id, token, photo_ids, message):
+    d = {'message': message, 'access_token': token, **{f'attached_media[{n}]': json.dumps({'media_fbid': i}) for n, i in enumerate(photo_ids)}}
+    try: return _chk(requests.post(f'{G}/{page_id}/feed', data=d, timeout=120))['id']
+    except (requests.Timeout, requests.ConnectionError): return 'unconfirmed'  # it may be live: never post it a second time
+
+
+def fb_delete(node, token):
+    _chk(requests.delete(f'{G}/{node}', params={'access_token': token}, timeout=60))
+
+
+def ig_images(ig_id, token, urls, caption, alts, publish=True):
+    def make(**d): return _chk(requests.post(f'{G}/{ig_id}/media', data={**d, 'access_token': token}, timeout=120))['id']
+    def status(cid): return _chk(requests.get(f'{G}/{cid}', params={'fields': 'status_code,status', 'access_token': token}, timeout=60))
+    def ready(cid):
+        for _ in range(20):
+            st = status(cid)
+            if st.get('status_code') == 'FINISHED': return cid
+            if st.get('status_code') in ('ERROR', 'EXPIRED'): raise RuntimeError(f'instagram picture {st}')
+            time.sleep(6)
+        raise RuntimeError('instagram picture not ready in time')
+    if len(urls) == 1: cid = ready(make(image_url=urls[0], caption=caption, alt_text=alts[0]))
+    else:
+        kids = [ready(make(image_url=u, is_carousel_item='true', alt_text=a)) for u, a in zip(urls, alts)]
+        cid = ready(make(media_type='CAROUSEL', children=','.join(kids), caption=caption))
+    if not publish: return cid
+    try: return _chk(requests.post(f'{G}/{ig_id}/media_publish', data={'creation_id': cid, 'access_token': token}, timeout=120))['id']
+    except Exception:
+        time.sleep(10)
+        if status(cid).get('status_code') == 'PUBLISHED': return 'unconfirmed'  # it did go out: never post it a second time
+        raise
+
+
 # ---------- YouTube Data API ----------
 def yt_access_token():
     r = requests.post('https://oauth2.googleapis.com/token', timeout=60, data={

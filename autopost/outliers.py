@@ -8,7 +8,7 @@ def when(p):
     except Exception: return None
 out = ['# Own outliers (auto, from stats.json)', f'Generated {dt.datetime.now(dt.timezone.utc):%F}. Score: YouTube views; FB/IG likes+3*comments. Flag = 2x platform median over last 14 days (median must be > 0).', '']
 for k in ('youtube', 'facebook', 'instagram'):
-    ps = [p for p in d.get(k, []) if (when(p) or cut) >= cut]
+    ps = [p for p in d.get(k, []) if (when(p) or cut) >= cut and not p.get('post')]  # Shorts only
     if len(ps) < 5: out.append(f'- {k}: only {len(ps)} recent posts, no verdict'); continue
     m = statistics.median(score(p, k) for p in ps)
     hits = sorted((p for p in ps if m > 0 and score(p, k) >= 2 * m), key=lambda p: -score(p, k))
