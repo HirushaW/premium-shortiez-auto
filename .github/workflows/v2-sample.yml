@@ -1,0 +1,44 @@
+name: v2-sample
+# Test render of the new "paper theatre" look. Never posts anything and never touches the media release.
+# Checks that a v2 Short renders on the free 2-core runner and how long it takes. The file is not kept (artifact storage on the free plan is full).
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Short id with a pipeline/v2 spec"
+        default: "s138-boston-molasses-wave"
+concurrency:
+  group: v2-sample
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      PS_WORK: /tmp/ps_work
+      ID: ${{ inputs.id || 's138-boston-molasses-wave' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Packages
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q kokoro-onnx soundfile numpy
+          npm install --no-audit --no-fund && npx playwright install --with-deps chromium
+      - uses: actions/cache@v4
+        id: tts
+        with: { path: /tmp/ps_work/tts, key: kokoro-v1.0-int8 }
+      - name: Download Kokoro files
+        if: steps.tts.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p /tmp/ps_work/tts
+          B=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          curl -fsSL -o /tmp/ps_work/tts/kokoro-q8.onnx $B/kokoro-v1.0.int8.onnx
+          curl -fsSL -o /tmp/ps_work/tts/voices.bin $B/voices-v1.0.bin
+      - name: Render
+        run: nproc && time python3 pipeline/v2/build2.py "pipeline/v2/specs/$ID.json" --out /tmp/out

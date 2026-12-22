@@ -40,6 +40,7 @@
  ],
  "min_gap_days_same_topic": 21,
  "min_frame0_luma": 100,
+ "min_frame0_luma_v2": 35,
  "duration_s": [
   20,
   60

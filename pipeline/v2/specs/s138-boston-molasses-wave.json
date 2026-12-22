@@ -1,0 +1,26 @@
+{
+ "id": "s138-boston-molasses-wave",
+ "series": "HU",
+ "lines": [
+  {"say": "This is a wave of molasses, twenty five feet high, rolling through Boston.", "gap": 0.25},
+  {"say": "January fifteenth, nineteen nineteen. A giant steel tank stood by the harbour, fifty feet tall."},
+  {"say": "Inside: two point three million gallons of molasses.", "gap": 0.3},
+  {"say": "Around lunchtime, the rivets shot out. And the tank burst.", "gap": 0.75},
+  {"say": "The wave tore through the streets at about thirty five miles an hour, and knocked buildings off their foundations.", "gap": 0.45},
+  {"say": "Twenty one people died. About a hundred and fifty were hurt.", "gap": 0.5},
+  {"say": "Molasses is famous for being slow. That day, it wasn't.", "gap": 0.1}
+ ],
+ "captions": {"twenty five": "25", "fifteenth,": "15,", "nineteen nineteen.": "1919.", "fifty feet": "50 feet", "two point three million": "2.3 million", "thirty five": "35", "Twenty one": "21", "a hundred and fifty": "150"},
+ "tail": 0.55,
+ "drops": [{"on": "3:burst"}, {"on": "5"}],
+ "sfx": [
+  {"fx": "rumble", "on": "0", "vol": 0.75, "args": {"d": 5.2}}, {"fx": "slosh", "on": "0:rolling", "vol": 0.4},
+  {"fx": "boom", "on": "1", "dt": -0.45, "vol": 0.45}, {"fx": "wind", "on": "1", "vol": 0.22, "args": {"d": 5}}, {"fx": "thud", "on": "1:nineteen", "vol": 0.4}, {"fx": "creak", "on": "1:fifty", "vol": 0.2},
+  {"fx": "whoosh", "on": "2", "dt": -0.25, "vol": 0.3}, {"fx": "ticks", "on": "2:two", "vol": 0.35, "args": {"d": 1.7, "n": 30}}, {"fx": "gloop", "on": "2:two", "dt": 0.5, "vol": 0.3}, {"fx": "gloop", "on": "2:gallons", "vol": 0.25},
+  {"fx": "creak", "on": "3", "vol": 0.4}, {"fx": "ping", "on": "3:rivets", "vol": 0.4}, {"fx": "ping", "on": "3:shot", "dt": -0.05, "vol": 0.5, "args": {"f": 2300}}, {"fx": "ping", "on": "3:shot", "dt": 0.16, "vol": 0.45, "args": {"f": 1700}}, {"fx": "ping", "on": "3:out", "vol": 0.5, "args": {"f": 2600}}, {"fx": "ping", "on": "3:out", "dt": 0.22, "vol": 0.4, "args": {"f": 2050}}, {"fx": "rumble", "on": "3:and", "vol": 0.6, "args": {"d": 1.2, "rise": 0.9}},
+  {"fx": "boom", "on": "3:burst", "dt": 0.05, "vol": 1.0}, {"fx": "slosh", "on": "3:burst", "dt": 0.3, "vol": 0.6},
+  {"fx": "rumble", "on": "4", "vol": 0.5, "args": {"d": 6.4, "rise": 0.15}}, {"fx": "slosh", "on": "4:streets", "vol": 0.35, "args": {"d": 4}}, {"fx": "creak", "on": "4:knocked", "vol": 0.4}, {"fx": "thud", "on": "4:knocked", "vol": 0.7}, {"fx": "thud", "on": "4:buildings", "vol": 0.7}, {"fx": "thud", "on": "4:foundations", "vol": 0.7},
+  {"fx": "wind", "on": "5", "vol": 0.3, "args": {"d": 5}}, {"fx": "chime", "on": "5", "vol": 0.3}, {"fx": "chime", "on": "5:about", "vol": 0.2, "args": {"f": 493.9}},
+  {"fx": "gloop", "on": "6:slow", "vol": 0.3, "args": {"d": 1.1}}, {"fx": "whoosh", "on": "6:that", "dt": -0.1, "vol": 0.4}, {"fx": "boom", "on": "6:wasn", "vol": 0.6}, {"fx": "rumble", "on": "6:that", "vol": 0.6, "args": {"d": 2.4}}
+ ]
+}

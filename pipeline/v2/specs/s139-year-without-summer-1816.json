@@ -1,0 +1,369 @@
+{
+ "id": "s139-year-without-summer-1816",
+ "series": "HU",
+ "lines": [
+  {
+   "say": "In eighteen sixteen, it snowed in June."
+  },
+  {
+   "say": "On June sixth, snow fell in New York and Maine. Farmers lost their crops to the frost."
+  },
+  {
+   "say": "The culprit had erupted a year earlier, on the other side of the world."
+  },
+  {
+   "say": "In April eighteen fifteen, Mount Tambora in Indonesia blew itself apart."
+  },
+  {
+   "say": "Its haze spread around the whole planet, and dimmed the Sun."
+  },
+  {
+   "say": "The world cooled by only about half a degree. That was enough to ruin harvests."
+  },
+  {
+   "say": "In Switzerland, the gloomy weather kept Mary Shelley indoors. So she started writing Frankenstein."
+  },
+  {
+   "say": "All because of one volcano, and a summer that never came."
+  }
+ ],
+ "captions": {
+  "eighteen sixteen,": "1816,",
+  "eighteen fifteen,": "1815,",
+  "June sixth,": "June 6,"
+ },
+ "shots": [
+  {
+   "set": "plain",
+   "mood": "snow",
+   "cam": "push",
+   "actors": [
+    {
+     "what": "tree",
+     "x": -0.72,
+     "h": 0.3
+    },
+    {
+     "what": "tree",
+     "x": 0.85,
+     "h": 0.24,
+     "z": 2200
+    },
+    {
+     "what": "man",
+     "era": "victorian",
+     "seed": 3,
+     "x": 0.12,
+     "h": 0.24
+    },
+    {
+     "what": "basket",
+     "x": 0.5,
+     "h": 0.06
+    }
+   ],
+   "fx": [
+    {
+     "type": "snow"
+    }
+   ],
+   "text": [
+    {
+     "t": "SNOW IN JUNE",
+     "on": "start"
+    },
+    {
+     "t": "1816",
+     "on": "start"
+    }
+   ]
+  },
+  {
+   "at": "1",
+   "set": "town",
+   "mood": "snow",
+   "cam": "right",
+   "wipe": "whip",
+   "actors": [
+    {
+     "what": "runner",
+     "era": "victorian",
+     "seed": 1,
+     "x": -0.5,
+     "h": 0.2,
+     "move": {
+      "x": 0.7
+     }
+    },
+    {
+     "what": "runner",
+     "era": "victorian",
+     "seed": 4,
+     "x": -0.9,
+     "h": 0.2,
+     "move": {
+      "x": 0.7
+     }
+    },
+    {
+     "what": "wheat",
+     "x": 0.35,
+     "h": 0.24,
+     "z": "near",
+     "on": "1:crops",
+     "move": {
+      "on": "1:crops+0.5",
+      "end": "2",
+      "rot": 0.9
+     }
+    },
+    {
+     "what": "wheat",
+     "x": 0.6,
+     "h": 0.27,
+     "z": "near",
+     "on": "1:crops",
+     "move": {
+      "on": "1:crops+0.6",
+      "end": "2",
+      "rot": 1.1
+     }
+    }
+   ],
+   "fx": [
+    {
+     "type": "snow"
+    }
+   ],
+   "gauge": {
+    "type": "calendar",
+    "top": "JUNE",
+    "big": "6",
+    "on": "1:june",
+    "y": 0.27
+   }
+  },
+  {
+   "at": "2",
+   "set": "rays",
+   "mood": "storm",
+   "cam": "push",
+   "wipe": "iris",
+   "sunx": 0,
+   "actors": [
+    {
+     "what": "earth",
+     "x": 0,
+     "y": 0.52,
+     "h": 0.36,
+     "act": "spin"
+    }
+   ],
+   "text": [
+    {
+     "t": "1 YEAR EARLIER",
+     "on": "2:year"
+    }
+   ]
+  },
+  {
+   "at": "3",
+   "set": "sea",
+   "mood": "dusk",
+   "cam": "push",
+   "wipe": "tear",
+   "shake": {
+    "on": "3:blew"
+   },
+   "actors": [
+    {
+     "what": "volcano",
+     "x": 0,
+     "h": 0.3,
+     "z": "mid"
+    },
+    {
+     "what": "ship",
+     "x": -0.55,
+     "h": 0.09,
+     "z": "near",
+     "act": "bob"
+    }
+   ],
+   "fx": [
+    {
+     "type": "embers"
+    },
+    {
+     "type": "flash",
+     "on": "3:blew"
+    },
+    {
+     "type": "dust",
+     "on": "3:blew",
+     "x": 0,
+     "y": 0.42,
+     "size": 1.6
+    }
+   ],
+   "text": [
+    {
+     "t": "TAMBORA",
+     "on": "3:tambora"
+    },
+    {
+     "t": "APRIL 1815",
+     "on": "3:tambora+0.4"
+    }
+   ]
+  },
+  {
+   "at": "4",
+   "set": "space",
+   "cam": "tilt",
+   "wipe": "iris",
+   "actors": [
+    {
+     "what": "sun",
+     "x": 0.5,
+     "y": 0.36,
+     "h": 0.2,
+     "act": "pulse",
+     "move": {
+      "on": "4:dimmed",
+      "end": "5",
+      "scale": 0.6
+     }
+    },
+    {
+     "what": "earth",
+     "x": -0.3,
+     "y": 0.6,
+     "h": 0.24,
+     "act": "spin"
+    }
+   ],
+   "text": [
+    {
+     "t": "DIMMED SUN",
+     "on": "4:dimmed"
+    }
+   ]
+  },
+  {
+   "at": "5",
+   "set": "plain",
+   "mood": "storm",
+   "cam": "left",
+   "wipe": "whip",
+   "actors": [
+    {
+     "what": "wheat",
+     "x": -0.5,
+     "h": 0.27,
+     "on": "5",
+     "move": {
+      "on": "5:ruin",
+      "end": "6",
+      "rot": -1.1
+     }
+    },
+    {
+     "what": "wheat",
+     "x": -0.2,
+     "h": 0.3,
+     "on": "5",
+     "move": {
+      "on": "5:ruin",
+      "end": "6",
+      "rot": -0.9
+     }
+    },
+    {
+     "what": "wheat",
+     "x": 0.15,
+     "h": 0.28,
+     "on": "5",
+     "move": {
+      "on": "5:ruin",
+      "end": "6",
+      "rot": 0.9
+     }
+    },
+    {
+     "what": "wheat",
+     "x": 0.45,
+     "h": 0.3,
+     "on": "5",
+     "move": {
+      "on": "5:ruin",
+      "end": "6",
+      "rot": 1.2
+     }
+    }
+   ],
+   "fx": [
+    {
+     "type": "rain"
+    }
+   ],
+   "text": [
+    {
+     "t": "0.5\u00b0C COLDER",
+     "on": "5:half"
+    }
+   ]
+  },
+  {
+   "at": "6",
+   "set": "mountains",
+   "mood": "night",
+   "cam": "push",
+   "wipe": "whipup",
+   "clouds": false,
+   "actors": [
+    {
+     "what": "house",
+     "x": -0.4,
+     "h": 0.34,
+     "seed": 3
+    },
+    {
+     "what": "book",
+     "x": 0.42,
+     "y": 0.62,
+     "h": 0.15,
+     "z": "near",
+     "on": "6:writing",
+     "in": "drop"
+    }
+   ],
+   "fx": [
+    {
+     "type": "rain"
+    }
+   ],
+   "text": [
+    {
+     "t": "FRANKENSTEIN",
+     "on": "6:frankenstein"
+    }
+   ]
+  },
+  {
+   "at": "7",
+   "loop": true,
+   "wipe": "iris",
+   "text": [
+    {
+     "t": "SNOW IN JUNE",
+     "on": "7:summer"
+    },
+    {
+     "t": "1816",
+     "on": "7:never"
+    }
+   ]
+  }
+ ]
+}
