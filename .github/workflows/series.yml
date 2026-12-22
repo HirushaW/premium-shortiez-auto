@@ -33,7 +33,7 @@ jobs:
       - name: Get and check the files
         run: |
           [[ "$ID" =~ ^s[0-9]+-[a-z0-9-]+$ ]] || { echo "::error::bad id"; exit 1; }
-          command -v ffprobe >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
+          command -v ffprobe >/dev/null || bash autopost/install.sh ffmpeg
           mkdir -p /tmp/in && git fetch -q --depth 1 origin "ready/$ID"
           git archive FETCH_HEAD | tar -x -C /tmp/in
           [ "$(python3 -c 'import json; print(json.load(open("/tmp/in/meta.json"))["id"])')" = "$ID" ] || { echo "::error::meta.json has another id"; exit 1; }

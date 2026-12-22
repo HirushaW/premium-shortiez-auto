@@ -33,7 +33,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: System packages
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter fonts-dejavu-core
+        run: bash autopost/install.sh ffmpeg fonts-inter fonts-dejavu-core
       - name: Python packages
         run: pip install -q -r requirements.txt
       - name: Kokoro model
