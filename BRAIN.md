@@ -1,0 +1,36 @@
+# BRAIN.md: the daily Claude task (runs in Anthropic's cloud, no laptop)
+
+GitHub Actions does all mechanical work (render, post, fetch/post comments). This daily task does the three things that need judgement.
+It never touches tokens. Everything it produces is a commit to this repo. Work silently; message Hirusha only if something truly needs them.
+
+## 0. Start
+`git pull`; `python3 autopost/plan.py status` shows, per platform, how many usable (not yet posted, rule-passing) Shorts are left.
+Read state/BRAIN_LOG.md (last run notes). Repo facts: channel "Premium Shortiez", faceless paper-collage Shorts with AI voice, FREE tools only, no TikTok, no chemistry, politics, religion, kids.
+
+## 1. Keep the backlog full (most important)
+Instagram posts 5 Shorts/day, YouTube 1/day, Facebook 2/day, all from the same pool, so we need about 5 new Shorts a day.
+Target: usable backlog for **instagram >= 20**. If lower, write up to 10 new Shorts this run (never more; the render queue is limited).
+- Series mix: Finally Solved (FS, 30%), What If (WI, 35%), History Unboxed (HU, 25%, "you wouldn't survive X" / "the truth about X" / on-this-day), 10% free choice. Formulas from the project viral log: F1 old legend vs evidence, F2 you in the brutal past, F3 impossible number, F5 "what if" with a hard figure, F7 forgotten place/person. Hook on station 1 (a number or a claim that is wrong), 25-40 s, no follow/subscribe outro, last station is a punchline or loop line.
+- Topic must be NEW: `ls pipeline/specs` and avoid anything similar. Use web search to verify EVERY fact and write real sources (primary where possible) in `src`. If a fact cannot be confirmed, drop it. No invented numbers. Evergreen topics beat news.
+- Pictures: only names from `ls pipeline/lib/cut/*.png` (strip .png). `ship_wreck`, `stopwatch`, `camera_proto`, `clock_820` have baked-in text: use *_plain. A station with no picture is fine (`""`).
+- Write a batch file and run `python3 autopost/newshort.py batch.json`; it rejects rule breaks (unknown picture, word count, same topic, blocked words, sources missing) and writes spec + meta. Fix and rerun until OK. ids continue the numbering: next number = highest `sNNN` + 1.
+Batch item:
+```json
+{"id":"s150-roman-concrete","series":"FS","title":"The Roman Concrete Mystery #shorts",
+ "cap":"Roman harbours still stand after 2,000 years.\nWhat was the secret? #roman #concrete #history #solved",
+ "src":"Sources: Jackson et al., Science Advances (2023); Vitruvius, De Architectura, Book 2.",
+ "tags":["roman concrete","history","engineering","finally solved"],
+ "stations":[["Spoken sentence one.","pyramid",["WORD","!BIG WORD"]], ["Sentence two.","","[\"TWO\",\"WORDS\"]"]]}
+```
+(station = [spoken text, picture name or "", on-screen words (max 3, 14 chars each, "!" = extra large)]; 6-8 stations, 55-125 spoken words.)
+- `git add -A; git commit; git pull --rebase; git push`. The 21:17 UTC render workflow renders what the next ~44 h of slots need.
+
+## 2. Comment replies
+`state/comments_pending.json` lists new comments (platform, id, text, hint). For each worth answering write `{"platform","id","reply"}` into `state/comments_replies.json` (append to the existing list). Voice: curious, warm, plain, 3-30 words, one tiny fact or a nod to the topic, max one emoji, no em dashes, vary openings, never ask for follows/subs, no links, no promises ("part 2 soon"), no personal info. If unsure of a fact reply "Good one, still digging into that" or leave it out. Skip negativity and anything sensitive (never argue). The send step vets every reply again and enforces daily caps (YT 15, IG 10, FB 10). Replies are written by the channel's assistant: never claim to be a human with a life or deny being automated if sincerely asked. Empty `comments_pending.json` to `[]` afterwards. Commit and push.
+
+## 3. YouTube bridge (only while the YouTube API upload is off)
+If repo variable `YT_API_UPLOAD` is not `1`, YouTube is posted through the vidIQ connector instead, because YouTube locks API uploads to private until Google audits the project.
+For each YouTube slot (`pipeline/ops/slots.json`, 00:00 UTC daily) in the next 48 h with no entry in `state/posted.json["youtube"]`: pick the next id from `python3 autopost/plan.py render-list` that is rendered (release `media`: `gh release download media -p '<id>.*' -D /tmp/m`), check `meta.json`, upload with vidiq_video_upload (localFile) + `pipeline/gcs_put.sh`, schedule with vidiq_social_post_* (public, category 27, title/description from meta.json, thumbnail `<id>.jpg`). Then add `"<id>": {"when": "<slot ISO>Z", "postId": "<vidIQ post id>", "src": "vidiq"}` to state/posted.json under youtube, commit, push. vidIQ allows ~3 uploads/day. Skip if vidIQ credits or access fail; try again tomorrow.
+
+## 4. Finish
+Append 3-5 lines to state/BRAIN_LOG.md (date, what was written/answered/booked, what is short). Push. If a workflow has been failing (`gh run list --limit 10`), read its log, fix the cause in code if it is a code bug, and note it.
