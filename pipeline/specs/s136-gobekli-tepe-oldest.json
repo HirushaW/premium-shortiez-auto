@@ -2,52 +2,50 @@
  "id": "s136-gobekli-tepe-oldest",
  "series": "FS",
  "format": "9:16",
+ "style": "v2",
  "stations": [
   {
-   "say": "On a hill in Turkey, a shepherd's field hid giant carved stone pillars.",
-   "pic": "desert",
-   "words": [
-    "TURKEY"
-   ]
-  },
-  {
-   "say": "Some stand up to five metres tall, covered in foxes, snakes and birds.",
+   "say": "These stones are six thousand years older than Stonehenge.",
    "pic": "stone",
    "words": [
-    "5 METRES",
-    "TALL"
+    "OLDER THAN",
+    "!STONEHENGE"
    ]
   },
   {
-   "say": "They are about eleven thousand five hundred years old. Stonehenge is only about five thousand.",
-   "pic": "stonehenge",
-   "words": [
-    "11,500",
-    "YEARS OLD"
-   ]
+   "say": "They stood inside a hill in Turkey, and nobody knew.",
+   "pic": "",
+   "words": []
   },
   {
-   "say": "Here is the shock. No farms had been invented yet. Hunters carved these.",
-   "pic": "skeleton_dig",
-   "words": [
-    "BEFORE",
-    "FARMING"
-   ]
+   "say": "In nineteen ninety four, archaeologist Klaus Schmidt walked up, saw flint everywhere, and started digging.",
+   "pic": "",
+   "words": []
   },
   {
-   "say": "Experts used to think big projects came after farming. This place flipped that idea.",
-   "pic": "scales",
-   "words": [
-    "FLIPPED"
-   ]
+   "say": "He found pillars up to eighteen feet tall, carved with foxes, scorpions and vultures.",
+   "pic": "",
+   "words": []
   },
   {
-   "say": "And we have dug up only a small part of it.",
-   "pic": "earth",
-   "words": [
-    "MORE",
-    "BURIED"
-   ]
+   "say": "The heaviest weigh sixteen tons. And the builders had no wheels, and no metal tools.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Experts believed farming came first, and monuments came later. This hill suggests the opposite.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Less than a tenth of it has been dug up.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "So the rest is still down there.",
+   "pic": "",
+   "words": []
   }
  ]
 }

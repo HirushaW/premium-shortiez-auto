@@ -1,6 +1,6 @@
-# v2 look: "paper theatre" (samples stage)
+# v2 look: "paper theatre"
 
-The live pipeline does not use this folder yet. It waits for Hirusha's yes on the library samples.
+Live since 22 Dec 2026 (approved by Hirusha). `autopost/newshort.py` writes the specs, `autopost/render.sh` renders any Short that has one here. Shorts without one use the older `pipeline/build.py`.
 
 - `kit.js`, `parts.js`: cut-paper sprites, multiplane camera, cut-out lettering, captions, light, people and buildings.
 - `actors.js`: the drawn cast. `scenes.js`: sets, cameras, wipes, effects and number displays. Both are driven by the `shots` list of a spec, so a Short needs no code.
@@ -8,7 +8,7 @@ The live pipeline does not use this folder yet. It waits for Hirusha's yes on th
 - `sfx.py`: music and effects made in code. `build2.py`: voice, word timing, mix, render. Speech stays about 14 dB clear of everything else. Sounds follow from the shots.
 
 Run: `python3 pipeline/v2/build2.py pipeline/v2/specs/<id>.json --out /tmp/out [--cover thumb.jpg]`
-Check timing only: add `--only-audio`. Check pictures: `node render2.js <id> <timeline.json> --stills <dir> t1 t2 ...`
+Check the names and times: `python3 lint.py specs/<id>.json`. Check the pictures: `python3 preview.py <id>` gives `/tmp/preview/<id>.jpg`.
 
 ## Writing the shots
 Copy the shape of `specs/s136-gobekli-tepe-oldest.json` or `specs/s140-moon-drifting-away.json`.
@@ -17,8 +17,9 @@ Copy the shape of `specs/s136-gobekli-tepe-oldest.json` or `specs/s140-moon-drif
 - `set`: desert, plain, mountains, sea, moon, town, rays, space, deep, underground. `mood`: day, dusk, night, storm, snow, green.
 - `cam`: push, pull, rise, fall, left, right, dive, tilt, hold (join two with `+`). `wipe`: cut, whip, whipup, tear, iris, ink.
 - `actors`: `what` is any name in `ACT` or `LIVE` in `actors.js`, or `cut:<name>` for a picture in `pipeline/lib/cut`. `x` runs -1..1. Leave `y` out to stand on the ground. `h` = share of screen height. `z` = far, mid, near, front. `in` = rise, drop, pop, left, right, zoom. `act` = float, spin, shake, sway, pulse, bob. `move` = {on, end, x, y, scale, rot}.
+- `scan` on an underground shot = {on, end}; actors with `scan: true` appear as the light passes them. `loop: true` on the last shot returns to the first picture.
 - People (`man`, `runner`) need an `era`: victorian, stone, ancient, medieval, modern. It must fit the story.
-- `gauge`: counter, ruler, timeline, bars, dial, calendar, stamp. `fx`: dust, beam, flash, arrow, splat, snow, embers, rain.
+- `gauge`: counter {value}, ruler {value, max, unit}, timeline {range: [from, to], marks: [{at, label, on, up}]}, bars {bars: [{label, value, on}]}, dial {value, max}, calendar {top, big, sub}, stamp {text}. All take `on`, `end`, `x`, `y`. `fx`: dust, beam, flash, arrow, splat, snow, embers, rain.
 - `text`: at most two boards per shot.
 
 ## Rules for every Short
@@ -30,9 +31,3 @@ Copy the shape of `specs/s136-gobekli-tepe-oldest.json` or `specs/s140-moon-drif
 6. Keep actors clear of the boards (y under 0.25) and of the captions (y about 0.76).
 7. Finish with a line that leads back to the opening. No "follow" outro.
 8. Before committing, look at one still per shot, plus one in the middle of every movement. Fix overlaps, wrong clothes, and anything cut off.
-
-## Rollout, only after the yes
-- `BRAIN.md` section 1: batch items carry `lines` and `shots` instead of `stations`; add the rules above.
-- `autopost/newshort.py`: check names, times, set variety and sources, then write `pipeline/v2/specs/<id>.json`.
-- `autopost/render.sh`: use `build2.py` when a v2 spec exists, otherwise the old build. Old Shorts stay as they are.
-- Covers: keep the series covers through `--cover`.

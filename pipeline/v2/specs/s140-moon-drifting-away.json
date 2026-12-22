@@ -41,7 +41,6 @@
   "three point eight": "3.8",
   "six hundred million": "600 million"
  },
- "tail": 0.6,
  "shots": [
   {
    "set": "space",
@@ -343,5 +342,6 @@
     }
    ]
   }
- ]
+ ],
+ "tail": 0.6
 }

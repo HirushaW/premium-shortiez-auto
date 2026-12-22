@@ -89,7 +89,8 @@ def _qc(fid):
     lo, hi = CFG['duration_s']
     if not lo <= dur <= hi: pr.append(f'duration {dur:.1f}s outside {lo}-{hi}s')
     l5 = luma(f'{d}/video_cover.mp4', 0.17)   # first real frame after the 3-frame cover
-    if l5 < CFG['min_frame0_luma']: pr.append(f'frame 0 too dark (luma {l5:.0f} < {CFG["min_frame0_luma"]}): re-render with current build.py')
+    need = CFG['min_frame0_luma_v2'] if sp.get('style') == 'v2' else CFG['min_frame0_luma']   # v2 opens on a full scene, which may be space or night
+    if l5 < need: pr.append(f'frame 0 too dark (luma {l5:.0f} < {need})')
     for k in ('title', 'cap', 'description', 'tags'):
         if not mt.get(k): pr.append(f'meta.json missing {k}')
     if mt.get('title') and len(mt['title']) > 100: pr.append('title > 100 chars')

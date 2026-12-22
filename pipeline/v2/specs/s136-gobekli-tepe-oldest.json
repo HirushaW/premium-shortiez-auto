@@ -41,7 +41,6 @@
   "eighteen feet": "18 feet",
   "sixteen tons.": "16 tons."
  },
- "tail": 0.5,
  "shots": [
   {
    "set": "desert",
@@ -518,5 +517,6 @@
     }
    ]
   }
- ]
+ ],
+ "tail": 0.5
 }

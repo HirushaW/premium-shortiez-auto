@@ -5,7 +5,7 @@ It never touches tokens. Everything it produces is a commit to this repo. Work s
 
 ## 0. Start
 `git pull`; `python3 autopost/plan.py status` shows, per platform, how many usable (not yet posted, rule-passing) Shorts are left.
-Read state/BRAIN_LOG.md (last run notes). Repo facts: channel "Premium Shortiez", faceless paper-collage Shorts with AI voice, FREE tools only, no TikTok, no chemistry, politics, religion, kids.
+Read state/BRAIN_LOG.md (last run notes). Repo facts: channel "Premium Shortiez", faceless paper-theatre Shorts with AI voice, FREE tools only, no TikTok, no chemistry, politics, religion, kids.
 
 ## 0.5 Read the results and adjust the strategy (the feedback loop)
 `state/stats.json` is refreshed daily by Actions (views, likes, comments, watch time per post on each platform; `short` links a post to its Short id when known; match the rest by caption). Before writing anything:
@@ -20,19 +20,27 @@ Read state/BRAIN_LOG.md (last run notes). Repo facts: channel "Premium Shortiez"
 ## 1. Keep the backlog full (most important)
 Instagram posts 5 Shorts/day, YouTube 1/day, Facebook 2/day, all from the same pool, so we need about 5 new Shorts a day.
 Target: usable backlog for **instagram >= 20**. If lower, write up to 10 new Shorts this run (never more; the render queue is limited).
-- Series mix: Finally Solved (FS, 30%), What If (WI, 35%), History Unboxed (HU, 25%, "you wouldn't survive X" / "the truth about X" / on-this-day), 10% free choice. Formulas from the project viral log: F1 old legend vs evidence, F2 you in the brutal past, F3 impossible number, F5 "what if" with a hard figure, F7 forgotten place/person. Hook on station 1 (a number or a claim that is wrong), 25-40 s, no follow/subscribe outro, last station is a punchline or loop line.
+- Series mix: Finally Solved (FS, 30%), What If (WI, 35%), History Unboxed (HU, 25%, "you wouldn't survive X" / "the truth about X" / on-this-day), 10% free choice. Formulas from the project viral log: F1 old legend vs evidence, F2 you in the brutal past, F3 impossible number, F5 "what if" with a hard figure, F7 forgotten place/person. Hook in line 0 (a number or a claim that is wrong), 25-40 s, no follow/subscribe outro, last line is a punchline or loop line.
 - Topic must be NEW: `ls pipeline/specs` and avoid anything similar. Use web search to verify EVERY fact and write real sources (primary where possible) in `src`. If a fact cannot be confirmed, drop it. No invented numbers. Evergreen topics beat news.
-- Pictures: only names from `ls pipeline/lib/cut/*.png` (strip .png). `ship_wreck`, `stopwatch`, `camera_proto`, `clock_820` have baked-in text: use *_plain. A station with no picture is fine (`""`).
-- Write a batch file and run `python3 autopost/newshort.py batch.json`; it rejects rule breaks (unknown picture, word count, same topic, blocked words, sources missing) and writes spec + meta. Fix and rerun until OK. ids continue the numbering: next number = highest `sNNN` + 1.
-Batch item:
+- NEW LOOK (approved by Hirusha 22 Dec 2026): every new Short uses the "paper theatre" scenes. Read `pipeline/v2/README.md` first (scene words, writing rules) and study `pipeline/v2/specs/s136-gobekli-tepe-oldest.json` and `s140-moon-drifting-away.json`. Do not write old-style `stations` any more.
+- Old-style Shorts that were never posted or booked (at the start: s135, s137, s139, s141, s142, s143) must be rebuilt in the new look before new topics are written: same id, `"replace": true`, facts checked again. They count towards the 10 per run.
+- Quality before number: if time is short, write fewer Shorts and finish each one properly.
+- Write a batch file and run `python3 autopost/newshort.py batch.json`; it rejects rule breaks (unknown scene words, times that point at words nobody says, too little variety, word count, same topic, blocked words, sources missing) and writes the specs + meta. Fix and rerun until OK. ids continue the numbering: next number = highest `sNNN` + 1.
+Batch item (lines count from 0; `lines` and `shots` shortened here):
 ```json
-{"id":"s150-roman-concrete","series":"FS","title":"The Roman Concrete Mystery #shorts",
- "cap":"Roman harbours still stand after 2,000 years.\nWhat was the secret? #roman #concrete #history #solved",
- "src":"Sources: Jackson et al., Science Advances (2023); Vitruvius, De Architectura, Book 2.",
- "tags":["roman concrete","history","engineering","finally solved"],
- "stations":[["Spoken sentence one.","pyramid",["WORD","!BIG WORD"]], ["Sentence two.","","[\"TWO\",\"WORDS\"]"]]}
+{"id":"s150-short-topic-slug","series":"FS","title":"A Claim That Stops The Scroll #shorts",
+ "cap":"Line one with the search word.\nA question people can answer in one word? #tag #tag #tag",
+ "src":"Sources: Author et al., Journal (year); Museum or agency page.",
+ "tags":["main topic","history","finally solved"],
+ "cover":[["SMALL LINE","!BIG LINE"],"pyramid"],
+ "lines":["Spoken sentence one.", {"say":"In nineteen ninety four, he started digging.","gap":0.25}],
+ "captions":{"nineteen ninety four,":"1994,"},
+ "shots":[{"set":"desert","mood":"dusk","cam":"push","actors":[{"what":"pyramid","x":0,"h":0.35}],"text":[{"t":"4,500 YEARS","on":"start"}]},
+          {"at":"1","set":"plain","cam":"rise","wipe":"tear","actors":[{"what":"man","era":"modern","seed":2,"x":-0.3,"h":0.4}],"text":[{"t":"1994","on":"1:nineteen"}]}]}
 ```
-(station = [spoken text, picture name or "", on-screen words (max 3, 14 chars each, "!" = extra large)]; 6-8 stations, 55-125 spoken words.)
+(5-9 lines, 55-125 spoken words, numbers written as words in `lines` and as digits in `captions`; `cover` = words for the series cover (max 3 lines, 14 chars, "!" = big) and a picture from `ls pipeline/lib/cut` without .png.)
+- LOOK AT EVERY SHORT before you commit: `python3 pipeline/v2/preview.py <id> <id> ...` writes `/tmp/preview/<id>.jpg` (three frames per shot). Open each sheet and fix: boards over faces or objects, objects cut off or floating, empty shots, wrong clothes or landscape for the story, sizes that are not true, two shots that look alike. Edit the item, rerun newshort.py with `"replace": true`, look again.
+- If a story needs an object that is not in the cast, draw it once in `pipeline/v2/actors.js` (same paper style, add it to `ACT`), check it in the preview, and it is there for every later Short. At most 3 new objects per run. Never copy brand logos or real people's faces.
 - `git add -A; git commit; git pull --rebase; git push`. The 21:17 UTC render workflow renders what the next ~44 h of slots need.
 
 ## 2. Comment replies

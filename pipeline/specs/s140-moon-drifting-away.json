@@ -2,51 +2,50 @@
  "id": "s140-moon-drifting-away",
  "series": "WI",
  "format": "9:16",
+ "style": "v2",
  "stations": [
   {
-   "say": "The Moon is slowly leaving us, and we can measure it.",
+   "say": "The Moon is leaving us. Slowly, but for good.",
    "pic": "moon_dark",
    "words": [
-    "IT'S",
-    "LEAVING"
+    "THE MOON IS",
+    "!LEAVING"
    ]
   },
   {
-   "say": "Astronauts left mirrors on the Moon. Scientists bounce lasers off them to time the trip.",
-   "pic": "moon_landing",
-   "words": [
-    "LASERS",
-    "AND MIRRORS"
-   ]
+   "say": "We know, because in nineteen sixty nine, astronauts left mirrors up there.",
+   "pic": "",
+   "words": []
   },
   {
-   "say": "The answer: the Moon drifts away about three point eight centimetres every year.",
-   "pic": "orbit_line",
-   "words": [
-    "3.8 CM",
-    "A YEAR"
-   ]
+   "say": "Scientists still bounce lasers off them. The trip there and back takes about two and a half seconds.",
+   "pic": "",
+   "words": []
   },
   {
-   "say": "That is roughly how fast your fingernails grow.",
-   "pic": "hanafuda",
-   "words": [
-    "FINGERNAILS"
-   ]
+   "say": "And every year, the Moon is three point eight centimetres further away.",
+   "pic": "",
+   "words": []
   },
   {
-   "say": "The push comes from ocean tides, which slowly steal energy from the Moon's orbit.",
-   "pic": "tidal_moon",
-   "words": [
-    "TIDES"
-   ]
+   "say": "That's about as fast as your fingernails grow.",
+   "pic": "",
+   "words": []
   },
   {
-   "say": "So every total eclipse is a little rarer than the last. Look up while you can.",
-   "pic": "earth",
-   "words": [
-    "LOOK UP"
-   ]
+   "say": "The culprit is the tide. Earth's oceans bulge ahead of the Moon, tug it forward, and it climbs a little higher.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "NASA says the last total eclipse comes in about six hundred million years. After that, it looks too small to cover the Sun.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "So next time you see it, wave.",
+   "pic": "",
+   "words": []
   }
  ]
 }
