@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T15:10Z",
+ "at": "2026-12-22T15:28Z",
  "facebook": [
   {
    "id": "1635264901954132",
@@ -1002,7 +1002,7 @@
  ],
  "instagram_followers": 1,
  "facebook_followers": 22,
- "instagram_insights_error": "{'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AzleYQAiYqxkJhyFLuvLdrA'}",
+ "instagram_insights_error": "{'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AXZbQAe1P2W_I7Wa1hvoGLc'}",
  "youtube_channel": {
   "viewCount": "6996",
   "subscriberCount": "8",
