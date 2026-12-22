@@ -7,7 +7,7 @@ const TYPES = { '.js': 'text/javascript', '.html': 'text/html', '.png': 'image/p
 (async () => {
   const tl = JSON.parse(fs.readFileSync(tlPath, 'utf8'));
   const own = fs.existsSync(path.join(__dirname, 'shots', id + '.js')); // hand-made scenes win over the library
-  const html = `<!doctype html><style>@font-face{font-family:"Rozha One";src:url(/fonts/rozha-one-latin-400-normal.woff2)}@font-face{font-family:"Inter Display";font-weight:900;src:url(/fonts/InterDisplay-Black.otf)}</style><canvas id=c width=1080 height=1920></canvas><script>window.TL=${JSON.stringify(tl)}</script><script src=/kit.js></script><script src=/parts.js></script>${own ? `<script src=/shots/${id}.js></script>` : '<script src=/actors.js></script><script src=/scenes.js></script>'}`;
+  const html = `<!doctype html><meta charset=utf-8><style>@font-face{font-family:"Rozha One";src:url(/fonts/rozha-one-latin-400-normal.woff2)}@font-face{font-family:"Inter Display";font-weight:900;src:url(/fonts/InterDisplay-Black.otf)}</style><canvas id=c width=1080 height=1920></canvas><script>window.TL=${JSON.stringify(tl)}</script><script src=/kit.js></script><script src=/parts.js></script>${own ? `<script src=/shots/${id}.js></script>` : '<script src=/actors.js></script><script src=/scenes.js></script>'}`;
   const srv = http.createServer((q, r) => {
     const u = decodeURIComponent(q.url); if (u === '/') { r.setHeader('content-type', 'text/html'); return r.end(html); }
     const f = path.normalize(u.startsWith('/cut/') ? path.join(__dirname, '../lib', u) : path.join(__dirname, u));

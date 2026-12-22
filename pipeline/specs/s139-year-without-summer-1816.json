@@ -2,51 +2,51 @@
  "id": "s139-year-without-summer-1816",
  "series": "HU",
  "format": "9:16",
+ "style": "v2",
  "stations": [
   {
-   "say": "Eighteen sixteen. Snow fell across New England in June.",
-   "pic": "iceberg",
-   "words": [
-    "SNOW IN",
-    "JUNE"
-   ]
-  },
-  {
-   "say": "Crops froze in the field. Harvests failed across Europe and North America.",
-   "pic": "wind",
-   "words": [
-    "HARVESTS",
-    "FAILED"
-   ]
-  },
-  {
-   "say": "The cause was a volcano on the other side of the planet.",
+   "say": "In eighteen sixteen, it snowed in June.",
    "pic": "volcano",
    "words": [
-    "TAMBORA"
+    "SNOW IN",
+    "!JUNE",
+    "1816"
    ]
   },
   {
-   "say": "Mount Tambora erupted in April eighteen fifteen, the biggest eruption in recorded history.",
-   "pic": "explosion",
-   "words": [
-    "APRIL",
-    "1815"
-   ]
+   "say": "On June sixth, snow fell in New York and Maine. Farmers lost their crops to the frost.",
+   "pic": "",
+   "words": []
   },
   {
-   "say": "Its ash and gas dimmed the sunlight, and global temperatures dropped by about half a degree.",
-   "pic": "sun_gone",
-   "words": [
-    "-0.5 DEGREES"
-   ]
+   "say": "The culprit had erupted a year earlier, on the other side of the world.",
+   "pic": "",
+   "words": []
   },
   {
-   "say": "That gloomy summer, a young writer named Mary Shelley stayed indoors and began Frankenstein.",
-   "pic": "book_doyle",
-   "words": [
-    "FRANKENSTEIN"
-   ]
+   "say": "In April eighteen fifteen, Mount Tambora in Indonesia blew itself apart.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Its haze spread around the whole planet, and dimmed the Sun.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "The world cooled by only about half a degree. That was enough to ruin harvests.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "In Switzerland, the gloomy weather kept Mary Shelley indoors. So she started writing Frankenstein.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "All because of one volcano, and a summer that never came.",
+   "pic": "",
+   "words": []
   }
  ]
 }
