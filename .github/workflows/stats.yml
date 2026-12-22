@@ -29,6 +29,8 @@ jobs:
       - run: pip install -q requests==2.34.2
       - run: python3 autopost/metatoken.py
       - run: python3 autopost/stats.py
+      - run: python3 autopost/yt_schedule.py
+        continue-on-error: true
       - run: python3 autopost/outliers.py
       - run: python3 autopost/tokenhealth.py
       - name: Save state

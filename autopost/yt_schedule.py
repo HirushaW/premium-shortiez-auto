@@ -1,0 +1,35 @@
+"""Writes state/yt_schedule.json: what YouTube itself says is waiting to go public (id, title, time).
+
+vidIQ hides the publish time once a video is uploaded, so this is the only check that a YouTube booking is right.
+Read only. Run by stats.yml.
+"""
+import json, requests
+from platforms import yt_access_token
+
+API = 'https://www.googleapis.com/youtube/v3/'
+
+
+def get(path, h, **params):
+    r = requests.get(API + path, headers=h, params=params, timeout=60)
+    r.raise_for_status()
+    return r.json()
+
+
+def main():
+    h = {'Authorization': f'Bearer {yt_access_token()}'}
+    uploads = get('channels', h, part='contentDetails', mine='true')['items'][0]['contentDetails']['relatedPlaylists']['uploads']
+    items = get('playlistItems', h, part='contentDetails', playlistId=uploads, maxResults=50)['items']
+    ids = [i['contentDetails']['videoId'] for i in items]
+    videos = get('videos', h, part='snippet,status', id=','.join(ids))['items']
+    waiting = [{'publishAt': v['status']['publishAt'], 'videoId': v['id'], 'title': v['snippet']['title']}
+               for v in videos if v['status'].get('publishAt') and v['status']['privacyStatus'] == 'private']
+    waiting.sort(key=lambda v: v['publishAt'])
+    with open('state/yt_schedule.json', 'w') as f:
+        json.dump(waiting, f, indent=1, ensure_ascii=False)
+    print(len(waiting), 'YouTube videos waiting')
+    for v in waiting:
+        print(v['publishAt'], v['videoId'], v['title'])
+
+
+if __name__ == '__main__':
+    main()
