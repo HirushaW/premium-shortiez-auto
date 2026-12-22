@@ -35,11 +35,6 @@
    "src": "seed",
    "when": "2026-12-20T16:00Z"
   },
-  "s133-fast-radio-burst": {
-   "postId": "6b28de0ff2c012c1b7b55e3a",
-   "src": "buffer",
-   "when": "2026-12-26T00:00Z"
-  },
   "s138-boston-molasses-wave": {
    "postId": "6b2ade2d955a94e58bee7f2d",
    "src": "buffer",
@@ -69,6 +64,11 @@
    "postId": "6b2ae73426d3a0dbe53cab63",
    "src": "buffer",
    "when": "2026-12-25T19:00Z"
+  },
+  "s504-all-the-ice-melted": {
+   "postId": "6b2ae9bf26d3a0dbe53e38a5",
+   "src": "buffer",
+   "when": "2026-12-26T00:00Z"
   }
  },
  "instagram": {
@@ -101,11 +101,6 @@
    "postId": "3a1128d6-d8db-4a68-bc94-512cd9b5d4e8",
    "src": "vidiq",
    "when": "2027-01-04T19:00Z"
-  },
-  "s112-fall-into-jupiter": {
-   "postId": "5c672361-e4e7-4021-adc7-b9f05ab7da62",
-   "src": "vidiq",
-   "when": "2026-12-26T00:00Z"
   },
   "s113-carrington-event": {
    "postId": "cb5d611a-f07b-4cc7-9bfd-0993ca89cec4",
@@ -191,6 +186,11 @@
    "postId": "4934275b-6bd9-4981-872b-e128c7567d81",
    "src": "vidiq",
    "when": "2026-12-25T19:00Z"
+  },
+  "s504-all-the-ice-melted": {
+   "postId": "d8d94ead-a24a-4475-b873-ce2e175524c2",
+   "src": "vidiq",
+   "when": "2026-12-26T00:00Z"
   },
   "s64-light-speed": {
    "postId": "",
