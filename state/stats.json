@@ -1,6 +1,14 @@
 {
- "at": "2026-12-22T15:28Z",
+ "at": "2026-12-22T20:39Z",
  "facebook": [
+  {
+   "id": "4697656827227940",
+   "short": null,
+   "when": "2026-12-22T16:04:07+0000",
+   "caption": "Apophis passes Earth on 13 April 2029.\nWill you look up? #apophis #asteroid #spa",
+   "likes": 1,
+   "comments": 0
+  },
   {
    "id": "1635264901954132",
    "short": null,
@@ -550,6 +558,24 @@
  ],
  "youtube": [
   {
+   "id": "75eJmRY4AVc",
+   "short": null,
+   "when": "2026-12-22T20:34:28Z",
+   "caption": "What If You Stood on Mars Without a Spacesuit? #shorts",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "ASgeaov4eQ4",
+   "short": null,
+   "when": "2026-12-22T20:34:28Z",
+   "caption": "The Day Boston Was Hit By A Wave Of Syrup #shorts",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
    "id": "x8gM57DHGdE",
    "short": null,
    "when": "2026-12-22T13:04:34Z",
@@ -980,31 +1006,14 @@
    "views": 197,
    "likes": 5,
    "comments": 0
-  },
-  {
-   "id": "QoJqRR3a5BE",
-   "short": null,
-   "when": "2026-12-03T00:03:24Z",
-   "caption": "Blockbuster Could Have Bought Netflix for $50 Million #shorts",
-   "views": 1,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "Bt0WT2xloM4",
-   "short": null,
-   "when": "2026-12-02T08:00:17Z",
-   "caption": "Kodak Invented the Digital Camera. It Killed Kodak. #shorts",
-   "views": 2,
-   "likes": 1,
-   "comments": 0
   }
  ],
  "instagram_followers": 1,
  "facebook_followers": 22,
- "instagram_insights_error": "{'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AXZbQAe1P2W_I7Wa1hvoGLc'}",
+ "instagram_insights_error": "{'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'A_8GbIzzroU1K8cdv9Wp_89'}",
+ "facebook_posts": [],
  "youtube_channel": {
-  "viewCount": "6996",
+  "viewCount": "6997",
   "subscriberCount": "8",
   "hiddenSubscriberCount": false,
   "videoCount": "39"
