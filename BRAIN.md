@@ -40,7 +40,7 @@ Batch item (lines count from 0; `lines` and `shots` shortened here):
 ```
 (5-9 lines, 55-125 spoken words, numbers written as words in `lines` and as digits in `captions`; `cover` = words for the series cover (max 3 lines, 14 chars, "!" = big) and a picture from `ls pipeline/lib/cut` without .png.)
 - LOOK AT EVERY SHORT before you commit: `python3 pipeline/v2/preview.py <id> <id> ...` writes `/tmp/preview/<id>.jpg` (three frames per shot). Open each sheet and fix: boards over faces or objects, objects cut off or floating, empty shots, wrong clothes or landscape for the story, sizes that are not true, two shots that look alike. Edit the item, rerun newshort.py with `"replace": true`, look again.
-- If a story needs an object that is not in the cast, draw it once in `pipeline/v2/actors.js` (same paper style, add it to `ACT`), check it in the preview, and it is there for every later Short. At most 3 new objects per run. Never copy brand logos or real people's faces.
+- If a story needs an object that is not in the cast, draw it once in `pipeline/v2/actors.js` (same paper style, add it to `ACT`), check it in the preview, and it is there for every later Short. After any change to the files in `pipeline/v2`, also run one full `build2.py` render of an existing Short: a broken line there stops every Short from rendering. At most 3 new objects per run. Never copy brand logos or real people's faces.
 - `git add -A; git commit; git pull --rebase; git push`. The 21:17 UTC render workflow renders what the next ~44 h of slots need.
 
 ## 2. Comment replies
