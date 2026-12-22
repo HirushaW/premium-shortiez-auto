@@ -127,11 +127,6 @@
    "src": "vidiq",
    "when": "2026-12-27T00:00Z"
   },
-  "s118-awake-11-days": {
-   "postId": "763a3c1f-5c0e-4ef0-b141-88fc5280002c",
-   "src": "vidiq",
-   "when": "2026-12-27T19:00Z"
-  },
   "s119-gladiator-life": {
    "postId": "5fdc70b8-e48e-4878-8ff4-2c52ac05966e",
    "src": "vidiq",
@@ -206,6 +201,11 @@
    "postId": "0efb7bc8-1940-4acf-a0ac-b7f542580968",
    "src": "vidiq",
    "when": "2026-12-27T15:00Z"
+  },
+  "s508-he-set-fire-to-the-rice": {
+   "postId": "9d1fdcb8-48c6-4e6f-b4e5-450a7a9af1f8",
+   "src": "vidiq",
+   "when": "2026-12-27T19:00Z"
   },
   "s64-light-speed": {
    "postId": "",
