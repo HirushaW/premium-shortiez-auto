@@ -42,7 +42,7 @@ def main():
         if not have(p): print(f'{p}: no credentials, skipped'); continue
         due = [s for s in slots_between(p, t - dt.timedelta(hours=WINDOW_H), t) if not slot_taken(P, p, s)]
         for s in due:
-            ok = [f for f in candidates(P, p) if eligible(P, p, f, s) and f'{f}.mp4' in have_assets]
+            ok = [f for f in candidates(P, p, s) if eligible(P, p, f, s) and f'{f}.mp4' in have_assets]
             if not ok: print(f'{p} {iso(s)}: nothing rendered and eligible, skipped (plan.py render-list shows what is needed)'); continue
             fid = ok[0]
             try: pid = post(p, fid, s)

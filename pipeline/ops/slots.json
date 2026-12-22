@@ -1,38 +1,82 @@
 {
- "_comment": "Posting slots. UTC. vidIQ YouTube quota: 3 uploads/day, resets 08:00Z. Buffer free cap 10 scheduled per channel. Slots follow higgs-growth-strategy windows (23:30-01:00, 14-16, 18-20 UTC) and the existing Instagram Sri Lanka grid.",
+ "_comment": "Posting slots, UTC (= 05:30, 20:30 and 00:30 Sri Lanka). Hirusha, 22 Dec 2026: 3 Shorts a day on EACH platform, permanently; YouTube and Facebook are the focus. Times sit in the growth windows (23:30-01:00, 14-16, 18-20 UTC). If times change, change autopost/clock.py, site/api/clock.js, .github/workflows/publish.yml and the Pipeline clock task too. vidIQ allows 3 YouTube uploads a day (resets 08:00Z), Buffer 10 scheduled per channel.",
  "youtube": {
   "via": "YouTube API / vidIQ bridge",
-  "per_day": 1,
+  "per_day": 3,
   "times_utc": [
-   "00:00"
+   "00:00",
+   "15:00",
+   "19:00"
   ],
   "book_ahead_days": 11,
-  "max_new_per_run": 3
+  "max_new_per_run": 3,
+  "from": "2026-12-24T00:00Z",
+  "min_id": 134,
+  "also": [
+   "s103-mars-no-suit",
+   "s105-everest-trench",
+   "s108-pantheon-dome",
+   "s109-drive-to-sun",
+   "s110-lake-peigneur",
+   "s111-magellan-crew",
+   "s112-fall-into-jupiter",
+   "s113-carrington-event",
+   "s114-victorian-london",
+   "s115-fall-into-black-hole",
+   "s116-oumuamua",
+   "s118-awake-11-days",
+   "s119-gladiator-life",
+   "s120-point-nemo",
+   "s122-lake-nyos",
+   "s123-krakatoa-sound",
+   "s124-betelgeuse",
+   "s125-apophis",
+   "s126-voyager-edge",
+   "s127-52-hertz-whale",
+   "s128-fermat-358",
+   "s129-trial-by-ordeal",
+   "s130-mummy-70-days",
+   "s131-yellowstone"
+  ]
  },
  "instagram": {
   "via": "Graph API",
-  "per_day": 5,
+  "per_day": 3,
   "times_utc": [
    "00:00",
-   "04:00",
-   "08:00",
-   "12:00",
-   "15:00"
+   "15:00",
+   "19:00"
   ],
   "book_ahead_days": 11,
-  "note": "= 05:30, 09:30, 13:30, 17:30, 20:30 Sri Lanka"
+  "note": "was 5 a day until 23 Dec 2026",
+  "from": "2026-12-24T00:00Z",
+  "min_id": 134,
+  "also": [
+   "s122-lake-nyos",
+   "s127-52-hertz-whale",
+   "s132-violet-jessop",
+   "s123-krakatoa-sound",
+   "s124-betelgeuse",
+   "s125-apophis",
+   "s128-fermat-358",
+   "s129-trial-by-ordeal",
+   "s130-mummy-70-days",
+   "s133-fast-radio-burst"
+  ]
  },
  "facebook": {
   "via": "Graph API",
-  "per_day": 2,
+  "per_day": 3,
   "times_utc": [
+   "00:00",
    "15:00",
    "19:00"
   ],
   "book_ahead_days": 6,
   "buffer_cap": 10,
-  "note": "Buffer media upload was blocked 13-20 Dec; retest once per run",
-  "min_id": 39
+  "note": "was 2 a day until 23 Dec 2026",
+  "min_id": 39,
+  "from": "2026-12-24T00:00Z"
  },
  "posts": {
   "via": "Graph API, Facebook and Instagram",
@@ -52,5 +96,8 @@
  "duration_s": [
   20,
   60
- ]
+ ],
+ "_rules": "from = first slot this pipeline handles. min_id = lowest Short number it may take (lower ones may already be out there). also = older Shorts checked as never posted on that platform. new_look_time = the slot that always takes a new-look Short first; the others use older ones while fewer than new_look_reserve new ones wait.",
+ "new_look_time": "15:00",
+ "new_look_reserve": 4
 }

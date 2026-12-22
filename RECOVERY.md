@@ -25,8 +25,8 @@ They only talk through files in `state/`. No laptop is involved.
 | Job (Actions tab) | Does | Times in UTC |
 |---|---|---|
 | `render` | makes the Shorts needed for the next 44 hours | 19:06 |
-| `publish` | posts what is due, and the daily designed post (04:00 slot) | 00:06, 04:06, 08:06, 12:06, 15:06, 19:06 |
-| `comments` | sends drafted replies, collects new comments | 04:06, 12:06, 19:06 |
+| `publish` | posts what is due, and the daily designed post (04:00 slot) | 00:06, 04:06, 15:06, 19:06 |
+| `comments` | sends drafted replies, collects new comments | 04:06, 15:06, 19:06 |
 | `stats` | views, likes, followers, token health | 04:06, 15:06 |
 | `snapshot` | by hand: marks a stable version | |
 | `v2-sample`, `yt-api-upload-test`, `yt-token` | by hand: test render, YouTube upload test, one-time YouTube sign-in | |
@@ -78,7 +78,7 @@ Actions tab > pick the job > **Run workflow**. Or, on a computer with `gh` signe
 GitHub's own timer did not start one single job in this repo's first 7 hours on 22 Dec 2026. Others report the same for private repos on the free plan, and GitHub gives no guarantee. So there are three clocks, and they do not get in each other's way:
 
 1. GitHub's own timer (the `cron` lines in the workflows). Check with Actions > filter "Event: schedule".
-2. The scheduled Claude task "Pipeline clock" (`docs/tasks/pipeline-clock.md`). **This is the one doing the work now.** The job times are grouped so that 3 short runs a day are enough until 29 Dec 2026 and 6 a day after that, when Instagram starts. If the Claude limit is reached, a run is skipped and the next one catches up (a post can wait up to 9 hours, then its slot is skipped).
+2. The scheduled Claude task "Pipeline clock" (`docs/tasks/pipeline-clock.md`). **This is the one doing the work now.** The job times are grouped so that 4 short runs a day are enough (00:08, 04:08, 15:08, 19:08). If the Claude limit is reached, a run is skipped and the next one catches up (a post can wait up to 9 hours, then its slot is skipped).
 3. The Vercel clock, `site/api/clock.js`, once an hour. It needs a key called `GH_CLOCK_TOKEN`. Without it, https://premium-shortiez-hirusha-s-projects1.vercel.app/api/clock answers "no key yet". After saving the key, `site/` must be deployed again (ask Claude: "the clock key is in Vercel, switch it on"). Then the Claude clock task can be turned off.
 
 If the times change, change them in the workflow, in `autopost/clock.py` and in `site/api/clock.js`.
@@ -119,3 +119,7 @@ Fixed ids, not secret, written in the workflows: Facebook Page 1468225873041192,
 - GitHub: 2,000 Actions minutes a month for a private repo. A Short in the new look takes about 2 minutes plus about 1 minute of preparation per run.
 - vidIQ: 3 YouTube uploads a day.
 - Never upgrade a plan. If minutes run short, post less often or render fewer Shorts.
+
+## Posting plan (Hirusha's permanent setting, 22 Dec 2026)
+
+3 Shorts a day on each of YouTube, Facebook and Instagram, from 24 Dec 2026, at 00:00, 15:00 and 19:00 UTC (5:30 AM, 8:30 PM and 12:30 AM in Sri Lanka). The picture post on Facebook and Instagram is extra. The numbers live in `pipeline/ops/slots.json`; `state/posted.json` lists every booking, so one missing there can be posted twice. YouTube goes through vidIQ, which allows exactly 3 uploads a day, until Google approves the project; Buffer is the spare route.

@@ -26,7 +26,7 @@ F1 unexplained signal or sound. F2 you in the brutal past. F3 Earth in danger. F
 ## Growing the volume
 - Step up only after 14 clean days: no reused-content notice, no view drop above 40%, average viewed at 60% or more. After any warning: that platform goes to 1 a day for 14 days.
 - Review on the 1st of each month: a series below half the median after 15 posts is paused, one above twice the median is doubled.
-- Rough aim for YouTube: 1 a day now, 8 to 10 a day by late 2027 if the numbers allow it.
+- Hirusha's setting since 24 Dec 2026: 3 Shorts a day on each platform, permanently, YouTube and Facebook first for views. Change it only when Hirusha says so.
 
 ## Money (checked Dec 2026, check again before relying on it)
 - YouTube is the only confirmed payout from Sri Lanka. From 1 Feb 2027 ad revenue needs 1,000 subscribers and 20 million Shorts views in 90 days (or 8,000 watch hours). Fan funding: 500 subscribers and 3 million Shorts views in 90 days.

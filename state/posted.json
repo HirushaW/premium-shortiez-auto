@@ -37,160 +37,170 @@
   },
   "s129-trial-by-ordeal": {
    "postId": "6b27ddf5cdca2b4c2a8af46e",
-   "src": "seed",
-   "when": "2026-12-24T08:00Z"
+   "src": "buffer",
+   "when": "2026-12-24T00:00Z"
   },
   "s130-mummy-70-days": {
    "postId": "6b27ddf61ade8fa5409b3d0e",
-   "src": "seed",
-   "when": "2026-12-24T16:00Z"
+   "src": "buffer",
+   "when": "2026-12-24T19:00Z"
   },
   "s131-yellowstone": {
    "postId": "6b27ddf6cdca2b4c2a8af4c3",
-   "src": "seed",
-   "when": "2026-12-25T08:00Z"
+   "src": "buffer",
+   "when": "2026-12-25T00:00Z"
   },
   "s132-violet-jessop": {
    "postId": "6b281cc4d041768ecbcc2232",
-   "src": "seed",
-   "when": "2026-12-25T16:00Z"
+   "src": "buffer",
+   "when": "2026-12-25T19:00Z"
   },
   "s133-fast-radio-burst": {
    "postId": "6b28de0ff2c012c1b7b55e3a",
-   "src": "seed",
-   "when": "2026-12-26T08:00Z"
+   "src": "buffer",
+   "when": "2026-12-26T00:00Z"
+  },
+  "s136-gobekli-tepe-oldest": {
+   "postId": "6b2ade2ea7f3c175858cc959",
+   "src": "buffer",
+   "when": "2026-12-25T15:00Z"
+  },
+  "s138-boston-molasses-wave": {
+   "postId": "6b2ade2d955a94e58bee7f2d",
+   "src": "buffer",
+   "when": "2026-12-24T15:00Z"
   }
  },
  "instagram": {
+  "s100-apollo8-earthrise": {
+   "postId": "3f7ded0b-554f-41ca-96be-5f6ab038f503",
+   "src": "vidiq",
+   "when": "2026-12-24T19:00Z"
+  },
+  "s101-webb-launch": {
+   "postId": "9c3ae6d3-62d3-40ff-994b-984b2eb91687",
+   "src": "vidiq",
+   "when": "2026-12-25T19:00Z"
+  },
+  "s102-christmas-truce": {
+   "postId": "1ff14496-0912-44f2-9d65-3a1b52144de8",
+   "src": "vidiq",
+   "when": "2026-12-25T00:00Z"
+  },
+  "s103-mars-no-suit": {
+   "postId": "911550f7-127d-4956-84d5-d0feac94b5fa",
+   "src": "vidiq",
+   "when": "2026-12-31T19:00Z"
+  },
   "s104-light-speed": {
    "postId": "e6e2fc22-258b-495d-b345-4336bb974156",
    "src": "vidiq",
-   "when": "2027-01-08T00:00Z"
+   "when": "2027-01-08T19:00Z"
   },
   "s106-pisa-lean": {
    "postId": "5f381460-bd30-4750-9350-651c5922594b",
    "src": "vidiq",
-   "when": "2027-01-03T04:00Z"
+   "when": "2027-01-03T19:00Z"
+  },
+  "s108-pantheon-dome": {
+   "postId": "6fa8bbd8-2ab8-4973-aa10-6d0b3b0f45c4",
+   "src": "vidiq",
+   "when": "2027-01-01T19:00Z"
+  },
+  "s109-drive-to-sun": {
+   "postId": "4b663dba-7395-477f-b196-711b171c3a87",
+   "src": "vidiq",
+   "when": "2027-01-02T19:00Z"
   },
   "s110-lake-peigneur": {
    "postId": "cf6190e8-c542-40b9-b390-25e191a8a3c3",
-   "src": "seed",
-   "when": "2026-12-24T05:30Z"
+   "src": "vidiq",
+   "when": "2026-12-24T00:00Z"
   },
   "s111-magellan-crew": {
    "postId": "3a1128d6-d8db-4a68-bc94-512cd9b5d4e8",
-   "src": "seed",
-   "when": "2026-12-25T21:30Z"
+   "src": "vidiq",
+   "when": "2027-01-04T19:00Z"
   },
   "s112-fall-into-jupiter": {
    "postId": "5c672361-e4e7-4021-adc7-b9f05ab7da62",
-   "src": "seed",
-   "when": "2026-12-26T05:30Z"
+   "src": "vidiq",
+   "when": "2026-12-26T00:00Z"
   },
   "s113-carrington-event": {
    "postId": "cb5d611a-f07b-4cc7-9bfd-0993ca89cec4",
-   "src": "seed",
-   "when": "2026-12-26T09:30Z"
+   "src": "vidiq",
+   "when": "2026-12-26T19:00Z"
   },
   "s114-victorian-london": {
    "postId": "052a6caa-5b3f-458e-8ff4-85ddaa509fcf",
-   "src": "seed",
-   "when": "2026-12-26T13:30Z"
+   "src": "vidiq",
+   "when": "2027-01-17T19:00Z"
   },
   "s115-fall-into-black-hole": {
    "postId": "775c2df8-19e5-4bd6-80f6-575be8592f0c",
-   "src": "seed",
-   "when": "2026-12-26T17:30Z"
+   "src": "vidiq",
+   "when": "2027-01-06T19:00Z"
   },
   "s116-oumuamua": {
    "postId": "f3d725eb-2f93-414c-a2ba-dfc4d0ac1626",
-   "src": "seed",
-   "when": "2026-12-26T21:30Z"
+   "src": "vidiq",
+   "when": "2027-01-07T19:00Z"
   },
   "s117-darwin-beagle": {
    "postId": "3f43f9f1-ae6b-43e0-8616-7c96cbf4d82c",
-   "src": "seed",
-   "when": "2026-12-27T05:30Z"
+   "src": "vidiq",
+   "when": "2026-12-27T00:00Z"
   },
   "s118-awake-11-days": {
    "postId": "763a3c1f-5c0e-4ef0-b141-88fc5280002c",
-   "src": "seed",
-   "when": "2026-12-27T09:30Z"
+   "src": "vidiq",
+   "when": "2026-12-27T19:00Z"
   },
   "s119-gladiator-life": {
    "postId": "5fdc70b8-e48e-4878-8ff4-2c52ac05966e",
-   "src": "seed",
-   "when": "2026-12-27T13:30Z"
+   "src": "vidiq",
+   "when": "2027-01-09T19:00Z"
   },
   "s120-point-nemo": {
    "postId": "694f80b0-9403-4cf4-bf0b-d7ab5a86799a",
-   "src": "seed",
-   "when": "2026-12-27T17:30Z"
+   "src": "vidiq",
+   "when": "2027-01-10T19:00Z"
   },
   "s121-first-cinema": {
    "postId": "c3ed855b-4057-43e5-a29c-bfdc0a318969",
-   "src": "seed",
-   "when": "2026-12-28T05:30Z"
-  },
-  "s122-lake-nyos": {
-   "postId": "9a821deb-09e2-429e-b334-2a91571c47f5",
-   "src": "seed",
-   "when": "2026-12-28T09:30Z"
-  },
-  "s123-krakatoa-sound": {
-   "postId": "bbccd6d1-18e8-48de-b496-323919095786",
-   "src": "seed",
-   "when": "2026-12-28T13:30Z"
-  },
-  "s124-betelgeuse": {
-   "postId": "0972efd8-1048-4f87-a1aa-8949026b3d6b",
-   "src": "seed",
-   "when": "2026-12-28T17:30Z"
-  },
-  "s125-apophis": {
-   "postId": "44757967-3c2d-4b32-9fa3-9642c7f6b4d7",
-   "src": "seed",
-   "when": "2026-12-28T21:30Z"
+   "src": "vidiq",
+   "when": "2026-12-28T00:00Z"
   },
   "s126-voyager-edge": {
    "postId": "29e755db-1d5e-4363-97cc-1e879d5655b7",
-   "src": "seed",
-   "when": "2026-12-29T05:30Z"
-  },
-  "s127-52-hertz-whale": {
-   "postId": "509c0689-2c0b-473a-9c3a-6144d2127beb",
-   "src": "seed",
-   "when": "2026-12-29T09:30Z"
-  },
-  "s128-fermat-358": {
-   "postId": "4ec9b152-757e-44a3-ae14-22c92fcedb25",
-   "src": "seed",
-   "when": "2026-12-29T08:00Z"
-  },
-  "s129-trial-by-ordeal": {
-   "postId": "9aec81cf-0583-47a2-bcde-6c7f9035a1e3",
-   "src": "seed",
-   "when": "2026-12-29T12:00Z"
-  },
-  "s130-mummy-70-days": {
-   "postId": "d542c577-ad45-4ba6-8848-28d28a16b095",
-   "src": "seed",
-   "when": "2026-12-29T16:00Z"
+   "src": "vidiq",
+   "when": "2026-12-29T00:00Z"
   },
   "s131-yellowstone": {
    "postId": "3518fa30-c2e8-4e63-838d-7325f3cbd34e",
-   "src": "seed",
+   "src": "vidiq",
    "when": "2026-12-30T00:00Z"
   },
-  "s132-violet-jessop": {
-   "postId": "a37e990a-c5a3-4e3c-b1bf-8c956cfa2c92",
-   "src": "seed",
-   "when": "2026-12-30T04:00Z"
+  "s136-gobekli-tepe-oldest": {
+   "postId": "e7a468f4-fa0f-4f6d-afac-37df3395ec38",
+   "src": "vidiq",
+   "when": "2026-12-25T15:00Z"
   },
-  "s133-fast-radio-burst": {
-   "postId": "0756633a-3025-4d6d-a22d-d0084cafe927",
-   "src": "seed",
-   "when": "2026-12-30T08:00Z"
+  "s138-boston-molasses-wave": {
+   "postId": "1ee5e489-9745-437e-90da-a8268d830075",
+   "src": "vidiq",
+   "when": "2026-12-24T15:00Z"
+  },
+  "s139-year-without-summer-1816": {
+   "postId": "a34d77d7-207c-4edc-9586-15b809467a38",
+   "src": "vidiq",
+   "when": "2026-12-27T15:00Z"
+  },
+  "s140-moon-drifting-away": {
+   "postId": "dcb5d094-fb02-40f7-b16a-172c069eb214",
+   "src": "vidiq",
+   "when": "2026-12-26T15:00Z"
   },
   "s64-light-speed": {
    "postId": "",
@@ -199,6 +209,11 @@
   }
  },
  "youtube": {
+  "s103-mars-no-suit": {
+   "postId": "d777d4d6-0ae7-4efb-aca4-36350c10c2de",
+   "src": "vidiq",
+   "when": "2026-12-24T19:00Z"
+  },
   "s132-violet-jessop": {
    "postId": "8bc8973b-f3c6-4a07-b5cd-f8f09fc11804",
    "src": "seed",
@@ -214,6 +229,11 @@
    "src": "vidiq",
    "videoId": "E7OgYth54sQ",
    "when": "2027-01-02T00:00Z"
+  },
+  "s138-boston-molasses-wave": {
+   "postId": "890315f1-1238-4866-895d-6d1adb005438",
+   "src": "vidiq",
+   "when": "2026-12-24T15:00Z"
   },
   "s19-otzi-murder": {
    "postId": "",

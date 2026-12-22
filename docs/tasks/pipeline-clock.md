@@ -1,6 +1,6 @@
 # Pipeline clock (starts GitHub jobs that are due)
 
-Schedule until 29 Dec 2026: `8 4,15,19 * * *` (UTC). From 30 Dec 2026, when Instagram posting starts: `8 0,4,8,12,15,19 * * *`. A new thread on every run.
+Schedule: `8 0,4,15,19 * * *` (UTC), a few minutes after each posting time. A new thread on every run.
 
 Exact copy.
 

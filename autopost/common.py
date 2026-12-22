@@ -49,19 +49,13 @@ def slots_between(platform, start, end):
         for t in c['times_utc']:
             h, m = map(int, t.split(':'))
             s = d + dt.timedelta(hours=h, minutes=m)
-            if start < s <= end: out.append(s)
+            if start < s <= end and ('from' not in c or s >= parse(c['from'])): out.append(s)
         d += dt.timedelta(days=1)
     return sorted(out)
 
 def slot_taken(P, platform, slot):
-    # Posts were booked ahead through vidIQ and Buffer before this pipeline existed (the seed is incomplete):
-    # everything up to the last seeded booking counts as covered so nothing is posted twice or doubled up.
-    seeded = [parse(v['when']) for v in P[platform].values() if v.get('src') == 'seed']
-    if seeded and slot <= max(seeded): return True
+    # posted.json lists every booking exactly (checked against vidIQ, Buffer and YouTube on 22 Dec 2026).
     return any(abs((parse(v['when']) - slot).total_seconds()) < 1800 for v in P[platform].values())
-
-def frontier(P, platform):
-    return max((num(i) for i in P[platform]), default=0)
 
 def eligible(P, platform, fid, slot, extra=()):
     """Rules gate (metadata level): not posted here, series allowed, meta present, no same topic within 21 days."""
@@ -79,19 +73,21 @@ def eligible(P, platform, fid, slot, extra=()):
             return False
     return True
 
-def candidates(P, platform):
-    """Order in which Shorts are used. YouTube/Instagram: only Shorts newer than what is already booked there.
-    Facebook: everything not posted there yet, Shorts in the new look (style v2) first, then the older ones to fill the gaps."""
-    fr = SLOTS['facebook']['min_id'] - 1 if platform == 'facebook' else frontier(P, platform)
-    ids = [i for i in spec_ids() if num(i) > fr and i not in P[platform]]
-    if platform == 'facebook': ids.sort(key=lambda i: spec(i).get('style') != 'v2')  # stable sort: each group stays oldest first
-    return ids
+def candidates(P, platform, slot=None):
+    """Order in which Shorts are used: everything this platform may take and has not had yet (slots.json: min_id, also).
+    New look (style v2) first, oldest first. Slots other than the daily new-look time use the older Shorts
+    while only a few new ones are waiting, so that every day has at least one new-look Short."""
+    c = SLOTS[platform]
+    ids = [i for i in spec_ids() if (num(i) >= c['min_id'] or i in c.get('also', [])) and i not in P[platform]]
+    new = [i for i in ids if spec(i).get('style') == 'v2']; old = [i for i in ids if i not in new]
+    if slot and slot.strftime('%H:%M') != SLOTS['new_look_time'] and len(new) <= SLOTS['new_look_reserve']: return old + new
+    return new + old
 
 def assign(P, platform, slots):
     """Deterministic fill of the given slots with candidates -> [(slot, id)]."""
     out = []; used = []
     for s in slots:
-        for fid in candidates(P, platform):
+        for fid in candidates(P, platform, s):
             if fid in [u[0] for u in used]: continue
             if eligible(P, platform, fid, s, extra=used):
                 out.append((s, fid)); used.append((fid, iso(s))); break
