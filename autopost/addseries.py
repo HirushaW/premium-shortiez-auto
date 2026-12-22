@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Hand a finished Short of an animated series to the pipeline. These are made elsewhere, so nothing is rendered here.
 Usage: addseries.py <folder> [--check | --test] [--replace]     (folder holds video.mp4, thumb.jpg and meta.json;
---check looks at the files here, --test sends them through the workflow without adding the Short; --replace = a corrected version of one that is in the pipeline but not posted or booked yet)
+--check looks at the files here, --test sends them through the workflow without adding the Short; --replace = a corrected version of one that is in the pipeline but not posted yet; bookings at Buffer or vidIQ hold their own copy and must be changed by hand)
 meta.json: {"id":"s501-orphan-tsunami","series":"Living Woodblock","title":"... #shorts","cap":"line 1\\nquestion? #tag #tag",
             "src":"Sources: ...","tags":["topic of this one video","history"],"credit":"Original woodblock-style animation."}
 The files travel on a throwaway branch ready/<id>; the series workflow checks them again, puts the video in the release
 "series", adds the Short to main and deletes the branch. From then on publish.py and plan.py use it before older Shorts."""
 import json, os, re, subprocess, sys, tempfile
+from datetime import datetime, timedelta, timezone
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import ROOT, SLOTS, load_posted, num, spec_ids, topic_tokens, meta
 from newshort import BLOCKED_WORDS, CH
@@ -40,7 +41,12 @@ def problems(folder, m, replace=False):
     fid = m['id']
     if not re.fullmatch(r's\d+-[a-z0-9-]+', fid) or not 501 <= num(fid) <= 999: return ['id must look like s501-short-topic-slug, from s501 up']
     if fid in spec_ids() and not replace: out.append('id is in the pipeline already (--replace sends a corrected version)')
-    if replace and any(fid in v for v in load_posted().values()): out.append('already posted or booked, it cannot be replaced here')
+    if replace:
+        soon = (datetime.now(timezone.utc) + timedelta(hours=3)).strftime('%Y-%m-%dT%H:%MZ')
+        for p, v in load_posted().items():
+            when = (v.get(fid) or {}).get('when') if fid in v else None
+            if fid in v and (not when or when < soon): out.append(f'already posted on {p} (or due within 3 hours), it cannot be replaced')
+            elif fid in v and v[fid].get('src') in ('buffer', 'vidiq'): print(f'note: change the file of the {p} booking of {when} by hand too, it holds its own copy')
     if any(num(i) == num(fid) and i != fid for i in spec_ids()): out.append('number is used by another Short')
     if '#shorts' not in m['title'] or len(m['title']) > 100: out.append('title needs #shorts and at most 100 characters')
     if not m['src'].startswith('Sources:') or len(m['src']) < 30: out.append('src must start with "Sources:" and name real sources')
