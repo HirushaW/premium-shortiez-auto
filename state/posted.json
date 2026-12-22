@@ -132,11 +132,6 @@
    "src": "vidiq",
    "when": "2027-01-10T19:00Z"
   },
-  "s121-first-cinema": {
-   "postId": "c3ed855b-4057-43e5-a29c-bfdc0a318969",
-   "src": "vidiq",
-   "when": "2026-12-28T00:00Z"
-  },
   "s126-voyager-edge": {
    "postId": "29e755db-1d5e-4363-97cc-1e879d5655b7",
    "src": "vidiq",
@@ -206,6 +201,11 @@
    "postId": "3ea5bfe7-8eab-4b28-a892-82d443eb5ae5",
    "src": "vidiq",
    "when": "2026-12-27T00:00Z"
+  },
+  "s512-133-days-on-a-raft": {
+   "postId": "b58dcbeb-eb94-4383-a61f-f1ce6576e062",
+   "src": "vidiq",
+   "when": "2026-12-28T00:00Z"
   },
   "s64-light-speed": {
    "postId": "",
