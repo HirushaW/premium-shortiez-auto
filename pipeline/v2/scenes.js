@@ -69,8 +69,8 @@ function actorLayer(a, i, sh, cam, t, u) {
 const LIVE_H = { runner: 340, tides: 850, eclipse: 1000, finger: 900 };
 
 /* ---------- effects ---------- */
-function effect(g, t, f, sh) {
-  const a = _at(f.on, sh.a), p = t - a; if (p < 0 && !(f.on == null && ['snow', 'embers', 'rain'].includes(f.type))) return; // weather also runs in the closing loop let x = W / 2 + (f.x || 0) * 540, y = (f.y ?? .5) * H; const T = twos(p);
+function effect(g, t, f, sh) { // weather without an "on" also runs in the closing loop
+  const a = _at(f.on, sh.a), p = t - a; if (p < 0 && !(f.on == null && ['snow', 'embers', 'rain'].includes(f.type))) return; let x = W / 2 + (f.x || 0) * 540, y = (f.y ?? .5) * H; const T = twos(p);
   if (f.z) { const Z = ZED[f.z] || f.z, q = sh._cam.p((x - W / 2) * Z / 1000, (y - HOR) * Z / 1000 - EYE, Z); x = q.x; y = q.y; } // pinned to that depth, so it follows the camera
   if (f.type === 'dust' && T < 1) for (let i = 0; i < 16; i++) { const q = outCubic(clamp(T / .9)), an = Math.PI * (1 + rnd(i)), r = (120 + 330 * rnd(i + 3)) * q * (f.size || 1); put(g, once('puff' + i % 3, () => paper(140, 120, g => { for (let k = 0; k < 5; k++) disc(g, 70 + 30 * Math.cos(k * 1.26), 60 + 24 * Math.sin(k * 1.26), 32, ['#E6D3A6', '#D2B884', '#F3E6C6'][i % 3]); }, { rim: 4, shadow: 10 })), x + r * Math.cos(an) * 1.7, y + r * Math.sin(an) * .7 + 60 * q * q, { ay: .5, sc: (.6 + rnd(i + 9)) * (1 - .4 * q), a: clamp(2.4 - T * 2.5), rot: i + T }); }
   if (f.type === 'beam') { const x2 = W / 2 + (f.tx || 0) * 540, y2 = (f.ty ?? .2) * H, per = f.period || 1.6, k = (p % per) / per, go = k < .5, q = go ? k * 2 : 2 - k * 2, bx = lerp(x, x2, q), by = lerp(y, y2, q); g.save(); g.lineCap = 'round'; g.globalCompositeOperation = 'lighter'; const tail = go ? [x, y] : [x2, y2]; for (const [w, c] of [[26, 'rgba(60,220,160,.18)'], [12, 'rgba(90,240,180,.45)'], [5, 'rgba(225,255,240,.95)']]) { g.strokeStyle = c; g.lineWidth = w; g.beginPath(); g.moveTo(...tail); g.lineTo(bx, by); g.stroke(); } g.restore(); glow(g, bx, by, 110, '120,255,200', .9); if (!go && k < .62) glow(g, x2, y2, 260 * (1 - (k - .5) / .12), '190,255,225', 1); }
