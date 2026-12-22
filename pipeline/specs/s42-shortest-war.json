@@ -5,7 +5,7 @@
  "stations": [
   {
    "say": "The shortest war in history lasted under an hour.",
-   "pic": "stopwatch",
+   "pic": "stopwatch_plain",
    "words": [
     "UNDER",
     "!1 HOUR"
@@ -45,7 +45,7 @@
   },
   {
    "say": "Sources put it between thirty eight and forty five minutes. Either way, it's the shortest war on record.",
-   "pic": "stopwatch",
+   "pic": "stopwatch_plain",
    "words": [
     "38-45 MIN"
    ]
