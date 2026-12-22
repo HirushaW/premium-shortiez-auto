@@ -1,0 +1,17 @@
+"""Flag own posts at 2x+ their platform's median (last 14 days). Writes state/outliers.md for the daily brain."""
+import json, statistics, datetime as dt
+d = json.load(open('state/stats.json'))
+cut = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=14)
+def score(p, k): return p.get('views', 0) if k == 'youtube' else p.get('likes', 0) + 3 * p.get('comments', 0)
+def when(p):
+    try: return dt.datetime.fromisoformat(p['when'].replace('Z', '+00:00').replace('+0000', '+00:00'))
+    except Exception: return None
+out = ['# Own outliers (auto, from stats.json)', f'Generated {dt.datetime.now(dt.timezone.utc):%F}. Score: YouTube views; FB/IG likes+3*comments. Flag = 2x platform median over last 14 days (median must be > 0).', '']
+for k in ('youtube', 'facebook', 'instagram'):
+    ps = [p for p in d.get(k, []) if (when(p) or cut) >= cut]
+    if len(ps) < 5: out.append(f'- {k}: only {len(ps)} recent posts, no verdict'); continue
+    m = statistics.median(score(p, k) for p in ps)
+    hits = sorted((p for p in ps if m > 0 and score(p, k) >= 2 * m), key=lambda p: -score(p, k))
+    out.append(f'- {k}: median {m}, {len(ps)} posts, {len(hits)} outliers')
+    for p in hits[:5]: out.append(f"  - {score(p, k)} ({score(p, k)/m:.1f}x) {p['caption'][:70]!r}")
+open('state/outliers.md', 'w').write('\n'.join(out) + '\n'); print('\n'.join(out))

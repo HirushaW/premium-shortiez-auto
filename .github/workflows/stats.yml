@@ -28,6 +28,7 @@ jobs:
       - run: pip install -q requests
       - run: python3 autopost/metatoken.py
       - run: python3 autopost/stats.py
+      - run: python3 autopost/outliers.py
       - name: Save state
         run: |
           git config user.name "premium-shortiez-bot"; git config user.email "bot@users.noreply.github.com"
