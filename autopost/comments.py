@@ -51,6 +51,11 @@ def send():
         sent[p] = sent.get(p, 0) + 1; print('replied', p, cid)
         import time; time.sleep(30)
     json.dump(keep, open(REPL, 'w'), indent=1, ensure_ascii=False)
+    # privacy promise: comment text is not kept after its reply is handled
+    if os.path.exists(PEND):
+        left = {(r['platform'], r['id']) for r in keep}
+        pend = [c for c in json.load(open(PEND)) if (c['platform'], c['id']) in left]
+        json.dump(pend, open(PEND, 'w'), indent=1, ensure_ascii=False)
 
 if __name__ == '__main__':
     {'fetch': fetch, 'send': send}[sys.argv[1]]()
