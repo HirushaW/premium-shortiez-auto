@@ -35,16 +35,6 @@
    "src": "seed",
    "when": "2026-12-20T16:00Z"
   },
-  "s129-trial-by-ordeal": {
-   "postId": "6b27ddf5cdca2b4c2a8af46e",
-   "src": "buffer",
-   "when": "2026-12-24T00:00Z"
-  },
-  "s130-mummy-70-days": {
-   "postId": "6b27ddf61ade8fa5409b3d0e",
-   "src": "buffer",
-   "when": "2026-12-24T19:00Z"
-  },
   "s131-yellowstone": {
    "postId": "6b27ddf6cdca2b4c2a8af4c3",
    "src": "buffer",
@@ -69,14 +59,19 @@
    "postId": "6b2ade2d955a94e58bee7f2d",
    "src": "buffer",
    "when": "2026-12-24T15:00Z"
+  },
+  "s139-year-without-summer-1816": {
+   "postId": "6b2ae40f955a94e58bf0a248",
+   "src": "buffer",
+   "when": "2026-12-24T00:00Z"
+  },
+  "s140-moon-drifting-away": {
+   "postId": "6b2ae416e4cc67a486bb448e",
+   "src": "buffer",
+   "when": "2026-12-24T19:00Z"
   }
  },
  "instagram": {
-  "s100-apollo8-earthrise": {
-   "postId": "3f7ded0b-554f-41ca-96be-5f6ab038f503",
-   "src": "vidiq",
-   "when": "2026-12-24T19:00Z"
-  },
   "s101-webb-launch": {
    "postId": "9c3ae6d3-62d3-40ff-994b-984b2eb91687",
    "src": "vidiq",
@@ -111,11 +106,6 @@
    "postId": "4b663dba-7395-477f-b196-711b171c3a87",
    "src": "vidiq",
    "when": "2027-01-02T19:00Z"
-  },
-  "s110-lake-peigneur": {
-   "postId": "cf6190e8-c542-40b9-b390-25e191a8a3c3",
-   "src": "vidiq",
-   "when": "2026-12-24T00:00Z"
   },
   "s111-magellan-crew": {
    "postId": "3a1128d6-d8db-4a68-bc94-512cd9b5d4e8",
@@ -195,12 +185,12 @@
   "s139-year-without-summer-1816": {
    "postId": "a34d77d7-207c-4edc-9586-15b809467a38",
    "src": "vidiq",
-   "when": "2026-12-27T15:00Z"
+   "when": "2026-12-24T00:00Z"
   },
   "s140-moon-drifting-away": {
    "postId": "dcb5d094-fb02-40f7-b16a-172c069eb214",
    "src": "vidiq",
-   "when": "2026-12-26T15:00Z"
+   "when": "2026-12-24T19:00Z"
   },
   "s64-light-speed": {
    "postId": "",
