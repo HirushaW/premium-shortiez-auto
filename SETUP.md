@@ -24,3 +24,7 @@ Workflows start by themselves: render (21:17 UTC daily), publish (slot times), c
 
 ## Costs and limits
 GitHub private repo: 2,000 Actions minutes/month free. Making the repo public gives unlimited minutes and faster 4-core runners (nothing secret is in the repo; secrets stay secret). Meta API: 100 Instagram and 30 Facebook API posts per day, we use 5 and 2.
+
+## Security notes (22 Dec 2026)
+- The one-time `yt-token` workflow prints the YouTube refresh token in its run log. After the token is saved as the secret `YT_REFRESH_TOKEN`, delete that run (Actions -> the run -> "..." -> Delete workflow run). Do this BEFORE the repo is ever made public; old logs would otherwise be readable.
+- No token is ever committed to the repo. Meta: the Page token is derived at run time from the secret `META_USER_TOKEN` (long-lived, expires 20 Feb 2027, renew before then).
