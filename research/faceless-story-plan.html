@@ -1,0 +1,401 @@
+<title>Higgs Storytelling Plan</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column (~72ch) with wide tables allowed to scroll inside their own frames. Archive-file feel: ink on cool paper, amber marks what matters. */
+:root{
+  --bg:#f4f6f8; --surface:#ffffff; --ink:#15202b; --muted:#56606b; --line:#d9dee4;
+  --accent:#b8650f; --accent-soft:#fbeedd; --good:#1f7a4d; --good-soft:#e2f3ea; --warn:#a8530a; --bad:#b3261e; --bad-soft:#fbe4e2; --blue:#2f63c9; --violet:#7a4cbf;
+  --display:"Space Grotesk",ui-sans-serif,system-ui,sans-serif;
+  --body:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0f151b; --surface:#161e26; --ink:#e6ebf0; --muted:#9aa6b2; --line:#2a3540;
+  --accent:#f0a24b; --accent-soft:#3a2a17; --good:#5cc48f; --good-soft:#163226; --warn:#f0a24b; --bad:#f08079; --bad-soft:#3a1d1b; --blue:#7fa8f5; --violet:#b99af0; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f151b; --surface:#161e26; --ink:#e6ebf0; --muted:#9aa6b2; --line:#2a3540;
+  --accent:#f0a24b; --accent-soft:#3a2a17; --good:#5cc48f; --good-soft:#163226; --warn:#f0a24b; --bad:#f08079; --bad-soft:#3a1d1b; --blue:#7fa8f5; --violet:#b99af0; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6}
+.wrap{max-width:860px;margin:0 auto;padding-block:40px 80px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);line-height:1.2;text-wrap:balance;margin:0}
+h1{font-size:clamp(1.9rem,4.5vw,2.6rem);font-weight:700}
+h2{font-size:1.55rem;font-weight:600;margin-top:56px;padding-top:20px;border-top:1px solid var(--line)}
+h3{font-size:1.12rem;font-weight:600;margin-top:28px}
+p,li{max-width:70ch}
+p{margin:12px 0}
+ul,ol{padding-left:1.3em;margin:10px 0}
+li{margin:4px 0}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.eyebrow{font-family:var(--mono);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.lede{font-size:1.1rem;color:var(--ink)}
+.meta{color:var(--muted);font-size:.9rem}
+.callout{background:var(--accent-soft);border-left:3px solid var(--accent);padding:14px 18px;margin:18px 0;border-radius:2px}
+.callout p{margin:6px 0}
+.answer{background:var(--surface);border:1px solid var(--line);padding:20px 22px;margin:24px 0}
+.answer ol{margin:8px 0 0}
+.tbl{overflow-x:auto;margin:16px 0;border:1px solid var(--line);background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;min-width:620px}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:500;background:var(--bg)}
+tr:last-child td{border-bottom:0}
+td.num,.num{font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+.pill{display:inline-block;font-family:var(--mono);font-size:.72rem;padding:1px 8px;border-radius:999px;white-space:nowrap}
+.yes{background:var(--good-soft);color:var(--good)}
+.no{background:var(--bad-soft);color:var(--bad)}
+.maybe{background:var(--accent-soft);color:var(--warn)}
+.est{font-family:var(--mono);font-size:.7rem;color:var(--muted);border:1px solid var(--line);padding:0 5px;border-radius:3px;white-space:nowrap}
+.series{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:18px 0}
+.series > div{background:var(--surface);border:1px solid var(--line);padding:16px 18px;min-width:0}
+.series h3{margin-top:4px}
+.series .role{font-family:var(--mono);font-size:.72rem;color:var(--accent);text-transform:uppercase;letter-spacing:.06em}
+.series p{font-size:.92rem}
+.math{font-family:var(--mono);font-size:.88rem;background:var(--surface);border:1px solid var(--line);padding:14px 16px;overflow-x:auto;white-space:pre;line-height:1.7}
+.src{font-size:.85rem;color:var(--muted)}
+.src li{max-width:none;word-break:break-word}
+.tag{display:inline-block;font-family:var(--mono);font-size:.68rem;padding:0 6px;border-radius:3px;margin-right:6px;border:1px solid currentColor;background:var(--bg)}
+.tFS{color:var(--accent)} .tWI{color:var(--blue)} .tEF{color:var(--good)} .tHU{color:var(--violet)} .tSF{color:var(--bad)}
+.cal td.day{width:92px;font-weight:600}
+.slot{padding:3px 0;font-size:.88rem}
+.slot.long{font-weight:600}
+.slot .tm{display:inline-block;width:72px;font-family:var(--mono);font-size:.75rem;color:var(--muted)}
+.slot .where{font-family:var(--mono);font-size:.68rem;color:var(--muted);margin-left:6px}
+@media (prefers-reduced-motion: reduce){*{scroll-behavior:auto}}
+</style>
+
+<div class="wrap">
+<p class="eyebrow">Premium Shortiez · Research, strategy and December launch plan · updated 29 Nov 2026</p>
+<h1>Higgs Storytelling Plan</h1>
+<p class="lede">A faceless story channel run from Sri Lanka, built on YouTube long-form for income and on Shorts, TikTok, Reels and Facebook for reach.</p>
+<p class="meta"><a href="#launch">Jump to the December launch plan</a>. Prepared for Hirusha. Figures marked <span class="est">EST</span> are my estimates or third-party estimates, not platform data. Sources are listed at the end.</p>
+
+<div class="answer">
+<strong>The short answer</strong>
+<ol>
+  <li><strong>Only YouTube pays you reliably from Sri Lanka.</strong> TikTok and Instagram pay nothing per view here. Facebook may pay, but sources disagree on whether it's open or invite-only. Use those platforms to get viewers, and earn the money on YouTube.</li>
+  <li><strong>Long videos make the money; Shorts get you found.</strong> Shorts earn about $0.01 to $0.33 per 1,000 views depending on the viewer's country. Long-form history and mystery videos earn roughly 10 to 30 times more per view.</li>
+  <li><strong>You will almost certainly face YouTube's new, higher entry bar</strong> (8,000 watch hours from 1 Feb 2027). That works out to about 100,000 long-form views in a year, which is reachable. The plan is built around hitting it.</li>
+  <li><strong>The four-series idea mostly holds up, with changes.</strong> Keep Finally Solved and Strange Space. Move Why Does That Exist? toward invention and business history, which pays better. Fold Mind &amp; Body into the others, because YouTube now demonetizes AI narrators giving health advice.</li>
+  <li><strong>The biggest risk is YouTube's "mass-produced content" rule, not competition.</strong> Every video needs its own research, story arc and visual variety. A pipeline that stamps out the same template will get the whole channel demonetized.</li>
+</ol>
+</div>
+
+<h2>1. Where the money actually comes from</h2>
+<p>Ad revenue depends on <em>where your viewers live</em>, not where you live. An English channel watched in the US, UK, Canada and Australia earns top rates even though it's run from Colombo. What being in Sri Lanka changes is <em>which programs will pay you at all</em>.</p>
+<div class="tbl"><table>
+<thead><tr><th>Platform</th><th>Pays a Sri Lankan creator?</th><th>What it takes</th><th>Role in this plan</th></tr></thead>
+<tbody>
+<tr><td><strong>YouTube long-form</strong></td><td><span class="pill yes">Yes</span></td><td>YPP: 1,000 subs + 4,000 watch hours (12 mo) today. 1,000 subs + <strong>8,000</strong> hours for new applicants from 1 Feb 2027.</td><td>Main income</td></tr>
+<tr><td><strong>YouTube Shorts</strong></td><td><span class="pill yes">Yes, small</span></td><td>From 1 Feb 2027 you need 10M Shorts views every 90 days to earn from the Shorts pool each month.</td><td>Discovery and subscribers</td></tr>
+<tr><td><strong>Facebook</strong></td><td><span class="pill maybe">Unclear</span></td><td>One Nov 2026 guide says Sri Lanka is eligible and self-serve: 10,000 Page followers, 600,000 minutes viewed in 60 days, 5 active videos, $100 payout minimum. Another guide by the same author says invite-only. Your Professional Dashboard will tell you for certain.</td><td>Second income, if it opens</td></tr>
+<tr><td><strong>TikTok</strong></td><td><span class="pill no">No</span></td><td>Creator Rewards is not available in Sri Lanka (Daily FT, Sept 2026).</td><td>Reach, sends viewers to YouTube</td></tr>
+<tr><td><strong>Instagram</strong></td><td><span class="pill no">No per-view pay</span></td><td>No per-view pay, and gifts and bonuses aren't offered in Sri Lanka. Brand deals are the real income route.</td><td>Brand and sponsor showcase</td></tr>
+<tr><td><strong>Facebook Creator Fast Track</strong> ($1k to $3k/month)</td><td><span class="pill no">No</span></td><td>US and Canada only, for creators with 1M+ followers elsewhere.</td><td>Not relevant</td></tr>
+</tbody></table></div>
+
+<h3>What a view is worth</h3>
+<div class="tbl"><table>
+<thead><tr><th>Format / niche</th><th>Earnings per 1,000 views (RPM)</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>Shorts, US viewers</td><td class="num">$0.33</td><td>AIR Media-Tech, Nov 2026</td></tr>
+<tr><td>Shorts, UK / Canada / Germany</td><td class="num">$0.16–0.17</td><td>AIR Media-Tech</td></tr>
+<tr><td>Shorts, India</td><td class="num">$0.008</td><td>AIR Media-Tech</td></tr>
+<tr><td>Shorts, most niches (median)</td><td class="num">$0.07–0.20</td><td>AIR Media-Tech</td></tr>
+<tr><td>History / documentary, long-form (US-heavy audience)</td><td class="num">$4–10</td><td>FluxNote <span class="est">EST</span></td></tr>
+<tr><td>History / true crime, creator RPM</td><td class="num">$2.7–6.6</td><td>OutlierKit <span class="est">EST</span></td></tr>
+<tr><td>True crime / mystery (CPM, before YouTube's cut)</td><td class="num">$8–18</td><td>Korpi <span class="est">EST</span></td></tr>
+<tr><td>Business / entrepreneurship stories</td><td class="num">$12–28</td><td>FluxNote <span class="est">EST</span></td></tr>
+<tr><td>Technology</td><td class="num">$8–18</td><td>FluxNote <span class="est">EST</span></td></tr>
+<tr><td>Psychology / self-improvement</td><td class="num">$5–12</td><td>FluxNote <span class="est">EST</span></td></tr>
+<tr><td>Horror stories (CPM)</td><td class="num">$6–14</td><td>Korpi <span class="est">EST</span></td></tr>
+<tr><td>Sleep / relaxation storytelling</td><td class="num">$2.2–5.5</td><td>OutlierKit <span class="est">EST</span></td></tr>
+</tbody></table></div>
+<p class="meta">The long-form figures come from sites that sell AI video tools, so treat them as rough ranges. FluxNote says non-US audiences earn 40–70% less. For a mixed English audience I plan with <strong>$3–6 per 1,000 long-form views</strong> <span class="est">EST</span>.</p>
+
+<h2>2. Two YouTube rules that shape everything</h2>
+<h3>The entry bar doubles on 1 February 2027</h3>
+<ul>
+  <li><strong>Today:</strong> 1,000 subscribers and either 4,000 watch hours in 12 months or 10M Shorts views in 90 days.</li>
+  <li><strong>New applicants from 1 Feb 2027:</strong> 1,000 subscribers and either <strong>8,000 watch hours</strong> in 365 days or <strong>20M Shorts views</strong> in 90 days (YouTube Help).</li>
+  <li>Channels already in YPP keep their status. One news site says channels that apply before 1 Feb can join on the old terms, but YouTube's own page doesn't say so.</li>
+  <li>The lower <strong>fan-funding tier</strong> doesn't change: 500 subscribers and 3,000 hours (or 3M Shorts views) unlocks memberships and Super Thanks, but not ads.</li>
+  <li>From 1 Feb, a monetized channel stays "active" with 2 long videos or 5 Shorts every 90 days.</li>
+</ul>
+<div class="callout"><p><strong>What this means for you:</strong> a new channel starting in December can't realistically reach 4,000 hours by 31 January, so plan for the 8,000-hour bar. Go for watch hours, not Shorts views: 20M Shorts views in 90 days is a much harder target for a new channel.</p></div>
+<div class="math">8,000 hours = 480,000 minutes watched
+A 12-minute video at 40% average view duration = ~4.8 minutes per view
+480,000 ÷ 4.8 = ~100,000 long-form views in 12 months
+            = ~8,300 views a month, or ~1,000 views on each of 2 videos a week</div>
+<p>That target is reachable for a well-packaged history and mystery channel by month 8 to 12 <span class="est">EST</span>. Videos of 15 to 25 minutes that hold attention get there faster.</p>
+
+<h3>"Inauthentic content" is enforced channel-wide</h3>
+<p>In July 2026 YouTube clarified three kinds of content it won't monetize: <strong>generic or repetitive content</strong>, <strong>unsatisfying or off-putting content</strong>, and <strong>AI personas on sensitive topics</strong> (health, legal, finance, politics). If a channel has "too much" of any of them, the whole channel loses monetization (TechCrunch, Tubefilter). In January 2026 YouTube removed 16 channels with 35M subscribers between them for mass-produced content (TNW).</p>
+<p>AI voices and animation aren't banned. What gets channels demonetized is <em>template sameness</em>: the same structure, the same visuals and the same outcome every time, with no real commentary. For our pipeline:</p>
+<ul>
+  <li>Each script is researched and fact-checked, has a real story arc (setup, tension, reveal) and adds our own point of view.</li>
+  <li>Rotate at least three visual treatments (paper collage, HyperFrames motion graphics, map and diagram explainers) and vary pacing and structure between series.</li>
+  <li>No AI narrator giving health or money advice. This is the main reason to drop a stand-alone Mind &amp; Body series.</li>
+  <li>No shock-for-clicks titles, no fake disaster visuals, and no compilations of unrelated clips.</li>
+  <li>Use YouTube's altered or synthetic content label whenever a realistic AI image or voice could mislead a viewer.</li>
+</ul>
+<p class="meta">One more risk: TNW reports, citing other outlets, that YouTube's algorithm now favours on-camera hosts. That isn't confirmed, but it's another reason to stand out on story quality and our own visual style.</p>
+
+<h2>3. Niche scorecard</h2>
+<p>Each niche is scored 1 to 5 on five things: pay per view, room to compete, fit with animated graphics and a free AI voice, policy safety, and whether the topics stay watchable for years. Chemistry, politics and kids' content are excluded as agreed.</p>
+<div class="tbl"><table>
+<thead><tr><th>Niche</th><th>Pay</th><th>Room</th><th>Fit</th><th>Safety</th><th>Evergreen</th><th>Total</th><th>Verdict</th></tr></thead>
+<tbody>
+<tr><td><strong>Solved / unsolved mysteries</strong></td><td class="num">4</td><td class="num">3</td><td class="num">5</td><td class="num">4</td><td class="num">5</td><td class="num"><strong>21</strong></td><td><span class="pill yes">Core</span></td></tr>
+<tr><td><strong>Invention, brand and business stories</strong></td><td class="num">5</td><td class="num">4</td><td class="num">4</td><td class="num">4</td><td class="num">4</td><td class="num"><strong>21</strong></td><td><span class="pill yes">Core</span></td></tr>
+<tr><td><strong>Space and "what if" science</strong></td><td class="num">3</td><td class="num">3</td><td class="num">5</td><td class="num">5</td><td class="num">5</td><td class="num"><strong>21</strong></td><td><span class="pill yes">Core (Shorts engine)</span></td></tr>
+<tr><td>Disaster and engineering-failure history</td><td class="num">4</td><td class="num">3</td><td class="num">4</td><td class="num">3</td><td class="num">5</td><td class="num">19</td><td><span class="pill yes">Inside Finally Solved</span></td></tr>
+<tr><td>Sleep history (1–3 hour narrations)</td><td class="num">2</td><td class="num">3</td><td class="num">4</td><td class="num">3</td><td class="num">5</td><td class="num">17</td><td><span class="pill maybe">Watch-hour booster, month 4+</span></td></tr>
+<tr><td>Psychology curiosities</td><td class="num">3</td><td class="num">2</td><td class="num">4</td><td class="num">3</td><td class="num">4</td><td class="num">16</td><td><span class="pill maybe">Occasional episodes only</span></td></tr>
+<tr><td>Horror / scary stories</td><td class="num">3</td><td class="num">2</td><td class="num">4</td><td class="num">3</td><td class="num">4</td><td class="num">16</td><td><span class="pill maybe">Separate channel later</span></td></tr>
+<tr><td>Personal finance</td><td class="num">5</td><td class="num">1</td><td class="num">3</td><td class="num">1</td><td class="num">3</td><td class="num">13</td><td><span class="pill no">Skip (AI-persona rule)</span></td></tr>
+<tr><td>Health and body</td><td class="num">3</td><td class="num">1</td><td class="num">4</td><td class="num">1</td><td class="num">4</td><td class="num">13</td><td><span class="pill no">Skip (AI-persona rule)</span></td></tr>
+<tr><td>Generic motivation / Reddit stories</td><td class="num">2</td><td class="num">1</td><td class="num">4</td><td class="num">1</td><td class="num">2</td><td class="num">10</td><td><span class="pill no">Skip (repetitive by nature)</span></td></tr>
+</tbody></table></div>
+<p class="meta">The scores are my own judgement, based on the RPM ranges, the channel data below and the policy findings.</p>
+
+<h3>Proof that the format works</h3>
+<div class="tbl"><table>
+<thead><tr><th>Channel</th><th>Lane</th><th>Subscribers</th><th>Typical views</th><th>What to learn</th></tr></thead>
+<tbody>
+<tr><td>Zack D. Films</td><td>3D "what happens if" Shorts</td><td class="num">~29M</td><td class="num">~19.5M avg</td><td>One curiosity per Short, instant visual hook</td></tr>
+<tr><td>Kurzgesagt</td><td>Animated science</td><td class="num">~25.7M</td><td class="num">~10M avg</td><td>Few videos, very high craft, own visual style</td></tr>
+<tr><td>The Infographics Show</td><td>Animated history and survival</td><td class="num">~15.5M</td><td class="num">~1.1M avg</td><td>2D animation plus voice-over can scale</td></tr>
+<tr><td>LEMMiNO</td><td>Space and mystery documentaries</td><td class="num">~5.9M</td><td class="num">~4M avg</td><td>Long (20–60 min) mystery docs earn big watch time</td></tr>
+<tr><td>fern</td><td>3D true-story documentaries</td><td class="num">~5.6M</td><td class="num">~4.8M avg</td><td>Low-poly animation with strong narrative</td></tr>
+<tr><td>Mystery Recapped</td><td>Narrated mystery recaps</td><td class="num">~4.1M</td><td class="num">1.9B total</td><td>Mystery demand is huge and lasting</td></tr>
+<tr><td>Nexpo</td><td>Internet mysteries</td><td class="num">~4.0M</td><td class="num">~3.3M avg</td><td>Atmosphere and pacing beat production budget</td></tr>
+<tr><td>The Paint Explainer</td><td>Stickman curiosity explainers</td><td class="num">~2.0M</td><td class="num">~1.9M avg</td><td>Simple art works when the scripts are strong</td></tr>
+<tr><td>Company Man</td><td>Brand history</td><td class="num">~1.8M</td><td class="num">~650K avg</td><td>Stock photos and logo animation are enough</td></tr>
+<tr><td>Business Casual</td><td>Animated business history</td><td class="num">~1.1M</td><td class="num">~1.1M avg</td><td>The high-paying niche can still be told as stories <span class="est">EST $4–20K/mo</span></td></tr>
+<tr><td>Axen, Mack (started Apr–May 2026)</td><td>"Ancient humans" stickman</td><td class="num">64K–90K</td><td class="num">~266K avg (Axen)</td><td>New channels can still break through in 2026</td></tr>
+</tbody></table></div>
+<p class="meta">Subscriber counts are from Oct 2026 (TaleTok, AutoFeed and OutlierKit; all three sell AI video tools). Earnings figures are modelled estimates.</p>
+
+<h2>4. Recommended channel and series</h2>
+<p>Keep one umbrella channel, positioned as <strong>"the true story behind the strange"</strong>: real events, objects and cosmic oddities, each told as a story with a reveal at the end. One promise to viewers, three series that feed each other, and every long video pulls double duty as a source for Shorts.</p>
+<div class="series">
+  <div><p class="role">Anchor · retention</p><h3>Finally Solved</h3><p>Mysteries, disasters and cold cases with a real answer (or the best current one). 14–22 min long-form. Best for watch hours and binge sessions.</p><p class="meta">Earlier report: kept as is.</p></div>
+  <div><p class="role">Earner · higher RPM</p><h3>Why Does That Exist?</h3><p>Origin stories of inventions, everyday objects and brands, including how famous companies rose and collapsed. 10–15 min. Business-adjacent topics pull advertisers who pay more.</p><p class="meta">Earlier report: moved toward business and invention history.</p></div>
+  <div><p class="role">Reach · Shorts engine</p><h3>Strange Space</h3><p>Cosmic oddities and "what if" physics. 30–50s Shorts daily, plus a 10–14 min long-form every two weeks. Your science background makes the fact-checking strong.</p><p class="meta">Earlier report: kept, made the main Shorts series.</p></div>
+</div>
+<p><strong>Mind &amp; Body:</strong> no longer a series of its own. Psychology <em>stories</em> (the Mandela effect, famous experiments revisited) can appear in Finally Solved. Health advice is out.</p>
+<p><strong>Later, from month 4:</strong> a 1–2 hour "sleep" cut of related Finally Solved stories, rewritten with new narration rather than a reupload, to add watch hours. From month 9, consider a second channel (horror stories, or a dubbed Spanish version).</p>
+
+<h2>5. Topic bank: first ideas to test</h2>
+<p>Dates marked ★ are real anniversaries in the first 90 days, which give a video a news hook. I checked the dates against what I know, but each video's facts go through the usual fact-check before it's produced.</p>
+<div class="tbl"><table>
+<thead><tr><th>Finally Solved</th><th>Why Does That Exist?</th><th>Strange Space</th></tr></thead>
+<tbody>
+<tr><td>★ The Zodiac 340 cipher, cracked by amateurs (solved Dec 2020)</td><td>Why QWERTY beat better keyboards</td><td>3I/ATLAS, the third known interstellar visitor (found July 2025)</td></tr>
+<tr><td>★ The Mary Celeste ghost ship (found 4 Dec 1872)</td><td>Why prices end in .99</td><td>The Wow! signal, 50 years of searching</td></tr>
+<tr><td>★ Flannan Isles: three lighthouse keepers vanish (Dec 1900)</td><td>How Blockbuster turned down Netflix</td><td>What if Earth stopped spinning for one second?</td></tr>
+<tr><td>★ The Halifax explosion (6 Dec 1917)</td><td>Why Kodak invented the digital camera and still died</td><td>The Boötes Void, the emptiest place we know</td></tr>
+<tr><td>★ The Boston molasses flood (15 Jan 1919)</td><td>Why barcodes have those numbers</td><td>Rogue planets with no star</td></tr>
+<tr><td>★ Dyatlov Pass and the 2021 avalanche study (Feb 1959)</td><td>The rise and fall of Nokia</td><td>Voyager's Golden Record: who is it for?</td></tr>
+<tr><td>The sailing stones of Death Valley (solved 2014)</td><td>Why traffic lights are red, amber and green</td><td>A spoonful of neutron star (reuse the test Short)</td></tr>
+<tr><td>The Antikythera mechanism, decoded</td><td>Why shopping carts were a hard sell</td><td>What would happen if you fell into a black hole?</td></tr>
+<tr><td>The Mandela effect: why millions remember wrong</td><td>Why planes are almost always white</td><td>Betelgeuse's great dimming, explained</td></tr>
+<tr><td>Comet Hale-Bopp to Heaven's Gate: a cautionary story</td><td>★ The Wright brothers' secret test flights (17 Dec 1903)</td><td>Why the Moon is slowly drifting away</td></tr>
+</tbody></table></div>
+<p class="meta">How to choose: before scripting, the yt-plan and viral-reverse-engineering skills check each idea for search demand and recent outlier videos. Ideas that don't clear the bar are dropped.</p>
+
+<h2>6. Platform playbook</h2>
+<p>Make each story once, then cut it for every platform. One 14-minute video should yield 4–6 vertical clips, an Instagram carousel and a Facebook cut.</p>
+<div class="tbl"><table>
+<thead><tr><th>Platform</th><th>Job</th><th>Format</th><th>Cadence (month 1 → 3)</th><th>What works there</th></tr></thead>
+<tbody>
+<tr><td><strong>YouTube long-form</strong></td><td>Income, watch hours</td><td>16:9, 10–22 min, chapters, custom thumbnail</td><td class="num">1/wk → 2/wk</td><td>A thumbnail and title promising one clear mystery, a hook in the first 30 seconds, an open question that holds people to the end</td></tr>
+<tr><td><strong>YouTube Shorts</strong></td><td>Discovery, subscribers</td><td>9:16, 30–50s</td><td class="num">5/wk → 7/wk</td><td>One fact or "what if" per Short, the visual in the first second, link to the related long video</td></tr>
+<tr><td><strong>TikTok</strong></td><td>Reach, testing hooks</td><td>Same verticals, captions on, numbered parts</td><td class="num">5/wk → 7/wk</td><td>Multi-part stories ("Part 1 of 3") drive follows. Use it to test which hooks work before making the long video</td></tr>
+<tr><td><strong>Instagram</strong></td><td>Brand, sponsor portfolio</td><td>Reels + 8–10 slide story carousels</td><td class="num">3 Reels + 1 carousel/wk</td><td>Carousels that tell a mystery slide by slide get saved and shared</td></tr>
+<tr><td><strong>Facebook Page</strong></td><td>Possible second income, older audience</td><td>Native Reels + 3–5 min horizontal cuts</td><td class="num">4/wk</td><td>History and "lost world" stories land well with 35+ US viewers. Only Reels posted natively on your own Page count toward monetization</td></tr>
+</tbody></table></div>
+<h3>Posting times</h3>
+<p>Aim at US evenings, with the UK as a secondary market. Schedule everything ahead so you never have to be awake at night.</p>
+<ul>
+  <li>YouTube long-form: 2:00 PM US Eastern (12:30 AM Sri Lanka) on Tue and Fri, so it gathers views into the US evening.</li>
+  <li>Shorts, TikTok and Reels: 7:00 PM US Eastern (5:30 AM Sri Lanka) daily.</li>
+  <li>Facebook: 12:00 PM US Eastern (10:30 PM Sri Lanka).</li>
+</ul>
+
+<h2>7. Growth and money roadmap</h2>
+<div class="tbl"><table>
+<thead><tr><th>Phase</th><th>When</th><th>Goal</th><th>Milestones</th></tr></thead>
+<tbody>
+<tr><td><strong>0. Set up</strong></td><td>1–6 Dec 2026</td><td>Pipeline as one reusable skill, brand kit, accounts</td><td>3 long-forms and 10 Shorts finished before launch</td></tr>
+<tr><td><strong>1. Find what works</strong></td><td>Dec 2026 – Feb 2027</td><td>Learn which series and hooks win</td><td>~16 long-forms, ~70 Shorts. Click-through 4%+, average view duration 35%+ <span class="est">EST benchmarks</span></td></tr>
+<tr><td><strong>2. Double down</strong></td><td>Mar – May 2027</td><td>Put most effort into the best series, 2 long-forms a week</td><td>500 subs + 3,000 hours unlocks memberships. Check Facebook eligibility at 10k followers</td></tr>
+<tr><td><strong>3. Monetize</strong></td><td>Jun – Nov 2027</td><td>YPP at 1,000 subs + 8,000 hours</td><td>Ads on. First sponsor pitches at 10–20k subs. Add the sleep cut</td></tr>
+<tr><td><strong>4. Expand</strong></td><td>Year 2</td><td>More channels and products</td><td>Second channel (horror or Spanish), affiliate links, digital products such as timelines and posters</td></tr>
+</tbody></table></div>
+
+<h3>Income scenarios at month 12 and month 18 <span class="est">EST</span></h3>
+<div class="tbl"><table>
+<thead><tr><th>Scenario</th><th>Long-form views / month</th><th>YouTube ads / month</th><th>Other income</th><th>When YPP happens</th></tr></thead>
+<tbody>
+<tr><td>Slow</td><td class="num">20–40K</td><td class="num">$0–150</td><td>None yet</td><td>Month 12–15</td></tr>
+<tr><td>Base</td><td class="num">100–200K</td><td class="num">$300–1,200</td><td>Facebook if eligible, first small sponsor</td><td>Month 7–10</td></tr>
+<tr><td>Breakout (one or two videos go viral)</td><td class="num">500K–1M+</td><td class="num">$1,500–6,000</td><td>Regular sponsors ($500+ per spot)</td><td>Month 4–6</td></tr>
+</tbody></table></div>
+<p class="meta">These use $3–6 per 1,000 long-form views. Most faceless channels never leave the slow scenario. The difference is publishing steadily for 12+ months and improving packaging (title and thumbnail) every week.</p>
+
+<h3>Getting paid in Sri Lanka</h3>
+<ul>
+  <li>AdSense pays by bank wire. Submit US tax information in AdSense early: without it Google can withhold up to 24% of all your earnings instead of only the US share.</li>
+  <li>PayPal works only partly in Sri Lanka (Daily FT), so prefer direct bank payments for sponsors. I couldn't verify Payoneer or Amazon Associates for Sri Lanka. Check them when you need them.</li>
+  <li>Facebook pays by bank transfer above $100 and needs a Tax ID (TIN) set up.</li>
+</ul>
+
+<h2>8. The first 90 days (1 Dec 2026 – 28 Feb 2027)</h2><p class="meta">The weeks below were planned for a 7 Dec start. The launch now starts 1 Dec, and section 14 replaces weeks 0–4 with a day-by-day calendar.</p>
+<div class="tbl"><table>
+<thead><tr><th>Weeks</th><th>Dates</th><th>Long-form</th><th>Shorts / TikTok / Reels</th><th>Focus</th></tr></thead>
+<tbody>
+<tr><td class="num">0</td><td>1–6 Dec</td><td>Make 3 in advance</td><td>Make 10 in advance</td><td>Build the channel skill. Brand, banner, About text, playlists, and the 3 visual styles</td></tr>
+<tr><td class="num">1–2</td><td>7–20 Dec</td><td>Mary Celeste, Halifax, Wright brothers (anniversary hooks)</td><td>5/wk each platform</td><td>Launch. Reply to every comment. Track click-through daily</td></tr>
+<tr><td class="num">3–4</td><td>21 Dec – 3 Jan</td><td>1/wk: Flannan Isles, Zodiac 340</td><td>5/wk</td><td>Holidays bring higher ad rates and more free time for viewers. First review of results</td></tr>
+<tr><td class="num">5–6</td><td>4–17 Jan</td><td>2/wk: one per series</td><td>6/wk</td><td>Test 2 thumbnails per video. Find the first winning series</td></tr>
+<tr><td class="num">7–8</td><td>18–31 Jan</td><td>2/wk incl. Boston molasses flood</td><td>6/wk</td><td>Ad rates dip in January (normal). Accept updated YouTube terms if prompted</td></tr>
+<tr><td class="num">9–10</td><td>1–14 Feb</td><td>2/wk incl. Dyatlov Pass</td><td>7/wk</td><td>New YPP bar applies from 1 Feb. Use TikTok results to choose the next long-form topics</td></tr>
+<tr><td class="num">11–13</td><td>15 Feb – 7 Mar</td><td>2/wk, 60% on the winning series</td><td>7/wk</td><td>Review the 90 days: cut the weakest series or format and lock the year plan</td></tr>
+</tbody></table></div>
+<p><strong>Total in 90 days:</strong> about 20 long-forms and about 75 vertical clips, published on all four platforms. <strong>Targets by day 90</strong> <span class="est">EST</span>: 300–1,000 YouTube subscribers, 500–1,500 watch hours, and at least one video above 10,000 views.</p>
+<p><strong>Weekly routine (about 15–20 hours):</strong> Monday research and scripts (yt-script with hook scoring, fact-check). Tuesday to Wednesday production (paper-collage-video or HyperFrames). Thursday packaging (yt-package, thumbnail-design, yt-seo). Friday cut verticals and schedule. Weekend review analytics and pick next week's topics.</p>
+
+<h2>9. Risks and how to handle them</h2>
+<div class="tbl"><table>
+<thead><tr><th>Risk</th><th>Likelihood</th><th>What we do</th></tr></thead>
+<tbody>
+<tr><td>Demonetized for mass-produced content</td><td><span class="pill maybe">Medium</span></td><td>Research each story separately, rotate visual styles, include our own analysis, and never publish two videos with the same structure in a row</td></tr>
+<tr><td>Slow growth means missing the 8,000-hour bar in year 1</td><td><span class="pill maybe">Medium</span></td><td>Longer videos, playlists that run on, a sleep cut from month 4, and memberships at 500 subs as an interim step</td></tr>
+<tr><td>Free AI voice sounds robotic and viewers leave</td><td><span class="pill maybe">Medium</span></td><td>Pick and tune one voice for consistency, and upgrade to a paid voice once income starts</td></tr>
+<tr><td>Image copyright strikes</td><td><span class="pill maybe">Medium</span></td><td>Use only public-domain images (NASA, Library of Congress, Wikimedia PD) once the sites are allowed in Settings. Everything else is drawn by us</td></tr>
+<tr><td>Facts get challenged in comments</td><td><span class="pill yes">Low with fact-check</span></td><td>Keep the fact-check step (it already caught the Stonehenge error) and put sources in every description</td></tr>
+<tr><td>Algorithm favours on-camera hosts</td><td><span class="pill maybe">Unconfirmed</span></td><td>Make our style and narrator voice recognisable, and watch analytics for any drop</td></tr>
+<tr><td>Payout friction in Sri Lanka</td><td><span class="pill maybe">Medium</span></td><td>Set up AdSense bank wire and tax information early. Sponsors pay by bank transfer</td></tr>
+</tbody></table></div>
+
+<h2>10. Decisions for you</h2>
+<ol>
+  <li>Mind &amp; Body stays folded into the other series, with no health advice.</li>
+  <li>Approve the five-series lineup in section 12 (three core series plus two tests).</li>
+  <li>Say "start" when you're ready. The calendar in section 14 begins 1 December, and nothing is scheduled until you say so.</li>
+  <li>Check your Facebook Professional Dashboard once a Page exists, to settle whether monetization is open to you.</li>
+</ol>
+
+<h2 id="launch">Part 2 · Launch plan for Premium Shortiez (added 29 Nov 2026)</h2>
+<p class="lede">This part turns the research into a posting plan that starts 1 December 2026 and uses only free tools. Every trend figure below comes from a live check of YouTube and TikTok search results on 29 November 2026.</p>
+
+<h3>11. Live trend check: what's working right now</h3>
+<div class="tbl"><table>
+<thead><tr><th>Sub-genre</th><th>Platform</th><th>Live evidence (views)</th><th>Signal</th></tr></thead>
+<tbody>
+<tr><td><strong>"What if X for 5 seconds" / what-if disasters</strong></td><td>TikTok</td><td>Lunar Animation (@lunarcheeseee, about 6 weeks old, 10 videos): "What if Earth stopped spinning" <span class="num">31.4M</span>, "What if the Sun exploded" <span class="num">19.1M</span>, "Moon crashed into Earth" <span class="num">11.4M</span>. Other accounts: "electrons disappeared for 5 seconds" <span class="num">19.7M</span>, "black hole heading for Earth" <span class="num">12.1M</span>, "protons disappeared" <span class="num">8.9M</span>.</td><td><span class="pill yes">Hottest format now</span></td></tr>
+<tr><td>What-if, long-form</td><td>YouTube</td><td>"What If We Lost Gravity for 5 Seconds?" (What If channel) <span class="num">2.3M</span>. Most other uploads on the same idea have under 2,000 views.</td><td><span class="pill maybe">Demand is real, but packaging decides it</span></td></tr>
+<tr><td><strong>"Companies that…" business lists</strong></td><td>TikTok</td><td>Business Explained (@business.explained1): "ruined by one viral video" <span class="num">5.6M</span>, "saved by a meme" <span class="num">3.1M</span>, "too greedy" <span class="num">3.1M</span>, "grew too fast" <span class="num">2.5M</span>. Others: "ruined their product with one dumb decision" <span class="num">8.5M</span>, "bankrupt from one mistake" <span class="num">3.5M</span>.</td><td><span class="pill yes">Strong and repeatable</span></td></tr>
+<tr><td>Business rise and fall, long-form</td><td>YouTube</td><td>Big outlets win (Bloomberg's WeWork video <span class="num">4.2M</span>). Small faceless uploads on WeWork, Blockbuster and Enron got <span class="num">17–309</span> views.</td><td><span class="pill maybe">Crowded with weak copies; needs a fresh angle</span></td></tr>
+<tr><td><strong>Solved mysteries and cold cases</strong></td><td>YouTube</td><td>"Creepiest Internet Mysteries That Were Finally Solved" (The Paint Explainer, 9.7 min) <span class="num">6.4M</span>. Solved cold-case compilations get <span class="num">1.9–6.1M</span>.</td><td><span class="pill yes">Evergreen, long watch time</span></td></tr>
+<tr><td>Solved mysteries</td><td>TikTok</td><td>"Mystery solved" archaeology <span class="num">4.5M</span>, first-person missing-person stories <span class="num">1.4–2.6M</span>, "Loch Ness finally solved, Part 1" <span class="num">1.2M</span>.</td><td><span class="pill yes">Multi-part stories work</span></td></tr>
+<tr><td><strong>Ancient history, told as "you were there"</strong></td><td>YouTube</td><td>"The ENTIRE History of Rome [No AI]" <span class="num">11.1M</span>, "of China [No AI]" <span class="num">9.8M</span>, "Why You Wouldn't Survive in Ancient Egypt" (8.5 min) <span class="num">3.9M</span>.</td><td><span class="pill yes">Big demand; viewers reward visibly human-made work</span></td></tr>
+<tr><td><strong>Sci-fi stories</strong></td><td>YouTube / TikTok</td><td>Animated sci-fi shorts: DUST "The OceanMaker" <span class="num">22.6M</span>. Narrated "humans are space orcs" tales: <span class="num">0.4M</span> on YouTube (38 min), <span class="num">1.3–2.3M</span> on TikTok.</td><td><span class="pill maybe">Test only: original stories, never reposted Reddit text</span></td></tr>
+</tbody></table></div>
+<p class="meta">Source: free public search data pulled on 29 Nov 2026 (first-page results ranked by views). Instagram's search returned no data that day, so its plan mirrors TikTok. vidIQ isn't reachable from this workspace, so its trend and keyword tools weren't used. Run its keyword check on each title before scripting.</p>
+<div class="callout"><p><strong>Three lessons from the live data.</strong> First, the what-if format can take a brand-new account from zero to 30M views within weeks. Second, faceless business and what-if uploads with generic titles get almost nothing, so the hook and thumbnail decide everything. Third, some of the biggest history channels now put <strong>[No AI]</strong> in their titles. That's a warning: our videos must look hand-crafted, with our own art direction, not stock AI imagery.</p></div>
+
+<h3>12. Series lineup (expanded)</h3>
+<p>The three core series stay. Two new ones are added as tests, from the sub-genres you asked about. After 30 days the weakest series is cut.</p>
+<div class="tbl"><table>
+<thead><tr><th>Series</th><th>Sub-genre</th><th>Long-form?</th><th>Shorts in Dec</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td><span class="tag tWI">WI</span> <strong>What If (Strange Space)</strong></td><td>Space and physics what-ifs</td><td>Yes, monthly</td><td class="num">12</td><td>Hottest Shorts format right now</td></tr>
+<tr><td><span class="tag tFS">FS</span> <strong>Finally Solved</strong></td><td>Mysteries, disasters, ciphers</td><td>Yes, 4 in Dec</td><td class="num">11</td><td>Best for watch hours</td></tr>
+<tr><td><span class="tag tEF">EF</span> <strong>Empire Files</strong> (replaces Why Does That Exist?)</td><td>Entrepreneur and business rise and fall</td><td>Yes, 2 in Dec</td><td class="num">10</td><td>Highest pay per view, and the list format is trending</td></tr>
+<tr><td><span class="tag tHU">HU</span> <strong>History Unboxed</strong></td><td>Ancient and everyday history</td><td>Yes, 2 in Dec</td><td class="num">9</td><td>Large audience, strong anniversary hooks</td></tr>
+<tr><td><span class="tag tSF">SF</span> <strong>Sci-Fi Tales</strong> (test)</td><td>Original 45–60 s sci-fi stories</td><td>No</td><td class="num">4</td><td>Test only; continue if it beats the channel median</td></tr>
+</tbody></table></div>
+
+<h3>13. Plan length: a detailed 30-day calendar inside the 90-day plan</h3>
+<p>I chose a detailed 30-day calendar (1–30 Dec) with review points on day 14 and day 30. The 90-day plan in section 8 stays as the outline beyond that. Here's why:</p>
+<ul>
+  <li><strong>Two weeks is too short.</strong> A new channel needs about 20–30 uploads before results say anything useful.</li>
+  <li><strong>A fixed 90-day calendar would go stale.</strong> Trends move weekly: Lunar Animation didn't exist six weeks ago. Topics for January and February should come from what December's numbers show.</li>
+  <li><strong>30 days covers December's anniversary hooks</strong> (Mary Celeste 4 Dec, Halifax 6 Dec, Wright brothers 17 Dec, Flannan Isles 26 Dec) and the holiday weeks, when people have more free time to watch.</li>
+</ul>
+<p><strong>Volume for December:</strong> 9 long videos (Tue and Fri), 46 Shorts (1 a day for 1–14 Dec, then 2 a day), 4 Instagram carousels and 8 Facebook cuts. Every Short goes to YouTube Shorts, TikTok, Instagram Reels and Facebook Reels, which makes 184 vertical posts in total.</p>
+
+<h3>14. The December calendar</h3>
+<p class="meta">All times are Sri Lanka time. 5:30 AM is 7 PM US Eastern (prime time), 10:30 PM is noon US Eastern, and 12:30 AM is 2 PM US Eastern. ★ marks an anniversary hook. Every topic goes through the fact-check before production, and a title can change after the keyword check.</p>
+<div class="tbl cal"><table>
+<thead><tr><th>Day</th><th>Posts</th></tr></thead>
+<tbody>
+<tr><td class="num day">Tue 01 Dec</td><td><div class="slot long"><span class="tm">12:30 AM</span><span class="tag tFS">Long</span> 7 Mysteries That Were Finally Solved (ready, 11.5 min) <span class="where">YouTube</span></div><div class="slot"><span class="tm">5:30 AM</span><span class="tag tFS">FS</span> The sailing stones of Death Valley, finally explained <span class="where">Shorts · TikTok · Reels · FB Reels</span></div></td></tr>
+<tr><td class="num day">Wed 02 Dec</td><td><div class="slot"><span class="tm">10:30 PM</span><span class="tag tFS">FB cut</span> 3–5 min cut of yesterday's long video <span class="where">Facebook</span></div><div class="slot"><span class="tm">5:30 AM</span><span class="tag tWI">WI</span> What if Earth stopped spinning for 5 seconds? <span class="where">Shorts · TikTok · Reels · FB Reels</span></div></td></tr>
+<tr><td class="num day">Thu 03 Dec</td><td><div class="slot"><span class="tm">5:30 AM</span><span class="tag tEF">EF</span> Blockbuster: the company that laughed at Netflix <span class="where">Shorts · TikTok · Reels · FB Reels</span></div></td></tr>
+<tr><td class="num day">Fri 04 Dec</td><td><div class="slot long"><span class="tm">12:30 AM</span><span class="tag tFS">Long</span> The Mary Celeste: the ghost ship explained (14 min) <span class="where">YouTube</span></div><div class="slot"><span class="tm">5:30 AM</span><span class="tag tFS">FS</span> ★ The Mary Celeste was found empty 154 years ago today <span class="where">Shorts · TikTok · Reels · FB Reels</span></div></td></tr>
+<tr><td class="num day">Sat 05 Dec</td><td><div class="slot"><span class="tm">10:30 PM</span><span class="tag tFS">FB cut</span> 3–5 min cut of yesterday's long video <span class="where">Facebook</span></div><div class="slot"><span class="tm">5:30 AM</span><span class="tag tHU">HU</span> Why you wouldn&#x27;t survive one day in ancient Rome <span class="where">Shorts · TikTok · Reels · FB Reels</span></div></td></tr>
+<tr><td class="num day">Sun 06 Dec</td><td><div class="slot"><span class="tm">5:30 AM</span><span class="tag tFS">FS</span> ★ Halifax 1917: the blast that flattened a city <span class="where">Shorts · TikTok · Reels · FB Reels</span></div><div class="slot"><span class="tm">6:30 PM</span><span class="tag tHU">Carousel</span> 5 mysteries finally solved (slides) <span class="where">Instagram</span></div></td></tr>
+<tr><td class="num day">Mon 07 Dec</td><td><div class="slot"><span class="tm">5:30 AM</span><span class="tag tWI">WI</span> If the Sun vanished, you&#x27;d have 8 min 20 s <span class="where">Shorts · TikTok · Reels · FB Reels</span></div></td></tr>
+<tr><td class="num day">Tue 08 Dec</td><td><div class="slot long"><span class="tm">12:30 AM</span><span class="tag tWI">Long</span> What If Earth Stopped Spinning for 5 Seconds? (12 min) <span class="where">YouTube</span></div><div class="slot"><span class="tm">5:30 AM</span><span class="tag tSF">SF</span> Original tale #1: The Last Signal <span class="where">Shorts · TikTok · Reels · FB Reels</span></div></td></tr>
+<tr><td class="num day">Wed 09 Dec</td><td><div class="slot"><span class="tm">10:30 PM</span><span class="tag tWI">FB cut</span> 3–5 min cut of yesterday's long video <span class="where">Facebook</span></div><div class="slot"><span class="tm">5:30 AM</span><span class="tag tEF">EF</span> Kodak built the first digital camera in 1975, then shelved it <span class="where">Shorts · TikTok · Reels · FB Reels</span></div></td></tr>
+<tr><td class="num day">Thu 10 Dec</td><td><div class="slot"><span class="tm">5:30 AM</span><span class="tag tWI">WI</span> What if gravity switched off for 5 seconds? <span class="where">Shorts · TikTok · Reels · FB Reels</span></div></td></tr>
+<tr><td class="num day">Fri 11 Dec</td><td><div class="slot long"><span class="tm">12:30 AM</span><span class="tag tFS">Long</span> The Zodiac 340 Cipher: how amateurs cracked it (15 min) <span class="where">YouTube</span></div><div class="slot"><span class="tm">5:30 AM</span><span class="tag tFS">FS</span> The Zodiac 340 cipher: cracked by three amateurs <span class="where">Shorts · TikTok · Reels · FB Reels</span></div></td></tr>
+<tr><td class="num day">Sat 12 Dec</td><td><div class="slot"><span class="tm">10:30 PM</span><span class="tag tFS">FB cut</span> 3–5 min cut of yesterday's long video <span class="where">Facebook</span></div><div class="slot"><span class="tm">5:30 AM</span><span class="tag tHU">HU</span> Everything a Roman legionary carried <span class="where">Shorts · TikTok · Reels · FB Reels</span></div></td></tr>
+<tr><td class="num day">Sun 13 Dec</td><td><div class="slot"><span class="tm">5:30 AM</span><span class="tag tWI">WI</span> The Boötes Void: the emptiest place we know <span class="where">Shorts · TikTok · Reels · FB Reels</span></div><div class="slot"><span class="tm">6:30 PM</span><span class="tag tHU">Carousel</span> The Boötes Void in 8 slides <span class="where">Instagram</span></div></td></tr>
+<tr><td class="num day">Mon 14 Dec</td><td><div class="slot"><span class="tm">5:30 AM</span><span class="tag tEF">EF</span> How Nokia lost the phone war <span class="where">Shorts · TikTok · Reels · FB Reels</span></div></td></tr>
+<tr><td class="num day">Tue 15 Dec</td><td><div class="slot long"><span class="tm">12:30 AM</span><span class="tag tEF">Long</span> Blockbuster vs Netflix: the $50M mistake (13 min) <span class="where">YouTube</span></div><div class="slot"><span class="tm">5:30 AM</span><span class="tag tWI">WI</span> What if the Moon were twice as close? <span class="where">Shorts · TikTok · Reels · FB Reels</span></div><div class="slot"><span class="tm">10:30 PM</span><span class="tag tEF">EF</span> Companies that went broke by growing too fast <span class="where">Shorts · TikTok · Reels · FB Reels</span></div></td></tr>
+<tr><td class="num day">Wed 16 Dec</td><td><div class="slot"><span class="tm">10:30 PM</span><span class="tag tEF">FB cut</span> 3–5 min cut of yesterday's long video <span class="where">Facebook</span></div><div class="slot"><span class="tm">5:30 AM</span><span class="tag tFS">FS</span> Dyatlov Pass: the avalanche answer <span class="where">Shorts · TikTok · Reels · FB Reels</span></div><div class="slot"><span class="tm">10:30 PM</span><span class="tag tHU">HU</span> Why ancient Egyptians shaved their heads <span class="where">Shorts · TikTok · Reels · FB Reels</span></div></td></tr>
+<tr><td class="num day">Thu 17 Dec</td><td><div class="slot"><span class="tm">5:30 AM</span><span class="tag tHU">HU</span> ★ 17 Dec 1903: the 12-second flight <span class="where">Shorts · TikTok · Reels · FB Reels</span></div><div class="slot"><span class="tm">10:30 PM</span><span class="tag tWI">WI</span> What if you fell into Jupiter? <span class="where">Shorts · TikTok · Reels · FB Reels</span></div></td></tr>
+<tr><td class="num day">Fri 18 Dec</td><td><div class="slot long"><span class="tm">12:30 AM</span><span class="tag tHU">Long</span> The Wright Brothers&#x27; secret race to fly (12 min) <span class="where">YouTube</span></div><div class="slot"><span class="tm">5:30 AM</span><span class="tag tEF">EF</span> Why prices end in .99 <span class="where">Shorts · TikTok · Reels · FB Reels</span></div><div class="slot"><span class="tm">10:30 PM</span><span class="tag tSF">SF</span> Original tale #2: The Planet That Answered <span class="where">Shorts · TikTok · Reels · FB Reels</span></div></td></tr>
+<tr><td class="num day">Sat 19 Dec</td><td><div class="slot"><span class="tm">10:30 PM</span><span class="tag tHU">FB cut</span> 3–5 min cut of yesterday's long video <span class="where">Facebook</span></div><div class="slot"><span class="tm">5:30 AM</span><span class="tag tFS">FS</span> The Wow! signal: 72 seconds we still can&#x27;t explain <span class="where">Shorts · TikTok · Reels · FB Reels</span></div><div class="slot"><span class="tm">10:30 PM</span><span class="tag tWI">WI</span> Rogue planets: worlds with no sun <span class="where">Shorts · TikTok · Reels · FB Reels</span></div></td></tr>
+<tr><td class="num day">Sun 20 Dec</td><td><div class="slot"><span class="tm">5:30 AM</span><span class="tag tHU">HU</span> The Christmas Truce of 1914 <span class="where">Shorts · TikTok · Reels · FB Reels</span></div><div class="slot"><span class="tm">10:30 PM</span><span class="tag tEF">EF</span> New Coke: the 79 days that shook Coca-Cola <span class="where">Shorts · TikTok · Reels · FB Reels</span></div><div class="slot"><span class="tm">6:30 PM</span><span class="tag tHU">Carousel</span> Companies killed by one decision <span class="where">Instagram</span></div></td></tr>
+<tr><td class="num day">Mon 21 Dec</td><td><div class="slot"><span class="tm">5:30 AM</span><span class="tag tWI">WI</span> What if electrons vanished for 5 seconds? <span class="where">Shorts · TikTok · Reels · FB Reels</span></div><div class="slot"><span class="tm">10:30 PM</span><span class="tag tFS">FS</span> Flannan Isles teaser: the lighthouse log <span class="where">Shorts · TikTok · Reels · FB Reels</span></div></td></tr>
+<tr><td class="num day">Tue 22 Dec</td><td><div class="slot long"><span class="tm">12:30 AM</span><span class="tag tEF">Long</span> Kodak: the company that invented its own killer (13 min) <span class="where">YouTube</span></div><div class="slot"><span class="tm">5:30 AM</span><span class="tag tEF">EF</span> Kodak, part 2 (cut from long video) <span class="where">Shorts · TikTok · Reels · FB Reels</span></div><div class="slot"><span class="tm">10:30 PM</span><span class="tag tHU">HU</span> A medieval peasant&#x27;s Christmas <span class="where">Shorts · TikTok · Reels · FB Reels</span></div></td></tr>
+<tr><td class="num day">Wed 23 Dec</td><td><div class="slot"><span class="tm">10:30 PM</span><span class="tag tEF">FB cut</span> 3–5 min cut of yesterday's long video <span class="where">Facebook</span></div><div class="slot"><span class="tm">5:30 AM</span><span class="tag tWI">WI</span> 3I/ATLAS: our third interstellar visitor <span class="where">Shorts · TikTok · Reels · FB Reels</span></div><div class="slot"><span class="tm">10:30 PM</span><span class="tag tSF">SF</span> Original tale #3: Cargo Bay 9 <span class="where">Shorts · TikTok · Reels · FB Reels</span></div></td></tr>
+<tr><td class="num day">Thu 24 Dec</td><td><div class="slot"><span class="tm">5:30 AM</span><span class="tag tFS">FS</span> The Antikythera mechanism: a 2,000-year-old computer <span class="where">Shorts · TikTok · Reels · FB Reels</span></div><div class="slot"><span class="tm">10:30 PM</span><span class="tag tHU">HU</span> Why we bring trees indoors at Christmas <span class="where">Shorts · TikTok · Reels · FB Reels</span></div></td></tr>
+<tr><td class="num day">Fri 25 Dec</td><td><div class="slot long"><span class="tm">12:30 AM</span><span class="tag tFS">Long</span> Flannan Isles: the lighthouse that lost its keepers (14 min) <span class="where">YouTube</span></div><div class="slot"><span class="tm">5:30 AM</span><span class="tag tFS">FS</span> ★ Flannan Isles: three keepers vanish <span class="where">Shorts · TikTok · Reels · FB Reels</span></div><div class="slot"><span class="tm">10:30 PM</span><span class="tag tWI">WI</span> Voyager&#x27;s Golden Record: who is it for? <span class="where">Shorts · TikTok · Reels · FB Reels</span></div></td></tr>
+<tr><td class="num day">Sat 26 Dec</td><td><div class="slot"><span class="tm">10:30 PM</span><span class="tag tFS">FB cut</span> 3–5 min cut of yesterday's long video <span class="where">Facebook</span></div><div class="slot"><span class="tm">5:30 AM</span><span class="tag tEF">EF</span> How LEGO nearly went bankrupt in 2003 <span class="where">Shorts · TikTok · Reels · FB Reels</span></div><div class="slot"><span class="tm">10:30 PM</span><span class="tag tHU">HU</span> Saturnalia: Rome&#x27;s week of chaos <span class="where">Shorts · TikTok · Reels · FB Reels</span></div></td></tr>
+<tr><td class="num day">Sun 27 Dec</td><td><div class="slot"><span class="tm">5:30 AM</span><span class="tag tWI">WI</span> What if Earth had rings like Saturn? <span class="where">Shorts · TikTok · Reels · FB Reels</span></div><div class="slot"><span class="tm">10:30 PM</span><span class="tag tFS">FS</span> The Mandela effect: why millions remember wrong <span class="where">Shorts · TikTok · Reels · FB Reels</span></div><div class="slot"><span class="tm">6:30 PM</span><span class="tag tHU">Carousel</span> 2026&#x27;s strangest space stories <span class="where">Instagram</span></div></td></tr>
+<tr><td class="num day">Mon 28 Dec</td><td><div class="slot"><span class="tm">5:30 AM</span><span class="tag tEF">EF</span> Blockbuster turned down Netflix for $50M <span class="where">Shorts · TikTok · Reels · FB Reels</span></div><div class="slot"><span class="tm">10:30 PM</span><span class="tag tSF">SF</span> Original tale #4: The Quiet Colony <span class="where">Shorts · TikTok · Reels · FB Reels</span></div></td></tr>
+<tr><td class="num day">Tue 29 Dec</td><td><div class="slot long"><span class="tm">12:30 AM</span><span class="tag tHU">Long</span> Why You Wouldn&#x27;t Survive Ancient Rome (12 min) <span class="where">YouTube</span></div><div class="slot"><span class="tm">5:30 AM</span><span class="tag tHU">HU</span> Ancient Rome survival (cut from long video) <span class="where">Shorts · TikTok · Reels · FB Reels</span></div><div class="slot"><span class="tm">10:30 PM</span><span class="tag tWI">WI</span> Betelgeuse&#x27;s great dimming, solved <span class="where">Shorts · TikTok · Reels · FB Reels</span></div></td></tr>
+<tr><td class="num day">Wed 30 Dec</td><td><div class="slot"><span class="tm">10:30 PM</span><span class="tag tHU">FB cut</span> 3–5 min cut of yesterday's long video <span class="where">Facebook</span></div><div class="slot"><span class="tm">5:30 AM</span><span class="tag tFS">FS</span> Boston molasses flood teaser (Jan 15 anniversary) <span class="where">Shorts · TikTok · Reels · FB Reels</span></div><div class="slot"><span class="tm">10:30 PM</span><span class="tag tEF">EF</span> The pivot that saved Netflix <span class="where">Shorts · TikTok · Reels · FB Reels</span></div></td></tr>
+</tbody></table></div>
+
+<h3>15. Running it on free tools only</h3>
+<div class="tbl"><table>
+<thead><tr><th>Tool (free)</th><th>Used for</th><th>Limit to plan around</th></tr></thead>
+<tbody>
+<tr><td><strong>YouTube Studio</strong></td><td>Scheduling every long video and every Short</td><td>No queue limit, so all of December can be scheduled at once</td></tr>
+<tr><td><strong>Buffer Free</strong> (connected: YouTube, TikTok, Facebook)</td><td>TikTok posts and Facebook Reels, from one dashboard</td><td>3 channels and 10 queued posts per channel. Slots free up as posts go out</td></tr>
+<tr><td><strong>Meta Business Suite</strong></td><td>Instagram Reels and carousels, Facebook long cuts</td><td>Free. Instagram isn't on Buffer Free because it's the 4th channel</td></tr>
+<tr><td><strong>TikTok Studio (web)</strong></td><td>Backup scheduler if the Buffer queue is full</td><td>Free, and can schedule a few days ahead</td></tr>
+</tbody></table></div>
+<p><strong>Buffer top-up rhythm.</strong> From 15 Dec there are 2 vertical posts a day per channel, so 10 slots last 5 days. Top up the Buffer queue <strong>every Monday and Thursday</strong> (4 days of posts, leaving a 2-post margin). From 1 to 14 Dec, one top-up a week on Monday is enough. Buffer auto-publishing to TikTok needs a TikTok business account, and to Instagram it needs a creator or business account (Buffer FAQ).</p>
+<p><strong>Weekly production cycle:</strong> Monday: research and fact-check the next 4 Shorts and 1 long video, then top up the queue. Tuesday to Wednesday: render. Thursday: package (titles, thumbnails, captions, hashtags) and top up the queue. Friday: cut the long video into Shorts and the Facebook version. Sunday: review numbers and pick the next topics.</p>
+<p><strong>Day-14 review (14 Dec):</strong> compare views per series against the channel median, then put more of the remaining Shorts into the top two series. <strong>Day-30 review (30 Dec):</strong> cut or keep Sci-Fi Tales, fix the January mix, and write the January calendar.</p>
+
+<h2>Sources</h2>
+<ul class="src">
+  <li>YouTube Help, Changes to the YouTube Partner Program: <a href="https://support.google.com/youtube/answer/12843009?hl=en">support.google.com/youtube/answer/12843009</a></li>
+  <li>Tech Times, 11 Aug 2026: <a href="https://www.techtimes.com/articles/323954/20260811/youtube-partner-program-doubles-entry-bar-adds-monthly-shorts-earnings-gate.htm">YouTube Partner Program doubles entry bar</a></li>
+  <li>Streamer.guide (updated 23 Nov 2026): <a href="https://streamer.guide/blog/youtube-partner-program-2027-monetization-changes">YPP 2027 monetization changes</a></li>
+  <li>TechCrunch, 20 Jul 2026: <a href="https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/">YouTube clarifies policies around AI slop</a></li>
+  <li>Tubefilter, 13 Jul 2026: <a href="https://www.tubefilter.com/2026/07/13/youtube-inauthentic-content-monetization-policy-update/">Inauthentic content monetization policy update</a></li>
+  <li>The Next Web, 15 Jun 2026: <a href="https://thenextweb.com/news/youtube-ai-slop-crackdown-faceless-creators-collateral-damage">YouTube's AI slop purge and faceless creators</a></li>
+  <li>AIR Media-Tech, 11 Nov 2026: <a href="https://air.io/en/monetization/what-rpm-can-you-expect-from-shorts-in-2026">Shorts RPM in 2026 by country and niche</a></li>
+  <li>FluxNote, May 2026: <a href="https://fluxnote.io/blog/faceless-youtube-niches-that-pay-2026">Faceless niches that pay (RPM data)</a></li>
+  <li>Korpi, Mar 2026: <a href="https://korpi.ai/blog/most-profitable-faceless-youtube-niches">Most profitable faceless niches</a></li>
+  <li>OpusClip, May 2026: <a href="https://www.opus.pro/blog/faceless-youtube-niches-2026">23 faceless niches still open</a></li>
+  <li>TaleTok (stats Oct 2026): <a href="https://taletok.io/blog/best-faceless-youtube-channels/">Top faceless channels with numbers</a></li>
+  <li>AutoFeed, 20 Oct 2026: <a href="https://www.autofeed.ai/blog/top-10-most-successful-faceless-youtube-channels">Top 10 faceless channels</a></li>
+  <li>OutlierKit, Sep 2026: <a href="https://outlierkit.com/resources/faceless-youtube-channels/">Faceless niches with CPM data</a></li>
+  <li>Lilach Bullock, Nov 2026: <a href="https://www.lilachbullock.com/facebook-monetization-sri-lanka/">Facebook monetization in Sri Lanka</a> and <a href="https://www.lilachbullock.com/how-much-does-instagram-pay-in-sri-lanka/">Instagram pay in Sri Lanka</a></li>
+  <li>Daily FT, 17 Sep 2026: <a href="https://www.ft.lk/columns/Sri-Lanka-has-creators-the-platforms-are-years-behind/4-797349">Sri Lanka has creators; the platforms are years behind</a></li>
+  <li>Ada Derana / BBC, 21 Mar 2026: <a href="https://adaderana.lk/news/120028">Facebook offering creators $3,000 to post</a></li>
+</ul>
+</div>
