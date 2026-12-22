@@ -64,6 +64,28 @@ def word_times(text, a):
         rest -= wt[n]; t = nxt
     return out
 
+AMBIENT = dict(desert='wind', plain='wind', mountains='wind', snow='wind', sea='slosh', deep='rumble', underground='rumble', town='wind', space='rumble', moon='rumble')
+def auto_sfx(shots):
+    """Sounds that follow from the picture: a library Short needs no sfx list of its own."""
+    out = []
+    for i, s in enumerate(shots):
+        at = s.get('at', 0) if i else 0
+        if i: out.append(dict(fx='tear' if s.get('wipe', ['tear', 'whip', 'iris', 'whipup'][i % 4]) == 'tear' else 'whoosh', on=at, dt=-.35, vol=.4))
+        if s.get('set') in AMBIENT and not s.get('loop'): out.append(dict(fx=AMBIENT[s['set']], on=at, vol=.16, args=dict(d=4)))
+        for q in s.get('text', []):
+            if q.get('on') != 'start': out.append(dict(fx='thud', on=q.get('on', at), vol=.4))
+        for q in ([s['gauge']] if isinstance(s.get('gauge'), dict) else s.get('gauge', [])):
+            if q['type'] in ('counter', 'ruler', 'dial'): out.append(dict(fx='ticks', on=q.get('on', at), vol=.3, args=dict(d=1.3, n=24)))
+            elif q['type'] == 'timeline': out += [dict(fx='ping', on=m.get('on', q.get('on', at)), vol=.22, args=dict(f=1250 + 260 * k)) for k, m in enumerate(q['marks'])]
+            else: out.append(dict(fx='thud', on=q.get('on', at), vol=.6))
+        for f in s.get('fx', []):
+            fx = dict(dust='thud', beam='chime', flash='boom', splat='boom', rain='wind', arrow='whoosh').get(f['type'])
+            if fx: out.append(dict(fx=fx, on=f.get('on', at), vol=.4 if fx != 'chime' else .16))
+        for a in s.get('actors', []):
+            if a.get('on') and a.get('in') in ('drop', 'zoom'): out.append(dict(fx='thud', on=a['on'], dt=.25, vol=.6))
+            elif a.get('on'): out.append(dict(fx='whoosh', on=a['on'], dt=-.1, vol=.2, args=dict(d=.4)))
+    return out
+
 def build(spec_path, only_audio=False, out=None, cover=None):
     spec = json.load(open(spec_path)); vid = spec['id']; voice, speed = VOICE[spec['series']]
     work = os.path.join(SCR, 'build', vid + '-v2'); os.makedirs(work, exist_ok=True); out = out or work; os.makedirs(out, exist_ok=True)
@@ -79,14 +101,14 @@ def build(spec_path, only_audio=False, out=None, cover=None):
     while i < len(words):
         hit = next(((k, v) for k, v in subs if [w['w'] for w in words[i:i + len(k)]] == k), None); n = len(hit[0]) if hit else 1
         caps.append(dict(words[i], w=hit[1] if hit else words[i]['w'], t1=words[i + n - 1]['t1'])); i += n
-    tl = dict(id=vid, fps=30, frames=int(round(dur * 30)), duration=dur, lines=lines, words=words, caps=caps)
+    tl = dict(id=vid, fps=30, frames=int(round(dur * 30)), duration=dur, lines=lines, words=words, caps=caps, shots=spec.get('shots'))
 
-    def when(c):  # "4:burst" = when that word of line 4 is spoken, "4" = when line 4 starts; plus an offset
-        l, _, wd = str(c['on']).partition(':'); l = int(l)
+    def when(c):  # "4:burst" = when that word of line 4 is spoken, "4" = when line 4 starts; "+0.3" or dt shifts it
+        m = re.fullmatch(r'(\d+)(?::([a-z0-9]+))?([+-][\d.]+)?', str(c['on'])); l, wd = int(m[1]), m[2]; c = dict(c, dt=c.get('dt', 0) + float(m[3] or 0))
         base = lines[l][0] if not wd else next(x['t0'] for x in words if x['line'] == l and re.sub(r'\W', '', x['w'].lower()).startswith(wd))
         return base + c.get('dt', 0)
     fx = np.zeros(len(v) + SR * 8, np.float32)
-    for n, c in enumerate(spec.get('sfx', [])):
+    for n, c in enumerate(spec.get('sfx', []) + auto_sfx(spec.get('shots') or [])):
         s = getattr(sfx, c['fx'])(seed=n + 1, **c.get('args', {})) * c.get('vol', .5); i = max(0, int(when(c) * SR)); m = min(len(s), len(fx) - i); fx[i:i + m] += s[:m]
     fx = fx[:len(v)]
     bed = sfx.score(dur, spec['series'], drops=[when(c) for c in spec.get('drops', [])])[:len(v)]

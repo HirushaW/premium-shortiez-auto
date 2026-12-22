@@ -11,6 +11,8 @@ def rumble(seed=1, d=4, rise=.6):
     t = _t(d); x = _band(_noise(len(t), seed), 25, 130) * (1 + .5 * np.sin(2 * np.pi * 3.1 * t)); return _n(x * np.minimum(1, t / (d * rise)) ** 1.5 * np.minimum(1, (d - t) / .35))
 def whoosh(seed=1, d=.6):
     t = _t(d); n = _noise(len(t), seed); e = np.sin(np.pi * t / d) ** 2; return _n((_band(n, 250, 1100) * (1 - t / d) + _band(n, 900, 5200) * t / d) * e)
+def tear(seed=1, d=.55):
+    t = _t(d); r = np.random.default_rng(seed); crackle = (r.random(len(t)) > .985) * r.standard_normal(len(t)) * 5; return _n((_band(_noise(len(t), seed), 1200, 7000) * .6 + _band(crackle, 700, 6000)) * np.sin(np.pi * t / d) ** .8)
 def boom(seed=1, d=2.4):
     t = _t(d); ph = 2 * np.pi * np.cumsum(34 + 90 * np.exp(-t * 14)) / SR; return _n(np.sin(ph) * np.exp(-t * 2.4) + .5 * _n(_band(_noise(len(t), seed), 60, 2500)) * np.exp(-t * 6) + .25 * _n(_band(_noise(len(t), seed + 5), 40, 300)) * np.exp(-t * 1.6))
 def ping(seed=1, d=.5, f=1900):

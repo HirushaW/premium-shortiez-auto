@@ -1,0 +1,347 @@
+{
+ "id": "s140-moon-drifting-away",
+ "series": "WI",
+ "lines": [
+  {
+   "say": "The Moon is leaving us. Slowly, but for good.",
+   "gap": 0.22
+  },
+  {
+   "say": "We know, because in nineteen sixty nine, astronauts left mirrors up there.",
+   "gap": 0.18
+  },
+  {
+   "say": "Scientists still bounce lasers off them. The trip there and back takes about two and a half seconds.",
+   "gap": 0.18
+  },
+  {
+   "say": "And every year, the Moon is three point eight centimetres further away.",
+   "gap": 0.18
+  },
+  {
+   "say": "That's about as fast as your fingernails grow.",
+   "gap": 0.18
+  },
+  {
+   "say": "The culprit is the tide. Earth's oceans bulge ahead of the Moon, tug it forward, and it climbs a little higher.",
+   "gap": 0.18
+  },
+  {
+   "say": "NASA says the last total eclipse comes in about six hundred million years. After that, it looks too small to cover the Sun.",
+   "gap": 0.18
+  },
+  {
+   "say": "So next time you see it, wave.",
+   "gap": 0.1
+  }
+ ],
+ "captions": {
+  "nineteen sixty nine,": "1969,",
+  "two and a half": "2.5",
+  "three point eight": "3.8",
+  "six hundred million": "600 million"
+ },
+ "tail": 0.6,
+ "shots": [
+  {
+   "set": "space",
+   "cam": "pull",
+   "actors": [
+    {
+     "what": "earth",
+     "x": -0.62,
+     "y": 0.8,
+     "h": 0.42,
+     "z": "near",
+     "move": {
+      "rot": -0.35
+     }
+    },
+    {
+     "what": "moon",
+     "x": 0.2,
+     "y": 0.47,
+     "h": 0.27,
+     "z": "mid",
+     "act": "float",
+     "move": {
+      "x": 0.28,
+      "y": -0.05,
+      "scale": 0.62
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "THE MOON IS",
+     "on": "start"
+    },
+    {
+     "t": "LEAVING US",
+     "on": "start"
+    }
+   ]
+  },
+  {
+   "at": "1",
+   "set": "moon",
+   "cam": "rise+push",
+   "wipe": "iris",
+   "actors": [
+    {
+     "what": "earth",
+     "x": 0.55,
+     "y": 0.3,
+     "h": 0.12,
+     "z": 4600,
+     "act": "float"
+    },
+    {
+     "what": "lander",
+     "x": -0.5,
+     "h": 0.26,
+     "z": "mid"
+    },
+    {
+     "what": "astronaut",
+     "x": 0.52,
+     "h": 0.25,
+     "z": 1400,
+     "act": "sway"
+    },
+    {
+     "what": "mirror",
+     "x": 0.05,
+     "h": 0.17,
+     "z": "near",
+     "on": "1:mirrors",
+     "in": "drop"
+    }
+   ],
+   "text": [
+    {
+     "t": "1969",
+     "on": "1:nineteen"
+    }
+   ],
+   "fx": [
+    {
+     "type": "dust",
+     "on": "1:mirrors+0.3",
+     "x": 0.05,
+     "y": 0.79,
+     "size": 0.7
+    }
+   ]
+  },
+  {
+   "at": "2",
+   "set": "plain",
+   "mood": "night",
+   "cam": "push",
+   "wipe": "whipup",
+   "sunx": 0.45,
+   "actors": [
+    {
+     "what": "observatory",
+     "x": -0.45,
+     "h": 0.27,
+     "z": "mid"
+    },
+    {
+     "what": "tree",
+     "x": 0.7,
+     "h": 0.2,
+     "z": 2300,
+     "pine": true
+    },
+    {
+     "what": "tree",
+     "x": 0.95,
+     "h": 0.24,
+     "z": 1900,
+     "pine": true
+    }
+   ],
+   "fx": [
+    {
+     "type": "beam",
+     "on": "2:lasers",
+     "x": -0.3,
+     "y": 0.44,
+     "tx": 0.45,
+     "ty": 0.375,
+     "period": 2.5,
+     "z": "mid"
+    }
+   ],
+   "text": [
+    {
+     "t": "2.5 SECONDS",
+     "on": "2:two"
+    }
+   ],
+   "clouds": false
+  },
+  {
+   "at": "3",
+   "set": "space",
+   "cam": "push",
+   "wipe": "tear",
+   "actors": [
+    {
+     "what": "moon",
+     "x": -0.3,
+     "y": 0.27,
+     "h": 0.26,
+     "z": "mid",
+     "move": {
+      "on": "3:three",
+      "end": "3:away",
+      "x": 0.62
+     }
+    }
+   ],
+   "gauge": {
+    "type": "ruler",
+    "value": 3.8,
+    "max": 5,
+    "unit": "CM",
+    "on": "3:three",
+    "end": "3:further",
+    "y": 0.52
+   },
+   "text": [
+    {
+     "t": "3.8 CM",
+     "on": "3:three",
+     "y": 0.44,
+     "size": 190
+    },
+    {
+     "t": "EVERY YEAR",
+     "on": "3:further",
+     "y": 0.665,
+     "size": 140
+    }
+   ]
+  },
+  {
+   "at": "4",
+   "set": "rays",
+   "mood": "dusk",
+   "cam": "push",
+   "wipe": "whip",
+   "sunx": 0,
+   "actors": [
+    {
+     "what": "finger",
+     "x": 0,
+     "y": 0.68,
+     "h": 0.62,
+     "z": "mid",
+     "k": {
+      "on": "4",
+      "end": "4:grow+0.4"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "SAME SPEED",
+     "on": "4:fast"
+    }
+   ]
+  },
+  {
+   "at": "5",
+   "set": "space",
+   "cam": "push+tilt",
+   "wipe": "iris",
+   "actors": [
+    {
+     "what": "tides",
+     "x": -0.22,
+     "y": 0.56,
+     "h": 0.3,
+     "z": "mid"
+    },
+    {
+     "what": "moon",
+     "x": 0.36,
+     "y": 0.36,
+     "h": 0.13,
+     "z": "mid",
+     "move": {
+      "on": "5:tug",
+      "end": "6",
+      "x": 0.2,
+      "y": -0.04
+     }
+    }
+   ],
+   "fx": [
+    {
+     "type": "arrow",
+     "on": "5:tug",
+     "x": 0.42,
+     "y": 0.475,
+     "len": 0.26,
+     "rot": -0.35,
+     "color": "#F2A71B"
+    }
+   ],
+   "text": [
+    {
+     "t": "BLAME THE TIDE",
+     "on": "5:tide"
+    }
+   ]
+  },
+  {
+   "at": "6",
+   "set": "space",
+   "cam": "push",
+   "wipe": "tear",
+   "actors": [
+    {
+     "what": "eclipse",
+     "x": 0,
+     "y": 0.53,
+     "h": 0.46,
+     "z": "mid",
+     "k": {
+      "on": "6:looks",
+      "end": "6:sun"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "600 MILLION",
+     "on": "6:six"
+    },
+    {
+     "t": "YEARS LEFT",
+     "on": "6:years"
+    }
+   ]
+  },
+  {
+   "at": "7",
+   "loop": true,
+   "wipe": "iris",
+   "text": [
+    {
+     "t": "THE MOON IS",
+     "on": "7:see",
+     "out": null
+    },
+    {
+     "t": "LEAVING US",
+     "on": "7:wave"
+    }
+   ]
+  }
+ ]
+}

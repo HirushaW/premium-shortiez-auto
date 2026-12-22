@@ -1,0 +1,522 @@
+{
+ "id": "s136-gobekli-tepe-oldest",
+ "series": "FS",
+ "lines": [
+  {
+   "say": "These stones are six thousand years older than Stonehenge.",
+   "gap": 0.25
+  },
+  {
+   "say": "They stood inside a hill in Turkey, and nobody knew.",
+   "gap": 0.18
+  },
+  {
+   "say": "In nineteen ninety four, archaeologist Klaus Schmidt walked up, saw flint everywhere, and started digging.",
+   "gap": 0.18
+  },
+  {
+   "say": "He found pillars up to eighteen feet tall, carved with foxes, scorpions and vultures.",
+   "gap": 0.18
+  },
+  {
+   "say": "The heaviest weigh sixteen tons. And the builders had no wheels, and no metal tools.",
+   "gap": 0.18
+  },
+  {
+   "say": "Experts believed farming came first, and monuments came later. This hill suggests the opposite.",
+   "gap": 0.18
+  },
+  {
+   "say": "Less than a tenth of it has been dug up.",
+   "gap": 0.18
+  },
+  {
+   "say": "So the rest is still down there.",
+   "gap": 0.1
+  }
+ ],
+ "captions": {
+  "six thousand": "6,000",
+  "nineteen ninety four,": "1994,",
+  "eighteen feet": "18 feet",
+  "sixteen tons.": "16 tons."
+ },
+ "tail": 0.5,
+ "shots": [
+  {
+   "set": "desert",
+   "mood": "dusk",
+   "cam": "push+rise",
+   "sunx": 0,
+   "actors": [
+    {
+     "what": "pillar",
+     "x": 0,
+     "h": 0.35,
+     "z": "mid"
+    },
+    {
+     "what": "pillar",
+     "x": -0.72,
+     "h": 0.25,
+     "z": 2300,
+     "seed": 3,
+     "animals": [
+      "snake",
+      "scorpion",
+      "fox"
+     ]
+    },
+    {
+     "what": "pillar",
+     "x": 0.72,
+     "h": 0.25,
+     "z": 2350,
+     "seed": 5,
+     "animals": [
+      "fox",
+      "vulture",
+      "snake"
+     ]
+    },
+    {
+     "what": "man",
+     "x": 0.5,
+     "h": 0.12,
+     "z": "near",
+     "seed": 2,
+     "flip": true,
+     "era": "stone"
+    }
+   ],
+   "text": [
+    {
+     "t": "6,000 YEARS",
+     "on": "start"
+    },
+    {
+     "t": "BEFORE STONEHENGE",
+     "on": "start"
+    }
+   ]
+  },
+  {
+   "at": "1",
+   "set": "underground",
+   "mood": "day",
+   "cam": "push+fall",
+   "wipe": "tear",
+   "scan": {
+    "on": "1:hill",
+    "end": "1:knew"
+   },
+   "actors": [
+    {
+     "what": "pillar",
+     "x": -0.55,
+     "y": 0.62,
+     "h": 0.24,
+     "z": 1450,
+     "scan": true
+    },
+    {
+     "what": "pillar",
+     "x": 0.02,
+     "y": 0.66,
+     "h": 0.28,
+     "z": 1450,
+     "scan": true,
+     "seed": 4,
+     "animals": [
+      "fox",
+      "snake",
+      "scorpion"
+     ]
+    },
+    {
+     "what": "pillar",
+     "x": 0.58,
+     "y": 0.6,
+     "h": 0.23,
+     "z": 1450,
+     "scan": true,
+     "seed": 6,
+     "animals": [
+      "scorpion",
+      "vulture",
+      "fox"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "t": "HIDDEN",
+     "on": "1:hill"
+    }
+   ]
+  },
+  {
+   "at": "2",
+   "set": "plain",
+   "mood": "day",
+   "cam": "right+push",
+   "wipe": "iris",
+   "actors": [
+    {
+     "what": "man",
+     "x": -0.1,
+     "h": 0.34,
+     "z": "near",
+     "seed": 2,
+     "era": "modern"
+    },
+    {
+     "what": "flint",
+     "x": -0.6,
+     "h": 0.045,
+     "z": "near",
+     "on": "2:flint",
+     "in": "pop"
+    },
+    {
+     "what": "flint",
+     "x": 0.35,
+     "h": 0.05,
+     "z": "near",
+     "on": "2:flint+0.1",
+     "in": "pop"
+    },
+    {
+     "what": "flint",
+     "x": 0.7,
+     "h": 0.04,
+     "z": "near",
+     "on": "2:flint+0.2",
+     "in": "pop"
+    },
+    {
+     "what": "flint",
+     "x": -0.35,
+     "h": 0.035,
+     "z": 1500,
+     "on": "2:everywhere",
+     "in": "pop"
+    },
+    {
+     "what": "flint",
+     "x": 0.5,
+     "h": 0.035,
+     "z": 1550,
+     "on": "2:everywhere+0.1",
+     "in": "pop"
+    },
+    {
+     "what": "tree",
+     "x": 0.85,
+     "h": 0.2,
+     "z": 2500
+    }
+   ],
+   "gauge": {
+    "type": "calendar",
+    "top": "TURKEY",
+    "big": "1994",
+    "on": "2:nineteen",
+    "x": -0.35,
+    "y": 0.27
+   },
+   "fx": [
+    {
+     "type": "dust",
+     "on": "2:digging",
+     "x": 0.15,
+     "y": 0.72
+    }
+   ]
+  },
+  {
+   "at": "3",
+   "set": "desert",
+   "mood": "day",
+   "cam": "rise+push",
+   "wipe": "tear",
+   "actors": [
+    {
+     "what": "pillar",
+     "x": 0.12,
+     "h": 0.4,
+     "z": "mid",
+     "on": "3",
+     "in": "rise",
+     "dur": 0.6
+    },
+    {
+     "what": "man",
+     "x": -0.55,
+     "h": 0.133,
+     "z": "mid",
+     "seed": 4,
+     "era": "modern"
+    }
+   ],
+   "fx": [
+    {
+     "type": "dust",
+     "on": "3+0.15",
+     "x": 0.1,
+     "y": 0.69,
+     "size": 1.3
+    }
+   ],
+   "text": [
+    {
+     "t": "18 FT",
+     "on": "3:eighteen"
+    }
+   ]
+  },
+  {
+   "at": "3:foxes",
+   "set": "rays",
+   "mood": "dusk",
+   "cam": "dive",
+   "wipe": "whip",
+   "actors": [
+    {
+     "what": "pillar",
+     "x": 0,
+     "y": 0.86,
+     "h": 1.28,
+     "z": "mid",
+     "res": 2
+    }
+   ]
+  },
+  {
+   "at": "4",
+   "set": "desert",
+   "mood": "dusk",
+   "cam": "push",
+   "wipe": "whipup",
+   "shake": {
+    "on": "4:heaviest"
+   },
+   "actors": [
+    {
+     "what": "pillar",
+     "x": -0.12,
+     "y": 0.55,
+     "h": 0.42,
+     "z": "mid",
+     "rot": 1.45,
+     "on": "4",
+     "in": "drop",
+     "dur": 0.35,
+     "seed": 4,
+     "move": {
+      "x": 0.32
+     }
+    },
+    {
+     "what": "runner",
+     "x": -0.62,
+     "h": 0.17,
+     "z": 1500,
+     "seed": 1,
+     "move": {
+      "x": 0.32
+     },
+     "era": "stone"
+    },
+    {
+     "what": "runner",
+     "x": -0.32,
+     "h": 0.17,
+     "z": 1450,
+     "seed": 3,
+     "move": {
+      "x": 0.32
+     },
+     "era": "stone"
+    },
+    {
+     "what": "runner",
+     "x": 0.1,
+     "h": 0.17,
+     "z": 1430,
+     "seed": 4,
+     "move": {
+      "x": 0.32
+     },
+     "era": "stone"
+    },
+    {
+     "what": "runner",
+     "x": 0.45,
+     "h": 0.17,
+     "z": 1480,
+     "seed": 6,
+     "move": {
+      "x": 0.32
+     },
+     "era": "stone"
+    }
+   ],
+   "fx": [
+    {
+     "type": "dust",
+     "on": "4+0.25",
+     "x": 0,
+     "y": 0.68,
+     "size": 1.4
+    }
+   ],
+   "text": [
+    {
+     "t": "16 TONS",
+     "on": "4:sixteen"
+    },
+    {
+     "t": "NO WHEELS",
+     "on": "4:wheels"
+    }
+   ]
+  },
+  {
+   "at": "5",
+   "set": "plain",
+   "mood": "green",
+   "cam": "push",
+   "wipe": "tear",
+   "actors": [
+    {
+     "what": "wheat",
+     "x": -0.8,
+     "h": 0.3,
+     "z": "near",
+     "act": "sway"
+    },
+    {
+     "what": "wheat",
+     "x": -0.55,
+     "h": 0.34,
+     "z": "near",
+     "act": "sway"
+    },
+    {
+     "what": "wheat",
+     "x": -0.3,
+     "h": 0.28,
+     "z": 1300,
+     "act": "sway"
+    },
+    {
+     "what": "pillar",
+     "x": 0.5,
+     "h": 0.36,
+     "z": "mid",
+     "on": "5:monuments",
+     "in": "rise"
+    }
+   ],
+   "text": [
+    {
+     "t": "FARMS FIRST?",
+     "on": "5:farming",
+     "out": "5:this"
+    },
+    {
+     "t": "OR STONES FIRST",
+     "on": "5:suggests",
+     "y": 0.18,
+     "gold": true
+    }
+   ],
+   "fx": [
+    {
+     "type": "dust",
+     "on": "5:monuments+0.1",
+     "x": 0.5,
+     "y": 0.66
+    }
+   ]
+  },
+  {
+   "at": "6",
+   "set": "underground",
+   "mood": "day",
+   "cam": "push",
+   "wipe": "whipup",
+   "scan": {
+    "on": "6:tenth",
+    "end": "7:still"
+   },
+   "actors": [
+    {
+     "what": "pillar",
+     "x": -0.7,
+     "y": 0.6,
+     "h": 0.2,
+     "z": 1450,
+     "scan": true,
+     "seed": 2
+    },
+    {
+     "what": "pillar",
+     "x": -0.25,
+     "y": 0.72,
+     "h": 0.23,
+     "z": 1450,
+     "scan": true,
+     "seed": 3,
+     "animals": [
+      "snake",
+      "fox",
+      "vulture"
+     ]
+    },
+    {
+     "what": "pillar",
+     "x": 0.25,
+     "y": 0.61,
+     "h": 0.2,
+     "z": 1450,
+     "scan": true,
+     "seed": 4
+    },
+    {
+     "what": "pillar",
+     "x": 0.7,
+     "y": 0.71,
+     "h": 0.23,
+     "z": 1450,
+     "scan": true,
+     "seed": 5,
+     "animals": [
+      "fox",
+      "scorpion",
+      "snake"
+     ]
+    },
+    {
+     "what": "skull",
+     "x": 0.02,
+     "y": 0.5,
+     "h": 0.05,
+     "z": 1440,
+     "scan": true
+    }
+   ],
+   "text": [
+    {
+     "t": "UNDER 10%",
+     "on": "6:tenth"
+    },
+    {
+     "t": "DUG UP",
+     "on": "6:dug"
+    }
+   ]
+  }
+ ]
+}

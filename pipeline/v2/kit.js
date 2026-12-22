@@ -85,7 +85,7 @@ class Cam {
   shake(t, amp) { const k = Math.floor(t * 24); this.cx = W / 2 + (rnd(k) - .5) * 2 * amp; this.cy += (rnd(k + 33) - .5) * 2 * amp; this.roll += (rnd(k + 77) - .5) * amp * .0012; }
   begin(g) { g.save(); g.translate(W / 2, H / 2); g.rotate(this.roll); g.scale(1 + Math.abs(this.roll) * 1.9, 1 + Math.abs(this.roll) * 1.9); g.translate(-W / 2, -H / 2); }
 }
-const byDepth = (items) => items.sort((a, b) => b.z - a.z).forEach(i => i.d());
+const byDepth = (items, g) => items.sort((a, b) => b.z - a.z).forEach(i => i.d(g));
 
 /* ---------- lettering cut from board ---------- */
 const _letters = {};
