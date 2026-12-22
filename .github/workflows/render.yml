@@ -82,3 +82,10 @@ jobs:
             fi
           done
           if grep -q RENDER_FAIL /tmp/render.log; then echo "::error::some renders failed"; exit 1; fi
+      - name: Clean the release (drop files nothing needs any more)
+        if: always()
+        run: |
+          python3 autopost/plan.py keep > /tmp/keep.txt
+          for n in $(gh release view media --json assets -q '.assets[].name'); do
+            grep -qx "$n" /tmp/keep.txt || gh release delete-asset media "$n" -y
+          done

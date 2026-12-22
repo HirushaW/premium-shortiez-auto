@@ -16,7 +16,9 @@ def needed(hours=44):
 
 if __name__ == '__main__':
     a = sys.argv[1:] or ['status']
-    if a[0] == 'render-list':
+    if a[0] == 'keep':  # asset names worth keeping in the release (needed within 72 h)
+        for i in needed(72): print(i + '.mp4'); print(i + '.jpg')
+    elif a[0] == 'render-list':
         print('ids=' + ' '.join(needed(int(a[1]) if len(a) > 1 else 44)[:10]))
     else:
         P = load_posted(); t = now()
