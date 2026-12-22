@@ -19,6 +19,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q requests
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
       - name: Make a 6 second test clip
         run: |
           ffmpeg -loglevel error -f lavfi -i color=c=0x14213d:s=1080x1920:d=6:r=30 -f lavfi -i anullsrc=r=44100:cl=stereo -shortest \
