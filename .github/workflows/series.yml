@@ -11,6 +11,10 @@ on:
         description: "yes = only check the files, change nothing"
         required: false
         default: ""
+      replace:
+        description: "--replace = corrected version of a Short that is not posted yet"
+        required: false
+        default: ""
 concurrency:
   group: state
   cancel-in-progress: false
@@ -23,7 +27,7 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
       ID: ${{ inputs.id }}
-      TEST: ${{ inputs.test }}
+      REPLACE: ${{ inputs.replace == '--replace' && '--replace' || '' }}
     steps:
       - uses: actions/checkout@v4
       - name: Get and check the files
@@ -33,7 +37,7 @@ jobs:
           mkdir -p /tmp/in && git fetch -q --depth 1 origin "ready/$ID"
           git archive FETCH_HEAD | tar -x -C /tmp/in
           [ "$(python3 -c 'import json; print(json.load(open("/tmp/in/meta.json"))["id"])')" = "$ID" ] || { echo "::error::meta.json has another id"; exit 1; }
-          python3 autopost/addseries.py /tmp/in --check
+          python3 autopost/addseries.py /tmp/in --check $REPLACE
       - name: Store the video and add the Short
         if: ${{ !inputs.test }}
         run: |
@@ -41,8 +45,8 @@ jobs:
           mv /tmp/in/video.mp4 "/tmp/in/$ID.mp4"; mv /tmp/in/thumb.jpg "/tmp/in/$ID.jpg"
           gh release upload series "/tmp/in/$ID.mp4" "/tmp/in/$ID.jpg" --clobber
           ln -s "$ID.mp4" /tmp/in/video.mp4; ln -s "$ID.jpg" /tmp/in/thumb.jpg
-          python3 autopost/addseries.py /tmp/in --add
+          python3 autopost/addseries.py /tmp/in --add $REPLACE
           git config user.name "premium-shortiez-bot"; git config user.email "bot@users.noreply.github.com"
-          git add pipeline/specs videos && git commit -qm "series: $ID is ready" && git pull --rebase -q && git push -q
+          git add pipeline/specs videos && (git diff --cached --quiet || git commit -qm "series: $ID is ready") && git pull --rebase -q && git push -q
       - name: Remove the branch
         run: git push -q origin --delete "ready/$ID"

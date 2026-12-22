@@ -73,15 +73,24 @@ def eligible(P, platform, fid, slot, extra=()):
             return False
     return True
 
+def series_slot(fid):
+    """Planned slot of an animated-series Short. s501 to s506 are the first episodes of the six playlists, s507 to s512
+    the second ones, and so on: three playlists on one day, the other three on the next. Inside a day the order moves on by one
+    each round, so every playlist gets every posting time and times can be compared fairly (docs/POSTING_TIMES.md)."""
+    n = num(fid) - 501; rnd = n // 6; day = rnd * 2 + n % 6 // 3
+    h, m = map(int, SLOTS['youtube']['times_utc'][(n % 3 + rnd) % 3].split(':'))
+    return parse(SLOTS['series_from']) + dt.timedelta(days=day, hours=h, minutes=m)
+
 def candidates(P, platform, slot=None):
     """Order in which Shorts are used: everything this platform may take and has not had yet (slots.json: min_id, also).
-    Finished Shorts of the animated series (addseries.py) come first in every slot, lowest number first. After them:
+    Finished Shorts of the animated series (addseries.py) come first: the one planned for this slot, then any that
+    missed its own slot. A later episode waits for its own slot. After them:
     New look (style v2) first, oldest first. Slots other than the daily new-look time use the older Shorts
     while only a few new ones are waiting, so that every day has at least one new-look Short."""
     c = SLOTS[platform]
     ids = [i for i in spec_ids() if (num(i) >= c['min_id'] or i in c.get('also', [])) and i not in P[platform]]
     style = {i: spec(i).get('style') for i in ids}
-    series = [i for i in ids if style[i] == 'series'] if not slot or slot >= parse(SLOTS['series_from']) else []
+    series = sorted((i for i in ids if style[i] == 'series' and (not slot or series_slot(i) <= slot)), key=lambda i: (series_slot(i) != slot, series_slot(i)))
     new = [i for i in ids if style[i] == 'v2']; old = [i for i in ids if style[i] not in ('v2', 'series')]
     if slot and slot.strftime('%H:%M') != SLOTS['new_look_time'] and len(new) <= SLOTS['new_look_reserve']: return series + old + new
     return series + new + old
