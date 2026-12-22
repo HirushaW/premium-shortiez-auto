@@ -15,8 +15,8 @@ on:
         description: "--replace = corrected version of a Short that is not posted yet"
         required: false
         default: ""
-concurrency:
-  group: state
+concurrency:   # its own group: GitHub keeps only one waiting run per group, so sharing 'state' would throw out a waiting publish run
+  group: series-${{ inputs.id }}
   cancel-in-progress: false
 permissions:
   contents: write
@@ -47,6 +47,7 @@ jobs:
           ln -s "$ID.mp4" /tmp/in/video.mp4; ln -s "$ID.jpg" /tmp/in/thumb.jpg
           python3 autopost/addseries.py /tmp/in --add $REPLACE
           git config user.name "premium-shortiez-bot"; git config user.email "bot@users.noreply.github.com"
-          git add pipeline/specs videos && (git diff --cached --quiet || git commit -qm "series: $ID is ready") && git pull --rebase -q && git push -q
+          git add pipeline/specs videos && (git diff --cached --quiet || git commit -qm "series: $ID is ready") 
+          for try in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep $((try * 4)); done; echo "::error::could not save to main"; exit 1
       - name: Remove the branch
         run: git push -q origin --delete "ready/$ID"
