@@ -86,6 +86,7 @@ jobs:
         if: always()
         run: |
           python3 autopost/plan.py keep > /tmp/keep.txt
+          for i in ${{ inputs.ids }}; do echo "$i.mp4" >> /tmp/keep.txt; echo "$i.jpg" >> /tmp/keep.txt; done
           for n in $(gh release view media --json assets -q '.assets[].name'); do
             grep -qx "$n" /tmp/keep.txt || gh release delete-asset media "$n" -y
           done
