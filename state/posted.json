@@ -122,11 +122,6 @@
    "src": "vidiq",
    "when": "2027-01-07T19:00Z"
   },
-  "s117-darwin-beagle": {
-   "postId": "3f43f9f1-ae6b-43e0-8616-7c96cbf4d82c",
-   "src": "vidiq",
-   "when": "2026-12-27T00:00Z"
-  },
   "s119-gladiator-life": {
    "postId": "5fdc70b8-e48e-4878-8ff4-2c52ac05966e",
    "src": "vidiq",
@@ -206,6 +201,11 @@
    "postId": "9d1fdcb8-48c6-4e6f-b4e5-450a7a9af1f8",
    "src": "vidiq",
    "when": "2026-12-27T19:00Z"
+  },
+  "s509-dragon-with-a-real-skull": {
+   "postId": "3ea5bfe7-8eab-4b28-a892-82d443eb5ae5",
+   "src": "vidiq",
+   "when": "2026-12-27T00:00Z"
   },
   "s64-light-speed": {
    "postId": "",
