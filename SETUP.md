@@ -1,0 +1,26 @@
+# One-time setup (about 30 minutes, once)
+
+Everything below is free. Nothing here needs your laptop on afterwards.
+
+## 1. Instagram must be a Professional account linked to the Facebook Page
+Instagram app > Settings > Account type and tools > Switch to professional (Creator is fine). Then Facebook Page > Settings > Linked accounts > Instagram > Connect. (This is also needed for monetisation checks.)
+
+## 2. Facebook + Instagram tokens (one Meta developer app, in Development mode, no app review needed for your own Page)
+1. developers.facebook.com > My Apps > Create app > use case "Other" > type "Business". Name it anything.
+2. Tools > Graph API Explorer. Pick your app, "Get User Access Token", tick: pages_show_list, pages_read_engagement, pages_manage_posts, pages_manage_engagement, instagram_basic, instagram_content_publish, instagram_manage_comments, business_management. Choose the Premium Shortiez Page when asked. Copy the token.
+3. App settings > Basic: copy App ID and App Secret.
+4. On any computer with Python: `pip install requests`, then `python3 tools/meta_setup.py APP_ID APP_SECRET TOKEN`. It prints `FB_PAGE_ID`, `IG_USER_ID`, `META_PAGE_TOKEN` (never expires).
+5. GitHub repo > Settings > Secrets and variables > Actions > New repository secret: add those three.
+
+## 3. YouTube (comments now, uploads later)
+1. console.cloud.google.com > new project > APIs & Services > enable "YouTube Data API v3".
+2. OAuth consent screen: External, add yourself as test user, then click **Publish app** (otherwise the token dies every 7 days). Unverified-app warning on sign-in is expected, choose Advanced > continue.
+3. Credentials > Create OAuth client ID > Desktop app. Copy client id and secret.
+4. `python3 tools/google_setup.py CLIENT_ID CLIENT_SECRET` (opens a browser, sign in as the channel owner). Add secrets YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN, and a repository *variable* (not secret) YT_CHANNEL_ID.
+5. YouTube uploads: Google locks videos uploaded through an unaudited API project to PRIVATE. Submit the free "YouTube API Services audit and quota extension" form for the project. Until it is approved, YouTube keeps posting through the vidIQ connector via the daily Claude task (BRAIN.md section 3). When approved, add repository variable `YT_API_UPLOAD` = `1` and the GitHub workflow takes over.
+
+## 4. Done
+Workflows start by themselves: render (21:17 UTC daily), publish (slot times), comments (4x/day). The daily Claude scheduled task writes new Shorts and comment replies. Check progress any time: repo > Actions, or `state/BRAIN_LOG.md`.
+
+## Costs and limits
+GitHub private repo: 2,000 Actions minutes/month free. Making the repo public gives unlimited minutes and faster 4-core runners (nothing secret is in the repo; secrets stay secret). Meta API: 100 Instagram and 30 Facebook API posts per day, we use 5 and 2.
