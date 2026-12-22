@@ -1,0 +1,116 @@
+# Recovery guide
+
+For Hirusha, or for a Claude who has never seen this project. It explains what runs where, how to undo a bad change, and how to rebuild everything from nothing. No passwords or tokens are in this repo, only their names.
+
+## The quick answers
+
+| What happened | What to do |
+|---|---|
+| New Shorts look broken or nothing renders after a change | [Go back to the stable version](#go-back-to-the-stable-version) |
+| Nothing is posted, no runs under Actions | [Start the jobs by hand](#start-the-jobs-by-hand), then check [the clock](#the-clock) |
+| Facebook and Instagram stopped, "token" in the log | [Renew the Meta token](#keys-names-only-and-how-to-renew-them) |
+| YouTube stopped, "invalid_grant" in the log | [Renew the YouTube token](#keys-names-only-and-how-to-renew-them) |
+| The repo, or the Claude project, is gone | [Rebuild from nothing](#rebuild-from-nothing) |
+
+The easiest way in every case: open the Claude project, and write "Read RECOVERY.md in premium-shortiez-auto and fix it".
+
+## How it works
+
+1. **The brain** is a scheduled Claude task, once a day at 11:17 AM Sri Lanka time. It reads the results, adjusts the strategy, writes new Shorts, drafts comment replies and books YouTube. Its rules are in `BRAIN.md`.
+2. **The muscle** is GitHub Actions in this repo. It renders the videos, posts them, collects comments and statistics.
+3. **The clock** starts the muscle on time. See below.
+
+They only talk through files in `state/`. No laptop is involved.
+
+| Job (Actions tab) | Does | Times in UTC |
+|---|---|---|
+| `render` | makes the Shorts needed for the next 44 hours | 21:17 |
+| `publish` | posts what is due | 00:06, 04:06, 08:06, 12:06, 15:06, 16:06, 19:06 |
+| `comments` | sends drafted replies, collects new comments | 03:20, 11:20, 19:20 |
+| `stats` | views, likes, followers, token health | 04:30, 14:40 |
+| `snapshot` | by hand: marks a stable version | |
+| `v2-sample`, `yt-api-upload-test`, `yt-token` | by hand: test render, YouTube upload test, one-time YouTube sign-in | |
+
+## What is in this repo
+
+| Folder | Content |
+|---|---|
+| `BRAIN.md` | rules for the daily Claude task |
+| `autopost/` | planner, posting, comments, statistics, `newshort.py`, `clock.py` |
+| `pipeline/v2/` | the "paper theatre" look: scenes, cast, sound, fonts, all scripts written in it |
+| `pipeline/specs/`, `pipeline/build.py`, `engine/` | scripts of every Short and the older look |
+| `pipeline/lib/` | picture library. Music and sound effects are made by code (`pipeline/v2/sfx.py`, `pipeline/build.py`) |
+| `brand/` | logo, banner, covers, cover rules |
+| `videos/<id>/` | title, caption, description, sources of every Short (not the video) |
+| `state/` | what was posted, strategy, results, brain log. **Never roll this back**, or things get posted twice |
+| `site/` | the small website (privacy, terms) and the Vercel clock |
+| `docs/tasks/` | the prompts of the scheduled Claude tasks |
+| `docs/STRATEGY_BACKGROUND.md`, `viral/`, `research/` | what we learned, how to find viral formulas, the first market research |
+| `memes/`, `archive/long-videos/` | meme reel tools; records of the 5 long videos (that format was dropped) |
+| `docs/youtube-audit/` | what was sent to Google for the YouTube audit |
+
+**Not in the repo, because of size:** the finished videos (7 GB). They are in the Claude project's files under `videos/<id>/` (`video.mp4`, `video_cover.mp4`), and everything already posted is on the channels too. A lost video can be made again from its script with the `render` job. Videos waiting to be posted sit in the release called `media` and delete themselves afterwards.
+
+**Outside parts** that a render downloads: the voice model Kokoro, Python packages, npm packages, the Chromium browser and ffmpeg. Versions are fixed in `requirements.txt` and the two `package-lock.json` files. Each stable release also holds our own copy of the voice model and the Python packages, and `render` uses that copy of the voice model by itself if the public one disappears.
+
+## Go back to the stable version
+
+Stable versions are under **Releases** and never change: `stable-v1.0` is the first. This brings back the code but keeps `state/` and all Shorts written since:
+
+```bash
+git clone https://github.com/HirushaW/premium-shortiez-auto && cd premium-shortiez-auto
+git checkout stable-v1.0 -- .github autopost engine brand package.json package-lock.json requirements.txt BRAIN.md
+git checkout stable-v1.0 -- pipeline/build.py pipeline/ops pipeline/lib pipeline/v2
+git commit -m "Back to stable-v1.0" && git push
+```
+
+`git checkout <tag> -- folder` does not remove newer files, so newer scripts stay. A newer script that uses a scene added later may then fail to render; the brain has to rewrite it.
+
+**Mark a new stable version:** after a `render` run on main has passed and you have looked at the videos, open Actions > `snapshot` > Run workflow, and give it the next name, for example `stable-v1.1`.
+
+## Start the jobs by hand
+
+Actions tab > pick the job > **Run workflow**. Or, on a computer with `gh` signed in, `python3 autopost/clock.py` starts everything that is due and leaves the rest alone. Both are safe at any time: `state/posted.json` records every post, so nothing is posted twice.
+
+## The clock
+
+GitHub's own timer did not start one single job in this repo's first 7 hours on 22 Dec 2026. Others report the same for private repos on the free plan, and GitHub gives no guarantee. So there are three clocks, and they do not get in each other's way:
+
+1. GitHub's own timer (the `cron` lines in the workflows). Check with Actions > filter "Event: schedule".
+2. The scheduled Claude task "Pipeline clock" (`docs/tasks/pipeline-clock.md`).
+3. The Vercel clock, `site/api/clock.js`, once an hour. It needs a key called `GH_CLOCK_TOKEN`. Without it, https://premium-shortiez-hirusha-s-projects1.vercel.app/api/clock answers "no key yet".
+
+If the times change, change them in the workflow, in `autopost/clock.py` and in `site/api/clock.js`.
+
+## Keys: names only, and how to renew them
+
+Repo secrets are under Settings > Secrets and variables > Actions. Only Hirusha pastes keys. Never put one in a file or a chat.
+
+| Name | For | How to renew |
+|---|---|---|
+| `META_USER_TOKEN` (repo secret) | Facebook and Instagram | **Renew before 20 Feb 2027.** developers.facebook.com > Tools > Graph API Explorer > app "Premium Shortiez Auto" > Generate Access Token with the permissions listed below, choose the Page and the Instagram account. Then open the Access Token Debugger > Extend Access Token, and paste the long token as the secret |
+| `YT_CLIENT_ID`, `YT_CLIENT_SECRET` (repo secrets) | YouTube sign-in | console.cloud.google.com > project `premium-shortiez-auto` > Credentials > the Desktop client |
+| `YT_REFRESH_TOKEN` (repo secret) | YouTube | `python3 tools/google_setup.py CLIENT_ID CLIENT_SECRET` on a computer, signed in as the channel owner. Without a computer: the `yt-token` job; it shows the token in its log, so delete that run right after |
+| `GH_CLOCK_TOKEN` (Vercel environment variable, project `premium-shortiez`) | the Vercel clock | github.com > Settings > Developer settings > Fine-grained tokens: only this repo, only "Actions: Read and write". Paste in Vercel > Settings > Environment Variables, then redeploy |
+| `YT_API_UPLOAD` (repo **variable**, not secret) | set to `1` only after Google approves the YouTube audit | until then YouTube goes through vidIQ, because Google keeps API uploads private |
+
+Meta permissions: `pages_show_list`, `pages_read_engagement`, `pages_manage_posts`, `pages_manage_engagement`, `instagram_basic`, `instagram_content_publish`, `instagram_manage_comments`, `business_management`, and for the statistics `instagram_manage_insights` and `read_insights`. The last two are missing on the token of 22 Dec 2026, so views on Instagram and Facebook are not in the statistics yet.
+
+`state/token_health.json` shows how long the Meta token still lasts. The brain warns 21 days ahead.
+
+Fixed ids, not secret, written in the workflows: Facebook Page 1468225873041192, Instagram 17841461189500263, YouTube channel UCnUDjkboQDXLe53kORkDP2A. Do not add them as secrets: a wrong one there once broke posting.
+
+## Rebuild from nothing
+
+1. **Repo.** Create a private GitHub repo and push a copy of this one to it. If the name or owner changes, change it in `autopost/clock.py`, `site/api/clock.js`, `BRAIN.md` and `docs/tasks/`.
+2. **Keys.** Add the secrets from the table. First-time setup of the Meta and Google apps: `SETUP.md`.
+3. **Test the machine.** Actions > `stats` > Run workflow: it should be green and `state/stats.json` should have fresh numbers. Then Actions > `render` with an id, for example `s138-boston-molasses-wave`: green in about 5 to 10 minutes, and the video appears in the `media` release.
+4. **Brain and clock.** In a Claude project with GitHub connected (and vidIQ, for YouTube), create the tasks from `docs/tasks/`.
+5. **Website.** Deploy `site/` to Vercel as project `premium-shortiez`, and add `GH_CLOCK_TOKEN`. Google's audit points at this website, so keep the address alive.
+6. **Check after a day.** `python3 autopost/plan.py status` shows what is posted and how many Shorts are left; Actions should show runs at the times above.
+
+## Limits of the free plans
+
+- GitHub: 2,000 Actions minutes a month for a private repo. A Short in the new look takes about 2 minutes plus about 1 minute of preparation per run.
+- vidIQ: 3 YouTube uploads a day.
+- Never upgrade a plan. If minutes run short, post less often or render fewer Shorts.

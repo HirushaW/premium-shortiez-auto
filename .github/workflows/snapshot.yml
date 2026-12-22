@@ -1,0 +1,49 @@
+name: snapshot
+run-name: "snapshot ${{ inputs.tag }}"
+# Marks the current main as a stable version and keeps our own copy of the parts that live on other people's servers
+# (the voice model and the Python packages). Run it by hand after a render on main has passed. See RECOVERY.md.
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Name of the stable version, for example stable-v1.1"
+        required: true
+      notes:
+        description: "What is in it, one line"
+        required: false
+        default: ""
+permissions:
+  contents: write
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ inputs.tag }}
+      NOTES: ${{ inputs.notes }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Check the name
+        run: |
+          [[ "$TAG" =~ ^stable-v[0-9.]+$ ]] || { echo "::error::use a name like stable-v1.1"; exit 1; }
+          ! gh release view "$TAG" >/dev/null 2>&1 || { echo "::error::$TAG exists already, stable versions are never overwritten"; exit 1; }
+      - uses: actions/cache@v4
+        id: tts
+        with: { path: /tmp/ps_work/tts, key: kokoro-v1.0-int8 }
+      - name: Collect the outside parts
+        run: |
+          mkdir -p /tmp/out /tmp/wheels
+          if [ ! -f /tmp/ps_work/tts/voices.bin ]; then
+            mkdir -p /tmp/ps_work/tts; B=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+            curl -fsSL -o /tmp/ps_work/tts/kokoro-q8.onnx $B/kokoro-v1.0.int8.onnx
+            curl -fsSL -o /tmp/ps_work/tts/voices.bin $B/voices-v1.0.bin
+          fi
+          cp /tmp/ps_work/tts/kokoro-q8.onnx /tmp/ps_work/tts/voices.bin /tmp/out/
+          pip download -q -d /tmp/wheels -r requirements.txt && tar -C /tmp/wheels -czf /tmp/out/python-packages.tar.gz .
+          (cd /tmp/out && sha256sum * > SHA256SUMS.txt && cat SHA256SUMS.txt && ls -la)
+      - name: Tag it
+        run: |
+          gh release create "$TAG" /tmp/out/* --target "$GITHUB_SHA" --title "$TAG" --notes "${NOTES:-Stable version.} How to go back to it: see RECOVERY.md."

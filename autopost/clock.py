@@ -5,7 +5,7 @@ so anything that can call this script, or site/api/clock.js which holds the same
 For each job it finds the last time the job should have started. If no run has started since then, it starts one.
 Safe to call at any time and as often as you like: a job that already ran is left alone, a missed one is caught up.
 Usage: clock.py [--dry]      Needs `gh` signed in with access to the repo's Actions."""
-import datetime as dt, json, subprocess, sys
+import datetime as dt, json, re, subprocess, sys
 
 REPO = 'HirushaW/premium-shortiez-auto'
 JOBS = {  # UTC times; keep the same as the cron lines in .github/workflows and the table in site/api/clock.js
@@ -29,7 +29,8 @@ def main(dry=False, now=None):
     for wf, times in JOBS.items():
         due = last_due(times, now)
         try:
-            runs = gh(f'repos/{REPO}/actions/workflows/{wf}/runs?per_page=1&branch=main')['workflow_runs']
+            runs = gh(f'repos/{REPO}/actions/workflows/{wf}/runs?per_page=10&branch=main')['workflow_runs']
+            runs = [r for r in runs if not re.search(r'\bs\d+-', r['display_title'])]  # renders asked for by id do not replace the daily one
             last = dt.datetime.fromisoformat(runs[0]['created_at'].replace('Z', '+00:00')) if runs else None
             if last and last >= due: print(f'{wf}: ran {last:%d %b %H:%M}, fine'); continue
             if not dry: gh('-X', 'POST', f'repos/{REPO}/actions/workflows/{wf}/dispatches', '-f', 'ref=main')

@@ -343,3 +343,7 @@ Next Facebook slot to fill: 25 Dec 21:30 SL onward (s132, s133, ...) as Buffer s
 - Facebook: test s128 SENT 20 Dec 16:01Z; 21 Dec s122 Nyos SENT 08:01Z. Added s133 FB 26 Dec 13:30 SL (6b28de0ff2c012c1b7b55e3a).
 - YouTube (vidIQ, 00:00Z): 31 Dec s133 FRB 397af2c9-769f-4137-b58f-ae98d406248d (MUFTCXuqk-s); 1 Jan s132 Jessop 8bc8973b-f3c6-4a07-b5cd-f8f09fc11804 (-34ofGif3cI; first try hit rateLimitExceeded, retried itself OK). 1 vidIQ upload left today.
 - Not scheduled (nothing ready): further YouTube from 2 Jan (needs re-renders of dark-frame old Shorts, or new production); Instagram 30 Dec 17:30 SL onward; Facebook after 26 Dec 13:30 once Buffer slots free.
+
+## 22 Dec 08:15Z daily run
+- Nothing ready to book. Facebook s123 and s124 verified SENT. Open: YT from 2 Jan, IG from 30 Dec 17:30 SL, FB from 26 Dec 21:30 SL (need new production, on hold).
+- Comment step skipped this run: two browsers connected, asked Hirusha (decision card) which to use.
