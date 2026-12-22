@@ -7,6 +7,8 @@ from common import ROOT, now, iso, load_posted
 import platforms as PF
 E = os.environ; out = {'at': iso(now()), 'facebook': [], 'instagram': [], 'youtube': []}
 P = load_posted()
+DP = json.load(open(f'{ROOT}/state/posts.json')) if os.path.exists(f'{ROOT}/state/posts.json') else {}  # daily picture posts
+POST = {v['instagram']: i for i, v in DP.items() if 'instagram' in v}
 def short_for(platform, pid):
     for sid, v in P[platform].items():
         if v.get('postId') and v['postId'] == pid: return sid
@@ -24,10 +26,10 @@ if tok and E.get('IG_USER_ID'):
     j = get(f'{PF.G}/{E["IG_USER_ID"]}/media', params={'fields': 'id,caption,timestamp,like_count,comments_count,media_product_type', 'limit': 40, 'access_token': tok})
     if 'error' in j: out['instagram_error'] = str(j['error'])[:300]
     for m in j.get('data', []):
-        ins = get(f'{PF.G}/{m["id"]}/insights', params={'metric': 'views,reach,saved,shares,ig_reels_avg_watch_time', 'access_token': tok})
+        ins = get(f'{PF.G}/{m["id"]}/insights', params={'metric': 'views,reach,saved,shares' + (',ig_reels_avg_watch_time' if m.get('media_product_type') == 'REELS' else ''), 'access_token': tok})
         if 'error' in ins: out['instagram_insights_error'] = str(ins['error'])[:300]
         vals = {i['name']: (i.get('values') or [{}])[0].get('value') for i in ins.get('data', [])}
-        out['instagram'].append({'id': m['id'], 'short': short_for('instagram', m['id']), 'when': m.get('timestamp'), 'caption': (m.get('caption') or '')[:80], 'likes': m.get('like_count'), 'comments': m.get('comments_count'), **vals})
+        out['instagram'].append({'id': m['id'], **({'post': POST[m['id']]} if m['id'] in POST else {}), 'short': short_for('instagram', m['id']), 'when': m.get('timestamp'), 'caption': (m.get('caption') or '')[:80], 'likes': m.get('like_count'), 'comments': m.get('comments_count'), **vals})
 if tok and E.get('FB_PAGE_ID'):
     j = get(f'{PF.G}/{E["FB_PAGE_ID"]}/video_reels', params={'fields': 'id,description,created_time,likes.summary(true).limit(0),comments.summary(true).limit(0)', 'limit': 40, 'access_token': tok})
     if 'error' in j: out['facebook_error'] = str(j['error'])[:300]
@@ -35,6 +37,13 @@ if tok and E.get('FB_PAGE_ID'):
         ins = {i['name']: (i.get('values') or [{}])[0].get('value') for i in (m.get('video_insights') or {}).get('data', [])}
         out['facebook'].append({'id': m['id'], 'short': short_for('facebook', m['id']), 'when': m.get('created_time'), 'caption': (m.get('description') or '')[:80],
                                 'likes': (m.get('likes') or {}).get('summary', {}).get('total_count'), 'comments': (m.get('comments') or {}).get('summary', {}).get('total_count'), **ins})
+if tok:  # the daily picture posts on Facebook (their Instagram numbers are in the instagram list, marked "post")
+    out['facebook_posts'] = []
+    for i, v in sorted(DP.items(), key=lambda x: x[1]['when'])[-30:]:
+        if '_' not in v.get('facebook', ''): continue
+        j = get(f'{PF.G}/{v["facebook"]}', params={'fields': 'shares,likes.summary(true).limit(0),comments.summary(true).limit(0)', 'access_token': tok})
+        if 'error' in j: out['facebook_posts_error'] = str(j['error'])[:300]; continue
+        out['facebook_posts'].append({'id': v['facebook'], 'post': i, 'when': v['when'], 'likes': j.get('likes', {}).get('summary', {}).get('total_count'), 'comments': j.get('comments', {}).get('summary', {}).get('total_count'), 'shares': j.get('shares', {}).get('count', 0)})
 if E.get('YT_REFRESH_TOKEN'):
     try:
         h = {'Authorization': f'Bearer {PF.yt_access_token()}'}

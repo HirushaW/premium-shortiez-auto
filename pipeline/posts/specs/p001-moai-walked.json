@@ -1,0 +1,349 @@
+{
+ "id": "p001-moai-walked",
+ "kind": "story",
+ "from": "s53-moai-walked",
+ "why": "Our best recent Short on YouTube: 616 views, 12 times the usual.",
+ "cap": "Easter Island's statues walked. The islanders said so all along.\n\nIn 2012, 18 people stood a 4.35-tonne copy upright, tied on three ropes and rocked it forward. It covered 100 metres in 40 minutes. Not every expert is convinced, and that is the fun part.\n\nSo which is it: walked or rolled?\n\n#easterisland #moai #archaeology #ancienthistory",
+ "src": "Sources: Lipo, Hunt & Rapu Haoa, Journal of Archaeological Science (2013); Nature News (2012); Binghamton University (2025).",
+ "slides": [
+  {
+   "layout": "scene",
+   "alt": "Paper-cut picture of a giant Easter Island statue being pulled with ropes. Text: The statues walked.",
+   "head": [
+    "THE STATUES",
+    "WALKED"
+   ],
+   "say": "The people of Easter Island always said so. Then a team of archaeologists tried it.",
+   "scene": {
+    "set": "plain",
+    "mood": "dusk",
+    "sunx": -0.55,
+    "actors": [
+     {
+      "what": "moai",
+      "x": 0.05,
+      "h": 0.33,
+      "z": "mid",
+      "rot": 0.1
+     },
+     {
+      "what": "moai",
+      "x": -0.82,
+      "h": 0.15,
+      "z": 2700
+     },
+     {
+      "what": "moai",
+      "x": 0.8,
+      "h": 0.14,
+      "z": 2800,
+      "flip": true
+     },
+     {
+      "what": "runner",
+      "era": "ancient",
+      "x": 0.78,
+      "h": 0.115,
+      "z": "mid",
+      "seed": 1
+     },
+     {
+      "what": "runner",
+      "era": "ancient",
+      "x": -0.72,
+      "h": 0.115,
+      "z": "mid",
+      "seed": 3,
+      "flip": true
+     }
+    ]
+   },
+   "ropes": [
+    [
+     [
+      -0.06,
+      0.402
+     ],
+     [
+      -0.66,
+      0.632
+     ],
+     30
+    ],
+    [
+     [
+      0.29,
+      0.412
+     ],
+     [
+      0.84,
+      0.632
+     ],
+     30
+    ],
+    [
+     [
+      -0.06,
+      0.402
+     ],
+     [
+      0.29,
+      0.412
+     ],
+     6
+    ]
+   ]
+  },
+  {
+   "layout": "scene",
+   "alt": "Paper-cut picture of the volcano quarry with statues. Text: nearly 1,000 giants.",
+   "head": [
+    "NEARLY 1,000",
+    "GIANTS"
+   ],
+   "say": "Most were carved in *one volcano quarry*, then moved across the island. With no wheels, and no big animals to pull them.",
+   "scene": {
+    "set": "plain",
+    "mood": "day",
+    "sunx": 0.7,
+    "actors": [
+     {
+      "what": "crater",
+      "x": 0.1,
+      "h": 0.24,
+      "z": 3300
+     },
+     {
+      "what": "moai",
+      "x": -0.62,
+      "h": 0.27,
+      "z": "mid"
+     },
+     {
+      "what": "moai",
+      "x": 0.02,
+      "h": 0.22,
+      "z": 2100,
+      "rot": -0.12
+     },
+     {
+      "what": "moai",
+      "x": 0.6,
+      "h": 0.25,
+      "z": 1800,
+      "flip": true
+     },
+     {
+      "what": "man",
+      "era": "ancient",
+      "x": 0.28,
+      "h": 0.1,
+      "z": "mid",
+      "seed": 2
+     }
+    ]
+   }
+  },
+  {
+   "layout": "scene",
+   "alt": "Paper-cut picture of a modern team pulling a statue with ropes. Text: 18 people, 3 ropes.",
+   "head": [
+    "18 PEOPLE",
+    "3 ROPES"
+   ],
+   "say": "In 2012, archaeologists tested it with a 4.35-tonne copy. It moved *100 metres in 40 minutes*, standing up.",
+   "scene": {
+    "set": "plain",
+    "mood": "green",
+    "sunx": 0.6,
+    "actors": [
+     {
+      "what": "moai",
+      "x": 0,
+      "h": 0.3,
+      "z": "mid",
+      "rot": -0.1
+     },
+     {
+      "what": "runner",
+      "era": "modern",
+      "x": 0.4,
+      "h": 0.105,
+      "z": 2150,
+      "seed": 2
+     },
+     {
+      "what": "runner",
+      "era": "modern",
+      "x": 0.62,
+      "h": 0.13,
+      "z": "mid",
+      "seed": 1
+     },
+     {
+      "what": "runner",
+      "era": "modern",
+      "x": 0.86,
+      "h": 0.13,
+      "z": "mid",
+      "seed": 3
+     },
+     {
+      "what": "runner",
+      "era": "modern",
+      "x": -0.62,
+      "h": 0.13,
+      "z": "mid",
+      "seed": 4,
+      "flip": true
+     },
+     {
+      "what": "runner",
+      "era": "modern",
+      "x": -0.86,
+      "h": 0.13,
+      "z": "mid",
+      "seed": 0,
+      "flip": true
+     }
+    ]
+   },
+   "ropes": [
+    [
+     [
+      -0.2,
+      0.455
+     ],
+     [
+      -0.56,
+      0.625
+     ],
+     20
+    ],
+    [
+     [
+      0.13,
+      0.44
+     ],
+     [
+      0.68,
+      0.625
+     ],
+     20
+    ],
+    [
+     [
+      0.13,
+      0.44
+     ],
+     [
+      0.44,
+      0.6
+     ],
+     10
+    ],
+    [
+     [
+      -0.2,
+      0.455
+     ],
+     [
+      0.13,
+      0.44
+     ],
+     6
+    ]
+   ]
+  },
+  {
+   "layout": "scene",
+   "alt": "Three statues, leaning left, upright and leaning right. Text: rock, tilt, step.",
+   "head": [
+    "ROCK, TILT,",
+    "STEP"
+   ],
+   "say": "The base is wide and rounded, and the body leans forward. Tilt it left, then right, and each time *it takes a step*.",
+   "scene": {
+    "set": "rays",
+    "mood": "day",
+    "sunx": -0.3,
+    "actors": [
+     {
+      "what": "moai",
+      "x": -0.62,
+      "y": 0.55,
+      "h": 0.27,
+      "rot": -0.17
+     },
+     {
+      "what": "moai",
+      "x": 0,
+      "y": 0.55,
+      "h": 0.27
+     },
+     {
+      "what": "moai",
+      "x": 0.62,
+      "y": 0.55,
+      "h": 0.27,
+      "rot": 0.17
+     }
+    ],
+    "fx": [
+     {
+      "type": "arrow",
+      "on": 0,
+      "x": -0.4,
+      "y": 0.6,
+      "len": 0.13
+     },
+     {
+      "type": "arrow",
+      "on": 0,
+      "x": 0.22,
+      "y": 0.6,
+      "len": 0.13
+     }
+    ]
+   }
+  },
+  {
+   "layout": "scene",
+   "alt": "A statue at night. Question: did they walk or were they rolled?",
+   "head": [
+    "YOU DECIDE"
+   ],
+   "say": "Not everyone agrees. Archaeologist Jo Anne Van Tilburg called the test *a stunt*. Her team moved a copy lying down, on logs.",
+   "choice": [
+    "Walked",
+    "Rolled"
+   ],
+   "scene": {
+    "set": "plain",
+    "mood": "night",
+    "sunx": 0.6,
+    "actors": [
+     {
+      "what": "moai",
+      "x": 0,
+      "h": 0.26,
+      "z": "mid"
+     },
+     {
+      "what": "moai",
+      "x": -0.6,
+      "h": 0.17,
+      "z": 2500
+     },
+     {
+      "what": "moai",
+      "x": 0.6,
+      "h": 0.17,
+      "z": 2500,
+      "flip": true
+     }
+    ]
+   }
+  }
+ ]
+}

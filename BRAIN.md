@@ -43,6 +43,14 @@ Batch item (lines count from 0; `lines` and `shots` shortened here):
 - If a story needs an object that is not in the cast, draw it once in `pipeline/v2/actors.js` (same paper style, add it to `ACT`), check it in the preview, and it is there for every later Short. After any change to the files in `pipeline/v2`, also run one full `build2.py` render of an existing Short: a broken line there stops every Short from rendering. At most 3 new objects per run. Never copy brand logos or real people's faces.
 - `git add -A; git commit; git pull --rebase; git push`. The 19:06 UTC render workflow renders what the next ~44 h of slots need.
 
+## 1.5 The daily designed post (short job, keep it cheap)
+One picture post a day goes to Facebook and Instagram at 04:00 UTC. `python3 autopost/dailypost.py status` shows how many are waiting. If fewer than 4, write 2 (never more per run); otherwise skip this section.
+- Read `pipeline/posts/README.md` once. Choose the story from the numbers: a Short with 2x or more its platform median in `state/outliers.md` or the top of `state/stats.json`, not used for a post before. Every fourth post may be `"new"`: a surprising statistic or a new article or paper from a good source. Write the number behind the choice in `why`.
+- Change the kind and the subject from day to day (space, ocean, history, old mysteries, records). Use the facts and sources the Short already has; check with web search only what you add or what looks doubtful.
+- Caption: line 1 is a hook with the search word (max 110 characters), then 2-4 short sentences that add something the picture does not say, then a question that can be answered in one word, then 3-5 hashtags. Plain, warm, no em dashes.
+- `python3 autopost/newpost.py batch.json`, open each `/tmp/posts/<id>/sheet.jpg`, fix what covers or looks wrong, commit with the Shorts.
+- Learning: `state/stats.json` has the results (`facebook_posts`, and the rows with `post` in `instagram`). Once 10 posts are out, note in STRATEGY.md which kind works best and make that about half of them.
+
 ## 2. Comment replies
 `state/comments_pending.json` lists new comments (platform, id, text, hint). For each worth answering write `{"platform","id","reply"}` into `state/comments_replies.json` (append to the existing list). Voice: curious, warm, plain, 3-30 words, one tiny fact or a nod to the topic, max one emoji, no em dashes, vary openings, never ask for follows/subs, no links, no promises ("part 2 soon"), no personal info. If unsure of a fact reply "Good one, still digging into that" or leave it out. Skip negativity and anything sensitive (never argue). The send step vets every reply again and enforces daily caps (YT 15, IG 10, FB 10). Replies are written by the channel's assistant: never claim to be a human with a life or deny being automated if sincerely asked. Empty `comments_pending.json` to `[]` afterwards. Commit and push.
 

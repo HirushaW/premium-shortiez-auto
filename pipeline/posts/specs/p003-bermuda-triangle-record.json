@@ -1,0 +1,117 @@
+{
+ "id": "p003-bermuda-triangle-record",
+ "kind": "article",
+ "from": "s49-bermuda-triangle",
+ "why": "199 views on YouTube, 50 times the usual at the time.",
+ "cap": "What really happened to Flight 19?\n\nOn 5 December 1945, five US Navy planes and 14 men vanished off Florida, and a legend began. The radio record tells a sadder and more human story: a leader who was lost, failing compasses, and night coming on.\n\nGot lost, or something stranger?\n\n#bermudatriangle #flight19 #unsolvedmysteries #aviationhistory",
+ "src": "Sources: US Naval History and Heritage Command, H-Gram 057; NOAA Ocean Service.",
+ "slides": [
+  {
+   "layout": "article",
+   "alt": "A magazine page. Headline: Lost over the Bermuda Triangle. Picture of five planes over a stormy sea.",
+   "date": "5 December 1945",
+   "crop": 470,
+   "title": "Lost over the Bermuda Triangle",
+   "stand": "Five planes. Fourteen men. One radio call that explains more than any legend.",
+   "scene": {
+    "set": "ocean",
+    "mood": "storm",
+    "sunx": 0.7,
+    "actors": [
+     {
+      "what": "bomber",
+      "x": -0.15,
+      "y": 0.47,
+      "h": 0.1,
+      "rot": 0.04
+     },
+     {
+      "what": "bomber",
+      "x": 0.5,
+      "y": 0.42,
+      "h": 0.055
+     },
+     {
+      "what": "bomber",
+      "x": 0.75,
+      "y": 0.48,
+      "h": 0.05
+     },
+     {
+      "what": "bomber",
+      "x": -0.72,
+      "y": 0.41,
+      "h": 0.05
+     },
+     {
+      "what": "bomber",
+      "x": -0.8,
+      "y": 0.52,
+      "h": 0.045
+     }
+    ]
+   },
+   "body": [
+    "Flight 19 left Fort Lauderdale on a routine training run. Then its leader called in: “*Both my compasses are out.*”",
+    "He was sure he was over the Florida Keys. The Navy's history says he was probably over the Bahamas, on the other side of Florida.",
+    "The planes had fuel for about five and a half hours."
+   ]
+  },
+  {
+   "layout": "versus",
+   "alt": "Two columns, the legend and the evidence, about the Bermuda Triangle.",
+   "head": [
+    "LEGEND OR RECORD?"
+   ],
+   "sides": [
+    "The legend",
+    "The record"
+   ],
+   "rows": [
+    [
+     "They vanished on a calm, clear day.",
+     "Seas were moderate to rough, and *a severe front* moved in later."
+    ],
+    [
+     "The rescue plane vanished too.",
+     "A ship saw *flames 100 feet high*. The likely cause is a fuel fire."
+    ],
+    [
+     "Ships vanish here more than anywhere.",
+     "NOAA: *no evidence* of that, compared with other busy seas."
+    ]
+   ],
+   "scene": {
+    "set": "ocean",
+    "mood": "storm"
+   }
+  },
+  {
+   "layout": "scene",
+   "alt": "A lone plane over a night sea. Question: lost pilots, or something stranger?",
+   "head": [
+    "STILL",
+    "MISSING"
+   ],
+   "say": "The Navy lists the cause as *unknown*. What do you think happened?",
+   "choice": [
+    "Got lost",
+    "Stranger"
+   ],
+   "scene": {
+    "set": "ocean",
+    "mood": "night",
+    "sunx": 0.55,
+    "actors": [
+     {
+      "what": "bomber",
+      "x": -0.05,
+      "y": 0.47,
+      "h": 0.13,
+      "rot": 0.08
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,6 +1,11 @@
 name: publish
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      check_post:
+        description: "Test one daily post by its id, nothing is published (empty = normal run)"
+        required: false
+        default: ""
   schedule:
     # slots (UTC): IG 00 04 08 12 15, YT 00, FB 15 19. One try per slot, 6 minutes after (saves Actions minutes).
     - cron: "6 0,4,8,12,15,19 * * *"
@@ -30,9 +35,20 @@ jobs:
           python-version: "3.12"
       - run: pip install -q requests==2.34.2
       - run: python3 autopost/metatoken.py
+      - name: Test a daily post without publishing it
+        if: inputs.check_post
+        env:
+          POST: ${{ inputs.check_post }}
+        run: |
+          npm ci --no-audit --no-fund && npx playwright install --with-deps chromium
+          python3 autopost/dailypost.py check "$POST"
       - run: python3 autopost/publish.py
+        if: ${{ !inputs.check_post }}
+      - name: Daily picture post
+        if: ${{ !inputs.check_post }}
+        run: python3 autopost/dailypost.py publish
       - name: Save state
-        if: always()
+        if: ${{ always() && !inputs.check_post }}
         run: |
           git config user.name "premium-shortiez-bot"; git config user.email "bot@users.noreply.github.com"
           git add state && (git diff --cached --quiet || (git commit -qm "state: posts $(date -u +%FT%H:%MZ)" && git pull --rebase -q && git push -q))

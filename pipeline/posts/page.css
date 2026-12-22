@@ -1,0 +1,28 @@
+@font-face{font-family:"Rozha One";src:url(/v2/fonts/rozha-one-latin-400-normal.woff2)}
+@font-face{font-family:"Inter Display";font-weight:900;src:url(/v2/fonts/InterDisplay-Black.otf)}
+@font-face{font-family:"Zilla Slab";font-weight:500;src:url(/fonts/zilla-slab-latin-500-normal.woff2)}
+@font-face{font-family:"Zilla Slab";font-weight:700;src:url(/fonts/zilla-slab-latin-700-normal.woff2)}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Zilla Slab";font-weight:500}
+section{position:relative;width:1080px;height:1350px;overflow:hidden}
+section>canvas{position:absolute;inset:0}
+.note{position:absolute;line-height:1.2;text-wrap:pretty}
+.note b{font-weight:700;color:#B3301C}
+.say{font-size:50px;padding:30px 40px 34px}
+.say.small{font-size:42px;padding:20px 34px 24px}
+.choice{font:64px/1.05 "Rozha One";padding:24px 28px 26px 120px}
+.choice i{position:absolute;left:28px;top:50%;transform:translateY(-50%);width:72px;height:72px;border-radius:50%;background:#FFF4DC;color:#231512;font:48px/72px "Rozha One";text-align:center}
+.tag{font-size:32px;line-height:1.08;text-align:center;padding:10px 10px 14px}
+.tag strong{display:block;font:50px/1.05 "Rozha One"}
+.kicker{display:flex;justify-content:space-between;font-size:30px;font-weight:700;color:#8E2F22;border-bottom:4px solid #231512;padding-bottom:8px}
+.headline{font-family:"Rozha One";line-height:.98;text-wrap:balance}
+.stand{font-size:42px;line-height:1.16;color:#4A3524}
+.body{column-count:2;column-gap:40px;column-fill:auto;font-size:35px;line-height:1.2;overflow:hidden}
+.body p{margin:0 0 .5em}
+.side{font:52px/1.1 "Rozha One";padding:12px 26px 16px}
+.row{font-size:40px;line-height:1.16;padding:22px 26px 26px}
+.row.old{color:#5B4430}
+.mark{position:absolute;left:64px;right:64px;bottom:26px;height:50px;display:flex;align-items:center;gap:14px;font-size:32px;font-weight:700;color:#FFF4DC;text-shadow:0 2px 6px rgba(20,6,10,.8)}
+.mark img{width:50px;height:50px;border-radius:50%}
+.mark em{margin-left:auto;font-style:normal;color:#FFC23C}
+.mark em::after{content:"";display:inline-block;width:34px;height:22px;margin-left:12px;background:#FFC23C;clip-path:polygon(0 36%,58% 36%,58% 0,100% 50%,58% 100%,58% 64%,0 64%)}

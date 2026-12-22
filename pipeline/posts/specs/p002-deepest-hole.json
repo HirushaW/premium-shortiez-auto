@@ -1,0 +1,48 @@
+{
+ "id": "p002-deepest-hole",
+ "kind": "number",
+ "from": "s91-kola-hole",
+ "why": "554 views on YouTube in its first day, second best this week.",
+ "cap": "The deepest hole people ever drilled is narrower than a dinner plate.\n\nThe Kola borehole in Russia goes down 12,262 metres. At the bottom the rock was about 180°C, nearly twice what scientists expected, and it began to behave like plastic. So they stopped.\n\nWould you look down it?\n\n#kolasuperdeepborehole #earthscience #geology #didyouknow",
+ "src": "Sources: Scientific American; Nepal and China joint survey (2020) for Everest; NOAA for the Challenger Deep.",
+ "slides": [
+  {
+   "layout": "depth",
+   "alt": "True-scale drawing. Mount Everest 8,849 m, the Challenger Deep about 10,935 m and the Kola borehole 12,262 m, all measured down from the surface.",
+   "head": [
+    "12,262 METRES",
+    "STRAIGHT DOWN"
+   ],
+   "tick": 2000,
+   "unit": " m",
+   "items": [
+    {
+     "label": "Everest, upside down",
+     "value": 8849,
+     "shape": "peak"
+    },
+    {
+     "label": "Deepest ocean trench",
+     "value": 10935,
+     "shape": "trench",
+     "text": "10,935 m"
+    },
+    {
+     "label": "Kola borehole, Russia",
+     "value": 12262,
+     "shape": "drill",
+     "width": 16,
+     "main": true
+    }
+   ],
+   "on": [
+    {
+     "what": "rig",
+     "item": 2,
+     "px": 130
+    }
+   ],
+   "say": "Only *0.2%* of the way to the Earth's centre."
+  }
+ ]
+}
