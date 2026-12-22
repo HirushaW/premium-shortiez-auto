@@ -30,7 +30,8 @@ def main(dry=False, now=None):
         due = last_due(times, now)
         try:
             runs = gh(f'repos/{REPO}/actions/workflows/{wf}/runs?per_page=10&branch=main')['workflow_runs']
-            runs = [r for r in runs if not re.search(r'\bs\d+-', r['display_title'])]  # renders asked for by id do not replace the daily one
+            # not counted: renders asked for by id, tests, and runs that were cancelled before they did anything
+            runs = [r for r in runs if not re.search(r'\bs\d+-|\btest\b', r['display_title']) and r['conclusion'] != 'cancelled']
             last = dt.datetime.fromisoformat(runs[0]['created_at'].replace('Z', '+00:00')) if runs else None
             if last and last >= due: print(f'{wf}: ran {last:%d %b %H:%M}, fine'); continue
             if not dry: gh('-X', 'POST', f'repos/{REPO}/actions/workflows/{wf}/dispatches', '-f', 'ref=main')

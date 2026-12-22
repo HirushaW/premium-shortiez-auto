@@ -4,7 +4,7 @@ on:
   schedule:
     - cron: "6 4,15,19 * * *"
 concurrency:
-  group: state
+  group: comments
   cancel-in-progress: false
 permissions:
   contents: write
@@ -34,6 +34,4 @@ jobs:
         run: python3 autopost/comments.py fetch
       - name: Save state
         if: always()
-        run: |
-          git config user.name "premium-shortiez-bot"; git config user.email "bot@users.noreply.github.com"
-          git add state && (git diff --cached --quiet || (git commit -qm "state: comments $(date -u +%FT%H:%MZ)" && git pull --rebase -q && git push -q))
+        run: bash autopost/save_state.sh "comments"

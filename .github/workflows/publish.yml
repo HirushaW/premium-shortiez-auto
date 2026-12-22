@@ -1,4 +1,5 @@
 name: publish
+run-name: "publish${{ inputs.check_post && format(' test {0}', inputs.check_post) || '' }}"
 on:
   workflow_dispatch:
     inputs:
@@ -49,6 +50,4 @@ jobs:
         run: python3 autopost/dailypost.py publish
       - name: Save state
         if: ${{ always() && !inputs.check_post }}
-        run: |
-          git config user.name "premium-shortiez-bot"; git config user.email "bot@users.noreply.github.com"
-          git add state && (git diff --cached --quiet || (git commit -qm "state: posts $(date -u +%FT%H:%MZ)" && git pull --rebase -q && git push -q))
+        run: bash autopost/save_state.sh "posts"

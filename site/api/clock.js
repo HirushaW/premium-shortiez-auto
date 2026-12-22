@@ -29,7 +29,7 @@ module.exports = async (req, res) => {
   const out = {}; let ok = true;
   for (const [wf, times] of Object.entries(JOBS)) {
     try {
-      const runs = (await gh(`${wf}/runs?per_page=10&branch=main`)).workflow_runs.filter(r => !/\bs\d+-/.test(r.display_title)); // renders asked for by id do not replace the daily one
+      const runs = (await gh(`${wf}/runs?per_page=10&branch=main`)).workflow_runs.filter(r => !/\bs\d+-|\btest\b/.test(r.display_title) && r.conclusion !== 'cancelled'); // not counted: renders asked for by id, tests, cancelled runs
       if (runs[0] && Date.parse(runs[0].created_at) >= lastDue(times, new Date())) { out[wf] = 'fine'; continue; }
       await gh(`${wf}/dispatches`, { ref: 'main' }); out[wf] = 'started';
     } catch (e) { out[wf] = e.message; ok = false; }
