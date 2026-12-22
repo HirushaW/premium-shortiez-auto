@@ -1,0 +1,40 @@
+name: yt-move
+run-name: "yt-move ${{ inputs.moves }}"
+# Moves waiting YouTube videos to another publish time (see autopost/yt_move.py). Update state/posted.json afterwards.
+on:
+  workflow_dispatch:
+    inputs:
+      moves:
+        description: "VIDEO_ID=2027-01-20T00:00:00Z, several separated by spaces"
+        required: true
+concurrency:
+  group: state
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  move:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      MOVES: ${{ inputs.moves }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests==2.34.2
+      - name: Move
+        run: |
+          bad=0
+          for m in $MOVES; do python3 autopost/yt_move.py "${m%%=*}" "${m#*=}" || bad=1; done
+          python3 autopost/yt_schedule.py
+          exit $bad
+      - name: Save the new list
+        if: always()
+        run: |
+          git config user.name "premium-shortiez-bot"; git config user.email "bot@users.noreply.github.com"
+          git add state && (git diff --cached --quiet || (git commit -qm "state: YouTube schedule" && git pull --rebase -q && git push -q))
