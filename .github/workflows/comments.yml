@@ -2,7 +2,7 @@ name: comments
 on:
   workflow_dispatch: {}
   schedule:
-    - cron: "20 3,9,15,21 * * *"
+    - cron: "20 3,11,19 * * *"
 concurrency:
   group: state
   cancel-in-progress: false
