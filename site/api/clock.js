@@ -4,10 +4,10 @@
 // Calling it more often than needed does nothing, so the address needs no password.
 const REPO = 'HirushaW/premium-shortiez-auto';
 const JOBS = { // UTC; keep the same as autopost/clock.py
-  'publish.yml': ['00:06', '04:06', '08:06', '12:06', '15:06', '16:06', '19:06'],
-  'comments.yml': ['03:20', '11:20', '19:20'],
-  'stats.yml': ['04:30', '14:40'],
-  'render.yml': ['21:17'],
+  'publish.yml': ['00:06', '04:06', '08:06', '12:06', '15:06', '19:06'],
+  'comments.yml': ['04:06', '12:06', '19:06'],
+  'stats.yml': ['04:06', '15:06'],
+  'render.yml': ['19:06'],
 };
 
 function lastDue(times, now) {

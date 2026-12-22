@@ -2,8 +2,8 @@ name: stats
 on:
   workflow_dispatch: {}
   schedule:
-    - cron: "30 4 * * *"
-    - cron: "40 14 * * *"   # so the 9 PM Sri Lanka update has fresh numbers
+    - cron: "6 4 * * *"
+    - cron: "6 15 * * *"   # so the 9 PM Sri Lanka update has fresh numbers
 concurrency:
   group: state
   cancel-in-progress: false

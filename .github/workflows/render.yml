@@ -8,7 +8,7 @@ on:
         required: false
         default: ""
   schedule:
-    - cron: "17 21 * * *"   # daily, 21:17 UTC, ahead of the 00:00 UTC slots
+    - cron: "6 19 * * *"   # daily, 19:06 UTC, ahead of the 00:00 UTC slots
 concurrency:
   group: render
   cancel-in-progress: false

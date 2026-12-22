@@ -9,10 +9,10 @@ import datetime as dt, json, re, subprocess, sys
 
 REPO = 'HirushaW/premium-shortiez-auto'
 JOBS = {  # UTC times; keep the same as the cron lines in .github/workflows and the table in site/api/clock.js
-    'publish.yml': ['00:06', '04:06', '08:06', '12:06', '15:06', '16:06', '19:06'],
-    'comments.yml': ['03:20', '11:20', '19:20'],
-    'stats.yml': ['04:30', '14:40'],
-    'render.yml': ['21:17'],
+    'publish.yml': ['00:06', '04:06', '08:06', '12:06', '15:06', '19:06'],
+    'comments.yml': ['04:06', '12:06', '19:06'],
+    'stats.yml': ['04:06', '15:06', '15:27'],
+    'render.yml': ['19:06'],
 }
 
 def last_due(times, now):

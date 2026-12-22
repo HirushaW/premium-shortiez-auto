@@ -21,7 +21,7 @@ Instagram app > Settings > Account type and tools > Switch to professional (Crea
 5. YouTube uploads: Google locks videos uploaded through an unaudited API project to PRIVATE. Submit the free "YouTube API Services audit and quota extension" form for the project. Until it is approved, YouTube keeps posting through the vidIQ connector via the daily Claude task (BRAIN.md section 3). When approved, add repository variable `YT_API_UPLOAD` = `1` and the GitHub workflow takes over.
 
 ## 4. Done
-Workflows start by themselves: render (21:17 UTC daily), publish (slot times), comments (3 times a day), stats (twice a day). GitHub's own timer is unreliable for this repo, so set up a second clock too, see `RECOVERY.md`. The daily Claude scheduled task writes new Shorts and comment replies. Check progress any time: repo > Actions, or `state/BRAIN_LOG.md`.
+Workflows start by themselves: render (19:06 UTC daily), publish (slot times), comments (3 times a day), stats (twice a day). GitHub's own timer is unreliable for this repo, so set up a second clock too, see `RECOVERY.md`. The daily Claude scheduled task writes new Shorts and comment replies. Check progress any time: repo > Actions, or `state/BRAIN_LOG.md`.
 
 ## Costs and limits
 GitHub private repo: 2,000 Actions minutes/month free. The repo stays private (Hirusha's choice). Meta API: 100 Instagram and 30 Facebook API posts per day, we use 5 and 2.

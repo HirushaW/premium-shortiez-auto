@@ -24,10 +24,10 @@ They only talk through files in `state/`. No laptop is involved.
 
 | Job (Actions tab) | Does | Times in UTC |
 |---|---|---|
-| `render` | makes the Shorts needed for the next 44 hours | 21:17 |
-| `publish` | posts what is due | 00:06, 04:06, 08:06, 12:06, 15:06, 16:06, 19:06 |
-| `comments` | sends drafted replies, collects new comments | 03:20, 11:20, 19:20 |
-| `stats` | views, likes, followers, token health | 04:30, 14:40 |
+| `render` | makes the Shorts needed for the next 44 hours | 19:06 |
+| `publish` | posts what is due | 00:06, 04:06, 08:06, 12:06, 15:06, 19:06 |
+| `comments` | sends drafted replies, collects new comments | 04:06, 12:06, 19:06 |
+| `stats` | views, likes, followers, token health | 04:06, 15:06 |
 | `snapshot` | by hand: marks a stable version | |
 | `v2-sample`, `yt-api-upload-test`, `yt-token` | by hand: test render, YouTube upload test, one-time YouTube sign-in | |
 
@@ -77,8 +77,8 @@ Actions tab > pick the job > **Run workflow**. Or, on a computer with `gh` signe
 GitHub's own timer did not start one single job in this repo's first 7 hours on 22 Dec 2026. Others report the same for private repos on the free plan, and GitHub gives no guarantee. So there are three clocks, and they do not get in each other's way:
 
 1. GitHub's own timer (the `cron` lines in the workflows). Check with Actions > filter "Event: schedule".
-2. The scheduled Claude task "Pipeline clock" (`docs/tasks/pipeline-clock.md`).
-3. The Vercel clock, `site/api/clock.js`, once an hour. It needs a key called `GH_CLOCK_TOKEN`. Without it, https://premium-shortiez-hirusha-s-projects1.vercel.app/api/clock answers "no key yet".
+2. The scheduled Claude task "Pipeline clock" (`docs/tasks/pipeline-clock.md`). **This is the one doing the work now.** The job times are grouped so that 3 short runs a day are enough until 29 Dec 2026 and 6 a day after that, when Instagram starts. If the Claude limit is reached, a run is skipped and the next one catches up (a post can wait up to 9 hours, then its slot is skipped).
+3. The Vercel clock, `site/api/clock.js`, once an hour. It needs a key called `GH_CLOCK_TOKEN`. Without it, https://premium-shortiez-hirusha-s-projects1.vercel.app/api/clock answers "no key yet". After saving the key, `site/` must be deployed again (ask Claude: "the clock key is in Vercel, switch it on"). Then the Claude clock task can be turned off.
 
 If the times change, change them in the workflow, in `autopost/clock.py` and in `site/api/clock.js`.
 
