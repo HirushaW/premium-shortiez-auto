@@ -1,12 +1,12 @@
 {
- "at": "2026-12-23T09:27Z",
+ "at": "2026-12-23T11:23Z",
  "facebook": [
   {
    "id": "1492927868925309",
    "short": null,
    "when": "2026-12-23T08:02:40+0000",
    "caption": "Voyager 1 left the Sun's bubble in 2012 and is still talking.\nAmazing? #voyager ",
-   "likes": 0,
+   "likes": 1,
    "comments": 0
   },
   {
@@ -1135,7 +1135,7 @@
  ],
  "instagram_followers": 2,
  "facebook_followers": 22,
- "instagram_insights_error": "{'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'A05Xp-qgIbiAHYIy3EaPsnO'}",
+ "instagram_insights_error": "{'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'A8Eqo325w8UHPEpUyxdLdGE'}",
  "facebook_posts": [
   {
    "id": "1468225873041192_122114724213568345",
