@@ -14,15 +14,24 @@ def _chk(r):
 
 
 # ---------- Facebook Page Reel ----------
-def fb_reel(page_id, token, mp4, description, title=''):
+def fb_reel(page_id, token, mp4, description, title='', at=None):
+    """Post a reel now, or give it to Facebook to post at the time `at` (10 minutes to 29 days ahead)."""
     j = _chk(requests.post(f'{G}/{page_id}/video_reels', data={'upload_phase': 'start', 'access_token': token}, timeout=60))
     vid = j['video_id']; size = os.path.getsize(mp4)
     with open(mp4, 'rb') as f:
         _chk(requests.post(f'{RU}/video-upload/{GV}/{vid}', data=f, timeout=900,
                            headers={'Authorization': f'OAuth {token}', 'offset': '0', 'file_size': str(size)}))
-    _chk(requests.post(f'{G}/{page_id}/video_reels', timeout=120,
-                       data={'access_token': token, 'video_id': vid, 'upload_phase': 'finish', 'video_state': 'PUBLISHED',
-                             'description': description, 'title': title[:100]}))
+    d = {'access_token': token, 'video_id': vid, 'upload_phase': 'finish', 'video_state': 'PUBLISHED', 'description': description, 'title': title[:100]}
+    if at:
+        d.update(video_state='SCHEDULED', scheduled_publish_time=int(at.timestamp()))
+        try: _chk(requests.post(f'{G}/{page_id}/video_reels', timeout=120, data=d))
+        except (requests.Timeout, requests.ConnectionError): print('no clear answer, looking whether it is scheduled')
+        for _ in range(12):  # only a time that Facebook itself reports back counts
+            v = fb_video(vid, token); t = v.get('scheduled_publish_time')
+            if t and abs(_when(t) - at.timestamp()) < 90: return vid
+            time.sleep(10)
+        raise RuntimeError(f'facebook did not confirm the time of {vid}: {json.dumps(v)[:300]}')
+    _chk(requests.post(f'{G}/{page_id}/video_reels', timeout=120, data=d))
     for _ in range(20):  # wait until Facebook says the reel is live
         st = _chk(requests.get(f'{G}/{vid}', params={'fields': 'status', 'access_token': token}, timeout=60)).get('status', {})
         ps = (st.get('publishing_phase') or {}).get('status') or st.get('video_status')
@@ -30,6 +39,14 @@ def fb_reel(page_id, token, mp4, description, title=''):
         if ps == 'error': raise RuntimeError(f'facebook reel error {st}')
         time.sleep(15)
     return vid
+
+
+def _when(t):
+    return float(t) if str(t).isdigit() else dt.datetime.strptime(t, '%Y-%m-%dT%H:%M:%S%z').timestamp()
+
+
+def fb_video(vid, token):
+    return _chk(requests.get(f'{G}/{vid}', params={'fields': 'id,status,published,scheduled_publish_time,permalink_url', 'access_token': token}, timeout=60))
 
 
 def fb_page_comments(page_id, token, since_ts):

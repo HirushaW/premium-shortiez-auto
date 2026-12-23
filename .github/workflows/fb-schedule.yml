@@ -1,0 +1,38 @@
+name: fb-schedule
+run-name: "fb-schedule ${{ inputs.what }}"
+# Gives playlist Shorts to Facebook ahead of time, see autopost/fb_schedule.py. Facebook posts them itself at the planned time.
+on:
+  workflow_dispatch:
+    inputs:
+      what:
+        description: "How many (at most 25 a day), or the ids"
+        required: true
+        default: "25"
+concurrency:
+  group: state
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  schedule:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+      META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+      FB_PAGE_ID: ${{ '1468225873041192' }}
+      WHAT: ${{ inputs.what }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }   # the newest main, also when this run had to wait: with old state a post could go out twice
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests==2.34.2
+      - run: python3 autopost/metatoken.py
+      - name: Schedule
+        run: python3 autopost/fb_schedule.py book $WHAT
+      - name: Save state
+        if: always()
+        run: bash autopost/save_state.sh "Facebook schedule"

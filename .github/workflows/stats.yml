@@ -36,5 +36,7 @@ jobs:
       - run: python3 autopost/tokenhealth.py
       - name: Save state
         run: bash autopost/save_state.sh "stats"
+      - name: Did Facebook post what was scheduled there
+        run: python3 autopost/fb_schedule.py check
       - name: Check the pipeline itself
         run: python3 autopost/selfcheck.py
