@@ -1,4 +1,4 @@
-// The backup clock, called once an hour by Vercel (see ../vercel.json). Same rules as autopost/clock.py:
+// The backup clock, called twice an hour by Vercel (see ../vercel.json; the free plan allows each line once a day, at any minute of its hour). Same rules as autopost/clock.py:
 // for each job, find the last time it should have started; if no run has started since then, start one.
 // Needs the environment variable GH_CLOCK_TOKEN: a GitHub fine-grained token for this one repo, permission "Actions: read and write".
 // Calling it more often than needed does nothing, so the address needs no password.
@@ -26,6 +26,7 @@ async function gh(path, body) {
 
 module.exports = async (req, res) => {
   if (!process.env.GH_CLOCK_TOKEN) return res.status(503).json({ ok: false, reason: 'no key yet' });
+  if (!/^(github_pat_|ghp_)/.test(process.env.GH_CLOCK_TOKEN)) return res.status(503).json({ ok: false, reason: 'the saved key is not a GitHub key' });
   const out = {}; let ok = true;
   for (const [wf, times] of Object.entries(JOBS)) {
     try {
