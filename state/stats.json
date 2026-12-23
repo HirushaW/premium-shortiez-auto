@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T09:01Z",
+ "at": "2026-12-23T09:27Z",
  "facebook": [
   {
    "id": "1492927868925309",
@@ -728,7 +728,7 @@
    "comments": 0,
    "privacyStatus": "private",
    "uploadStatus": "processed",
-   "publishAt": "2026-12-28T00:00:00Z"
+   "publishAt": "2027-01-26T00:00:00Z"
   },
   {
    "id": "z7NMa6TtEvE",
@@ -740,7 +740,7 @@
    "comments": 0,
    "privacyStatus": "private",
    "uploadStatus": "processed",
-   "publishAt": "2026-12-29T00:00:00Z"
+   "publishAt": "2027-01-27T00:00:00Z"
   },
   {
    "id": "09MzsYTU330",
@@ -787,7 +787,7 @@
    "comments": 0,
    "privacyStatus": "private",
    "uploadStatus": "processed",
-   "publishAt": "2026-12-27T00:00:00Z"
+   "publishAt": "2027-01-25T00:00:00Z"
   },
   {
    "id": "qeP03CpKHf0",
@@ -1135,7 +1135,7 @@
  ],
  "instagram_followers": 2,
  "facebook_followers": 22,
- "instagram_insights_error": "{'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'ADsPVGC8sF40020-N_rxQKP'}",
+ "instagram_insights_error": "{'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'A05Xp-qgIbiAHYIy3EaPsnO'}",
  "facebook_posts": [
   {
    "id": "1468225873041192_122114724213568345",
