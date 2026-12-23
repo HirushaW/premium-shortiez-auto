@@ -30,6 +30,8 @@ jobs:
         run: |
           [[ "$TAG" =~ ^stable-v[0-9.]+$ ]] || { echo "::error::use a name like stable-v1.1"; exit 1; }
           ! gh release view "$TAG" >/dev/null 2>&1 || { echo "::error::$TAG exists already, stable versions are never overwritten"; exit 1; }
+      - name: Check the pipeline itself
+        run: python3 autopost/selfcheck.py
       - uses: actions/cache@v4
         id: tts
         with: { path: /tmp/ps_work/tts, key: kokoro-v1.0-int8 }
