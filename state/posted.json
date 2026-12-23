@@ -92,11 +92,6 @@
    "src": "vidiq",
    "when": "2027-01-03T19:00Z"
   },
-  "s108-pantheon-dome": {
-   "postId": "6fa8bbd8-2ab8-4973-aa10-6d0b3b0f45c4",
-   "src": "vidiq",
-   "when": "2027-01-01T19:00Z"
-  },
   "s111-magellan-crew": {
    "postId": "3a1128d6-d8db-4a68-bc94-512cd9b5d4e8",
    "src": "vidiq",
@@ -256,6 +251,11 @@
    "postId": "4f04cf84-098f-4a33-b85e-4d543129f52b",
    "src": "vidiq",
    "when": "2027-01-01T15:00Z"
+  },
+  "s524-soldier-who-kept-fighting": {
+   "postId": "d4e11897-3533-4ed1-8dc1-49b13eefc539",
+   "src": "vidiq",
+   "when": "2027-01-01T19:00Z"
   },
   "s525-the-night-the-sea-lit-up": {
    "postId": "1adc6b28-eea6-4f0e-9f73-0c507acb6ff0",
