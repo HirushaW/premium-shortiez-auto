@@ -1,6 +1,6 @@
 """Official-API publishers: Facebook Page Reels, Instagram Reels (Facebook Login path), YouTube Data API.
 Only needs `requests`. Tokens come from environment variables (GitHub secrets). Nothing here uses a browser."""
-import os, time, json, requests
+import datetime as dt, os, time, json, requests
 GV = os.environ.get('META_GRAPH_VERSION', 'v24.0')
 G = f'https://graph.facebook.com/{GV}'
 RU = 'https://rupload.facebook.com'
@@ -46,7 +46,35 @@ def fb_reply(comment_id, token, text):
     return _chk(requests.post(f'{G}/{comment_id}/comments', data={'message': text, 'access_token': token}, timeout=60))['id']
 
 
+# ---------- did it go out after all? ----------
+def _recent(url, token, text_key, time_key, text, hours):
+    """Id of a post with this text from the last hours, or None. Meta sometimes answers with an error although the post is live
+    (Instagram, 23 Dec 2026: "Action is blocked", 403, but published), so nothing is tried again before looking here."""
+    key = ' '.join(text.split())[:90]; now = dt.datetime.now(dt.timezone.utc)
+    for m in _chk(requests.get(url, params={'fields': f'id,{text_key},{time_key}', 'limit': 15, 'access_token': token}, timeout=60)).get('data', []):
+        age = now - dt.datetime.strptime(m[time_key], '%Y-%m-%dT%H:%M:%S%z')
+        if key and age < dt.timedelta(hours=hours) and ' '.join((m.get(text_key) or '').split())[:90] == key: return m['id']
+
+def ig_find(ig_id, token, caption, hours=24): return _recent(f'{G}/{ig_id}/media', token, 'caption', 'timestamp', caption, hours)
+def fb_find(page_id, token, message, hours=24): return _recent(f'{G}/{page_id}/posts', token, 'message', 'created_time', message, hours)
+
+
 # ---------- Instagram Reel ----------
+def ig_publish(ig_id, token, cid, caption):
+    """Make a finished container public. After an error it looks for a minute whether the post is live before giving up."""
+    try: return _chk(requests.post(f'{G}/{ig_id}/media_publish', data={'creation_id': cid, 'access_token': token}, timeout=120))['id']
+    except Exception as e:
+        print('instagram answered with an error, checking if the post is live:', str(e)[:300])
+        for _ in range(6):
+            time.sleep(10)
+            try:
+                live = ig_find(ig_id, token, caption, hours=1)
+                if live: return live
+                if _chk(requests.get(f'{G}/{cid}', params={'fields': 'status_code', 'access_token': token}, timeout=60)).get('status_code') == 'PUBLISHED': return 'unconfirmed'
+            except Exception as q: print('check failed:', str(q)[:200])
+        raise e
+
+
 def ig_reel(ig_id, token, mp4, caption):
     j = _chk(requests.post(f'{G}/{ig_id}/media', data={'media_type': 'REELS', 'upload_type': 'resumable', 'caption': caption, 'share_to_feed': 'true', 'access_token': token}, timeout=60))
     cid = j['id']; size = os.path.getsize(mp4)
@@ -59,7 +87,7 @@ def ig_reel(ig_id, token, mp4, caption):
         if st.get('status_code') in ('ERROR', 'EXPIRED'): raise RuntimeError(f'instagram container {st}')
         time.sleep(20)
     else: raise RuntimeError('instagram container not FINISHED in time')
-    return _chk(requests.post(f'{G}/{ig_id}/media_publish', data={'creation_id': cid, 'access_token': token}, timeout=120))['id']
+    return ig_publish(ig_id, token, cid, caption)
 
 
 def ig_comments(ig_id, token):
@@ -112,11 +140,7 @@ def ig_images(ig_id, token, urls, caption, alts, publish=True):
         kids = [ready(make(image_url=u, is_carousel_item='true', alt_text=a)) for u, a in zip(urls, alts)]
         cid = ready(make(media_type='CAROUSEL', children=','.join(kids), caption=caption))
     if not publish: return cid
-    try: return _chk(requests.post(f'{G}/{ig_id}/media_publish', data={'creation_id': cid, 'access_token': token}, timeout=120))['id']
-    except Exception:
-        time.sleep(10)
-        if status(cid).get('status_code') == 'PUBLISHED': return 'unconfirmed'  # it did go out: never post it a second time
-        raise
+    return ig_publish(ig_id, token, cid, caption)
 
 
 # ---------- YouTube Data API ----------

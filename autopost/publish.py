@@ -51,7 +51,11 @@ def main():
             fid = ok[0]
             try: pid = post(p, fid, have_assets[f'{fid}.mp4'])
             except Exception as e:
-                print(f'::error::{p} {fid}: {e}'); continue
+                print(f'::error::{p} {fid}: {e}'); pid = None
+                if p == 'facebook':  # an error does not always mean it is not live (platforms._recent); Instagram checks this itself
+                    try: time.sleep(30); pid = PF.fb_find(os.environ['FB_PAGE_ID'], os.environ['META_PAGE_TOKEN'], meta(fid)['cap'], hours=1)
+                    except Exception as q: print('check failed:', q)
+                if not pid: continue
             P[p][fid] = {'when': iso(s), 'postId': pid, 'src': 'api', 'postedAt': iso(now())}
             if not DRY: save_posted(P)
             print(f'{p} {iso(s)}: posted {fid} -> {pid}'); done += 1
