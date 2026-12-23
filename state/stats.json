@@ -1,6 +1,14 @@
 {
- "at": "2026-12-23T06:21Z",
+ "at": "2026-12-23T08:24Z",
  "facebook": [
+  {
+   "id": "1492927868925309",
+   "short": null,
+   "when": "2026-12-23T08:02:40+0000",
+   "caption": "Voyager 1 left the Sun's bubble in 2012 and is still talking.\nAmazing? #voyager ",
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "4697656827227940",
    "short": null,
@@ -237,6 +245,7 @@
  "instagram": [
   {
    "id": "17992577441881967",
+   "post": "p001-moai-walked",
    "short": null,
    "when": "2026-12-23T05:49:00+0000",
    "caption": "Easter Island's statues walked. The islanders said so all along.\n\nIn 2012, 18 pe",
@@ -558,13 +567,51 @@
  ],
  "youtube": [
   {
+   "id": "R-Df4wu_8Zc",
+   "short": null,
+   "when": "2026-12-23T08:22:17Z",
+   "caption": "The Moon Is Leaving Us (Right Now) #shorts",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacyStatus": "private",
+   "uploadStatus": "processed",
+   "publishAt": "2026-12-24T19:00:00Z"
+  },
+  {
+   "id": "YvjIUy-2eBo",
+   "short": null,
+   "when": "2026-12-23T08:22:17Z",
+   "caption": "This Fish Has a See-Through Head #shorts",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacyStatus": "private",
+   "uploadStatus": "processed",
+   "publishAt": "2026-12-25T00:00:00Z"
+  },
+  {
+   "id": "_wBygKnuvWA",
+   "short": null,
+   "when": "2026-12-23T08:22:17Z",
+   "caption": "The Year There Was No Summer #shorts",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacyStatus": "private",
+   "uploadStatus": "processed",
+   "publishAt": "2026-12-24T00:00:00Z"
+  },
+  {
    "id": "5GJtALb2cWo",
    "short": null,
    "when": "2026-12-23T00:00:27Z",
    "caption": "The 2,000-Year-Old Computer Found in a Shipwreck #shorts",
    "views": 0,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
   },
   {
    "id": "75eJmRY4AVc",
@@ -573,7 +620,10 @@
    "caption": "What If You Stood on Mars Without a Spacesuit? #shorts",
    "views": 0,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "private",
+   "uploadStatus": "processed",
+   "publishAt": "2027-01-22T00:00:00Z"
   },
   {
    "id": "ASgeaov4eQ4",
@@ -582,7 +632,10 @@
    "caption": "The Day Boston Was Hit By A Wave Of Syrup #shorts",
    "views": 0,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "private",
+   "uploadStatus": "processed",
+   "publishAt": "2026-12-24T15:00:00Z"
   },
   {
    "id": "x8gM57DHGdE",
@@ -591,7 +644,9 @@
    "caption": "API upload test (private) 2026-12-22 13:04 UTC",
    "views": 0,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "private",
+   "uploadStatus": "processed"
   },
   {
    "id": "E7OgYth54sQ",
@@ -600,7 +655,10 @@
    "caption": "Roman Concrete Heals Its Own Cracks. Here's Why #shorts",
    "views": 0,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "private",
+   "uploadStatus": "processed",
+   "publishAt": "2027-01-02T00:00:00Z"
   },
   {
    "id": "qCKUYk9GZdc",
@@ -609,7 +667,9 @@
    "caption": "The Tomb Nobody Believed Existed #shorts",
    "views": 0,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
   },
   {
    "id": "-34ofGif3cI",
@@ -618,7 +678,10 @@
    "caption": "The Woman Who Survived Three Sinking Ships #shorts",
    "views": 0,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "private",
+   "uploadStatus": "processed",
+   "publishAt": "2027-01-01T00:00:00Z"
   },
   {
    "id": "MUFTCXuqk-s",
@@ -627,7 +690,10 @@
    "caption": "The Radio Flash From Billions of Light Years Away #shorts",
    "views": 0,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "private",
+   "uploadStatus": "processed",
+   "publishAt": "2026-12-31T00:00:00Z"
   },
   {
    "id": "SMd0oyHww7M",
@@ -636,7 +702,9 @@
    "caption": "The Deepest Hole Ever Dug #shorts",
    "views": 557,
    "likes": 7,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
   },
   {
    "id": "XktXNkiRyPw",
@@ -645,7 +713,10 @@
    "caption": "What If You Lived on the Space Station? #shorts",
    "views": 0,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "private",
+   "uploadStatus": "processed",
+   "publishAt": "2026-12-30T00:00:00Z"
   },
   {
    "id": "SMHx2eS4Kbw",
@@ -654,7 +725,10 @@
    "caption": "Hannibal Marched Elephants Over the Alps #shorts",
    "views": 0,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "private",
+   "uploadStatus": "processed",
+   "publishAt": "2026-12-28T00:00:00Z"
   },
   {
    "id": "z7NMa6TtEvE",
@@ -663,7 +737,10 @@
    "caption": "Saturn Would Float in Water #shorts",
    "views": 0,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "private",
+   "uploadStatus": "processed",
+   "publishAt": "2026-12-29T00:00:00Z"
   },
   {
    "id": "09MzsYTU330",
@@ -672,7 +749,9 @@
    "caption": "How Easter Island's Statues Walked #shorts",
    "views": 612,
    "likes": 6,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
   },
   {
    "id": "bfrKH8xAnn8",
@@ -681,7 +760,10 @@
    "caption": "How We Found What Killed the Dinosaurs #shorts",
    "views": 0,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "private",
+   "uploadStatus": "processed",
+   "publishAt": "2027-01-23T00:00:00Z"
   },
   {
    "id": "1Sbr_wVAZs0",
@@ -690,7 +772,10 @@
    "caption": "Mammoths Were Alive When the Pyramids Were Built #shorts",
    "views": 0,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "private",
+   "uploadStatus": "processed",
+   "publishAt": "2026-12-26T00:00:00Z"
   },
   {
    "id": "mRMVg3bjenc",
@@ -699,7 +784,10 @@
    "caption": "The Library of Alexandria Didn't Burn in One Fire #shorts",
    "views": 0,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "private",
+   "uploadStatus": "processed",
+   "publishAt": "2026-12-27T00:00:00Z"
   },
   {
    "id": "qeP03CpKHf0",
@@ -708,7 +796,9 @@
    "caption": "On Venus, a Day Is Longer Than a Year #shorts",
    "views": 33,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
   },
   {
    "id": "BpOzJEqcDDA",
@@ -717,7 +807,10 @@
    "caption": "Two Lost Arctic Ships, Found After 160 Years #shorts",
    "views": 0,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "private",
+   "uploadStatus": "processed",
+   "publishAt": "2027-01-21T00:00:00Z"
   },
   {
    "id": "XiAIMjh9X8E",
@@ -726,7 +819,9 @@
    "caption": "Napoleon Wasn't Actually Short #shorts",
    "views": 0,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
   },
   {
    "id": "z8nfoNbTeck",
@@ -735,7 +830,9 @@
    "caption": "Andromeda Is Bigger in Our Sky Than the Moon #shorts",
    "views": 11,
    "likes": 1,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
   },
   {
    "id": "OMMFlo5oN_k",
@@ -744,7 +841,9 @@
    "caption": "The Bermuda Triangle, Finally Explained #shorts",
    "views": 199,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
   },
   {
    "id": "dvho_ptzH0E",
@@ -753,7 +852,9 @@
    "caption": "The Wow! Signal May Finally Have an Answer #shorts",
    "views": 22,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
   },
   {
    "id": "15pocgGreR0",
@@ -762,7 +863,9 @@
    "caption": "What If the Sun Became a Black Hole? #shorts",
    "views": 54,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
   },
   {
    "id": "FXIzg0S751k",
@@ -771,7 +874,9 @@
    "caption": "What If You Jumped Into a Hole Through the Earth? #shorts",
    "views": 35,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
   },
   {
    "id": "deY3WBpimpo",
@@ -780,7 +885,9 @@
    "caption": "The War Australia Lost to Birds #shorts",
    "views": 39,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
   },
   {
    "id": "6EED7S6SWkE",
@@ -789,7 +896,9 @@
    "caption": "Dyatlov Pass: The Most Likely Answer #shorts",
    "views": 12,
    "likes": 1,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
   },
   {
    "id": "NlbVwJ3ixPk",
@@ -798,7 +907,9 @@
    "caption": "Something Flattened 80 Million Trees, and Left No Crater #shorts",
    "views": 15,
    "likes": 1,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
   },
   {
    "id": "GWYE8RXiDmw",
@@ -807,7 +918,9 @@
    "caption": "Shackleton's Lost Ship Found 3 km Under the Ice #shorts",
    "views": 21,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
   },
   {
    "id": "ABzErZYrHbE",
@@ -816,7 +929,10 @@
    "caption": "What Really Happened on the Mary Celeste #shorts",
    "views": 0,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "private",
+   "uploadStatus": "processed",
+   "publishAt": "2027-01-20T00:00:00Z"
   },
   {
    "id": "itMI2EonLH8",
@@ -825,7 +941,9 @@
    "caption": "The King Found Under a Car Park #shorts",
    "views": 82,
    "likes": 1,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
   },
   {
    "id": "mGzyxJYtfYg",
@@ -834,7 +952,9 @@
    "caption": "Animals That Went to Space Before You Did \ud83d\ude80 #shorts",
    "views": 495,
    "likes": 6,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
   },
   {
    "id": "MGEqK6Vi128",
@@ -843,7 +963,9 @@
    "caption": "A Day on Earth Used to Be Under 19 Hours #shorts",
    "views": 140,
    "likes": 2,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
   },
   {
    "id": "C8fP0s_DouY",
@@ -852,7 +974,9 @@
    "caption": "The Last Blockbuster on Earth #shorts",
    "views": 4,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
   },
   {
    "id": "gWzr0KzYKwM",
@@ -861,7 +985,9 @@
    "caption": "The Emptiest Place in the Universe #shorts",
    "views": 5,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
   },
   {
    "id": "CWgKljuUTIU",
@@ -870,7 +996,9 @@
    "caption": "The Bloop: The Ocean Sound Nobody Could Explain #shorts",
    "views": 443,
    "likes": 10,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
   },
   {
    "id": "AWIHb-2DGjQ",
@@ -879,7 +1007,9 @@
    "caption": "The Mary Celeste's Most Famous Detail Is Fake #shorts",
    "views": 176,
    "likes": 2,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
   },
   {
    "id": "QH_poGijYPQ",
@@ -888,7 +1018,9 @@
    "caption": "Blockbuster's $800 Million Late Fee Machine #shorts",
    "views": 17,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
   },
   {
    "id": "4PlKu9KcNb4",
@@ -897,7 +1029,9 @@
    "caption": "Europe's Oldest Mummy Was Murdered #shorts",
    "views": 288,
    "likes": 3,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
   },
   {
    "id": "KwanBtA3fP4",
@@ -906,7 +1040,9 @@
    "caption": "What If the Sun Vanished? #shorts",
    "views": 599,
    "likes": 11,
-   "comments": 2
+   "comments": 2,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
   },
   {
    "id": "JLL8Tx4CTXw",
@@ -915,7 +1051,9 @@
    "caption": "How Nokia Went From #1 to Selling Its Phones #shorts",
    "views": 115,
    "likes": 1,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
   },
   {
    "id": "tnnFbAMjbMI",
@@ -924,7 +1062,9 @@
    "caption": "The 25-Metre Wave Scientists Said Couldn't Exist #shorts",
    "views": 315,
    "likes": 5,
-   "comments": 2
+   "comments": 2,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
   },
   {
    "id": "foT-BJ-dSwU",
@@ -933,7 +1073,9 @@
    "caption": "The Halifax Explosion: 6 December 1917 #shorts",
    "views": 38,
    "likes": 1,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
   },
   {
    "id": "0DTWnMguVxg",
@@ -942,7 +1084,9 @@
    "caption": "If Earth Stopped Spinning, the Oceans Would Move #shorts",
    "views": 199,
    "likes": 6,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
   },
   {
    "id": "d6LFUq7fy-I",
@@ -951,7 +1095,9 @@
    "caption": "The Zodiac Code Nobody Could Crack for 51 Years #shorts",
    "views": 51,
    "likes": 1,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
   },
   {
    "id": "4d30X2dvPvc",
@@ -960,7 +1106,9 @@
    "caption": "Why You Wouldn't Survive a Day in Ancient Rome #shorts",
    "views": 1341,
    "likes": 13,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
   },
   {
    "id": "rVXhzK69VFA",
@@ -969,7 +1117,9 @@
    "caption": "Could You Carry a Roman Legionary's Kit? #shorts",
    "views": 176,
    "likes": 3,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
   },
   {
    "id": "RVEK-RedUqY",
@@ -978,39 +1128,14 @@
    "caption": "Why This Antarctic Glacier Looks Like It's Bleeding #shorts",
    "views": 89,
    "likes": 2,
-   "comments": 0
-  },
-  {
-   "id": "1QaJOkEcwjI",
-   "short": null,
-   "when": "2026-12-04T00:08:16Z",
-   "caption": "The Ghost Ship Found 154 Years Ago Today #shorts",
-   "views": 268,
-   "likes": 6,
-   "comments": 0
-  },
-  {
-   "id": "rLkJymG4Eo0",
-   "short": null,
-   "when": "2026-12-03T19:05:41Z",
-   "caption": "Mary Celeste: The Crew That Vanished at Sea",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "ITXtlYtzamo",
-   "short": null,
-   "when": "2026-12-03T08:00:37Z",
-   "caption": "What If Gravity Switched Off for 5 Seconds? #shorts",
-   "views": 197,
-   "likes": 5,
-   "comments": 0
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
   }
  ],
  "instagram_followers": 2,
  "facebook_followers": 22,
- "instagram_insights_error": "{'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'Af4vHx5q_Pj0Cr6FGwLolO6'}",
+ "instagram_insights_error": "{'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'A06O3wWulTxBfnv-cbnwYNP'}",
  "facebook_posts": [
   {
    "id": "1468225873041192_122114724213568345",
