@@ -2,6 +2,7 @@
 """Give finished playlist Shorts to Facebook ahead of time; Facebook then posts them itself, even if every clock here stands still.
 Each one is written to state/posted.json, so publish.py leaves its slot alone.
 Usage: fb_schedule.py book [how many] [id ...]   next playlist Shorts, or only the given ids. Meta allows 30 reels a day by API: stay at 25.
+       fb_schedule.py book ID=VIDEOID ...        already sent, but the answer got lost: ask Facebook again and write it down
        fb_schedule.py check                      did the ones that were due really go out?
 Env: META_PAGE_TOKEN FB_PAGE_ID"""
 import os, sys, time
@@ -13,7 +14,12 @@ import publish as PB
 SRC = 'facebook-schedule'
 
 def book(limit, only):
-    P = load_posted(); have = PB.assets(); t = now(); done = 0
+    P = load_posted()
+    for x in [x for x in only if '=' in x]:
+        fid, vid = x.split('='); PF.fb_confirm(vid, os.environ['META_PAGE_TOKEN'], series_slot(fid))
+        P['facebook'][fid] = {'when': iso(series_slot(fid)), 'postId': vid, 'src': SRC}; save_posted(P); print(f'{fid}: confirmed, {iso(series_slot(fid))} -> {vid}')
+    if any('=' in x for x in only): return 0
+    have = PB.assets(); t = now(); done = 0
     todo = [f for f in (only or [i for i in spec_ids() if is_series(i)]) if f not in P['facebook']]
     for fid in sorted(todo, key=series_slot):
         slot = series_slot(fid)

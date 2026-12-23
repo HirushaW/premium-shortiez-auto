@@ -26,11 +26,7 @@ def fb_reel(page_id, token, mp4, description, title='', at=None):
         d.update(video_state='SCHEDULED', scheduled_publish_time=int(at.timestamp()))
         try: _chk(requests.post(f'{G}/{page_id}/video_reels', timeout=120, data=d))
         except (requests.Timeout, requests.ConnectionError): print('no clear answer, looking whether it is scheduled')
-        for _ in range(12):  # only a time that Facebook itself reports back counts
-            v = fb_video(vid, token); t = v.get('scheduled_publish_time')
-            if t and abs(_when(t) - at.timestamp()) < 90: return vid
-            time.sleep(10)
-        raise RuntimeError(f'facebook did not confirm the time of {vid}: {json.dumps(v)[:300]}')
+        fb_confirm(vid, token, at); return vid
     _chk(requests.post(f'{G}/{page_id}/video_reels', timeout=120, data=d))
     for _ in range(20):  # wait until Facebook says the reel is live
         st = _chk(requests.get(f'{G}/{vid}', params={'fields': 'status', 'access_token': token}, timeout=60)).get('status', {})
@@ -47,6 +43,18 @@ def _when(t):
 
 def fb_video(vid, token):
     return _chk(requests.get(f'{G}/{vid}', params={'fields': 'id,status,published,scheduled_publish_time,permalink_url', 'access_token': token}, timeout=60))
+
+
+def fb_confirm(vid, token, at):
+    """Only a time that Facebook itself reports back counts. Right after sending, it can still say that the video does not exist."""
+    last = ''
+    for _ in range(18):
+        try:
+            v = fb_video(vid, token); last = json.dumps(v); t = v.get('scheduled_publish_time')
+            if t and abs(_when(t) - at.timestamp()) < 90: return
+        except (RuntimeError, requests.RequestException) as e: last = str(e).replace(token, '***')
+        time.sleep(10)
+    raise RuntimeError(f'facebook did not confirm the time of {vid}: {last[:300]}')
 
 
 def fb_page_comments(page_id, token, since_ts):
