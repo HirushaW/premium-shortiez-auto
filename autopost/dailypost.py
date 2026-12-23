@@ -127,4 +127,4 @@ if __name__ == '__main__':
     else:
         last = max(S.items(), key=lambda x: x[1]['when'], default=None)
         print(f'daily posts at {SLOTS["posts"]["times_utc"]} UTC, posted={len(S)}, waiting={len(waiting(S))}', waiting(S), '| last:', last)
-        D = dated(S); print(f'with a fixed slot: {len(D)}' + (f', next {D[0][1]} at {D[0][0]}, last {D[-1][1]} at {D[-1][0]}' if D else ''))
+        D = dated(S); print(f'with a fixed slot: {len(D)}' + (', next ' + ', '.join(f'{i} at {w}' for w, i in D[:3]) + f', last {D[-1][1]} at {D[-1][0]}' if D else ''))
