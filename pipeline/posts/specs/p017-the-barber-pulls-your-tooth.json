@@ -1,0 +1,54 @@
+{
+ "id": "p017-the-barber-pulls-your-tooth",
+ "kind": "quiz",
+ "when": "2026-12-28T17:00Z",
+ "series": "You in the Brutal Past",
+ "look": "clay",
+ "from": "s511-the-barber-pulls-your-tooth",
+ "why": "Matches You in the Brutal Past, whose Short goes out on 2026-12-28",
+ "cap": "Why is a barber's pole red and white?\n\nIn the Middle Ages your barber cut your hair, pulled your teeth, set your bones and drained your blood. In London some put bowls of blood in the window as an advert, until the city banned it.\n\nWould you have sat in that chair?\n\nPart of our series You in the Brutal Past.\n\n#history #barber #medieval #didyouknow",
+ "src": "Sources: Young, The Annals of the Barber-Surgeons of London (City order, about 1307); History.com, why barber poles are red, white and blue; Hektoen International. The meaning of the stripes is the traditional explanation.",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s511-6",
+   "head": [
+    "Why red",
+    "and white?"
+   ],
+   "say": "The barber's pole is a leftover from another job he used to do. *What was it?* Swipe.",
+   "alt": "A clay barber pole with a red stripe on white and gold caps."
+  },
+  {
+   "layout": "art",
+   "art": "s511-2",
+   "head": [
+    "He pulled teeth"
+   ],
+   "say": "An iron tool and a strong pair of hands. *Nothing for the pain*.",
+   "alt": "A clay face with an open mouth and missing teeth, next to iron pliers."
+  },
+  {
+   "layout": "art",
+   "art": "s511-3",
+   "head": [
+    "He took blood"
+   ],
+   "say": "You squeezed a *pole* so your veins stood out. The blood went into a bowl.",
+   "alt": "A clay arm holding a pole above a yellow bowl on a wooden table."
+  },
+  {
+   "layout": "art",
+   "art": "s511-7",
+   "head": [
+    "That is the pole"
+   ],
+   "say": "As the story goes: *red* for the blood, *white* for the bandages. It is still outside the shop today.",
+   "alt": "A clay barber and a worried customer beside a striped pole.",
+   "choice": [
+    "I knew",
+    "Just a trim!"
+   ]
+  }
+ ]
+}

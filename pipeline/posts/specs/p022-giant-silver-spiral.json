@@ -1,0 +1,54 @@
+{
+ "id": "p022-giant-silver-spiral",
+ "kind": "quiz",
+ "when": "2026-12-31T04:00Z",
+ "series": "Deep Sea + Signals",
+ "look": "deep",
+ "from": "s519-giant-silver-spiral",
+ "why": "Matches Deep Sea + Signals, whose Short goes out on 2026-12-31",
+ "cap": "How long is this animal? Take a guess before you swipe.\n\nA robot submarine met it 600 metres down off Western Australia in 2020. It is a siphonophore, a chain of tiny clones that work together as one hunter. Nobody has formally measured it, so the lengths are estimates.\n\nWhat was your guess?\n\nPart of our series Deep Sea + Signals.\n\n#deepsea #ocean #siphonophore #animals",
+ "src": "Sources: Schmidt Ocean Institute / Western Australian Museum, Ningaloo Canyons expedition 2020; Smithsonian Magazine; The Guardian. The lengths are estimates: the animal has not been formally measured.",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s519-0",
+   "head": [
+    "How long",
+    "is this animal?"
+   ],
+   "say": "A bus? A blue whale? Longer? *Guess*, then swipe.",
+   "alt": "A giant glowing spiral in the deep sea, with a small robot submarine shining a light on it."
+  },
+  {
+   "layout": "art",
+   "art": "s519-3",
+   "head": [
+    "45 metres"
+   ],
+   "say": "That is only the *outer ring*. It is already longer than a blue whale.",
+   "alt": "A glowing string with a measuring line above it."
+  },
+  {
+   "layout": "art",
+   "art": "s519-4",
+   "head": [
+    "Not one body"
+   ],
+   "say": "It is a chain of tiny *clones*. Some only feed, some only swim, some only breed.",
+   "alt": "A glowing chain of small blue, pink and yellow animals joined together."
+  },
+  {
+   "layout": "art",
+   "art": "s519-6",
+   "head": [
+    "It is a trap"
+   ],
+   "say": "It hangs out a curtain of *stinging threads* and waits. One guess for the full length: 120 metres.",
+   "alt": "A glowing ring with a curtain of threads and small fish swimming into it.",
+   "choice": [
+    "Beautiful",
+    "Terrifying"
+   ]
+  }
+ ]
+}

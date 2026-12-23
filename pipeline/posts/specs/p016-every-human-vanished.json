@@ -1,0 +1,62 @@
+{
+ "id": "p016-every-human-vanished",
+ "kind": "story",
+ "when": "2026-12-28T04:00Z",
+ "series": "What If",
+ "look": "tiny",
+ "from": "s510-every-human-vanished",
+ "why": "Matches What If, whose Short goes out on 2026-12-28",
+ "cap": "If every human vanished right now, how long would New York last?\n\nThe power goes first. Then the pumps stop, and the subway starts to fill with water. These are estimates by scientists and writers who worked it out step by step.\n\nWhich part surprised you most?\n\nPart of our series What If.\n\n#whatif #newyork #nature #science",
+ "src": "Sources: Scientific American, An Earth Without People (interview with Alan Weisman); Discover, Earth Without People; Popular Science, what would happen if humans disappeared. Times are estimates. Models are simplified and not to scale.",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s510-0",
+   "head": [
+    "Every human",
+    "vanishes"
+   ],
+   "alt": "A tiny model of a busy city with a crowd of people in the streets."
+  },
+  {
+   "layout": "art",
+   "art": "s510-2",
+   "head": [
+    "2 days"
+   ],
+   "say": "Nobody runs the pumps. The *New York subway* starts filling with water.",
+   "alt": "A cut-open model of a city street with a subway train standing in water."
+  },
+  {
+   "layout": "art",
+   "art": "s510-4",
+   "head": [
+    "10 years"
+   ],
+   "say": "Windows crack, and *young trees* push up through the road.",
+   "alt": "Tall model towers with trees growing out of the street."
+  },
+  {
+   "layout": "art",
+   "art": "s510-5",
+   "head": [
+    "50 years"
+   ],
+   "say": "The parks are forests. *Deer* move in. So do the coyotes.",
+   "alt": "Two deer in a green forest in front of overgrown towers."
+  },
+  {
+   "layout": "art",
+   "art": "s510-7",
+   "head": [
+    "100,000 years"
+   ],
+   "say": "What is left of us? Some of our *plastic* could still be here.",
+   "alt": "A plastic bottle lying in a green forest.",
+   "choice": [
+    "Sad",
+    "Peaceful"
+   ]
+  }
+ ]
+}

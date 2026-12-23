@@ -1,0 +1,62 @@
+{
+ "id": "p038-vampire-graves",
+ "kind": "versus",
+ "when": "2027-01-08T04:00Z",
+ "series": "Where Myths Come From",
+ "look": "folk",
+ "from": "s545-vampire-graves",
+ "why": "Matches Where Myths Come From, whose Short goes out on 2027-01-08",
+ "cap": "She was buried with a blade across her neck, in case she sat up.\n\nPoland, about 400 years ago. People were afraid of vampires, and they thought they had proof. Here is what they saw in the graves, and what it really was.\n\nWould you have been scared?\n\nPart of our series Where Myths Come From.\n\n#vampire #history #folklore #archaeology",
+ "src": "Sources: Smithsonian Magazine and NBC News, 2024 (grave at Pień, Poland); National Geographic, The Bloody Truth About Vampires (decomposition; Mercy Brown, 1892).",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s545-0",
+   "head": [
+    "Buried with",
+    "a blade"
+   ],
+   "alt": "A folk art skeleton with a curved blade across its neck."
+  },
+  {
+   "layout": "art",
+   "art": "s545-1",
+   "head": [
+    "Just in case"
+   ],
+   "say": "She also had a *padlock on her toe*. If she sat up, the blade would stop her.",
+   "alt": "The bones of a foot with a padlock on the big toe."
+  },
+  {
+   "layout": "art",
+   "art": "s545-2",
+   "head": [
+    "The legend"
+   ],
+   "say": "Long nails, long teeth and blood around the mouth. *Proof of a vampire!*",
+   "alt": "A pale vampire in a black and red cloak in front of the moon."
+  },
+  {
+   "layout": "art",
+   "art": "s545-4",
+   "head": [
+    "The truth"
+   ],
+   "say": "After death the skin *shrinks back*. So nails and teeth only look longer.",
+   "alt": "A drawing of a finger with arrows that show the skin pulling back."
+  },
+  {
+   "layout": "art",
+   "art": "s545-7",
+   "head": [
+    "The real killer"
+   ],
+   "say": "*Tuberculosis* took one person in a house, then the next. There never was a vampire, only germs and fear.",
+   "alt": "A group of frightened villagers at night.",
+   "choice": [
+    "Scared",
+    "Curious"
+   ]
+  }
+ ]
+}

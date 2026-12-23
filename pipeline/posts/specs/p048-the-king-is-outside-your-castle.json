@@ -1,0 +1,54 @@
+{
+ "id": "p048-the-king-is-outside-your-castle",
+ "kind": "quiz",
+ "when": "2027-01-13T04:00Z",
+ "series": "You in the Brutal Past",
+ "look": "clay",
+ "from": "s559-the-king-is-outside-your-castle",
+ "why": "Matches You in the Brutal Past, whose Short goes out on 2027-01-13",
+ "cap": "In 1215 King John ordered 40 fat pigs. Not for dinner.\n\nRebels were holding Rochester Castle in England, and his stone-throwing machines had not beaten them. The letter asking for the pigs still survives in the records.\n\nDid you guess what they were for?\n\nPart of our series You in the Brutal Past.\n\n#history #castle #medieval #england",
+ "src": "Sources: English Heritage, History of Rochester Castle; The Magna Carta Project (King John's order for forty pigs, November 1215).",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s559-5",
+   "head": [
+    "Why does the king",
+    "need 40 fat pigs?"
+   ],
+   "say": "England, 1215. He is outside a castle that will not give up. *Any idea?* Swipe.",
+   "alt": "A crowd of pink clay pigs in front of a castle."
+  },
+  {
+   "layout": "art",
+   "art": "s559-4",
+   "head": [
+    "First, a tunnel"
+   ],
+   "say": "His men dug *under the tower* and held it up with wooden posts.",
+   "alt": "A clay miner digging a tunnel below the castle wall."
+  },
+  {
+   "layout": "art",
+   "art": "s559-6",
+   "head": [
+    "Then, the fat"
+   ],
+   "say": "They burned the *pig fat*. The posts caught fire and the corner of the tower fell down.",
+   "alt": "Fires burning between the wooden posts under the castle."
+  },
+  {
+   "layout": "art",
+   "art": "s559-3",
+   "head": [
+    "Inside"
+   ],
+   "say": "The rebels ate their *horses* and drank water. After about two months they gave up.",
+   "alt": "A tired clay soldier with a cup of water.",
+   "choice": [
+    "Clever king",
+    "Poor pigs"
+   ]
+  }
+ ]
+}

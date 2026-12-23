@@ -1,0 +1,62 @@
+{
+ "id": "p028-what-if-the-sahara-turned-green",
+ "kind": "story",
+ "when": "2027-01-03T04:00Z",
+ "series": "What If",
+ "look": "tiny",
+ "from": "s528-what-if-the-sahara-turned-green",
+ "why": "Matches What If, whose Short goes out on 2027-01-03",
+ "cap": "The Sahara was green once. It could happen again.\n\nThe Earth wobbles, and the rain belt moves with it, about every 20,000 years. The last time, people painted the animals they saw on the rocks. But a green Sahara has a catch, on the other side of the ocean.\n\nWould you visit a green Sahara?\n\nPart of our series What If.\n\n#sahara #whatif #nature #africa",
+ "src": "Sources: Nature Education, Green Sahara: African Humid Periods; Smithsonian Magazine; NASA Science (Sahara dust and the Amazon).",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s528-0",
+   "head": [
+    "What if the",
+    "Sahara was green?"
+   ],
+   "alt": "A model desert that is half sand and half grass with palm trees and a camel."
+  },
+  {
+   "layout": "art",
+   "art": "s528-3",
+   "head": [
+    "They come back"
+   ],
+   "say": "Grass, then trees. *Elephants*, giraffes and hippos move in.",
+   "alt": "A model elephant, giraffe and hippo on green grass."
+  },
+  {
+   "layout": "art",
+   "art": "s528-4",
+   "head": [
+    "The catch"
+   ],
+   "say": "Sahara dust feeds the *Amazon*: more than 27 million tons of it a year. No dust, less fertiliser.",
+   "alt": "A map with dust blowing from Africa to South America."
+  },
+  {
+   "layout": "art",
+   "art": "s528-6",
+   "head": [
+    "It was real"
+   ],
+   "say": "*9,000 years ago* the Sahara was green. People painted the animals on the rocks.",
+   "alt": "Red animals painted on a rock wall, with two people looking at them."
+  },
+  {
+   "layout": "art",
+   "art": "s528-7",
+   "head": [
+    "Next time?"
+   ],
+   "say": "The Earth wobbles, and the rain moves. About every *20,000 years*.",
+   "alt": "A model globe with a line through it that shows how it wobbles.",
+   "choice": [
+    "I would go",
+    "I like sand"
+   ]
+  }
+ ]
+}

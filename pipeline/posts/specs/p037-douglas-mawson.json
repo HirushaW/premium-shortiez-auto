@@ -1,0 +1,62 @@
+{
+ "id": "p037-douglas-mawson",
+ "kind": "story",
+ "when": "2027-01-07T17:00Z",
+ "series": "One True Story",
+ "look": "oil",
+ "from": "s542-douglas-mawson",
+ "why": "Matches One True Story, whose Short goes out on 2027-01-07",
+ "cap": "The skin came off the soles of his feet. So he tied it back on and kept walking.\n\nAntarctica, 1912. Douglas Mawson lost both his friends, his tent and almost all his food, and walked the last 160 kilometres alone.\n\nCould you have kept going?\n\nPart of our series One True Story.\n\n#truestory #antarctica #survival #history",
+ "src": "Sources: Smithsonian Magazine, The Most Terrible Polar Exploration Ever; Australian Antarctic Program, Home of the Blizzard; Mawson's Huts Foundation.",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s542-0",
+   "head": [
+    "He kept",
+    "walking"
+   ],
+   "alt": "Oil painting of an explorer in the snow with his foot tied up in rope."
+  },
+  {
+   "layout": "art",
+   "art": "s542-2",
+   "head": [
+    "December 1912"
+   ],
+   "say": "One man falls into a crack in the ice, with the best dogs, the tent and *almost all the food*.",
+   "alt": "Two dogs and a tent falling into a deep blue crack in the ice."
+  },
+  {
+   "layout": "art",
+   "art": "s542-4",
+   "head": [
+    "Alone"
+   ],
+   "say": "His second friend dies. Mawson cuts the sledge in half and pulls it himself, *160 km from anyone*.",
+   "alt": "The explorer with a knife and half a sledge."
+  },
+  {
+   "layout": "art",
+   "art": "s542-5",
+   "head": [
+    "On a rope"
+   ],
+   "say": "Then he falls in too. He climbs up, slips back, and *climbs again*.",
+   "alt": "The explorer hanging from a rope in a crack in the ice."
+  },
+  {
+   "layout": "art",
+   "art": "s542-6",
+   "head": [
+    "Hours too late"
+   ],
+   "say": "He reaches the hut. His ship left *a few hours before*. Six men had stayed to look for him.",
+   "alt": "The explorer watches a ship sail away at sunset.",
+   "choice": [
+    "Keep going",
+    "I would stop"
+   ]
+  }
+ ]
+}

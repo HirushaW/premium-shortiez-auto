@@ -1,0 +1,54 @@
+{
+ "id": "p014-dragon-with-a-real-skull",
+ "kind": "quiz",
+ "when": "2026-12-27T04:00Z",
+ "series": "Where Myths Come From",
+ "look": "folk",
+ "from": "s509-dragon-with-a-real-skull",
+ "why": "Matches Where Myths Come From, whose Short goes out on 2026-12-27",
+ "cap": "A dragon statue in Austria has the head of a real animal. Which one?\n\nThe dragon of Klagenfurt was carved around 1590. Its head was modelled on a giant skull found in a gravel pit about 250 years earlier. Everyone was sure they had found the dragon.\n\nDid you guess right?\n\nPart of our series Where Myths Come From.\n\n#dragon #mythology #austria #iceage",
+ "src": "Sources: University of Klagenfurt, The Klagenfurt Lindwurm; Atlas Obscura, Lindwurmbrunnen; Google Arts and Culture, Woolly rhinoceros skull.",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s509-0",
+   "head": [
+    "Whose skull",
+    "is this dragon?"
+   ],
+   "say": "This dragon was carved with the head of a *real animal*. Which one? Swipe for the answer.",
+   "alt": "A green folk art dragon with red wings."
+  },
+  {
+   "layout": "art",
+   "art": "s509-3",
+   "head": [
+    "Clue 1"
+   ],
+   "say": "Around 1335 workers found a *giant skull* in a gravel pit. Nobody knew any animal like that.",
+   "alt": "Two workers with pickaxes beside a huge skull in the ground."
+  },
+  {
+   "layout": "art",
+   "art": "s509-5",
+   "head": [
+    "Clue 2"
+   ],
+   "say": "So it had to be the dragon. When the town carved its statue, the skull was the *model for the head*.",
+   "alt": "A grey stone dragon with the giant skull shown in a circle next to it."
+  },
+  {
+   "layout": "art",
+   "art": "s509-6",
+   "head": [
+    "A woolly rhino"
+   ],
+   "say": "It came from the *ice age*. The stone dragon still stands in Klagenfurt today, with the head of a rhino.",
+   "alt": "A brown woolly rhinoceros walking through snow.",
+   "choice": [
+    "I got it",
+    "No idea"
+   ]
+  }
+ ]
+}

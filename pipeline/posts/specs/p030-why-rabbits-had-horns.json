@@ -1,0 +1,62 @@
+{
+ "id": "p030-why-rabbits-had-horns",
+ "kind": "versus",
+ "when": "2027-01-04T04:00Z",
+ "series": "Where Myths Come From",
+ "look": "folk",
+ "from": "s533-why-rabbits-had-horns",
+ "why": "Matches Where Myths Come From, whose Short goes out on 2027-01-04",
+ "cap": "The rabbit with horns was real. But not the way you think.\n\nThe one on American walls is a joke by two brothers in Wyoming. The older drawings may show something sadder: a sick rabbit. Its virus later helped scientists understand how some viruses cause cancer.\n\nHad you heard of the jackalope?\n\nPart of our series Where Myths Come From.\n\n#jackalope #mythology #animals #science",
+ "src": "Sources: Wikipedia, Jackalope and Shope papilloma virus; Smithsonian, World's scariest rabbit; Live Science, Are jackalopes real?",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s533-0",
+   "head": [
+    "A rabbit",
+    "with horns"
+   ],
+   "alt": "A folk art rabbit with small antlers in a frame of flowers."
+  },
+  {
+   "layout": "art",
+   "art": "s533-2",
+   "head": [
+    "The joke"
+   ],
+   "say": "1930s, Wyoming. Two brothers put *antlers* on a stuffed hare. A hotel paid ten dollars.",
+   "alt": "Two men in hats behind a stuffed hare."
+  },
+  {
+   "layout": "art",
+   "art": "s533-3",
+   "head": [
+    "It spread"
+   ],
+   "say": "Soon there were *jackalopes on walls* all over America.",
+   "alt": "Five stuffed rabbits with antlers on wall plates."
+  },
+  {
+   "layout": "art",
+   "art": "s533-6",
+   "head": [
+    "The truth"
+   ],
+   "say": "A *virus* makes hard, dark spikes grow out of a real rabbit's face. It is not a horn at all.",
+   "alt": "A sad grey rabbit with dark spikes on its face."
+  },
+  {
+   "layout": "art",
+   "art": "s533-5",
+   "head": [
+    "1933"
+   ],
+   "say": "A scientist, *Richard Shope*, found the virus. It helped show how some viruses cause cancer.",
+   "alt": "A scientist in a lab with bottles and a rabbit with spikes.",
+   "choice": [
+    "Heard of it",
+    "New to me"
+   ]
+  }
+ ]
+}

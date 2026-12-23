@@ -1,0 +1,36 @@
+{
+ "id": "p040-what-if-earth-had-two-moons",
+ "kind": "number",
+ "when": "2027-01-09T04:00Z",
+ "series": "What If",
+ "look": "tiny",
+ "from": "s546-what-if-earth-had-two-moons",
+ "why": "Matches What If, whose Short goes out on 2027-01-09",
+ "cap": "Four times as bright. That is how a second moon would light up the night.\n\nPut a moon like ours half as far away and it looks twice as wide. You could read outside at midnight. The tides would be the bad part: the close moon pulls on the sea eight times harder.\n\nOne moon or two?\n\nPart of our series What If.\n\n#moon #whatif #space #astronomy",
+ "src": "Sources: Neil F. Comins, What If the Earth Had Two Moons? (2010); Discover Magazine; Universe Today. Tide and brightness figures worked out for a moon like ours at half the distance.",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s546-2",
+   "head": [
+    "4x as bright"
+   ],
+   "say": "A second moon, half as far away. When both are full you could *read a book at midnight*.",
+   "alt": "A tiny model man reading on a park bench at night under two big moons.",
+   "size": 180
+  },
+  {
+   "layout": "art",
+   "art": "s546-3",
+   "head": [
+    "But the tide"
+   ],
+   "say": "It pulls on the sea *eight times harder*. High tide now runs right through the city.",
+   "alt": "Model towers and palm trees standing in flood water at night.",
+   "choice": [
+    "One moon",
+    "Two moons"
+   ]
+  }
+ ]
+}

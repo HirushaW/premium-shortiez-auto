@@ -1,0 +1,62 @@
+{
+ "id": "p043-anglerfish-husband",
+ "kind": "story",
+ "when": "2027-01-10T17:00Z",
+ "series": "Deep Sea + Signals",
+ "look": "deep",
+ "from": "s549-anglerfish-husband",
+ "why": "Matches Deep Sea + Signals, whose Short goes out on 2027-01-10",
+ "cap": "That small lump on her belly is her husband.\n\nDeep-sea anglerfish may meet a partner only once in their lives. In some kinds the male bites on and never lets go, until even their blood is joined.\n\nTrue love or a horror film?\n\nPart of our series Deep Sea + Signals.\n\n#anglerfish #deepsea #ocean #weirdanimals",
+ "src": "Sources: University of Washington News, 2020; Swann, Holland, Petersen, Pietsch and Boehm, Science, 2020 (attachment and lost immune genes; size figures are the most extreme species).",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s549-0",
+   "head": [
+    "That lump?",
+    "Her husband"
+   ],
+   "alt": "Glowing drawing of an anglerfish. A pink circle marks a tiny fish attached to her belly."
+  },
+  {
+   "layout": "art",
+   "art": "s549-3",
+   "head": [
+    "He is tiny"
+   ],
+   "say": "In the most extreme kind she is *60 times longer* and half a million times heavier.",
+   "alt": "The big anglerfish with a tiny male beside her for size."
+  },
+  {
+   "layout": "art",
+   "art": "s549-4",
+   "head": [
+    "He bites"
+   ],
+   "say": "He smells her, finds her light and *never lets go*.",
+   "alt": "The tiny male holding on to the belly of the anglerfish."
+  },
+  {
+   "layout": "art",
+   "art": "s549-5",
+   "head": [
+    "They join"
+   ],
+   "say": "His skin grows into hers. Then their *blood joins*. He never eats by himself again.",
+   "alt": "Close-up of the male fish joined to her body by red blood vessels."
+  },
+  {
+   "layout": "art",
+   "art": "s549-6",
+   "head": [
+    "The mystery"
+   ],
+   "say": "Her body should attack him, but these fish gave up *parts of their immune system*. How do they stay healthy? Nobody knows yet.",
+   "alt": "The male in the middle of a ring of immune cells.",
+   "choice": [
+    "True love",
+    "Horror film"
+   ]
+  }
+ ]
+}

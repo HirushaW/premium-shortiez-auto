@@ -1,0 +1,61 @@
+{
+ "id": "p047-vajont-dam",
+ "kind": "story",
+ "when": "2027-01-12T17:00Z",
+ "series": "Disasters, Solved",
+ "look": "wood",
+ "from": "s556-vajont-dam",
+ "why": "Matches Disasters, Solved, whose Short goes out on 2027-01-12",
+ "cap": "The dam did not break. It is still standing. But 2,000 people died below it.\n\nNorthern Italy, 9 October 1963. People had warned about the mountain next to the lake. They even called it the walking mountain.\n\nHad you heard this story?\n\nPart of our series Disasters, Solved.\n\n#history #italy #vajont #engineering",
+ "src": "Sources: ASDSO Lessons Learned (damfailures.org); Scientific American; Italian Civil Protection Department. 9 October 1963.",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s556-0",
+   "head": [
+    "The dam held"
+   ],
+   "alt": "Woodblock print of a tall dam with a huge wave pouring over it above a small town."
+  },
+  {
+   "layout": "art",
+   "art": "s556-1",
+   "head": [
+    "The walking mountain"
+   ],
+   "say": "That is what people called the slope *next to the lake*.",
+   "alt": "A mountain slope with trees beside a lake and a dam."
+  },
+  {
+   "layout": "art",
+   "art": "s556-2",
+   "head": [
+    "She warned them"
+   ],
+   "say": "A reporter wrote about the danger. She was *taken to court*.",
+   "alt": "A worried woman at a typewriter."
+  },
+  {
+   "layout": "art",
+   "art": "s556-4",
+   "head": [
+    "45 seconds"
+   ],
+   "say": "One whole side of the mountain fell *into the lake*. The wave jumped 100 metres over the dam.",
+   "alt": "A mountainside sliding into a lake at night."
+  },
+  {
+   "layout": "art",
+   "art": "s556-7",
+   "head": [
+    "They had said so"
+   ],
+   "say": "The dam was built well. *The mountain was the mistake.*",
+   "alt": "Three people from the valley in front of the mountain.",
+   "choice": [
+    "I knew it",
+    "First time"
+   ]
+  }
+ ]
+}

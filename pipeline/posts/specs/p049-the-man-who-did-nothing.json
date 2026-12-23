@@ -1,0 +1,61 @@
+{
+ "id": "p049-the-man-who-did-nothing",
+ "kind": "story",
+ "when": "2027-01-13T17:00Z",
+ "series": "One True Story",
+ "look": "oil",
+ "from": "s560-the-man-who-did-nothing",
+ "why": "Matches One True Story, whose Short goes out on 2027-01-13",
+ "cap": "The screen said missiles were coming. One man had to decide if it was true.\n\nSeptember 1983, a secret bunker near Moscow. Stanislav Petrov had minutes, a siren and a computer that was very sure. He trusted his doubt instead.\n\nWhat would you have done?\n\nPart of our series One True Story.\n\n#truestory #history #coldwar #hero",
+ "src": "Sources: APS News, This Month in Physics History (September 26, 1983); NPR; Arms Control Association; Wikipedia on the 1983 false alarm.",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s560-0",
+   "head": [
+    "Is it true?"
+   ],
+   "alt": "Oil painting of an officer in a green cap in front of a red map with glowing lines."
+  },
+  {
+   "layout": "art",
+   "art": "s560-2",
+   "head": [
+    "Five missiles"
+   ],
+   "say": "The computer says *America has launched*. His orders are simple: report it.",
+   "alt": "A red wall map with a glowing line, above rows of coloured lights."
+  },
+  {
+   "layout": "art",
+   "art": "s560-4",
+   "head": [
+    "Something is wrong"
+   ],
+   "say": "Who starts a war with *only five*? And the radar on the ground sees nothing.",
+   "alt": "A green radar screen with nothing on it."
+  },
+  {
+   "layout": "art",
+   "art": "s560-5",
+   "head": [
+    "He picks up"
+   ],
+   "say": "He says it is *a false alarm*. Then he waits, and nothing falls.",
+   "alt": "The officer speaking into a red telephone."
+  },
+  {
+   "layout": "art",
+   "art": "s560-7",
+   "head": [
+    "It was sunlight"
+   ],
+   "say": "Shining on the tops of clouds. And he got told off for *not filling in the logbook*.",
+   "alt": "An older officer telling him off.",
+   "choice": [
+    "Trust the screen",
+    "Trust him"
+   ]
+  }
+ ]
+}

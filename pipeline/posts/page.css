@@ -26,3 +26,33 @@ section>canvas{position:absolute;inset:0}
 .mark img{width:50px;height:50px;border-radius:50%}
 .mark em{margin-left:auto;font-style:normal;color:#FFC23C}
 .mark em::after{content:"";display:inline-block;width:34px;height:22px;margin-left:12px;background:#FFC23C;clip-path:polygon(0 36%,58% 36%,58% 0,100% 50%,58% 100%,58% 64%,0 64%)}
+
+/* layout "art": the six looks of the animated playlists */
+.big{text-align:center;line-height:.98;text-transform:uppercase;font-family:"Rozha One"}
+.big span{display:block;white-space:nowrap;paint-order:stroke fill;-webkit-text-stroke:14px var(--edge);color:var(--c1);text-shadow:0 8px 0 var(--edge),0 14px 26px rgba(0,0,0,.45)}
+.big span:nth-child(2){color:var(--c2)}
+.big span:nth-child(3){color:var(--c1)}
+.series{text-align:center;font-size:34px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--c1)!important;text-shadow:0 2px 3px var(--edge),0 0 12px var(--edge),0 0 22px var(--edge)}
+.panel{font-size:47px;line-height:1.17;padding:26px 38px 30px;color:var(--ink)!important;background:var(--bg);border:4px solid var(--line);border-radius:var(--r)}
+.panel b{color:var(--b)}
+.pick{white-space:nowrap;font:52px/1.05 "Rozha One";padding:22px 20px 24px 104px;color:#fff!important;border-radius:var(--r);border:4px solid var(--line);background:var(--pa)}
+.pick.pb{background:var(--pb)}
+.pick i{position:absolute;left:20px;top:50%;transform:translateY(-50%);width:66px;height:66px;border-radius:50%;background:#fff;color:#222;font:42px/66px "Rozha One";text-align:center}
+.look-deep{--edge:#04101f;--c1:#eaf7ff;--c2:#8dffc8;--ink:#eaf7ff;--bg:rgba(4,17,36,.86);--line:#62c8f5;--b:#8dffc8;--r:20px;--pa:#0d4a78;--pb:#0b6b58}
+.look-deep .big,.look-deep .pick{font-family:"Inter Display";font-weight:900;letter-spacing:-.02em}
+.look-deep .big span{-webkit-text-stroke-width:14px;text-shadow:0 0 34px rgba(98,200,245,.75)}
+.look-deep .panel,.look-deep .pick{box-shadow:0 0 26px rgba(98,200,245,.45)}
+.look-wood{--edge:#1d2440;--c1:#f3e8cf;--c2:#ffce5a;--ink:#1d2440;--bg:#f0e5cb;--line:#1d2440;--b:#cf3a20;--r:0;--pa:#d8412a;--pb:#28507c}
+.look-wood .panel,.look-wood .pick{outline:2px solid #1d2440;outline-offset:-14px;border-width:6px}
+.look-wood .pick{outline-color:#f0e5cb}
+.look-folk{--edge:#2b0c26;--c1:#fff1d6;--c2:#ffb52e;--ink:#fff1d6;--bg:#3b1132;--line:#e9a62f;--b:#ffb52e;--r:26px;--pa:#b3262c;--pb:#13695f}
+.look-folk .panel,.look-folk .pick{outline:3px dotted #f2707a;outline-offset:-15px}
+.look-folk .pick{outline-color:#ffd98a}
+.look-tiny{--edge:#17335c;--c1:#fff;--c2:#ffd23f;--ink:#17335c;--bg:#fff;--line:#fff;--b:#e4453f;--r:34px;--pa:#e4453f;--pb:#1b7fa8}
+.look-tiny .big,.look-tiny .pick{font-family:"Inter Display";font-weight:900;letter-spacing:-.02em}
+.look-tiny .panel,.look-tiny .pick{box-shadow:0 14px 0 rgba(23,51,92,.22),0 24px 34px rgba(23,51,92,.28)}
+.look-clay{--edge:#2a120a;--c1:#fff3dc;--c2:#ffc93c;--ink:#3a2016;--bg:#f5e6c9;--line:#e2cba2;--b:#bd351c;--r:44px;--pa:#c8432a;--pb:#4f7a3c}
+.look-clay .panel,.look-clay .pick{box-shadow:inset 0 10px 14px rgba(255,255,255,.55),inset 0 -14px 18px rgba(90,48,20,.32),0 16px 26px rgba(30,10,4,.5)}
+.look-clay .pick{border-color:rgba(255,240,210,.35);box-shadow:inset 0 8px 12px rgba(255,255,255,.35),inset 0 -12px 16px rgba(40,10,4,.35),0 12px 20px rgba(30,10,4,.5)}
+.look-oil{--edge:#17101c;--c1:#fbf0d8;--c2:#ffc94a;--ink:#fbf0d8;--bg:rgba(24,16,28,.9);--line:#c99a3f;--b:#ffc94a;--r:6px;--pa:#8a2f2a;--pb:#2c5a55}
+.look-oil .panel,.look-oil .pick{outline:2px solid rgba(201,154,63,.6);outline-offset:-13px}

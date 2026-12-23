@@ -1,0 +1,54 @@
+{
+ "id": "p036-what-if-earth-spun-twice-as-fast",
+ "kind": "quiz",
+ "when": "2027-01-07T04:00Z",
+ "series": "What If",
+ "look": "tiny",
+ "from": "s540-what-if-earth-spun-twice-as-fast",
+ "why": "Matches What If, whose Short goes out on 2027-01-07",
+ "cap": "If Earth spun twice as fast, how long would you wait for your birthday?\n\nThe year stays the same, but it now has twice as many days. And Earth really did spin faster once: 1.4 billion years ago a day had only about 18 hours.\n\nWould you like shorter days?\n\nPart of our series What If.\n\n#whatif #earth #space #science",
+ "src": "Sources: Popular Science, What would happen if the Earth started to spin faster?; University of Wisconsin-Madison News, Thank the moon for Earth's lengthening day (2018). Weight at the equator: own calculation.",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s540-2",
+   "head": [
+    "How many days",
+    "to your birthday?"
+   ],
+   "say": "Earth now spins *twice as fast*. 182, 365 or 730 days? Swipe.",
+   "alt": "A tiny model of a birthday cake with two friends in party hats."
+  },
+  {
+   "layout": "art",
+   "art": "s540-1",
+   "head": [
+    "730 days"
+   ],
+   "say": "The year is just as long, but a day is only *12 hours*. Sunrise, and six hours later it is dark.",
+   "alt": "A model street with colourful houses and a low sun."
+  },
+  {
+   "layout": "art",
+   "art": "s540-3",
+   "head": [
+    "A free diet"
+   ],
+   "say": "At the equator a person of 70 kilos would weigh about *700 grams less*.",
+   "alt": "A small model man standing on scales between palm trees."
+  },
+  {
+   "layout": "art",
+   "art": "s540-4",
+   "head": [
+    "The bad news"
+   ],
+   "say": "The oceans move towards the equator. *Cities there go under.*",
+   "alt": "Model towers and palm trees standing in deep water.",
+   "choice": [
+    "Spin faster",
+    "No thanks"
+   ]
+  }
+ ]
+}
