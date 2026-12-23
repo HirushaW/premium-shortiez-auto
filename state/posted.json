@@ -529,10 +529,60 @@
    "videoId": "YvjIUy-2eBo",
    "when": "2026-12-25T00:00Z"
   },
+  "s505-sailor-in-1740": {
+   "postId": "6b2b8ee5bb9e79a598df65da",
+   "src": "buffer",
+   "when": "2026-12-26T15:00Z"
+  },
+  "s506-girl-who-fell-3km": {
+   "postId": "6b2b8f2cf246ed45ed08df15",
+   "src": "buffer",
+   "when": "2026-12-26T19:00Z"
+  },
+  "s508-he-set-fire-to-the-rice": {
+   "postId": "6b2b8f2dd2c51bc38252344d",
+   "src": "buffer",
+   "when": "2026-12-27T19:00Z"
+  },
+  "s511-the-barber-pulls-your-tooth": {
+   "postId": "6b2b8f2df246ed45ed08df36",
+   "src": "buffer",
+   "when": "2026-12-28T19:00Z"
+  },
+  "s513-whales-asleep-standing-up": {
+   "postId": "6b2b8f8a97ccd0c07ee272ea",
+   "src": "buffer",
+   "when": "2026-12-29T19:00Z"
+  },
+  "s516-pull-the-plug-on-the-ocean": {
+   "postId": "6b2b8f8bb205fc5c2e3020d9",
+   "src": "buffer",
+   "when": "2026-12-30T19:00Z"
+  },
   "s52-great-wall-space": {
    "postId": "70a308d5-10b9-48a6-8962-65cdce434a1e",
    "src": "seed",
    "when": "2026-12-16T14:30Z"
+  },
+  "s521-columbus-and-the-mermaids": {
+   "postId": "6b2b8f8bd2c51bc3825266c8",
+   "src": "buffer",
+   "when": "2026-12-31T19:00Z"
+  },
+  "s524-soldier-who-kept-fighting": {
+   "postId": "6b2b8f8bb205fc5c2e3020da",
+   "src": "buffer",
+   "when": "2027-01-01T19:00Z"
+  },
+  "s526-three-keepers-gone": {
+   "postId": "6b2b8f8cd2c51bc3825266c9",
+   "src": "buffer",
+   "when": "2027-01-02T19:00Z"
+  },
+  "s529-locked-in-london-1665": {
+   "postId": "6b2b8f8cf246ed45ed092f95",
+   "src": "buffer",
+   "when": "2027-01-03T19:00Z"
   },
   "s53-moai-walked": {
    "postId": "79de6af1-56be-48e0-a980-67d55d69e380",
@@ -569,12 +619,12 @@
   "s87-hannibal-elephants": {
    "postId": "e28a31f2-ca60-4ab4-a8f0-49d5fa532379",
    "src": "seed",
-   "when": "2026-12-28T00:00Z"
+   "when": "2027-01-26T00:00Z"
   },
   "s90-alexandria-decline": {
    "postId": "6d2da48d-154b-469b-a4b3-9f69c6be2aff",
    "src": "seed",
-   "when": "2026-12-27T00:00Z"
+   "when": "2027-01-25T00:00Z"
   },
   "s91-kola-hole": {
    "postId": "1a61de5a-f41b-4deb-b986-3a9d780effdb",
@@ -584,7 +634,7 @@
   "s94-saturn-float": {
    "postId": "c9025d91-8d30-4659-b155-4a62578e3394",
    "src": "seed",
-   "when": "2026-12-29T00:00Z"
+   "when": "2027-01-27T00:00Z"
   },
   "s98-tut-tomb": {
    "postId": "c371d573-597f-4938-8a55-ca4fa9b4dbc0",
