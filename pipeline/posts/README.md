@@ -5,7 +5,8 @@ Two picture posts or carousels (1080x1350) a day on Facebook and Instagram, next
 - `specs/<id>.json`: the posts, oldest number goes out first. `state/posts.json` records what was posted.
 - `page.js`, `page.css`: the slide layouts. `cast.js`: extra objects for posts. Scenes, people, lettering and paper come from `pipeline/v2`.
 - `render.js`: draws a post and fails if words do not fit or cover each other.
-- `autopost/newpost.py`: checks and saves new posts. `autopost/dailypost.py`: draws them for the release and posts them.
+- `autopost/newpost.py`: checks and saves new posts. `autopost/dailypost.py`: draws and posts them.
+- Finished pictures (`<id>.1.jpg`, ...) and captions (`<id>.txt`) of every post are kept for good under Releases: `posts-001` holds p001 to p100, `posts-101` the next hundred. The 19:06 UTC render job adds new and changed posts by itself; a published post is never changed.
 
 **YouTube is not included.** The official way to make picture posts (`posts.insert`) is a closed pilot for selected partners; Google plans to open it in 2027 (developers.google.com/youtube/data/reference/rest/v3/posts, read 22 Dec 2026). When it opens: upload with `posts.imageUpload`, then `posts.insert`.
 

@@ -66,9 +66,7 @@ jobs:
         run: bash autopost/browser.sh
       - name: Daily picture posts
         continue-on-error: true   # a broken picture must not stop the Shorts
-        run: |
-          gh release view media >/dev/null 2>&1 || gh release create media --title "rendered Shorts (temporary)" --notes "Rendered files waiting to be posted. Managed by the pipeline."
-          python3 autopost/dailypost.py render
+        run: python3 autopost/dailypost.py render
       - name: Decide what to render
         id: plan
         run: |
@@ -92,7 +90,6 @@ jobs:
         if: always()
         run: |
           python3 autopost/plan.py keep > /tmp/keep.txt
-          python3 autopost/dailypost.py keep >> /tmp/keep.txt
           for i in ${{ inputs.ids }}; do echo "$i.mp4" >> /tmp/keep.txt; echo "$i.jpg" >> /tmp/keep.txt; done
           for n in $(gh release view media --json assets -q '.assets[].name'); do
             grep -qx "$n" /tmp/keep.txt || gh release delete-asset media "$n" -y
