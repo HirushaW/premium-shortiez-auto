@@ -87,11 +87,6 @@
    "src": "vidiq",
    "when": "2026-12-23T16:00Z"
   },
-  "s111-magellan-crew": {
-   "postId": "3a1128d6-d8db-4a68-bc94-512cd9b5d4e8",
-   "src": "vidiq",
-   "when": "2027-01-04T19:00Z"
-  },
   "s114-victorian-london": {
    "postId": "052a6caa-5b3f-458e-8ff4-85ddaa509fcf",
    "src": "vidiq",
@@ -276,6 +271,16 @@
    "postId": "3a5e50b0-55f0-4ee3-aa02-9a7e551b8e5a",
    "src": "vidiq",
    "when": "2027-01-03T19:00Z"
+  },
+  "s530-the-man-who-survived-two-bombs": {
+   "postId": "716b2516-3f62-4819-84e1-a381cf56462d",
+   "src": "vidiq",
+   "when": "2027-01-03T00:00Z"
+  },
+  "s531-a-dead-whale-becomes-a-city": {
+   "postId": "b1e69b1a-28cd-4f8f-b95e-b91658e0a5a4",
+   "src": "vidiq",
+   "when": "2027-01-04T19:00Z"
   },
   "s64-light-speed": {
    "postId": "",
