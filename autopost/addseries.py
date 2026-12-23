@@ -55,7 +55,7 @@ def problems(folder, m, replace=False):
         if i == fid: continue
         other = (meta(i).get('tags') or [''])[0].lower()
         if len(topic_tokens(fid) & topic_tokens(i)) >= 2 or other == m['tags'][0].lower():
-            print(f'note: same topic or first tag as {i}; the two are kept {SLOTS["min_gap_days_same_topic"]} days apart on a platform')
+            print(f'note: same topic or first tag as {i}; an older Short on the same topic is kept {SLOTS["min_gap_days_same_topic"]} days away, two playlist episodes are not (plan them apart)')
     return out + video_problems(f'{folder}/video.mp4')
 
 

@@ -38,6 +38,10 @@ def meta(fid):
     p = f'{ROOT}/videos/{fid}/meta.json'
     return json.load(open(p)) if os.path.exists(p) else {}
 
+def is_series(fid):
+    p = f'{ROOT}/pipeline/specs/{fid}.json'
+    return os.path.exists(p) and spec(fid).get('style') == 'series'
+
 def topic_tokens(fid):
     return {t for t in fid.split('-', 1)[1].split('-') if t not in STOP and not t.isdigit() and len(t) > 2}
 
@@ -67,6 +71,7 @@ def eligible(P, platform, fid, slot, extra=()):
     others = [(i, v['when']) for i, v in P[platform].items()] + list(extra)
     for oid, when in others:
         if oid == fid: continue
+        if sp.get('style') == 'series' and num(oid) >= 501 and is_series(oid): continue   # playlist episodes are planned by hand: never let one push out another
         if abs((parse(when) - slot).days) >= SLOTS['min_gap_days_same_topic']: continue
         otg = (meta(oid).get('tags') or ['-'])[0].lower() if meta(oid) else '-'
         if len(tk & topic_tokens(oid)) >= 2 or (tg and tg == otg and tg not in ('what if', 'finally solved', 'history unboxed')):
