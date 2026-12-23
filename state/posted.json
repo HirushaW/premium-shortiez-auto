@@ -87,11 +87,6 @@
    "src": "vidiq",
    "when": "2027-01-17T19:00Z"
   },
-  "s116-oumuamua": {
-   "postId": "f3d725eb-2f93-414c-a2ba-dfc4d0ac1626",
-   "src": "vidiq",
-   "when": "2027-01-07T19:00Z"
-  },
   "s119-gladiator-life": {
    "postId": "5fdc70b8-e48e-4878-8ff4-2c52ac05966e",
    "src": "vidiq",
@@ -321,6 +316,11 @@
    "postId": "fc8d3b31-a789-460c-871f-a64f608ac804",
    "src": "vidiq",
    "when": "2027-01-07T15:00Z"
+  },
+  "s542-douglas-mawson": {
+   "postId": "8c72202b-c989-4f06-afbb-f5400a4ae3b9",
+   "src": "vidiq",
+   "when": "2027-01-07T19:00Z"
   },
   "s543-the-julia-sound": {
    "postId": "bbbf0612-3e4a-43c5-adae-b3cee24b53ed",
