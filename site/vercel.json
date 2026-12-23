@@ -2,101 +2,53 @@
  "buildCommand": null,
  "outputDirectory": "src",
  "crons": [
-  {
-   "path": "/api/clock",
-   "schedule": "9 0 * * *"
-  },
-  {
-   "path": "/api/clock",
-   "schedule": "9 1 * * *"
-  },
-  {
-   "path": "/api/clock",
-   "schedule": "9 2 * * *"
-  },
-  {
-   "path": "/api/clock",
-   "schedule": "9 3 * * *"
-  },
-  {
-   "path": "/api/clock",
-   "schedule": "9 4 * * *"
-  },
-  {
-   "path": "/api/clock",
-   "schedule": "9 5 * * *"
-  },
-  {
-   "path": "/api/clock",
-   "schedule": "9 6 * * *"
-  },
-  {
-   "path": "/api/clock",
-   "schedule": "9 7 * * *"
-  },
-  {
-   "path": "/api/clock",
-   "schedule": "9 8 * * *"
-  },
-  {
-   "path": "/api/clock",
-   "schedule": "9 9 * * *"
-  },
-  {
-   "path": "/api/clock",
-   "schedule": "9 10 * * *"
-  },
-  {
-   "path": "/api/clock",
-   "schedule": "9 11 * * *"
-  },
-  {
-   "path": "/api/clock",
-   "schedule": "9 12 * * *"
-  },
-  {
-   "path": "/api/clock",
-   "schedule": "9 13 * * *"
-  },
-  {
-   "path": "/api/clock",
-   "schedule": "9 14 * * *"
-  },
-  {
-   "path": "/api/clock",
-   "schedule": "9 15 * * *"
-  },
-  {
-   "path": "/api/clock",
-   "schedule": "9 16 * * *"
-  },
-  {
-   "path": "/api/clock",
-   "schedule": "9 17 * * *"
-  },
-  {
-   "path": "/api/clock",
-   "schedule": "9 18 * * *"
-  },
-  {
-   "path": "/api/clock",
-   "schedule": "9 19 * * *"
-  },
-  {
-   "path": "/api/clock",
-   "schedule": "9 20 * * *"
-  },
-  {
-   "path": "/api/clock",
-   "schedule": "9 21 * * *"
-  },
-  {
-   "path": "/api/clock",
-   "schedule": "9 22 * * *"
-  },
-  {
-   "path": "/api/clock",
-   "schedule": "9 23 * * *"
-  }
+  {"path": "/api/clock", "schedule": "9 0 * * *"},
+  {"path": "/api/clock", "schedule": "39 0 * * *"},
+  {"path": "/api/clock", "schedule": "9 1 * * *"},
+  {"path": "/api/clock", "schedule": "39 1 * * *"},
+  {"path": "/api/clock", "schedule": "9 2 * * *"},
+  {"path": "/api/clock", "schedule": "39 2 * * *"},
+  {"path": "/api/clock", "schedule": "9 3 * * *"},
+  {"path": "/api/clock", "schedule": "39 3 * * *"},
+  {"path": "/api/clock", "schedule": "9 4 * * *"},
+  {"path": "/api/clock", "schedule": "39 4 * * *"},
+  {"path": "/api/clock", "schedule": "9 5 * * *"},
+  {"path": "/api/clock", "schedule": "39 5 * * *"},
+  {"path": "/api/clock", "schedule": "9 6 * * *"},
+  {"path": "/api/clock", "schedule": "39 6 * * *"},
+  {"path": "/api/clock", "schedule": "9 7 * * *"},
+  {"path": "/api/clock", "schedule": "39 7 * * *"},
+  {"path": "/api/clock", "schedule": "9 8 * * *"},
+  {"path": "/api/clock", "schedule": "39 8 * * *"},
+  {"path": "/api/clock", "schedule": "9 9 * * *"},
+  {"path": "/api/clock", "schedule": "39 9 * * *"},
+  {"path": "/api/clock", "schedule": "9 10 * * *"},
+  {"path": "/api/clock", "schedule": "39 10 * * *"},
+  {"path": "/api/clock", "schedule": "9 11 * * *"},
+  {"path": "/api/clock", "schedule": "39 11 * * *"},
+  {"path": "/api/clock", "schedule": "9 12 * * *"},
+  {"path": "/api/clock", "schedule": "39 12 * * *"},
+  {"path": "/api/clock", "schedule": "9 13 * * *"},
+  {"path": "/api/clock", "schedule": "39 13 * * *"},
+  {"path": "/api/clock", "schedule": "9 14 * * *"},
+  {"path": "/api/clock", "schedule": "39 14 * * *"},
+  {"path": "/api/clock", "schedule": "9 15 * * *"},
+  {"path": "/api/clock", "schedule": "39 15 * * *"},
+  {"path": "/api/clock", "schedule": "9 16 * * *"},
+  {"path": "/api/clock", "schedule": "39 16 * * *"},
+  {"path": "/api/clock", "schedule": "9 17 * * *"},
+  {"path": "/api/clock", "schedule": "39 17 * * *"},
+  {"path": "/api/clock", "schedule": "9 18 * * *"},
+  {"path": "/api/clock", "schedule": "39 18 * * *"},
+  {"path": "/api/clock", "schedule": "9 19 * * *"},
+  {"path": "/api/clock", "schedule": "39 19 * * *"},
+  {"path": "/api/clock", "schedule": "9 20 * * *"},
+  {"path": "/api/clock", "schedule": "39 20 * * *"},
+  {"path": "/api/clock", "schedule": "9 21 * * *"},
+  {"path": "/api/clock", "schedule": "39 21 * * *"},
+  {"path": "/api/clock", "schedule": "9 22 * * *"},
+  {"path": "/api/clock", "schedule": "39 22 * * *"},
+  {"path": "/api/clock", "schedule": "9 23 * * *"},
+  {"path": "/api/clock", "schedule": "39 23 * * *"}
  ]
 }
