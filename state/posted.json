@@ -232,6 +232,11 @@
    "src": "vidiq",
    "when": "2026-12-30T00:00Z"
   },
+  "s518-ada-blackjack": {
+   "postId": "ba26e57b-fa5c-4272-b645-afe085c992c9",
+   "src": "vidiq",
+   "when": "2026-12-30T15:00Z"
+  },
   "s64-light-speed": {
    "postId": "",
    "src": "seed",
