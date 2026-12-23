@@ -67,6 +67,12 @@ def publish(S, dry):
     pid, rec = job; sp = spec(pid); print('daily post:', pid)
     if dry: return 0
     page, ig, tok = os.environ['FB_PAGE_ID'], os.environ['IG_USER_ID'], os.environ['META_PAGE_TOKEN']; alts = [s['alt'] for s in sp['slides']]; bad = 0
+    if rec.get('tries'):  # an earlier run got an error: look first whether the post is live after all
+        for name, find in (('instagram', lambda: PF.ig_find(ig, tok, caption(sp))), ('facebook', lambda: PF.fb_find(page, tok, caption(sp)))):
+            if name in rec: continue
+            live = find()  # if even this fails, the run stops here: better no post than the same post twice
+            if live: rec[name] = live; rec.setdefault('postedAt', iso(now())); S[pid] = rec; save(S); print(name, 'was live already ->', live)
+        if all(p in rec for p in BOTH): return 0
     try: photos = PF.fb_photos(page, tok, fetch(pid), alts)   # the pictures go to Facebook once; Instagram reads them from there
     except Exception as e: print(f'::error::daily post {pid}: {e}'); photos = None; bad = 1
     rec['tries'] = rec.get('tries', 0) + 1
