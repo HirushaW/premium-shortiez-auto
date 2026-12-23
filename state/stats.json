@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T21:07Z",
+ "at": "2026-12-23T06:21Z",
  "facebook": [
   {
    "id": "4697656827227940",
@@ -235,6 +235,30 @@
   }
  ],
  "instagram": [
+  {
+   "id": "17992577441881967",
+   "short": null,
+   "when": "2026-12-23T05:49:00+0000",
+   "caption": "Easter Island's statues walked. The islanders said so all along.\n\nIn 2012, 18 pe",
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "18119301965025867",
+   "short": null,
+   "when": "2026-12-23T04:00:38+0000",
+   "caption": "John Montagu, 4th Earl of Sandwich. #history #food #sandwich #historyfacts",
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "18135904378872655",
+   "short": null,
+   "when": "2026-12-23T00:00:32+0000",
+   "caption": "Huge, but less dense than water. #whatif #saturn #space #science",
+   "likes": 1,
+   "comments": 0
+  },
   {
    "id": "18382080232213241",
    "short": null,
@@ -530,33 +554,18 @@
    "caption": "Soft ground, long pauses and a 1990s rescue. #pisa #leaningtower #engineering #s",
    "likes": 1,
    "comments": 0
-  },
-  {
-   "id": "17930397183199623",
-   "short": null,
-   "when": "2026-12-12T08:01:42+0000",
-   "caption": "A six-tonne stone, moved over 700 km. #stonehenge #archaeology #history #mystery",
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "17890806393652625",
-   "short": null,
-   "when": "2026-12-12T04:00:44+0000",
-   "caption": "8 billion people, one jump. Earth wouldn't notice. #whatif #physics #earth #scie",
-   "likes": 1,
-   "comments": 0
-  },
-  {
-   "id": "17904199140610046",
-   "short": null,
-   "when": "2026-12-11T14:00:31+0000",
-   "caption": "Save this for 13 Dec \ud83c\udf20 The Geminids peak overnight 13\u201314 Dec, with up to 150 met",
-   "likes": 2,
-   "comments": 0
   }
  ],
  "youtube": [
+  {
+   "id": "5GJtALb2cWo",
+   "short": null,
+   "when": "2026-12-23T00:00:27Z",
+   "caption": "The 2,000-Year-Old Computer Found in a Shipwreck #shorts",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "75eJmRY4AVc",
    "short": null,
@@ -625,7 +634,7 @@
    "short": null,
    "when": "2026-12-21T00:00:04Z",
    "caption": "The Deepest Hole Ever Dug #shorts",
-   "views": 554,
+   "views": 557,
    "likes": 7,
    "comments": 0
   },
@@ -661,7 +670,7 @@
    "short": null,
    "when": "2026-12-20T00:00:33Z",
    "caption": "How Easter Island's Statues Walked #shorts",
-   "views": 616,
+   "views": 612,
    "likes": 6,
    "comments": 0
   },
@@ -698,15 +707,6 @@
    "when": "2026-12-19T00:00:36Z",
    "caption": "On Venus, a Day Is Longer Than a Year #shorts",
    "views": 33,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "5GJtALb2cWo",
-   "short": null,
-   "when": "2026-12-18T08:11:33Z",
-   "caption": "The 2,000-Year-Old Computer Found in a Shipwreck #shorts",
-   "views": 0,
    "likes": 0,
    "comments": 0
   },
@@ -1008,14 +1008,23 @@
    "comments": 0
   }
  ],
- "instagram_followers": 1,
+ "instagram_followers": 2,
  "facebook_followers": 22,
- "instagram_insights_error": "{'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'Asm_axkeEKZZsEbn9I4VJvT'}",
- "facebook_posts": [],
+ "instagram_insights_error": "{'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'Af4vHx5q_Pj0Cr6FGwLolO6'}",
+ "facebook_posts": [
+  {
+   "id": "1468225873041192_122114724213568345",
+   "post": "p001-moai-walked",
+   "when": "2026-12-23T04:00Z",
+   "likes": 0,
+   "comments": 0,
+   "shares": 0
+  }
+ ],
  "youtube_channel": {
-  "viewCount": "6997",
+  "viewCount": "6994",
   "subscriberCount": "8",
   "hiddenSubscriberCount": false,
-  "videoCount": "39"
+  "videoCount": "40"
  }
 }
