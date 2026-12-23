@@ -1,7 +1,7 @@
 # BRAIN.md: the daily Claude task (runs in Anthropic's cloud, no laptop)
 
 GitHub Actions does all mechanical work (render, post, fetch/post comments). This daily task does the three things that need judgement.
-It never touches tokens. Everything it produces is a commit to this repo. Work silently; message Hirusha only if something truly needs them.
+It never touches tokens. **This repo is public (23 Dec 2026): never write private details, account problems or anything about real people outside the stories into a file or commit message.** Everything it produces is a commit to this repo. Work silently; message Hirusha only if something truly needs them.
 
 ## 0. Start
 `git pull`; `python3 autopost/plan.py status` shows, per platform, how many usable (not yet posted, rule-passing) Shorts are left.

@@ -46,8 +46,9 @@ They only talk through files in `state/`. No laptop is involved.
 | `state/` | what was posted, strategy, results, brain log. **Never roll this back**, or things get posted twice |
 | `site/` | the small website (privacy, terms) and the Vercel clock |
 | `docs/tasks/` | the prompts of the scheduled Claude tasks |
-| `docs/STRATEGY_BACKGROUND.md`, `viral/`, `research/` | what we learned, how to find viral formulas, the first market research |
-| `memes/`, `archive/long-videos/` | meme reel tools; records of the 5 long videos (that format was dropped) |
+| `docs/STRATEGY_BACKGROUND.md`, `viral/` | what we learned, how to find viral formulas |
+| `docs/images/` | the pictures of the README; `node docs/images/src/draw.js` draws them again |
+| `archive/` | nothing here is used any more: old batch scripts, meme reel tools, records of the 5 long videos (that format was dropped), first market research |
 | `docs/youtube-audit/` | what was sent to Google for the YouTube audit |
 
 **Not in the repo, because of size:** the finished videos (7 GB). They are in the Claude project's files under `videos/<id>/` (`video.mp4`, `video_cover.mp4`), and everything already posted is on the channels too. A lost video can be made again from its script with the `render` job. Videos waiting to be posted sit in the release called `media` and delete themselves afterwards. The 60 playlist videos (s501 to s560) are in the release called `series`. **It holds the only full set: never delete it or overwrite its files without a backup.**
@@ -56,18 +57,18 @@ They only talk through files in `state/`. No laptop is involved.
 
 ## Go back to the stable version
 
-Stable versions are under **Releases** and never change: `stable-v1.2` is the newest (six animated playlists, 3 Shorts and 2 picture posts a day, self-check); `stable-v1.1` is from before the playlists; `stable-v1.0` is older and still has the old posting numbers. This brings back the code but keeps `state/` and all Shorts written since:
+The stable version is under **Releases**: `stable-v1.0`, the complete system of 23 Dec 2026 (new look, six animated playlists, 3 Shorts and 2 picture posts a day, self-check). It never changes. This brings back the code but keeps `state/` and all Shorts written since:
 
 ```bash
 git clone https://github.com/HirushaW/premium-shortiez-auto && cd premium-shortiez-auto
-git checkout stable-v1.2 -- .github autopost engine brand site tools package.json package-lock.json requirements.txt BRAIN.md
-git checkout stable-v1.2 -- pipeline/build.py pipeline/ops pipeline/lib pipeline/v2 pipeline/posts
-git commit -m "Back to stable-v1.2" && git push
+git checkout stable-v1.0 -- .github autopost engine brand site tools package.json package-lock.json requirements.txt BRAIN.md
+git checkout stable-v1.0 -- pipeline/build.py pipeline/ops pipeline/lib pipeline/v2 pipeline/posts
+git commit -m "Back to stable-v1.0" && git push
 ```
 
 `git checkout <tag> -- folder` does not remove newer files, so newer scripts stay. A newer script that uses a scene added later may then fail to render; the brain has to rewrite it.
 
-**Mark a new stable version:** after a `render` run on main has passed and you have looked at the videos, open Actions > `snapshot` > Run workflow, and give it the next name, for example `stable-v1.3`. It first runs the self-check and stops if something does not fit.
+**Mark a new stable version:** after a `render` run on main has passed and you have looked at the videos, open Actions > `snapshot` > Run workflow, and give it the next name, for example `stable-v1.1`. It first runs the self-check and stops if something does not fit.
 
 ## The self-check
 
@@ -75,7 +76,11 @@ git commit -m "Back to stable-v1.2" && git push
 
 ## Who may see this repo
 
-Keep it private, and do not add friends to it. In a private repo of a personal account GitHub gives every collaborator **write** access, so a guest could change the pipeline or post to the channels. Give guests a separate copy without `state/`, history, keys or running jobs.
+Hirusha chose on 23 Dec 2026 to make it public, so friends can look at it with just the link. Everyone can read and copy it; only Hirusha can change it. So:
+
+- Never add someone as a collaborator only to look: GitHub gives a collaborator **write** access, and they could post to the channels.
+- Job logs are public too. No workflow may print a key. Never add a workflow that starts on `pull_request_target`, because strangers could then reach the keys.
+- Private details (addresses, phone numbers, personal email) never go into a file, a commit message or `state/`.
 
 ## Start the jobs by hand
 
@@ -117,7 +122,7 @@ Fixed ids, not secret, written in the workflows: Facebook Page 1468225873041192,
 
 ## Rebuild from nothing
 
-1. **Repo.** Create a private GitHub repo and push a copy of this one to it. If the name or owner changes, change it in `autopost/clock.py`, `site/api/clock.js`, `BRAIN.md` and `docs/tasks/`.
+1. **Repo.** Create a GitHub repo and push a copy of this one to it. If the name or owner changes, change it in `autopost/clock.py`, `site/api/clock.js`, `BRAIN.md` and `docs/tasks/`.
 2. **Keys.** Add the secrets from the table. First-time setup of the Meta and Google apps: `SETUP.md`.
 3. **Test the machine.** Actions > `stats` > Run workflow: it should be green and `state/stats.json` should have fresh numbers. Then Actions > `render` with an id, for example `s138-boston-molasses-wave`: green in about 5 to 10 minutes, and the video appears in the `media` release.
 4. **Brain and clock.** In a Claude project with GitHub connected (and vidIQ, for YouTube), create the tasks from `docs/tasks/`.
@@ -126,7 +131,7 @@ Fixed ids, not secret, written in the workflows: Facebook Page 1468225873041192,
 
 ## Limits of the free plans
 
-- GitHub: 2,000 Actions minutes a month for a private repo. A Short in the new look takes about 2 minutes plus about 1 minute of preparation per run.
+- GitHub: Actions minutes are free and unlimited while the repo is public; a private repo gets 2,000 a month. A Short in the new look takes about 2 minutes plus about 1 minute of preparation per run.
 - vidIQ: 3 YouTube uploads a day.
 - Never upgrade a plan. If minutes run short, post less often or render fewer Shorts.
 

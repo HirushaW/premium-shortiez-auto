@@ -42,10 +42,13 @@ for p in PLATFORMS:
         seen[v['when']] = fid
         if not meta(fid): bad.append(f'{p} {fid}: booked, but videos/{fid}/meta.json is missing')
 
-# 4. No key in any file (names the file only, never the key)
+# 4. No key and no personal email in any file (names the file only, never what was found: job logs are public)
+MAIL = re.compile(r'[\w.+-]+@(?:gmail|yahoo|outlook|hotmail|icloud|proton)\.\w+', re.I)
 for f in subprocess.run(['git', '-C', ROOT, 'ls-files', '-z'], capture_output=True, text=True, check=True).stdout.split('\0'):
-    if f and not f.endswith(('.svg', '.otf', '.woff2', '.png', '.jpg', '.mp3', '.mp4')) and os.path.isfile(f'{ROOT}/{f}') and KEY.search(open(f'{ROOT}/{f}', errors='ignore').read()):
-        bad.append(f'{f}: looks like it holds a key. Take it out and renew that key')
+    if not f or f.endswith(('.svg', '.otf', '.woff2', '.png', '.jpg', '.gif', '.mp3', '.mp4')) or not os.path.isfile(f'{ROOT}/{f}'): continue
+    text = open(f'{ROOT}/{f}', errors='ignore').read()
+    if KEY.search(text): bad.append(f'{f}: looks like it holds a key. Take it out and renew that key')
+    if any(m.lower() != 'premiumshortiez@gmail.com' for m in MAIL.findall(text)): bad.append(f'{f}: holds a personal email address')
 
 for b in bad: print(f'::error::{b}')
 print('selfcheck: ' + (f'{len(bad)} problem(s)' if bad else 'everything fits'))

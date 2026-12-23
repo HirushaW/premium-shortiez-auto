@@ -24,7 +24,7 @@ Instagram app > Settings > Account type and tools > Switch to professional (Crea
 Workflows start by themselves: render (19:06 UTC daily), publish (slot times), comments (3 times a day), stats (twice a day). GitHub's own timer is unreliable for this repo, so set up a second clock too, see `RECOVERY.md`. The daily Claude scheduled task writes new Shorts and comment replies. Check progress any time: repo > Actions, or `state/BRAIN_LOG.md`.
 
 ## Costs and limits
-GitHub private repo: 2,000 Actions minutes/month free. The repo stays private (Hirusha's choice). Meta API: 100 Instagram and 30 Facebook API posts per day, we use 5 and 5 (3 Shorts and 2 picture posts).
+GitHub: Actions minutes are free and unlimited for a public repo (public since 23 Dec 2026, Hirusha's choice); a private one gets 2,000 a month. Meta API: 100 Instagram and 30 Facebook API posts per day, we use 5 and 5 (3 Shorts and 2 picture posts).
 
 ## Security notes (22 Dec 2026)
 - The one-time `yt-token` workflow printed the YouTube refresh token in its run log. It was removed on 23 Dec 2026 and no log that is still there holds a token (all runs checked that day). `tools/google_setup.py` does the same on a computer.

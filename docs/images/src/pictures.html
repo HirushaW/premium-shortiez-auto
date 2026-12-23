@@ -1,0 +1,44 @@
+<!doctype html><meta charset="utf-8"><title>README pictures</title>
+<!-- Draws hero.jpg, how-it-works.jpg and picture-posts.jpg for the README. Run: node docs/images/src/draw.js -->
+<style>
+@font-face{font-family:Disp;src:url(../../../pipeline/v2/fonts/InterDisplay-Black.otf)}
+:root{--gold:#f2bd45;--pale:#ffe08a;--ink:#070b1e;--mist:#c5cdf0}
+*{box-sizing:border-box;margin:0}body{background:#333;font-family:Inter,sans-serif;color:#fff}
+.pic{width:1280px;position:relative;overflow:hidden;background:radial-gradient(900px 620px at 22% 18%,#1f2d63,transparent 70%),radial-gradient(760px 560px at 96% 96%,#43145a,transparent 70%),var(--ink)}
+.disp{font-family:Disp;letter-spacing:-.03em;line-height:.95}
+#hero{height:500px}
+#hero .txt{position:absolute;left:64px;top:104px;width:520px}
+#hero .p{font-weight:700;color:var(--gold);letter-spacing:.3em;font-size:24px}
+#hero h1{font-size:104px;font-weight:400;margin:8px 0 22px}#hero h1 b{color:var(--gold);font-weight:400}
+#hero p{font-size:27px;line-height:1.4;color:var(--mist)}
+#hero img{position:absolute;border-radius:18px;box-shadow:0 18px 40px #0009}
+#how{height:640px}
+.box{position:absolute;border-radius:22px;background:#111a45;padding:28px 30px;border:2px solid #33418a}
+.box h2{font-family:Disp;font-weight:400;font-size:33px;letter-spacing:-.02em;margin-bottom:14px}
+.box li{list-style:none;font-size:20.5px;line-height:1.35;color:var(--mist);margin-top:10px}
+.box .t{position:absolute;left:30px;bottom:24px;font-size:18px;font-weight:600;color:var(--pale)}
+.plat{position:absolute;left:920px;width:296px;height:124px;border-radius:22px;background:var(--gold);color:var(--ink);padding:22px 26px}
+.plat h2{font-family:Disp;font-weight:400;font-size:31px;letter-spacing:-.02em}.plat p{font-size:18px;font-weight:600;margin-top:8px}
+svg{position:absolute;inset:0}
+#posts{height:560px}#posts img{position:absolute;top:44px;width:368px;height:460px;border-radius:16px;box-shadow:0 16px 36px #0008}
+</style>
+<div class="pic" id="hero">
+ <div class="txt"><div class="p">PREMIUM</div><h1 class="disp">SHORTIE<b>Z</b></h1><p>True stories behind the strange.<br>Written, animated and posted by an automatic pipeline.</p></div>
+ <img src="cover2.jpg" style="left:606px;top:92px;width:190px;transform:rotate(-5deg)">
+ <img src="cover3.jpg" style="left:1056px;top:92px;width:190px;transform:rotate(5deg)">
+ <img src="cover1.jpg" style="left:811px;top:46px;width:230px">
+</div>
+<div class="pic" id="how">
+ <svg viewBox="0 0 1280 640" fill="none" stroke="#f2bd45" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M400 252H470M456 238l14 14-14 14"/>
+  <path d="M812 252H846M846 108V396M846 108H904M846 252H904M846 396H904M890 94l14 14-14 14M890 238l14 14-14 14M890 382l14 14-14 14"/>
+  <path d="M1068 474V548Q1068 568 1048 568H252Q232 568 232 548V480M218 494l14-14 14 14" stroke-dasharray="none"/>
+ </svg>
+ <div class="box" style="left:64px;top:46px;width:328px;height:412px"><h2>Claude thinks</h2><ul style="padding:0"><li>Reads yesterday’s numbers</li><li>Picks topics and checks the facts</li><li>Writes new Shorts and posts</li><li>Drafts replies to comments</li></ul><div class="t">Once a day</div></div>
+ <div class="box" style="left:484px;top:46px;width:328px;height:412px"><h2>GitHub works</h2><ul style="padding:0"><li>Records the voice</li><li>Draws and films every scene</li><li>Checks each video</li><li>Posts at the planned time</li></ul><div class="t">Five times a day, no laptop</div></div>
+ <div class="plat" style="top:46px"><h2>YouTube</h2><p>3 Shorts a day</p></div>
+ <div class="plat" style="top:190px"><h2>Facebook</h2><p>3 Reels, 2 picture posts</p></div>
+ <div class="plat" style="top:334px"><h2>Instagram</h2><p>3 Reels, 2 picture posts</p></div>
+ <div style="position:absolute;left:418px;top:547px;background:#0d1230;padding:6px 10px;font-size:21px;font-weight:600;color:var(--pale);border-radius:12px;width:470px;white-space:nowrap;text-align:center">Views and comments shape the next videos</div>
+</div>
+<div class="pic" id="posts"><img src="post1.jpg" style="left:50px"><img src="post2.jpg" style="left:456px"><img src="post3.jpg" style="left:862px"></div>
