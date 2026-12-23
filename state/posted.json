@@ -87,11 +87,6 @@
    "src": "vidiq",
    "when": "2027-01-17T19:00Z"
   },
-  "s119-gladiator-life": {
-   "postId": "5fdc70b8-e48e-4878-8ff4-2c52ac05966e",
-   "src": "vidiq",
-   "when": "2027-01-09T19:00Z"
-  },
   "s120-point-nemo": {
    "postId": "694f80b0-9403-4cf4-bf0b-d7ab5a86799a",
    "src": "vidiq",
@@ -341,6 +336,11 @@
    "postId": "21a2adc0-1571-4cd9-bf0d-7e75cabb4305",
    "src": "vidiq",
    "when": "2027-01-09T15:00Z"
+  },
+  "s547-pirates-first-week": {
+   "postId": "7737959f-1791-4797-b98a-2f74d586a210",
+   "src": "vidiq",
+   "when": "2027-01-09T19:00Z"
   },
   "s64-light-speed": {
    "postId": "",
