@@ -412,7 +412,8 @@
   "s103-mars-no-suit": {
    "postId": "d777d4d6-0ae7-4efb-aca4-36350c10c2de",
    "src": "vidiq",
-   "when": "2026-12-24T19:00Z"
+   "videoId": "75eJmRY4AVc",
+   "when": "2027-01-22T00:00Z"
   },
   "s132-violet-jessop": {
    "postId": "8bc8973b-f3c6-4a07-b5cd-f8f09fc11804",
@@ -434,6 +435,18 @@
    "postId": "890315f1-1238-4866-895d-6d1adb005438",
    "src": "vidiq",
    "when": "2026-12-24T15:00Z"
+  },
+  "s139-year-without-summer-1816": {
+   "postId": "dc4eefd6-70bb-4638-aac0-b798a88a2e14",
+   "src": "vidiq",
+   "videoId": "_wBygKnuvWA",
+   "when": "2026-12-24T00:00Z"
+  },
+  "s140-moon-drifting-away": {
+   "postId": "49028e12-1eb2-4806-8a91-4353273fbe6e",
+   "src": "vidiq",
+   "videoId": "R-Df4wu_8Zc",
+   "when": "2026-12-24T19:00Z"
   },
   "s19-otzi-murder": {
    "postId": "",
@@ -470,6 +483,12 @@
    "src": "seed",
    "when": "2026-12-19T00:00Z"
   },
+  "s501-see-through-head": {
+   "postId": "8c8114ba-ab6c-4b36-ac0b-8549419ae4e5",
+   "src": "vidiq",
+   "videoId": "YvjIUy-2eBo",
+   "when": "2026-12-25T00:00Z"
+  },
   "s52-great-wall-space": {
    "postId": "70a308d5-10b9-48a6-8962-65cdce434a1e",
    "src": "seed",
@@ -488,12 +507,14 @@
   "s62-dinosaur-impact": {
    "postId": "aa765eff-0e78-4046-b053-c03b7638a109",
    "src": "seed",
-   "when": "2026-12-25T00:00Z"
+   "videoId": "bfrKH8xAnn8",
+   "when": "2027-01-23T00:00Z"
   },
   "s72-franklin-ships": {
    "postId": "1bf9603f-4d97-435e-ae86-8079af3369b1",
    "src": "seed",
-   "when": "2026-12-24T00:00Z"
+   "videoId": "BpOzJEqcDDA",
+   "when": "2027-01-21T00:00Z"
   },
   "s81-antikythera": {
    "postId": "cba6927d-10cb-40ee-aa5c-f19183c75b4d",
