@@ -77,11 +77,6 @@
   }
  },
  "instagram": {
-  "s103-mars-no-suit": {
-   "postId": "911550f7-127d-4956-84d5-d0feac94b5fa",
-   "src": "vidiq",
-   "when": "2026-12-31T19:00Z"
-  },
   "s104-light-speed": {
    "postId": "e6e2fc22-258b-495d-b345-4336bb974156",
    "src": "vidiq",
@@ -251,6 +246,11 @@
    "postId": "8354907c-4d77-441b-a167-db644bafb529",
    "src": "vidiq",
    "when": "2026-12-31T15:00Z"
+  },
+  "s521-columbus-and-the-mermaids": {
+   "postId": "2bc84ffa-b393-429c-a4cf-aca8697a2f12",
+   "src": "vidiq",
+   "when": "2026-12-31T19:00Z"
   },
   "s522-what-if-earth-had-rings": {
    "postId": "655a0ea2-eb4e-4d57-9fda-b61bbe315fce",
