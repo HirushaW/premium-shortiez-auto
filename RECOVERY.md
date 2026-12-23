@@ -50,7 +50,7 @@ They only talk through files in `state/`. No laptop is involved.
 | `memes/`, `archive/long-videos/` | meme reel tools; records of the 5 long videos (that format was dropped) |
 | `docs/youtube-audit/` | what was sent to Google for the YouTube audit |
 
-**Not in the repo, because of size:** the finished videos (7 GB). They are in the Claude project's files under `videos/<id>/` (`video.mp4`, `video_cover.mp4`), and everything already posted is on the channels too. A lost video can be made again from its script with the `render` job. Videos waiting to be posted sit in the release called `media` and delete themselves afterwards.
+**Not in the repo, because of size:** the finished videos (7 GB). They are in the Claude project's files under `videos/<id>/` (`video.mp4`, `video_cover.mp4`), and everything already posted is on the channels too. A lost video can be made again from its script with the `render` job. Videos waiting to be posted sit in the release called `media` and delete themselves afterwards. The 60 playlist videos (s501 to s560) are in the release called `series`. **It holds the only full set: never delete it or overwrite its files without a backup.**
 
 **Outside parts** that a render downloads: the voice model Kokoro, Python packages, npm packages, the Chromium browser and ffmpeg. Versions are fixed in `requirements.txt` and the two `package-lock.json` files. Each stable release also holds our own copy of the voice model and the Python packages, and `render` uses that copy of the voice model by itself if the public one disappears.
 
