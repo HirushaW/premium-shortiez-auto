@@ -15,11 +15,13 @@ function lastDue(times, now) {
   return Math.max(...times.flatMap(t => { const [h, m] = t.split(':').map(Number), x = day + (h * 60 + m) * 60000; return [x, x - 86400000]; }).filter(x => x <= now.getTime()));
 }
 
+let keyExpires; // GitHub tells it with every answer
 async function gh(path, body) {
   const r = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/${path}`, {
     method: body ? 'POST' : 'GET', body: body && JSON.stringify(body),
     headers: { authorization: `Bearer ${process.env.GH_CLOCK_TOKEN}`, accept: 'application/vnd.github+json', 'user-agent': 'clock' },
   });
+  keyExpires = r.headers.get('github-authentication-token-expiration') || keyExpires;
   if (!r.ok) throw new Error(`GitHub answered ${r.status}`);
   return r.status === 204 ? null : r.json().catch(() => null);
 }
@@ -36,6 +38,6 @@ module.exports = async (req, res) => {
     } catch (e) { out[wf] = e.message; ok = false; }
   }
   console.log(JSON.stringify(out));
-  res.status(ok ? 200 : 500).json({ ok, ...out });
+  res.status(ok ? 200 : 500).json({ ok, ...out, keyExpires: keyExpires || 'no date given' });
 };
 module.exports.lastDue = lastDue;

@@ -2,6 +2,8 @@
 
 Schedule: `8 0,4,15,17,19 * * *` (UTC), a few minutes after each posting time. A new thread on every run.
 
+**Switched off since 23 Dec 2026**: the Vercel clock does this now. Kept as a spare.
+
 Exact copy.
 
 ## Prompt
