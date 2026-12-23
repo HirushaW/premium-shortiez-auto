@@ -29,6 +29,7 @@ They only talk through files in `state/`. No laptop is involved.
 | `comments` | sends drafted replies, collects new comments | 04:06, 15:06, 19:06 |
 | `stats` | views, likes, followers, token health | 04:06, 15:06 |
 | `snapshot` | by hand: marks a stable version | |
+| `fb-schedule` | by hand or by the brain: gives playlist Shorts to Facebook ahead of time | |
 | `v2-sample`, `yt-api-upload-test`, `yt-move` | by hand: test render, YouTube upload test, moving a planned YouTube video to another time | |
 
 ## What is in this repo
@@ -95,6 +96,18 @@ GitHub's own timer did not start one single job in this repo's first 7 hours on 
 3. The Vercel clock, `site/api/clock.js`, once an hour. It needs a key called `GH_CLOCK_TOKEN`. Without it, https://premium-shortiez-hirusha-s-projects1.vercel.app/api/clock answers "no key yet". After saving the key, `site/` must be deployed again (ask Claude: "the clock key is in Vercel, switch it on"). Then the Claude clock task can be turned off.
 
 If the times change, change them in the workflow, in `autopost/clock.py` and in `site/api/clock.js`.
+
+## Booked ahead
+
+The playlist Shorts are handed to the platforms early, so they go out even if every clock here stands still. `state/posted.json` lists all of it (`src` says where it waits).
+
+| Platform | Where it waits | Limit |
+|---|---|---|
+| Instagram | vidIQ | none met so far; all 60 are in |
+| Facebook | Facebook itself, by the `fb-schedule` job (first 6 in Buffer) | 25 a day, 28 days ahead |
+| YouTube | YouTube, uploaded through vidIQ; and Buffer for the 19:00 UTC slots | vidIQ 3 a day; Buffer 1 per day, 10 waiting |
+
+To change a booked Short: Facebook in Meta Business Suite > Planner, the others in vidIQ or Buffer; then correct `state/posted.json`.
 
 ## The two daily designed posts
 

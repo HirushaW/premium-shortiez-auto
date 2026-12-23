@@ -12,6 +12,10 @@ on:
         description: "What is in it, one line"
         required: false
         default: ""
+      retire:
+        description: "Old stable versions to delete for good, for example: stable-v1.1 (empty = none). A name listed here may be used again"
+        required: false
+        default: ""
 permissions:
   contents: write
 jobs:
@@ -22,6 +26,7 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       TAG: ${{ inputs.tag }}
       NOTES: ${{ inputs.notes }}
+      RETIRE: ${{ inputs.retire }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -29,7 +34,8 @@ jobs:
       - name: Check the name
         run: |
           [[ "$TAG" =~ ^stable-v[0-9.]+$ ]] || { echo "::error::use a name like stable-v1.1"; exit 1; }
-          ! gh release view "$TAG" >/dev/null 2>&1 || { echo "::error::$TAG exists already, stable versions are never overwritten"; exit 1; }
+          for t in $RETIRE; do [[ "$t" =~ ^stable-v[0-9.]+$ ]] || { echo "::error::only stable versions can be retired, not $t"; exit 1; }; done
+          [[ " $RETIRE " == *" $TAG "* ]] || ! gh release view "$TAG" >/dev/null 2>&1 || { echo "::error::$TAG exists already, stable versions are never overwritten"; exit 1; }
       - name: Check the pipeline itself
         run: python3 autopost/selfcheck.py
       - uses: actions/cache@v4
@@ -48,4 +54,6 @@ jobs:
           (cd /tmp/out && sha256sum * > SHA256SUMS.txt && cat SHA256SUMS.txt && ls -la)
       - name: Tag it
         run: |
+          for t in $RETIRE; do gh release view "$t" >/dev/null 2>&1 && { gh release delete "$t" --cleanup-tag -y; echo "deleted $t"; }; done
+          sleep 5
           gh release create "$TAG" /tmp/out/* --target "$GITHUB_SHA" --title "$TAG" --notes "${NOTES:-Stable version.} How to go back to it: see RECOVERY.md."
