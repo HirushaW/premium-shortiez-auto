@@ -1,0 +1,301 @@
+{
+ "id": "s143-pitch-drop-experiment",
+ "series": "HU",
+ "lines": [
+  {
+   "say": "This has been dripping since nineteen thirty. And nobody has ever seen a drop fall.",
+   "gap": 0.25
+  },
+  {
+   "say": "The black stuff is pitch, a kind of tar. It looks solid. It is a very slow liquid."
+  },
+  {
+   "say": "In nineteen twenty seven, physicist Thomas Parnell put some in a glass funnel, in Australia."
+  },
+  {
+   "say": "The first drop took eight years."
+  },
+  {
+   "say": "In nineteen eighty eight, his successor John Mainstone stepped out for a drink. The drop fell."
+  },
+  {
+   "say": "In two thousand, he had a camera on it. There was a blackout."
+  },
+  {
+   "say": "He looked after it for fifty two years, and never saw one fall."
+  },
+  {
+   "say": "Nine drops so far. Number ten is hanging there now.",
+   "gap": 0.1
+  }
+ ],
+ "captions": {
+  "nineteen thirty.": "1930.",
+  "nineteen twenty seven,": "1927,",
+  "eight years.": "8 years.",
+  "nineteen eighty eight,": "1988,",
+  "two thousand,": "2000,",
+  "fifty two years,": "52 years,",
+  "Nine drops": "9 drops",
+  "Number ten": "Number 10"
+ },
+ "shots": [
+  {
+   "set": "rays",
+   "mood": "dusk",
+   "cam": "push",
+   "sunx": 0,
+   "actors": [
+    {
+     "what": "pitch",
+     "x": 0,
+     "y": 0.52,
+     "h": 0.42,
+     "z": "mid"
+    }
+   ],
+   "text": [
+    {
+     "t": "NOBODY SAW",
+     "on": "start"
+    },
+    {
+     "t": "IT FALL",
+     "on": "start"
+    }
+   ]
+  },
+  {
+   "at": "1",
+   "set": "desert",
+   "mood": "day",
+   "cam": "push",
+   "wipe": "whip",
+   "actors": [
+    {
+     "what": "pitch",
+     "x": 0,
+     "y": 0.66,
+     "h": 0.95,
+     "z": "front"
+    }
+   ],
+   "text": [
+    {
+     "t": "SOLID?",
+     "on": "1:solid",
+     "out": "1:very"
+    },
+    {
+     "t": "SLOW LIQUID",
+     "on": "1:slow",
+     "y": 0.177
+    }
+   ]
+  },
+  {
+   "at": "2",
+   "set": "plain",
+   "mood": "green",
+   "cam": "push",
+   "wipe": "tear",
+   "actors": [
+    {
+     "what": "man",
+     "x": -0.42,
+     "h": 0.32,
+     "z": 1450,
+     "seed": 2,
+     "era": "victorian"
+    },
+    {
+     "what": "pitch",
+     "x": 0.38,
+     "y": 0.6,
+     "h": 0.3,
+     "z": "near",
+     "on": "2:physicist",
+     "in": "drop"
+    }
+   ],
+   "gauge": {
+    "type": "calendar",
+    "top": "AUSTRALIA",
+    "big": "1927",
+    "on": "2:nineteen",
+    "x": -0.4,
+    "y": 0.27
+   }
+  },
+  {
+   "at": "3",
+   "set": "rays",
+   "mood": "night",
+   "cam": "push",
+   "wipe": "iris",
+   "sunx": 0,
+   "actors": [
+    {
+     "what": "pitch",
+     "x": 0,
+     "y": 0.54,
+     "h": 0.5,
+     "z": "mid",
+     "fall": true,
+     "k": {
+      "on": "3",
+      "end": "3:years+0.3"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "8 YEARS",
+     "on": "3:eight"
+    }
+   ]
+  },
+  {
+   "at": "4",
+   "set": "town",
+   "mood": "day",
+   "cam": "push",
+   "wipe": "whipup",
+   "actors": [
+    {
+     "what": "pitch",
+     "x": -0.36,
+     "y": 0.57,
+     "h": 0.34,
+     "z": "near",
+     "fall": true,
+     "k": {
+      "on": "4:stepped",
+      "end": "4:fell+0.2"
+     }
+    },
+    {
+     "what": "runner",
+     "x": 0.1,
+     "h": 0.27,
+     "z": 1450,
+     "seed": 2,
+     "era": "modern",
+     "on": "4:successor",
+     "in": "left",
+     "move": {
+      "on": "4:stepped",
+      "end": "4:fell",
+      "x": 0.62
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "1988",
+     "on": "4:nineteen"
+    },
+    {
+     "t": "MISSED IT",
+     "on": "4:fell"
+    }
+   ]
+  },
+  {
+   "at": "5",
+   "set": "mountains",
+   "mood": "night",
+   "cam": "push",
+   "wipe": "tear",
+   "actors": [
+    {
+     "what": "pitch",
+     "x": -0.35,
+     "y": 0.56,
+     "h": 0.36,
+     "z": "near"
+    },
+    {
+     "what": "cut:camera_plain",
+     "x": 0.42,
+     "y": 0.6,
+     "h": 0.105,
+     "z": "near",
+     "on": "5:camera",
+     "in": "right",
+     "move": {
+      "on": "5:blackout",
+      "end": "5:blackout+0.3",
+      "rot": 0.3,
+      "y": 0.05
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "2000",
+     "on": "5:two"
+    },
+    {
+     "t": "BLACKOUT",
+     "on": "5:blackout"
+    }
+   ],
+   "fx": [
+    {
+     "type": "flash",
+     "on": "5:blackout"
+    }
+   ]
+  },
+  {
+   "at": "6",
+   "set": "plain",
+   "mood": "dusk",
+   "cam": "push",
+   "wipe": "iris",
+   "actors": [
+    {
+     "what": "man",
+     "x": -0.42,
+     "h": 0.3,
+     "z": 1450,
+     "seed": 4,
+     "era": "modern"
+    },
+    {
+     "what": "pitch",
+     "x": 0.38,
+     "y": 0.59,
+     "h": 0.32,
+     "z": "near"
+    }
+   ],
+   "text": [
+    {
+     "t": "52 YEARS",
+     "on": "6:fifty"
+    },
+    {
+     "t": "SAW ZERO",
+     "on": "6:never"
+    }
+   ]
+  },
+  {
+   "at": "7",
+   "loop": true,
+   "wipe": "iris",
+   "text": [
+    {
+     "t": "9 DROPS",
+     "on": "7:nine"
+    },
+    {
+     "t": "10TH IS COMING",
+     "on": "7:ten"
+    }
+   ]
+  }
+ ]
+}

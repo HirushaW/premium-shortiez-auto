@@ -2,52 +2,50 @@
  "id": "s143-pitch-drop-experiment",
  "series": "HU",
  "format": "9:16",
+ "style": "v2",
  "stations": [
   {
-   "say": "In nineteen twenty seven, a physicist poured hot pitch into a glass funnel and walked away.",
+   "say": "This has been dripping since nineteen thirty. And nobody has ever seen a drop fall.",
    "pic": "stopwatch_plain",
    "words": [
-    "1927"
+    "NOBODY SAW",
+    "!IT FALL"
    ]
   },
   {
-   "say": "Pitch looks like a solid, but it is a liquid, roughly two hundred billion times thicker than water.",
-   "pic": "ice_panes",
-   "words": [
-    "SOLID?",
-    "LIQUID?"
-   ]
+   "say": "The black stuff is pitch, a kind of tar. It looks solid. It is a very slow liquid.",
+   "pic": "",
+   "words": []
   },
   {
-   "say": "Three years later he cut the stem, and the pitch began to ooze. One drop falls about every decade.",
-   "pic": "pump",
-   "words": [
-    "1 DROP",
-    "PER DECADE"
-   ]
+   "say": "In nineteen twenty seven, physicist Thomas Parnell put some in a glass funnel, in Australia.",
+   "pic": "",
+   "words": []
   },
   {
-   "say": "The ninth drop fell in April twenty fourteen. The experiment is now nearly a hundred years old.",
-   "pic": "hours_trade",
-   "words": [
-    "9TH DROP"
-   ]
+   "say": "The first drop took eight years.",
+   "pic": "",
+   "words": []
   },
   {
-   "say": "And here is the twist. In all that time, no person has ever seen a drop actually fall.",
-   "pic": "camera_plain",
-   "words": [
-    "NEVER",
-    "SEEN"
-   ]
+   "say": "In nineteen eighty eight, his successor John Mainstone stepped out for a drink. The drop fell.",
+   "pic": "",
+   "words": []
   },
   {
-   "say": "The most patient experiment on Earth keeps waiting.",
-   "pic": "magnifier",
-   "words": [
-    "STILL",
-    "WATCHING"
-   ]
+   "say": "In two thousand, he had a camera on it. There was a blackout.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "He looked after it for fifty two years, and never saw one fall.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Nine drops so far. Number ten is hanging there now.",
+   "pic": "",
+   "words": []
   }
  ]
 }

@@ -2,53 +2,50 @@
  "id": "s141-olympus-mons-size",
  "series": "WI",
  "format": "9:16",
+ "style": "v2",
  "stations": [
   {
-   "say": "Mount Everest is about nine kilometres above sea level.",
-   "pic": "mountains",
-   "words": [
-    "EVEREST",
-    "9 KM"
-   ]
-  },
-  {
-   "say": "On Mars sits a volcano about twenty two kilometres high. That is nearly two and a half Everests.",
+   "say": "What if you climbed a mountain two and a half times as high as Everest?",
    "pic": "volcano",
    "words": [
-    "OLYMPUS",
-    "MONS"
+    "CLIMB",
+    "!21 KM"
    ]
   },
   {
-   "say": "It is also huge sideways, about six hundred kilometres wide. That is roughly the size of Arizona.",
-   "pic": "desert",
-   "words": [
-    "600 KM",
-    "WIDE"
-   ]
+   "say": "It is on Mars. Olympus Mons, a volcano twenty one kilometres high.",
+   "pic": "",
+   "words": []
   },
   {
-   "say": "Its slopes are so gentle you could walk up and barely notice you were climbing.",
-   "pic": "stone_trail",
-   "words": [
-    "GENTLE",
-    "SLOPE"
-   ]
+   "say": "First, the edge. In places, a cliff up to eight kilometres tall.",
+   "pic": "",
+   "words": []
   },
   {
-   "say": "So from the base you would never see the summit. The curve of the planet hides it.",
-   "pic": "earth",
-   "words": [
-    "HIDDEN",
-    "SUMMIT"
-   ]
+   "say": "Then it gets strange. The slope is so gentle, it feels almost flat.",
+   "pic": "",
+   "words": []
   },
   {
-   "say": "It is the tallest known volcano in our solar system.",
-   "pic": "galaxy",
-   "words": [
-    "NUMBER 1"
-   ]
+   "say": "And you keep walking. Three hundred kilometres to the top. That is ten days, at thirty a day.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Up there, you look back for the mountain, and you cannot see it. It runs past the horizon.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "In front of you, a crater eighty kilometres wide, and three deep.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "You are on the tallest volcano we know. And it looks like a flat, red plain.",
+   "pic": "",
+   "words": []
   }
  ]
 }

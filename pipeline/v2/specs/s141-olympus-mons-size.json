@@ -1,0 +1,283 @@
+{
+ "id": "s141-olympus-mons-size",
+ "series": "WI",
+ "lines": [
+  {
+   "say": "What if you climbed a mountain two and a half times as high as Everest?",
+   "gap": 0.25
+  },
+  {
+   "say": "It is on Mars. Olympus Mons, a volcano twenty one kilometres high."
+  },
+  {
+   "say": "First, the edge. In places, a cliff up to eight kilometres tall."
+  },
+  {
+   "say": "Then it gets strange. The slope is so gentle, it feels almost flat."
+  },
+  {
+   "say": "And you keep walking. Three hundred kilometres to the top. That is ten days, at thirty a day."
+  },
+  {
+   "say": "Up there, you look back for the mountain, and you cannot see it. It runs past the horizon."
+  },
+  {
+   "say": "In front of you, a crater eighty kilometres wide, and three deep."
+  },
+  {
+   "say": "You are on the tallest volcano we know. And it looks like a flat, red plain.",
+   "gap": 0.1
+  }
+ ],
+ "captions": {
+  "two and a half times": "2.5 times",
+  "twenty one kilometres": "21 km",
+  "eight kilometres": "8 km",
+  "Three hundred kilometres": "300 km",
+  "ten days,": "10 days,",
+  "thirty a day.": "30 a day.",
+  "eighty kilometres": "80 km",
+  "three deep.": "3 km deep."
+ },
+ "shots": [
+  {
+   "set": "desert",
+   "mood": "mars",
+   "cam": "push+rise",
+   "sunx": 0.75,
+   "clouds": false,
+   "actors": [
+    {
+     "what": "olympus",
+     "x": 0,
+     "y": 0.5,
+     "h": 0.24,
+     "z": 2700
+    },
+    {
+     "what": "astronaut",
+     "x": -0.6,
+     "h": 0.15,
+     "z": "mid",
+     "act": "sway"
+    }
+   ],
+   "text": [
+    {
+     "t": "2.5 EVERESTS",
+     "on": "start"
+    },
+    {
+     "t": "HIGH",
+     "on": "start"
+    }
+   ]
+  },
+  {
+   "at": "1",
+   "set": "space",
+   "cam": "push",
+   "wipe": "iris",
+   "actors": [
+    {
+     "what": "mars",
+     "x": 0.45,
+     "y": 0.42,
+     "h": 0.3,
+     "z": "mid",
+     "move": {
+      "rot": 0.25
+     }
+    }
+   ],
+   "gauge": {
+    "type": "bars",
+    "bars": [
+     {
+      "label": "EVEREST",
+      "value": 8.8,
+      "on": "1:mars"
+     },
+     {
+      "label": "OLYMPUS",
+      "value": 21.3,
+      "on": "1:olympus"
+     }
+    ],
+    "on": "1:mars",
+    "y": 0.53
+   },
+   "text": [
+    {
+     "t": "21 KM",
+     "on": "1:twenty"
+    }
+   ]
+  },
+  {
+   "at": "2",
+   "set": "plain",
+   "mood": "mars",
+   "cam": "rise+push",
+   "wipe": "tear",
+   "clouds": false,
+   "sunx": -0.7,
+   "actors": [
+    {
+     "what": "olympus",
+     "x": 4.5,
+     "y": 0.29,
+     "h": 0.85,
+     "z": "mid",
+     "res": 3
+    },
+    {
+     "what": "astronaut",
+     "x": -0.62,
+     "h": 0.09,
+     "z": "mid"
+    }
+   ],
+   "text": [
+    {
+     "t": "8 KM CLIFF",
+     "on": "2:cliff"
+    }
+   ]
+  },
+  {
+   "at": "3",
+   "set": "desert",
+   "mood": "dusk",
+   "cam": "right",
+   "wipe": "whip",
+   "clouds": false,
+   "sunx": -0.4,
+   "actors": [
+    {
+     "what": "astronaut",
+     "x": -0.4,
+     "h": 0.22,
+     "z": "mid",
+     "act": "bob",
+     "move": {
+      "x": 0.7
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "ALMOST FLAT",
+     "on": "3:gentle"
+    }
+   ]
+  },
+  {
+   "at": "4",
+   "set": "rays",
+   "mood": "mars",
+   "cam": "push",
+   "wipe": "whipup",
+   "sunx": 0,
+   "actors": [
+    {
+     "what": "olympus",
+     "x": 0,
+     "y": 0.56,
+     "h": 0.135,
+     "z": "mid"
+    },
+    {
+     "what": "astronaut",
+     "x": -0.78,
+     "y": 0.53,
+     "h": 0.07,
+     "z": "mid",
+     "move": {
+      "on": "4:three",
+      "end": "4:top+0.6",
+      "x": 0.7,
+      "y": -0.06
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "300 KM",
+     "on": "4:three"
+    },
+    {
+     "t": "10 DAYS",
+     "on": "4:ten"
+    }
+   ]
+  },
+  {
+   "at": "5",
+   "set": "desert",
+   "mood": "mars",
+   "cam": "pull",
+   "wipe": "tear",
+   "clouds": false,
+   "actors": [
+    {
+     "what": "astronaut",
+     "x": 0.1,
+     "h": 0.2,
+     "z": "mid",
+     "act": "sway"
+    }
+   ],
+   "text": [
+    {
+     "t": "WHERE IS IT?",
+     "on": "5:cannot"
+    }
+   ],
+   "sunx": -0.75
+  },
+  {
+   "at": "6",
+   "set": "space",
+   "cam": "dive",
+   "wipe": "iris",
+   "actors": [
+    {
+     "what": "caldera",
+     "x": 0,
+     "y": 0.53,
+     "h": 0.38,
+     "z": "mid",
+     "move": {
+      "rot": 0.2
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "80 KM WIDE",
+     "on": "6:eighty"
+    },
+    {
+     "t": "3 KM DEEP",
+     "on": "6:three"
+    }
+   ]
+  },
+  {
+   "at": "7",
+   "loop": true,
+   "wipe": "iris",
+   "text": [
+    {
+     "t": "TALLEST",
+     "on": "7:tallest"
+    },
+    {
+     "t": "LOOKS FLAT",
+     "on": "7:flat"
+    }
+   ]
+  }
+ ]
+}

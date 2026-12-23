@@ -7,6 +7,7 @@ const MOOD = {
   storm: { sky: ['#22303A', '#93A39B'], haze: '#8FA09A', sun: '#D9DDCF', cloud: '#5C6C70', gnd: ['#7B8A80', '#66766E', '#53635D', '#42514D', '#323F3D'], side: '#1C2A30' },
   snow: { sky: ['#6E9DB0', '#F1E6D2'], haze: '#DCE6E4', sun: '#F8E3A8', cloud: '#FFFaf0', gnd: ['#F4EFE4', '#E3E6E2', '#D0DAD9', '#BDCBCD', '#A8BABF'], side: '#1F4257' },
   green: { sky: ['#4B93A0', '#F3E3B0'], haze: '#D7DDB0', sun: '#F6C65B', cloud: '#FBF5E4', gnd: ['#B4BE72', '#97A95B', '#7D9349', '#657C3C', '#4E6331'], side: '#26401F' },
+  mars: { sky: ['#9C6A4E', '#EBC59A'], haze: '#D9A47C', sun: '#FBEFD2', cloud: '#E9C7A2', gnd: ['#C9784F', '#B5623F', '#A05234', '#87422B', '#6B3222'], side: '#4A1710' },
   space: { sky: ['#0B0A1F', '#2A1F4A'], haze: '#2A1F4A', sun: '#FFE7A8', cloud: '#2F2553', gnd: ['#D6CBB2', '#BDB198', '#A3977F', '#877C68', '#6B6153'], side: '#2B1F5C' },
 };
 const EYE = 620, HOR = 980, ZED = { far: 2700, mid: 1750, near: 1200, front: 820 };
@@ -66,7 +67,7 @@ function actorLayer(a, i, sh, cam, t, u) {
     else cam.put(g, sp, X + dx, Y + dy, Z, { ay: grounded ? 1 : .5, sc: k, rot, a: al, sx: a.flip ? -1 : 1 });
   } };
 }
-const LIVE_H = { runner: 340, tides: 850, eclipse: 1000, finger: 900 };
+const LIVE_H = { runner: 340, tides: 850, eclipse: 1000, finger: 900, pitch: 900 };
 
 /* ---------- effects ---------- */
 function effect(g, t, f, sh) { // weather without an "on" also runs in the closing loop

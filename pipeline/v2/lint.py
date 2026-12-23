@@ -12,7 +12,7 @@ ACTORS = _keys(_a, 'ACT') | _keys(_a, 'LIVE') | set(re.findall(r'^ACT\.(\w+) =',
 ANIMALS = _keys(_a, 'relief')
 ERAS = _keys(_src('parts.js'), 'ERA')
 SETS = set('desert plain mountains sea moon town rays space deep underground'.split())
-MOODS = set('day dusk night storm snow green space'.split())
+MOODS = set('day dusk night storm snow green mars space'.split())
 CAMS = set('push pull rise fall left right dive tilt hold'.split())
 WIPES = set('cut whip whipup tear iris ink'.split())
 ENTER = set('none rise drop pop left right zoom'.split())
