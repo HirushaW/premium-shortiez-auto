@@ -1,0 +1,58 @@
+{
+ "id": "p015-he-set-fire-to-the-rice",
+ "kind": "article",
+ "when": "2026-12-27T17:00Z",
+ "series": "Disasters, Solved",
+ "look": "wood",
+ "from": "s508-he-set-fire-to-the-rice",
+ "why": "Matches Disasters, Solved, whose Short goes out on 2026-12-27",
+ "cap": "He set fire to the rice, and it saved most of his village.\n\nJapan, 1854. A tsunami came in the dark, and people could not see the way to high ground. Hamaguchi Goryo gave them the only light he had.\n\nWould you have thought of it?\n\nPart of our series Disasters, Solved.\n\n#japan #tsunami #history #hero",
+ "src": "Sources: Government of Japan, Highlighting Japan (World Tsunami Awareness Day); Japan Meteorological Agency and USGS accounts via The Watchers; Wikipedia, Hamaguchi Goryo and Hiromura Embankment.",
+ "slides": [
+  {
+   "layout": "article",
+   "art": "s508-0",
+   "alt": "Woodblock print of a man with a torch in front of a burning stack of rice straw.",
+   "title": "He set fire to the rice",
+   "stand": "It was the only light the village had.",
+   "date": "Japan, 1854",
+   "crop": 560,
+   "body": [
+    "December 1854. After a huge earthquake the sea came in, in the dark. People could not see the way to high ground.",
+    "So a soy sauce maker, *Hamaguchi Goryo*, had the stacks of rice straw set on fire. The flames showed the way up.",
+    "*Thirty-six people died.* Most of the village got out alive."
+   ]
+  },
+  {
+   "layout": "art",
+   "art": "s508-4",
+   "head": [
+    "Follow the fire"
+   ],
+   "say": "The burning stacks marked the path *up to the shrine*, above the water.",
+   "alt": "People climbing a hill path lined with fires, up to a red shrine gate."
+  },
+  {
+   "layout": "art",
+   "art": "s508-5",
+   "head": [
+    "Then he paid"
+   ],
+   "say": "He built a sea wall *with his own money* and gave the work to people who had lost everything.",
+   "alt": "Villagers carrying baskets of earth to build a wall by the sea."
+  },
+  {
+   "layout": "art",
+   "art": "s508-6",
+   "head": [
+    "92 years later"
+   ],
+   "say": "In 1946 another tsunami came. His wall protected *most of the town*.",
+   "alt": "A row of pine trees and a long wall between the sea and the houses.",
+   "choice": [
+    "A hero",
+    "A genius"
+   ]
+  }
+ ]
+}

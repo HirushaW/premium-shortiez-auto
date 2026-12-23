@@ -1,0 +1,62 @@
+{
+ "id": "p027-three-keepers-gone",
+ "kind": "versus",
+ "when": "2027-01-02T17:00Z",
+ "series": "Disasters, Solved",
+ "look": "wood",
+ "from": "s526-three-keepers-gone",
+ "why": "Matches Disasters, Solved, whose Short goes out on 2027-01-02",
+ "cap": "Three lighthouse keepers vanished in December 1900. The famous half-eaten meal never happened.\n\nThat detail came from a poem. What the relief crew and the investigator really found on the Flannan Isles is stranger, and it points to the sea.\n\nWhat do you think happened?\n\nPart of our series Disasters, Solved.\n\n#mystery #lighthouse #scotland #history",
+ "src": "Sources: Wikipedia, Flannan Isles Lighthouse (Muirhead's report of 1901); National Records of Scotland; Royal Museums Greenwich.",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s526-0",
+   "head": [
+    "3 keepers,",
+    "all gone"
+   ],
+   "alt": "Woodblock print of three bearded lighthouse keepers in front of their lighthouse at night."
+  },
+  {
+   "layout": "art",
+   "art": "s526-3",
+   "head": [
+    "The legend"
+   ],
+   "say": "A meal left *half eaten* on the table. That part came from a poem.",
+   "alt": "A table with a plate of food, a cup and a chair lying on the floor."
+  },
+  {
+   "layout": "art",
+   "art": "s526-2",
+   "head": [
+    "The evidence"
+   ],
+   "say": "Beds unmade. The clock *had stopped*. Nobody answered.",
+   "alt": "A room with an unmade bed and a clock on the wall."
+  },
+  {
+   "layout": "art",
+   "art": "s526-5",
+   "head": [
+    "The evidence"
+   ],
+   "say": "Railings bent, and a rock of *more than a ton* moved, high above the sea.",
+   "alt": "Bent iron railings and a big rock on a cliff in stormy weather."
+  },
+  {
+   "layout": "art",
+   "art": "s526-6",
+   "head": [
+    "The best guess"
+   ],
+   "say": "They went down to save a box of ropes, and a *huge wave* took all three. No bodies were ever found.",
+   "alt": "Three keepers in rain coats on steps by the sea in a storm.",
+   "choice": [
+    "The wave",
+    "Not sure"
+   ]
+  }
+ ]
+}

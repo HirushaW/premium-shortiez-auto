@@ -1,0 +1,62 @@
+{
+ "id": "p026-the-night-the-sea-lit-up",
+ "kind": "story",
+ "when": "2027-01-02T04:00Z",
+ "series": "Deep Sea + Signals",
+ "look": "deep",
+ "from": "s525-the-night-the-sea-lit-up",
+ "why": "Matches Deep Sea + Signals, whose Short goes out on 2027-01-02",
+ "cap": "One night the whole sea lit up, all the way to the horizon.\n\nSouth of Java, 2019. A yacht sailed into a glowing white sea. Sailors have told stories like this for centuries, but this time a satellite was watching too. It is called a milky sea.\n\nWould you sail in, or turn around?\n\nPart of our series Deep Sea + Signals.\n\n#ocean #milkysea #sea #mystery #science",
+ "src": "Sources: Miller, PNAS 2022, Boat encounter with the 2019 Java bioluminescent milky sea; NASA Earth Observatory.",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s525-0",
+   "head": [
+    "The night",
+    "the sea lit up"
+   ],
+   "alt": "A small sailing boat on a sea that glows white under a black sky."
+  },
+  {
+   "layout": "art",
+   "art": "s525-2",
+   "head": [
+    "Like snow"
+   ],
+   "say": "The crew said it felt like *sailing on snow*.",
+   "alt": "Two people on the front of a boat looking out at a glowing white sea."
+  },
+  {
+   "layout": "art",
+   "art": "s525-3",
+   "head": [
+    "In the bucket"
+   ],
+   "say": "Tiny points of light. When they stirred it, the water *went dark*.",
+   "alt": "A glowing outline of a bucket full of small points of light."
+  },
+  {
+   "layout": "art",
+   "art": "s525-6",
+   "head": [
+    "Seen from space"
+   ],
+   "say": "The glow covered *100,000 square kilometres*, about the size of Iceland.",
+   "alt": "A satellite above a map with a bright patch in the sea south of Java."
+  },
+  {
+   "layout": "art",
+   "art": "s525-7",
+   "head": [
+    "Best guess: bacteria"
+   ],
+   "say": "So many that they all glow together. *What sets it off is still a mystery.*",
+   "alt": "Glowing bacteria in blue-green light.",
+   "choice": [
+    "Sail in",
+    "Turn round"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "id": "p044-you-rob-a-pharaoh",
+ "kind": "article",
+ "when": "2027-01-11T04:00Z",
+ "series": "You in the Brutal Past",
+ "look": "clay",
+ "from": "s553-you-rob-a-pharaoh",
+ "why": "Matches You in the Brutal Past, whose Short goes out on 2027-01-11",
+ "cap": "We still have the confession of a man who robbed a pharaoh 3,000 years ago.\n\nHis name was Amenpanufer, a stonemason in Egypt. It is written down on papyrus, word for word. His first time in trouble, he paid an official and walked free.\n\nWould you have gone back a second time?\n\nPart of our series You in the Brutal Past.\n\n#ancientegypt #history #pharaoh #truecrime",
+ "src": "Sources: Papyrus Leopold II-Amherst (confession of the stonemason Amenpanufer, about 1100 BC); Smithsonian Magazine; World History Encyclopedia.",
+ "slides": [
+  {
+   "layout": "article",
+   "art": "s553-0",
+   "alt": "A clay Egyptian with a torch and a copper tool in front of a pyramid at night.",
+   "title": "We took our copper tools",
+   "stand": "The confession of a tomb robber, on papyrus.",
+   "date": "Egypt, about 1100 BC",
+   "crop": 480,
+   "body": [
+    "*Amenpanufer* was a stonemason. He cut stone for a living, so he and his friends dug straight into a pyramid.",
+    "They found the king covered in gold. They took it, and then *set fire to the coffins*.",
+    "He was caught, gave an official his share, and *walked free*. Then he did it again."
+   ]
+  },
+  {
+   "layout": "art",
+   "art": "s553-3",
+   "head": [
+    "Inside"
+   ],
+   "say": "They found the king, *covered in gold*.",
+   "alt": "A golden clay coffin of a pharaoh in a red stone box."
+  },
+  {
+   "layout": "art",
+   "art": "s553-5",
+   "head": [
+    "A small gift"
+   ],
+   "say": "He gave an official his share of the gold and *walked free*. Then he robbed again.",
+   "alt": "A clay man holding out gold in front of a pyramid."
+  },
+  {
+   "layout": "art",
+   "art": "s553-7",
+   "head": [
+    "Word for word"
+   ],
+   "say": "The pyramid is gone now. *The confession is still here.* Would you have gone back?",
+   "alt": "A papyrus covered in rows of ancient writing.",
+   "choice": [
+    "Once is enough",
+    "One more"
+   ]
+  }
+ ]
+}

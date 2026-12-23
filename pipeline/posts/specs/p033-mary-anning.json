@@ -1,0 +1,62 @@
+{
+ "id": "p033-mary-anning",
+ "kind": "story",
+ "when": "2027-01-05T17:00Z",
+ "series": "One True Story",
+ "look": "oil",
+ "from": "s536-mary-anning",
+ "why": "Matches One True Story, whose Short goes out on 2027-01-05",
+ "cap": "She was 12 when she dug a monster out of a cliff.\n\nMary Anning sold fossils to tourists because her family was broke. Rich men bought them and wrote papers about them, and most did not even mention her name. The science club in London never let her in.\n\nDid you learn about her at school?\n\nPart of our series One True Story.\n\n#maryanning #fossils #womeninscience #history",
+ "src": "Sources: Natural History Museum, London (Mary Anning: the unsung hero of fossil discovery); Wikipedia, Mary Anning.",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s536-0",
+   "head": [
+    "She found",
+    "a sea monster"
+   ],
+   "alt": "Oil painting of a girl in a bonnet in front of a cliff with a giant fossil skull."
+  },
+  {
+   "layout": "art",
+   "art": "s536-2",
+   "head": [
+    "After every storm"
+   ],
+   "say": "England, 1811. Mary Anning and her brother *hunt for fossils* and sell them to tourists.",
+   "alt": "A girl and a boy on a beach in the rain, looking for fossils."
+  },
+  {
+   "layout": "art",
+   "art": "s536-3",
+   "head": [
+    "The monster"
+   ],
+   "say": "A *sea reptile*, about 200 million years old. He found the skull. She found the rest.",
+   "alt": "A dark blue sea reptile swimming with small fish."
+  },
+  {
+   "layout": "art",
+   "art": "s536-4",
+   "head": [
+    "\"It is a fake\""
+   ],
+   "say": "In 1823 she found one with a very long neck. The most famous expert in Europe *did not believe it*. She was right.",
+   "alt": "A man in a library with a drawing of the long-necked fossil."
+  },
+  {
+   "layout": "art",
+   "art": "s536-7",
+   "head": [
+    "Look for her name"
+   ],
+   "say": "Today her finds are in *museums*. Did you learn about her at school?",
+   "alt": "A family looking at a big fossil in a museum.",
+   "choice": [
+    "Yes",
+    "Never"
+   ]
+  }
+ ]
+}

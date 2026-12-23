@@ -1,0 +1,62 @@
+{
+ "id": "p039-tilly-smith",
+ "kind": "story",
+ "when": "2027-01-08T17:00Z",
+ "series": "Disasters, Solved",
+ "look": "wood",
+ "from": "s544-tilly-smith",
+ "why": "Matches Disasters, Solved, whose Short goes out on 2027-01-08",
+ "cap": "A 10-year-old saw the tsunami coming, because of a geography lesson.\n\nTilly Smith was on a beach in Thailand in December 2004. Two weeks earlier her class had watched a film about tsunamis. About 100 people are thought to have been saved because she would not stop saying it.\n\nDid you know this sign?\n\nPart of our series Disasters, Solved.\n\n#tsunami #truestory #hero #geography",
+ "src": "Sources: UNDRR (Tilly Smith); NBC News, 2005; Wikipedia, Tilly Smith. 26 December 2004, Mai Khao Beach, Phuket.",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s544-0",
+   "head": [
+    "She was 10",
+    "and she knew"
+   ],
+   "alt": "Woodblock print of a girl on a beach holding up her hand, with a big wave behind her."
+  },
+  {
+   "layout": "art",
+   "art": "s544-2",
+   "head": [
+    "The sea looked wrong"
+   ],
+   "say": "It kept coming in, full of *froth*, like the top of a beer.",
+   "alt": "A beach with white foam all along the water."
+  },
+  {
+   "layout": "art",
+   "art": "s544-3",
+   "head": [
+    "Two weeks before"
+   ],
+   "say": "In class Tilly had seen *a film about a tsunami*. The water looked just like that.",
+   "alt": "The girl in a classroom in front of a film of a wave."
+  },
+  {
+   "layout": "art",
+   "art": "s544-5",
+   "head": [
+    "Everybody up"
+   ],
+   "say": "Her dad told a guard. The beach was cleared and *everyone went up* into the hotel.",
+   "alt": "People running up the stairs of a hotel by the beach."
+  },
+  {
+   "layout": "art",
+   "art": "s544-7",
+   "head": [
+    "Remember this"
+   ],
+   "say": "If the sea ever acts strange, do not stand and look. *Run, and go high.* Did you know?",
+   "alt": "The girl on the beach, calling out.",
+   "choice": [
+    "Yes",
+    "Now I do"
+   ]
+  }
+ ]
+}

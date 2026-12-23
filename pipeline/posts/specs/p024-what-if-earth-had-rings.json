@@ -1,0 +1,63 @@
+{
+ "id": "p024-what-if-earth-had-rings",
+ "kind": "story",
+ "when": "2027-01-01T04:00Z",
+ "series": "What If",
+ "look": "tiny",
+ "from": "s522-what-if-earth-had-rings",
+ "why": "Matches What If, whose Short goes out on 2027-01-01",
+ "cap": "What if Earth had rings like Saturn? It may have, once.\n\nA 2024 study looked at 21 craters from about 466 million years ago. All of them were close to the equator, right under where a ring would be. The scientists think an asteroid may have broken up above us.\n\nWould you like to see a ring in the sky?\n\nPart of our series What If.\n\n#whatif #space #saturn #earth",
+ "src": "Sources: Live Science, What if Earth had rings?; Monash University, on the 2024 study of 21 Ordovician craters (Earth and Planetary Science Letters).",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s522-0",
+   "head": [
+    "If Earth",
+    "had rings"
+   ],
+   "alt": "A model of planet Earth with wide sandy rings around it in space."
+  },
+  {
+   "layout": "art",
+   "art": "s522-1",
+   "head": [
+    "At the equator"
+   ],
+   "say": "One thin, bright line, *straight up* over your head.",
+   "alt": "A tiny beach with palm trees and a thin bright line going straight up into the sky."
+  },
+  {
+   "layout": "art",
+   "art": "s522-2",
+   "head": [
+    "Further north"
+   ],
+   "say": "A giant *arch* across the whole sky. It never rises and it never sets.",
+   "alt": "A model village under a giant arch of rings in a blue sky."
+  },
+  {
+   "layout": "art",
+   "art": "s522-4",
+   "head": [
+    "In winter"
+   ],
+   "say": "The rings throw a *shadow* on your half of the planet. It gets darker, and could get colder.",
+   "alt": "The same village in snow under the grey arch."
+  },
+  {
+   "layout": "art",
+   "art": "s522-7",
+   "head": [
+    "It may have",
+    "happened"
+   ],
+   "say": "*466 million years ago* an asteroid may have broken up into a ring around Earth.",
+   "alt": "Ancient Earth with a ring of rock around it.",
+   "choice": [
+    "Bring it back",
+    "Keep the stars"
+   ]
+  }
+ ]
+}

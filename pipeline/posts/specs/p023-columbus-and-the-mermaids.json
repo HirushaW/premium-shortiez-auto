@@ -1,0 +1,62 @@
+{
+ "id": "p023-columbus-and-the-mermaids",
+ "kind": "versus",
+ "when": "2026-12-31T17:00Z",
+ "series": "Where Myths Come From",
+ "look": "folk",
+ "from": "s521-columbus-and-the-mermaids",
+ "why": "Matches Where Myths Come From, whose Short goes out on 2026-12-31",
+ "cap": "In 1493 Columbus wrote that he saw three mermaids. He was not impressed.\n\nNot half as beautiful as they are painted, he said. Almost certainly he was looking at manatees. Scientists even named their whole family after the sirens who sang to sailors.\n\nWould you have been fooled?\n\nPart of our series Where Myths Come From.\n\n#mermaid #manatee #columbus #mythology",
+ "src": "Sources: History.com, Columbus mistakes manatees for mermaids; Animal Diversity Web, Sirenia; PBS NewsHour; Wikipedia, Manatee.",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s521-0",
+   "head": [
+    "Columbus saw",
+    "3 mermaids"
+   ],
+   "alt": "Three folk art mermaids with red tops rising out of the waves."
+  },
+  {
+   "layout": "art",
+   "art": "s521-2",
+   "head": [
+    "What he wrote"
+   ],
+   "say": "*Not half as beautiful* as they are painted.",
+   "alt": "An explorer in a red robe next to a painting of a mermaid."
+  },
+  {
+   "layout": "art",
+   "art": "s521-3",
+   "head": [
+    "What he saw"
+   ],
+   "say": "Almost certainly a *manatee*: three metres long and half a ton.",
+   "alt": "A grey manatee swimming above sea grass."
+  },
+  {
+   "layout": "art",
+   "art": "s521-5",
+   "head": [
+    "A strange hand"
+   ],
+   "say": "Inside its flipper there are *finger bones*. Most even have fingernails.",
+   "alt": "The bones inside a manatee flipper, which look like a hand."
+  },
+  {
+   "layout": "art",
+   "art": "s521-7",
+   "head": [
+    "Look again"
+   ],
+   "say": "After months at sea, in bad light, that was close enough. *Would you have been fooled?*",
+   "alt": "Three manatees with seaweed on their heads in the moonlight, and a ship behind them.",
+   "choice": [
+    "Yes",
+    "Never"
+   ]
+  }
+ ]
+}

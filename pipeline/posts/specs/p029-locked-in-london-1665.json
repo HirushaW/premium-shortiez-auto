@@ -1,0 +1,36 @@
+{
+ "id": "p029-locked-in-london-1665",
+ "kind": "number",
+ "when": "2027-01-03T17:00Z",
+ "series": "You in the Brutal Past",
+ "look": "clay",
+ "from": "s529-locked-in-london-1665",
+ "why": "Matches You in the Brutal Past, whose Short goes out on 2027-01-03",
+ "cap": "40 days. That is how long they locked you in if one person in your house had the plague.\n\nLondon, 1665. A red cross on the door and a guard outside. In the worst week 7,165 people died of it.\n\nCould you do 40 days with your family?\n\nPart of our series You in the Brutal Past.\n\n#history #london #plague #medicine",
+ "src": "Sources: Royal Museums Greenwich, The Great Plague; London Museum; Wikipedia, Great Plague of London (Bills of Mortality: 7,165 plague deaths in the week of 19 to 26 September 1665).",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s529-2",
+   "head": [
+    "40 days"
+   ],
+   "say": "London, 1665. One person at home has the plague, so they *lock you all in*. A guard stands outside.",
+   "alt": "A clay guard next to a door with a red cross, and a scared man at the window.",
+   "size": 210
+  },
+  {
+   "layout": "art",
+   "art": "s529-4",
+   "head": [
+    "Your medicine?"
+   ],
+   "say": "*Tobacco.* People really thought smoking kept the plague away. Could you do 40 days?",
+   "alt": "A clay man with long hair smoking a pipe.",
+   "choice": [
+    "I could",
+    "No way"
+   ]
+  }
+ ]
+}

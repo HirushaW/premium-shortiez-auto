@@ -18,19 +18,22 @@ def load(): return json.load(open(STATE)) if os.path.exists(STATE) else {}
 def save(S): json.dump(S, open(STATE, 'w'), indent=1, sort_keys=True)
 def spec(pid): return json.load(open(f'{SPECS}/{pid}.json'))
 def ids(): return sorted((os.path.basename(f)[:-5] for f in glob.glob(f'{SPECS}/p*.json')), key=lambda i: int(i[1:].split('-')[0]))
-def waiting(S): return [i for i in ids() if i not in S]
+def waiting(S): return [i for i in ids() if i not in S and 'when' not in spec(i)]
+def dated(S): return sorted((spec(i)['when'], i) for i in ids() if i not in S and 'when' in spec(i))   # posts with a fixed slot of their own
 def files(pid): return [f'{pid}.{n}.jpg' for n in range(1, len(spec(pid)['slides']) + 1)]
 def caption(sp): return f"{sp['cap']}\n\n{sp['src']}"
 
 def todo(S, t):
-    """What to post now: an unfinished post from the last hours, or the next waiting one if a slot has passed.
+    """What to post now: an unfinished post from the last hours, or, if a slot has passed, the post made for that slot ("when" in its spec).
+    Without one the oldest waiting post goes out, and if none waits, a dated one that missed its own slot. A dated post never goes out early.
     The two slots are 13 h apart, more than WINDOW_H, so a missed one can never push two posts out in the same run."""
     recent = [(i, v) for i, v in S.items() if parse(v['when']) > t - dt.timedelta(hours=WINDOW_H)]
     for i, v in recent:
         if any(p not in v for p in BOTH) and v.get('tries', 0) < TRIES: return i, v
     due = [s for s in slots_between('posts', t - dt.timedelta(hours=WINDOW_H), t) if not any(parse(v['when']) == s for v in S.values())]
-    w = waiting(S)
-    return (w[0], {'when': iso(due[-1])}) if due and w else None
+    if not due: return None
+    D = dated(S); pick = [i for w, i in D if parse(w) == due[-1]] + waiting(S) + [i for w, i in D if parse(w) < due[-1]]
+    return (pick[0], {'when': iso(due[-1])}) if pick else None
 
 def draw(pid, out):
     r = sh('node', f'{ROOT}/pipeline/posts/render.js', f'{SPECS}/{pid}.json', out, check=False)
@@ -124,3 +127,4 @@ if __name__ == '__main__':
     else:
         last = max(S.items(), key=lambda x: x[1]['when'], default=None)
         print(f'daily posts at {SLOTS["posts"]["times_utc"]} UTC, posted={len(S)}, waiting={len(waiting(S))}', waiting(S), '| last:', last)
+        D = dated(S); print(f'with a fixed slot: {len(D)}' + (', next ' + ', '.join(f'{i} at {w}' for w, i in D[:3]) + f', last {D[-1][1]} at {D[-1][0]}' if D else ''))

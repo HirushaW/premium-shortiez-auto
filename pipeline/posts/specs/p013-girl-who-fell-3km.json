@@ -1,0 +1,62 @@
+{
+ "id": "p013-girl-who-fell-3km",
+ "kind": "story",
+ "when": "2026-12-26T17:00Z",
+ "series": "One True Story",
+ "look": "oil",
+ "from": "s506-girl-who-fell-3km",
+ "why": "Matches One True Story, whose Short goes out on 2026-12-26",
+ "cap": "She fell 3 kilometres out of the sky, still strapped to her seat, and lived.\n\nChristmas Eve, 1971. Lightning hit the plane above the Amazon. Juliane Koepcke was 17 and the only one of 92 people on board who survived. One thing her parents had taught her got her out of the jungle.\n\nDid you know that rule?\n\nPart of our series One True Story.\n\n#truestory #survival #amazon #history",
+ "src": "Sources: Irish Times (New York Times profile of Juliane Diller, 2021); Wikipedia, LANSA Flight 508 and Juliane Koepcke; Amusing Planet. Scenes are painted from the story, not from photos.",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s506-0",
+   "head": [
+    "She fell",
+    "3 kilometres"
+   ],
+   "alt": "Oil painting of a girl in a pink dress falling through the clouds beside a row of plane seats."
+  },
+  {
+   "layout": "art",
+   "art": "s506-3",
+   "head": [
+    "Alone"
+   ],
+   "say": "Juliane Koepcke, 17, woke up on the jungle floor with a *broken collarbone*.",
+   "alt": "A girl sitting in a green rainforest next to the blue plane seats."
+  },
+  {
+   "layout": "art",
+   "art": "s506-4",
+   "head": [
+    "One rule"
+   ],
+   "say": "Her parents had taught her: find a stream and follow it. *Water leads to people*.",
+   "alt": "A father and a small girl walking beside a stream."
+  },
+  {
+   "layout": "art",
+   "art": "s506-5",
+   "head": [
+    "Day after day"
+   ],
+   "say": "So she walked, along the water, with only a small *bag of sweets*.",
+   "alt": "The girl seen from behind, walking down a stream in the rainforest."
+  },
+  {
+   "layout": "art",
+   "art": "s506-6",
+   "head": [
+    "Day 11"
+   ],
+   "say": "Forest workers found her in their hut. She was the *only survivor* of 92 people. Did you know the water rule?",
+   "alt": "Three men find the girl at a hut with a straw roof at sunset.",
+   "choice": [
+    "Yes",
+    "Not until now"
+   ]
+  }
+ ]
+}

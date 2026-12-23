@@ -39,7 +39,7 @@ They only talk through files in `state/`. No laptop is involved.
 | `BRAIN.md` | rules for the daily Claude task |
 | `autopost/` | planner, posting, comments, statistics, `newshort.py`, `clock.py` |
 | `pipeline/v2/` | the "paper theatre" look: scenes, cast, sound, fonts, all scripts written in it |
-| `pipeline/posts/` | the designed picture posts (two a day) for Facebook and Instagram: layouts and all posts written |
+| `pipeline/posts/` | the designed picture posts (two a day) for Facebook and Instagram: layouts, pictures and all posts written; p010 to p049 have fixed times from 25 Dec 2026 to 13 Jan 2027 |
 | `pipeline/specs/`, `pipeline/build.py`, `engine/` | scripts of every Short and the older look |
 | `pipeline/lib/` | picture library. Music and sound effects are made by code (`pipeline/v2/sfx.py`, `pipeline/build.py`) |
 | `brand/` | logo, banner, covers, cover rules |

@@ -1,0 +1,53 @@
+{
+ "id": "p041-pirates-first-week",
+ "kind": "quiz",
+ "when": "2027-01-09T17:00Z",
+ "series": "You in the Brutal Past",
+ "look": "clay",
+ "from": "s547-pirates-first-week",
+ "why": "Matches You in the Brutal Past, whose Short goes out on 2027-01-09",
+ "cap": "True or false: pirates had a bedtime.\n\nWe still have the written rules of one pirate crew from the 1720s. They covered cards, bedtime, choosing the captain and what you got paid if you lost a leg.\n\nHow many did you get right?\n\nPart of our series You in the Brutal Past.\n\n#pirates #history #didyouknow #sea",
+ "src": "Sources: Royal Museums Greenwich, pirate life; articles of Bartholomew Roberts's crew (1720s: cards, lights out, votes, injury pay); National Geographic, Eat Like a Pirate (the 1670 leather bags); World History Encyclopedia.",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s547-0",
+   "head": [
+    "True or false?"
+   ],
+   "say": "*1.* Pirates had to sign rules.\n*2.* Lights out was at eight.\n*3.* The crew could pick a new captain.",
+   "alt": "A clay pirate signing a paper while the captain watches."
+  },
+  {
+   "layout": "art",
+   "art": "s547-1",
+   "head": [
+    "All true"
+   ],
+   "say": "Still drinking after eight? Do it *on deck, in the dark*.",
+   "alt": "Pirates in a dark cabin at night."
+  },
+  {
+   "layout": "art",
+   "art": "s547-6",
+   "head": [
+    "Sick pay"
+   ],
+   "say": "Lose a leg in the fight and you get *800 silver coins*.",
+   "alt": "A clay pirate with a wooden leg and piles of silver coins."
+  },
+  {
+   "layout": "art",
+   "art": "s547-5",
+   "head": [
+    "The treasure"
+   ],
+   "say": "You finally take a ship. It is full of *cloth and sugar*. Would you sign?",
+   "alt": "A disappointed pirate behind rolls of coloured cloth.",
+   "choice": [
+    "Sign me up",
+    "I will walk"
+   ]
+  }
+ ]
+}

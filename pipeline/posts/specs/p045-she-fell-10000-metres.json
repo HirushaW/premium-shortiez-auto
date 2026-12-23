@@ -1,0 +1,36 @@
+{
+ "id": "p045-she-fell-10000-metres",
+ "kind": "number",
+ "when": "2027-01-11T17:00Z",
+ "series": "One True Story",
+ "look": "oil",
+ "from": "s554-she-fell-10000-metres",
+ "why": "Matches One True Story, whose Short goes out on 2027-01-11",
+ "cap": "10,160 metres without a parachute. It is still the world record.\n\nVesna Vulovic was a flight attendant, 22 years old, and it was not even her flight: the airline had mixed her up with another Vesna. In January 1972 a bomb broke the plane apart. She was the only one of 28 people who lived.\n\nWould you ever fly again?\n\nPart of our series One True Story.\n\n#truestory #survival #worldrecord #history",
+ "src": "Sources: Guinness World Records (highest fall survived without a parachute, 10,160 m, 26 January 1972); Wikipedia on Vesna Vulovic and JAT Flight 367.",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s554-0",
+   "head": [
+    "10,160 metres"
+   ],
+   "say": "Vesna Vulovic fell this far *without a parachute* in 1972, and lived. It is still the world record.",
+   "alt": "Oil painting of a flight attendant with her hair blown up, and pieces of a plane behind her.",
+   "size": 165
+  },
+  {
+   "layout": "art",
+   "art": "s554-7",
+   "head": [
+    "Her old job"
+   ],
+   "say": "Ten months later she could walk. Then she asked the airline for her job back: *flying*.",
+   "alt": "The flight attendant in uniform, smiling.",
+   "choice": [
+    "I would fly",
+    "Never again"
+   ]
+  }
+ ]
+}

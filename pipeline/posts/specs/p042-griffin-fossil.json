@@ -1,0 +1,62 @@
+{
+ "id": "p042-griffin-fossil",
+ "kind": "versus",
+ "when": "2027-01-10T04:00Z",
+ "series": "Where Myths Come From",
+ "look": "folk",
+ "from": "s551-griffin-fossil",
+ "why": "Matches Where Myths Come From, whose Short goes out on 2027-01-10",
+ "cap": "Did a dinosaur start the legend of the griffin?\n\nThe idea is in books and on TV: gold hunters found the bones of a beaked dinosaur and told a story. In 2024 two scientists checked it, and it did not hold up.\n\nWhich story do you like better?\n\nPart of our series Where Myths Come From.\n\n#griffin #dinosaur #mythology #science",
+ "src": "Sources: Witton and Hing, Interdisciplinary Science Reviews, 2024 (University of Portsmouth); Adrienne Mayor, The First Fossil Hunters, 2000.",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s551-0",
+   "head": [
+    "Was the griffin",
+    "a dinosaur?"
+   ],
+   "alt": "A folk art griffin standing above a green dinosaur with a beak."
+  },
+  {
+   "layout": "art",
+   "art": "s551-2",
+   "head": [
+    "The idea"
+   ],
+   "say": "*Protoceratops*: a beak, four legs and nests with eggs. Found by gold hunters in the desert?",
+   "alt": "A green dinosaur with a beak next to a nest of eggs."
+  },
+  {
+   "layout": "art",
+   "art": "s551-4",
+   "head": [
+    "Problem 1"
+   ],
+   "say": "The bones are *hundreds of kilometres* from the gold.",
+   "alt": "A skull in the desert with a pile of gold far away behind the hills."
+  },
+  {
+   "layout": "art",
+   "art": "s551-6",
+   "head": [
+    "Problem 2"
+   ],
+   "say": "People drew griffins in Egypt and Iran *more than 5,000 years ago*, long before the Greeks.",
+   "alt": "An old drawing of a griffin on a stone in front of a pyramid."
+  },
+  {
+   "layout": "art",
+   "art": "s551-7",
+   "head": [
+    "So, imagination"
+   ],
+   "say": "The *king of the animals* plus the *king of the birds*. Someone just made it up.",
+   "alt": "The head of a lion plus the head of an eagle.",
+   "choice": [
+    "Dinosaur",
+    "Imagination"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "p021-pull-the-plug-on-the-ocean",
+ "kind": "number",
+ "when": "2026-12-30T17:00Z",
+ "series": "What If",
+ "look": "tiny",
+ "from": "s516-pull-the-plug-on-the-ocean",
+ "why": "Matches What If, whose Short goes out on 2026-12-30",
+ "cap": "More than 60,000 kilometres long, and most people have never seen it.\n\nIf you pulled the plug on the ocean, the longest mountain range on Earth would appear two to three thousand metres down. It is there right now, under the water.\n\nDid you know the longest mountains are under the sea?\n\nPart of our series What If.\n\n#ocean #whatif #earth #geography",
+ "src": "Sources: NASA Scientific Visualization Studio, Draining the Oceans (James O'Donoghue remake); ScienceAlert. Models are simplified and not to scale.",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s516-3",
+   "head": [
+    "60,000 km"
+   ],
+   "say": "The *longest mountain range on Earth*. You have never seen it, because it is at the bottom of the sea.",
+   "alt": "A model globe without its oceans. A long red line shows the mountain range on the sea floor.",
+   "size": 180
+  },
+  {
+   "layout": "art",
+   "art": "s516-4",
+   "head": [
+    "Pull the plug"
+   ],
+   "say": "At 6,000 metres almost all the water is gone. Only the deepest *trenches* are still full.",
+   "alt": "A model of a dry sea floor with a boat lying on it and one last crack full of water.",
+   "choice": [
+    "Knew it",
+    "No idea"
+   ]
+  }
+ ]
+}

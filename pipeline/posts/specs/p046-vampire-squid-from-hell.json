@@ -1,0 +1,54 @@
+{
+ "id": "p046-vampire-squid-from-hell",
+ "kind": "quiz",
+ "when": "2027-01-12T04:00Z",
+ "series": "Deep Sea + Signals",
+ "look": "deep",
+ "from": "s555-vampire-squid-from-hell",
+ "why": "Matches Deep Sea + Signals, whose Short goes out on 2027-01-12",
+ "cap": "Its name means vampire squid from hell. What does it eat?\n\nIt lives where there is almost no oxygen, so most hunters stay away. There is not much food down there either, so it found something nobody else wanted.\n\nDid you guess it?\n\nPart of our series Deep Sea + Signals.\n\n#vampiresquid #deepsea #ocean #weirdanimals",
+ "src": "Sources: MBARI (Hoving and Robison, 2012: it feeds on marine snow with a sticky filament); BBC Science Focus.",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s555-0",
+   "head": [
+    "Vampire squid",
+    "from hell"
+   ],
+   "say": "That is its real name. What does it eat? *Blood, fish or snow?* Swipe.",
+   "alt": "Glowing red drawing of an animal with big blue eyes and a cloak between its arms."
+  },
+  {
+   "layout": "art",
+   "art": "s555-4",
+   "head": [
+    "Snow!"
+   ],
+   "say": "Sea snow: bits of *dead things* that sink down from above. It catches them on a long sticky thread.",
+   "alt": "The animal hanging in the water with one long thread while white specks sink down."
+  },
+  {
+   "layout": "art",
+   "art": "s555-6",
+   "head": [
+    "Scared?"
+   ],
+   "say": "It pulls its cloak over its head and turns into a *spiky ball*.",
+   "alt": "The animal with its cloak pulled up, like a ball with spikes."
+  },
+  {
+   "layout": "art",
+   "art": "s555-7",
+   "head": [
+    "And then it is gone"
+   ],
+   "say": "If that fails, it throws out a cloud of *glowing slime*. It is not a vampire, and not even a squid.",
+   "alt": "A cloud of glowing blue specks hiding the animal.",
+   "choice": [
+    "Scary",
+    "Cute"
+   ]
+  }
+ ]
+}

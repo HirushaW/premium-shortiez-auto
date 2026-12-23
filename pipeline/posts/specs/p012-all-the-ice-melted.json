@@ -1,0 +1,23 @@
+{
+ "id": "p012-all-the-ice-melted",
+ "kind": "number",
+ "when": "2026-12-26T04:00Z",
+ "series": "What If",
+ "look": "tiny",
+ "from": "s504-all-the-ice-melted",
+ "why": "Matches What If, whose Short goes out on 2026-12-26",
+ "cap": "Seventy metres. That is how far the sea would rise if all the ice on Earth melted.\n\nMiami, central London and nearly all of Bangladesh would be under water. It would not happen overnight: some scientists say it would take more than 5,000 years. More than 99 percent of the ice on land is in just two places, Greenland and Antarctica.\n\nWould your home still be dry?\n\nPart of our series What If.\n\n#climate #earth #whatif #geography",
+ "src": "Sources: USGS (about 70 m if all glaciers and ice caps melted); National Geographic, If All the Ice Melted; NSIDC, ice sheet quick facts. Models are simplified and not to scale.",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s504-1",
+   "head": [
+    "+70 metres"
+   ],
+   "say": "If all the ice on Earth melted, the sea would cover a *20-storey building*. Would your home still be dry?",
+   "alt": "A tiny model city under clear blue water, with one yellow tower standing up inside it.",
+   "size": 190
+  }
+ ]
+}

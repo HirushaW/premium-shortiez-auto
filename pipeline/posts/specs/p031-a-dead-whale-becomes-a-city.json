@@ -1,0 +1,62 @@
+{
+ "id": "p031-a-dead-whale-becomes-a-city",
+ "kind": "story",
+ "when": "2027-01-04T17:00Z",
+ "series": "Deep Sea + Signals",
+ "look": "deep",
+ "from": "s531-a-dead-whale-becomes-a-city",
+ "why": "Matches Deep Sea + Signals, whose Short goes out on 2027-01-04",
+ "cap": "When a whale dies, it becomes a city.\n\nIt sinks for kilometres, and then the guests arrive in waves: sharks and hagfish, then worms and snails, then red worms that grow roots into the bone. One whale can feed them for decades.\n\nSad or beautiful?\n\nPart of our series Deep Sea + Signals.\n\n#whale #deepsea #ocean #nature",
+ "src": "Sources: Natural History Museum, What happens when whales die; Wikipedia, Whale fall; Rouse, Goffredi and Vrijenhoek, Science 2004 (Osedax, found in 2002 at 2,893 m)",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s531-0",
+   "head": [
+    "A dead whale",
+    "becomes a city"
+   ],
+   "alt": "Glowing drawing of a whale skeleton on the sea floor with crabs and fish around it."
+  },
+  {
+   "layout": "art",
+   "art": "s531-2",
+   "head": [
+    "The first guests"
+   ],
+   "say": "Sleeper sharks, hagfish and crabs. They eat for *up to two years*.",
+   "alt": "Sharks, crabs and hagfish around the body of a whale."
+  },
+  {
+   "layout": "art",
+   "art": "s531-3",
+   "head": [
+    "The small ones"
+   ],
+   "say": "Worms and snails cover the ground around it, *thick as grass*.",
+   "alt": "Colourful worms and snails below the ribs of the whale."
+  },
+  {
+   "layout": "art",
+   "art": "s531-4",
+   "head": [
+    "The bone eaters"
+   ],
+   "say": "Red worms with *no mouth and no stomach*. They grow roots into the bone.",
+   "alt": "Red worms like small palm trees with roots in a bone."
+  },
+  {
+   "layout": "art",
+   "art": "s531-7",
+   "head": [
+    "50 years"
+   ],
+   "say": "One dead whale can keep life going for *half a century*. Sad or beautiful?",
+   "alt": "The glowing whale skeleton full of life.",
+   "choice": [
+    "Sad",
+    "Beautiful"
+   ]
+  }
+ ]
+}

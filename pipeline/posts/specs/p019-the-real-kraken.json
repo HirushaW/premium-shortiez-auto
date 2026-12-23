@@ -1,0 +1,62 @@
+{
+ "id": "p019-the-real-kraken",
+ "kind": "versus",
+ "when": "2026-12-29T17:00Z",
+ "series": "Where Myths Come From",
+ "look": "folk",
+ "from": "s515-the-real-kraken",
+ "why": "Matches Where Myths Come From, whose Short goes out on 2026-12-29",
+ "cap": "The Kraken was probably a real animal. Just not the one in the stories.\n\nA Norwegian bishop wrote in the 1750s that it was so big you could mistake it for an island. A hundred years later a Danish scientist looked at a strange beak from a beach and worked out what it belonged to.\n\nWould you go swimming with one?\n\nPart of our series Where Myths Come From.\n\n#kraken #giantsquid #mythology #ocean",
+ "src": "Sources: Biodiversity Heritage Library blog (Pontoppidan and the Kraken); Smithsonian Ocean, Giant Squid; Wikipedia, Kraken and Giant squid.",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s515-0",
+   "head": [
+    "The Kraken",
+    "was real?"
+   ],
+   "alt": "A huge red folk art sea monster lifting a sailing ship with its arms."
+  },
+  {
+   "layout": "art",
+   "art": "s515-1",
+   "head": [
+    "The legend"
+   ],
+   "say": "So big that sailors could mistake it for an *island*.",
+   "alt": "Three sailors standing on a green hill in the sea."
+  },
+  {
+   "layout": "art",
+   "art": "s515-2",
+   "head": [
+    "The legend"
+   ],
+   "say": "When it sank, it left a *whirlpool* that pulled ships down.",
+   "alt": "A small ship circling in a giant blue whirlpool."
+  },
+  {
+   "layout": "art",
+   "art": "s515-4",
+   "head": [
+    "The truth"
+   ],
+   "say": "A *giant squid*. About 12 metres long, and it does not sink ships.",
+   "alt": "A red giant squid with long arms on a dark blue sea."
+  },
+  {
+   "layout": "art",
+   "art": "s515-5",
+   "head": [
+    "Its eye"
+   ],
+   "say": "As big as a *dinner plate*. Nobody photographed one alive in the deep until 2004.",
+   "alt": "A huge orange and black eye.",
+   "choice": [
+    "Swim!",
+    "Never"
+   ]
+  }
+ ]
+}

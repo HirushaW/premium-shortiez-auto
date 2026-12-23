@@ -1,0 +1,54 @@
+{
+ "id": "p032-roman-public-toilet",
+ "kind": "quiz",
+ "when": "2027-01-05T04:00Z",
+ "series": "You in the Brutal Past",
+ "look": "clay",
+ "from": "s535-roman-public-toilet",
+ "why": "Matches You in the Brutal Past, whose Short goes out on 2027-01-05",
+ "cap": "What did the Romans use instead of toilet paper?\n\nA Roman public toilet had dozens of seats, no doors and no walls. You sat between two strangers, and archaeologists still find the eggs of the worms they had.\n\nCould you do it?\n\nPart of our series You in the Brutal Past.\n\n#ancientrome #history #romans #didyouknow",
+ "src": "Sources: Smithsonian Magazine, How the ancient Romans went to the bathroom; Nature 533:456, The secret history of ancient toilets; Brandeis Magazine (Ann Koloski-Ostrow).",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s535-1",
+   "head": [
+    "No paper.",
+    "So what?"
+   ],
+   "say": "You are in a toilet in ancient Rome and there is no paper. *What do you use?* Swipe.",
+   "alt": "A clay model of a Roman public toilet: one long bench with people sitting on it."
+  },
+  {
+   "layout": "art",
+   "art": "s535-3",
+   "head": [
+    "A sponge"
+   ],
+   "say": "A sponge *on a stick*. That was the toilet paper.",
+   "alt": "A clay Roman holding up a yellow sponge on a stick."
+  },
+  {
+   "layout": "art",
+   "art": "s535-4",
+   "head": [
+    "It gets worse"
+   ],
+   "say": "You are probably *sharing it*. With everyone.",
+   "alt": "Several Romans on the bench, with the sponge on a stick between them."
+  },
+  {
+   "layout": "art",
+   "art": "s535-6",
+   "head": [
+    "And below you?"
+   ],
+   "say": "Rats, snakes and spiders. And sometimes *gas* that could catch fire.",
+   "alt": "Two rats looking up from the dark sewer.",
+   "choice": [
+    "I can wait",
+    "Move over"
+   ]
+  }
+ ]
+}

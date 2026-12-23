@@ -1,0 +1,62 @@
+{
+ "id": "p011-unicorn-horns",
+ "kind": "versus",
+ "when": "2026-12-25T17:00Z",
+ "series": "Where Myths Come From",
+ "look": "folk",
+ "from": "s503-unicorn-horns",
+ "why": "Matches Where Myths Come From, whose Short goes out on 2026-12-25",
+ "cap": "A unicorn horn could be worth as much as a castle. That is how the story went.\n\nPeople paid fortunes for them, drank from cups made of them, and took the powder as medicine. The horns were real. The unicorns were not.\n\nWould you have believed it?\n\nPart of our series Where Myths Come From.\n\n#unicorn #narwhal #mythology #history",
+ "src": "Sources: Danish Royal House (kongehuset.dk) on the anointing throne; Biodiversity Heritage Library; The Met; Public Domain Review on Ole Worm. Elizabeth I's 10,000 pound horn is a reported story, not a proven price.",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s503-0",
+   "head": [
+    "Unicorn horns",
+    "were real"
+   ],
+   "alt": "Folk art unicorn with a rainbow mane beside a small castle."
+  },
+  {
+   "layout": "art",
+   "art": "s503-2",
+   "head": [
+    "The legend"
+   ],
+   "say": "A cup made of unicorn horn *stops poison*. Nobles really drank from them.",
+   "alt": "A striped horn cup with a green snake sliding out of the drink."
+  },
+  {
+   "layout": "art",
+   "art": "s503-5",
+   "head": [
+    "The truth"
+   ],
+   "say": "It is a *tooth*. It grows through the lip of a small Arctic whale called the narwhal.",
+   "alt": "A blue folk art narwhal with a long spiral tusk."
+  },
+  {
+   "layout": "art",
+   "art": "s503-6",
+   "head": [
+    "Busted, 1630s"
+   ],
+   "say": "A Danish doctor compared a \"unicorn horn\" with a real narwhal skull. *It matched*.",
+   "alt": "A doctor in a black hat and white ruff holding a narwhal skull with its tusk."
+  },
+  {
+   "layout": "art",
+   "art": "s503-7",
+   "head": [
+    "They kept going"
+   ],
+   "say": "Decades later Denmark still built its king a *throne* of tusks, and people still called it unicorn horn.",
+   "alt": "A king on a throne built from tall white tusks.",
+   "choice": [
+    "I believe",
+    "Just a tooth"
+   ]
+  }
+ ]
+}

@@ -2,7 +2,7 @@
 const http = require('http'), fs = require('fs'), path = require('path');
 const { chromium } = require('playwright');
 const [specPath, out] = process.argv.slice(2), V2 = path.join(__dirname, '../v2'), ROOT = path.join(__dirname, '../..');
-const TYPES = { '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png', '.woff2': 'font/woff2', '.otf': 'font/otf' };
+const TYPES = { '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png', '.webp': 'image/webp', '.woff2': 'font/woff2', '.otf': 'font/otf' };
 (async () => {
   const spec = JSON.parse(fs.readFileSync(specPath, 'utf8')), n = spec.slides.length; fs.mkdirSync(out, { recursive: true });
   const html = `<!doctype html><meta charset=utf-8><link rel=stylesheet href=/page.css><body><script>window.POST=${JSON.stringify(spec).replace(/</g, '\\u003c')}</script>${['v2/kit.js', 'v2/parts.js', 'v2/actors.js', 'v2/scenes.js', 'cast.js', 'page.js'].map(f => `<script src=/${f}></script>`).join('')}`;

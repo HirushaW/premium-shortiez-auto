@@ -1,0 +1,62 @@
+{
+ "id": "p010-see-through-head",
+ "kind": "story",
+ "when": "2026-12-25T04:00Z",
+ "series": "Deep Sea + Signals",
+ "look": "deep",
+ "from": "s501-see-through-head",
+ "why": "Matches Deep Sea + Signals, whose Short goes out on 2026-12-25",
+ "cap": "This fish looks up through its own forehead.\n\nIt is called the barreleye. It lives where sunlight is almost gone, so it stares upward and waits for a shadow to pass. Scientists had caught it for decades, but the clear dome never survived the nets.\n\nWould you want to see through your own head?\n\nPart of our series Deep Sea + Signals.\n\n#barreleye #deepsea #ocean #weirdanimals",
+ "src": "Sources: MBARI (Monterey Bay Aquarium Research Institute), 2009; Robison and Reisenbichler 2008, Copeia. Species: Macropinna microstoma, seen at about 600 to 800 m.",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s501-0",
+   "head": [
+    "See-through",
+    "head"
+   ],
+   "alt": "A glowing line drawing of a deep-sea fish with a clear dome over its head and two green tubes inside."
+  },
+  {
+   "layout": "art",
+   "art": "s501-1",
+   "head": [
+    "Not its eyes"
+   ],
+   "say": "The two spots above the mouth look like eyes. They are more like *nostrils*.",
+   "alt": "Close-up of the fish. A red circle marks the small spot above its mouth."
+  },
+  {
+   "layout": "art",
+   "art": "s501-2",
+   "head": [
+    "These are"
+   ],
+   "say": "The real eyes are the *two green tubes* inside the clear dome. They point straight up.",
+   "alt": "Close-up of the two glowing green tube-shaped eyes inside the clear dome."
+  },
+  {
+   "layout": "art",
+   "art": "s501-4",
+   "head": [
+    "A 70-year secret"
+   ],
+   "say": "For almost 70 years scientists had the fish but not the dome. The nets probably *destroyed it* on the way up.",
+   "alt": "The fish caught in a glowing net."
+  },
+  {
+   "layout": "art",
+   "art": "s501-6",
+   "head": [
+    "Would you want one?"
+   ],
+   "say": "When it tips its body up to eat, its eyes *turn inside its head*, so it can still watch its food.",
+   "alt": "The fish swimming upright with its green eyes turned forward.",
+   "choice": [
+    "Yes please",
+    "No thanks"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "id": "p034-the-fish-that-came-back",
+ "kind": "article",
+ "when": "2027-01-06T04:00Z",
+ "series": "Deep Sea + Signals",
+ "look": "deep",
+ "from": "s537-the-fish-that-came-back",
+ "why": "Matches Deep Sea + Signals, whose Short goes out on 2027-01-06",
+ "cap": "This fish died out with the dinosaurs. Then someone caught one.\n\nSouth Africa, December 1938. Marjorie Courtenay-Latimer ran a tiny museum and noticed one blue fin under a pile of fish. Without her it might have been thrown away.\n\nWould you have noticed it?\n\nPart of our series Deep Sea + Signals.\n\n#coelacanth #ocean #livingfossil #science",
+ "src": "Sources: Natural History Museum, London (Coelacanths); PBS NOVA, letters of M. Courtenay-Latimer and J.L.B. Smith; Smithsonian Magazine; Linda Hall Library.",
+ "slides": [
+  {
+   "layout": "article",
+   "art": "s537-4",
+   "alt": "Glowing blue drawing of a coelacanth, a big fish with fins like small legs.",
+   "title": "The fish that came back",
+   "stand": "It had been missing for about 70 million years.",
+   "date": "South Africa, 1938",
+   "body": [
+    "*Marjorie Courtenay-Latimer*, who runs a tiny museum, looks through a catch and sees a blue fin.",
+    "It is 1.5 metres long, with fins like legs. She takes it back *in a taxi*. Her boss says: just a rock cod.",
+    "So she posts a drawing to an expert. He cannot believe it: people only knew this fish *from rocks*."
+   ]
+  },
+  {
+   "layout": "art",
+   "art": "s537-5",
+   "head": [
+    "14 years"
+   ],
+   "say": "The expert offered *100 pounds* for a second one. It took that long to find it.",
+   "alt": "A small fishing boat at night on dark water."
+  },
+  {
+   "layout": "art",
+   "art": "s537-7",
+   "head": [
+    "Still down there"
+   ],
+   "say": "They may live for *about 100 years*. Some may have been *alive already* when we still called them extinct.",
+   "alt": "A group of glowing blue coelacanths.",
+   "choice": [
+    "Amazing",
+    "Just a cod"
+   ]
+  }
+ ]
+}

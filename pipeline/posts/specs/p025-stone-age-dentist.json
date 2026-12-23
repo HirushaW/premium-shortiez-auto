@@ -1,0 +1,49 @@
+{
+ "id": "p025-stone-age-dentist",
+ "kind": "article",
+ "when": "2027-01-01T17:00Z",
+ "series": "You in the Brutal Past",
+ "look": "clay",
+ "from": "s523-stone-age-dentist",
+ "why": "Matches You in the Brutal Past, whose Short goes out on 2027-01-01",
+ "cap": "Your dentist 14,000 years ago had one tool: a sharp piece of stone.\n\nArchaeologists found the tooth in Italy. The scratches are still inside. You would have felt all of it.\n\nDo you still dislike your dentist?\n\nPart of our series You in the Brutal Past.\n\n#history #stoneage #dentist #archaeology",
+ "src": "Sources: Science News, on the Villabruna and Riparo Fredian teeth; NBC News and Nature (2006), on drilled teeth at Mehrgarh, Pakistan.",
+ "slides": [
+  {
+   "layout": "article",
+   "art": "s523-0",
+   "alt": "A clay cave man with a sore tooth and a second one holding a stone point.",
+   "title": "The dentist with one tool",
+   "stand": "A sharp stone, and you felt everything.",
+   "date": "14,000 years ago",
+   "crop": 400,
+   "body": [
+    "Your tooth is rotting. There is no drill and no needle, just a *sharp piece of stone*. He pushes the point into the hole and scrapes out the rotten part.",
+    "We know because archaeologists found the tooth in *Italy*. The scratches are still inside.",
+    "About a thousand years later someone filled two front teeth *with tar*."
+   ]
+  },
+  {
+   "layout": "art",
+   "art": "s523-5",
+   "head": [
+    "Then came the drill"
+   ],
+   "say": "About 9,000 years ago, in what is now Pakistan: a tiny piece of *flint*, probably spun by a bow.",
+   "alt": "A clay tooth with a stone drill spinning into it."
+  },
+  {
+   "layout": "art",
+   "art": "s523-7",
+   "head": [
+    "Be honest"
+   ],
+   "say": "Scientists tried it. The flint goes through a tooth in *less than a minute*. Would you sit still?",
+   "alt": "The cave man with a sore tooth looks at the stone point.",
+   "choice": [
+    "Yes",
+    "I would run"
+   ]
+  }
+ ]
+}

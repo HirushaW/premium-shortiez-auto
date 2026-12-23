@@ -24,7 +24,7 @@ function note(sl, html, box, o = {}) {
   if (o.size) d.style.fontSize = o.size + 'px'; if (box.top != null) d.style.top = box.top + 'px';
   sl.el.append(d); if (box.bottom != null) d.style.top = box.bottom - d.offsetHeight + 'px';
   const r = { x: d.offsetLeft, y: d.offsetTop, w: d.offsetWidth, h: d.offsetHeight };
-  if (r.y < 24 || r.y + r.h > PH - 24 || d.scrollWidth > d.clientWidth + 2 || d.scrollHeight > d.clientHeight + (o.cls === 'headline' ? 60 : 16)) problems.push(`slide ${sl.n}: text does not fit: "${d.textContent.slice(0, 50)}"`);
+  if (r.y < 24 || r.y + r.h > PH - 24 || d.scrollWidth > d.clientWidth + 2 || d.scrollHeight > d.clientHeight + (['headline', 'big'].includes(o.cls) ? 60 : 16)) problems.push(`slide ${sl.n}: text does not fit: "${d.textContent.slice(0, 50)}"`);
   if (o.max && r.h > o.max) problems.push(`slide ${sl.n}: too many words (${r.h}px high, at most ${o.max}): "${d.textContent.slice(0, 50)}"`);
   if (!sl.page) for (const q of sl.boxes) if (r.x < q.x + q.w - 8 && q.x < r.x + r.w - 8 && r.y < q.y + q.h - 8 && q.y < r.y + r.h - 8) problems.push(`slide ${sl.n}: "${d.textContent.slice(0, 40)}" covers "${q.t}"`);
   sl.boxes.push({ ...r, t: d.textContent.slice(0, 40) }); if (o.paper) sl.late.push(() => sheet(sl.g, r.x, r.y, r.w, r.h, o.paper, o)); return r;
@@ -36,7 +36,21 @@ function head(sl, lines, y, side, o = {}) {
 function rope(g, a, b, sag = 40) { for (const [w, c, d] of [[13, 'rgba(24,8,2,.3)', 7], [11, '#6B4A26', 0], [6, '#D9B477', 0]]) { g.strokeStyle = c; g.lineWidth = w; g.lineCap = 'round'; g.beginPath(); g.moveTo(a[0] + d, a[1] + d); g.quadraticCurveTo((a[0] + b[0]) / 2 + d, (a[1] + b[1]) / 2 + sag + d, b[0] + d, b[1] + d); g.stroke(); } }
 function theatre(g, i, crop, ropes = []) { const sh = SH[i]; g.save(); g.translate(0, -crop); stage(g, sh, T0, .5); ropes.forEach(([a, b, k]) => rope(g, [540 + a[0] * 540, a[1] * H], [540 + b[0] * 540, b[1] * H], k)); g.restore(); }
 
+/* a finished picture (art/<name>.webp, 1080x1350), cut from the clean scenes of the animated series */
+const ART = {}; const loadArt = s => s.art && !ART[s.art] && (ART[s.art] = Object.assign(new Image(), { src: `/art/${s.art}.webp` }));
 const LAYOUT = {
+  /* art of a series with words in the look of that playlist (POST.look: deep, wood, folk, tiny, clay, oil): big letters on top, a panel below */
+  art(sl, s, i) {
+    sl.g.drawImage(ART[s.art], 0, 0, PW, PH); const dk = sl.g.createLinearGradient(0, PH - 170, 0, PH); dk.addColorStop(0, 'rgba(10,6,20,0)'); dk.addColorStop(1, 'rgba(10,6,20,.62)'); sl.g.fillStyle = dk; sl.g.fillRect(0, PH - 170, PW, 170); sl.el.classList.add('look-' + POST.look); let bottom = PH - 100, y = 44;
+    if (s.choice) s.choice.forEach((c, k) => note(sl, `<i>${'AB'[k]}</i>${rich(c)}`, { x: 60 + k * 490, w: 470, bottom }, { cls: 'pick p' + 'ab'[k], max: 120, size: Math.min(52, 640 / c.length) }));
+    if (s.choice) bottom -= 118; if (s.say) bottom = note(sl, rich(s.say).replace(/\n/g, '<br>'), { x: 60, w: 960, bottom }, { cls: 'panel', max: 330 }).y;
+    if (!i) y = note(sl, esc(POST.series), { x: 60, w: 960, top: y }, { cls: 'series' }).h + y + 12;
+    if (s.head) {
+      const d = document.createElement('div'); d.className = 'note big'; d.style.visibility = 'hidden'; d.innerHTML = s.head.map(l => `<span>${esc(l)}</span>`).join(''); d.style.width = '1040px'; sl.el.append(d);
+      const sizes = [...d.children].map(e => { e.style.width = 'fit-content'; let z = s.size || (i ? 124 : 176); do e.style.fontSize = (z -= 2) + 'px'; while (z > 40 && e.offsetWidth > 960); if (z < 74) problems.push(`slide ${sl.n}: head line too long: "${e.textContent}"`); return z; }); d.remove();
+      note(sl, s.head.map((l, k) => `<span style="font-size:${sizes[k]}px">${esc(l)}</span>`).join(''), { x: 20, w: 1040, top: y }, { cls: 'big', max: 520 });
+    }
+  },
   /* full picture, big letters on top, one paper note at the bottom, optional A/B choice */
   scene(sl, s, i) {
     let bottom = PH - 104;
@@ -73,11 +87,11 @@ const LAYOUT = {
   /* a magazine page: headline, a framed picture, two columns */
   article(sl, s, i) {
     const g = sl.g; g.drawImage(once('desk', () => sky('#3A2230', '#1D1420')), 0, 0); sl.page = 1; sheet(g, 74, 60, 940, 1192, '#D9CBA8', { rot: 1.6 }); sheet(g, 66, 50, 948, 1198, '#F7EFDC', { rot: -.5, shadow: 30 });
-    note(sl, `<span>${esc(s.kicker || 'The true story behind the strange')}</span><span>${esc(s.date || '')}</span>`, { x: 108, w: 864, top: 82 }, { cls: 'kicker' });
+    note(sl, `<span>${esc(s.kicker || POST.series || 'The true story behind the strange')}</span><span>${esc(s.date || '')}</span>`, { x: 108, w: 864, top: 82 }, { cls: 'kicker' });
     const tr = document.createElement('div'); tr.className = 'note headline'; tr.style.width = '864px'; tr.textContent = s.title; sl.el.append(tr); let z = 132; do tr.style.fontSize = (z -= 4) + 'px'; while (z > 76 && (tr.offsetHeight > z * 2.1 || tr.scrollWidth > 866)); tr.remove(); // largest size that fits on two lines
     const h = note(sl, esc(s.title), { x: 108, w: 864, top: 138 }, { cls: 'headline', size: z, max: 260 }), st = note(sl, rich(s.stand), { x: 108, w: 864, top: h.y + h.h + 12 }, { cls: 'stand', max: 150 });
     const y = st.y + st.h + 24, ph = s.picH || 400; sheet(g, 108, y, 864, ph, '#FBF5E6', { rim: 0, shadow: 12 });
-    g.save(); g.beginPath(); g.rect(120, y + 12, 840, ph - 24); g.clip(); g.translate(120, y + 12); g.scale(840 / 1080, 840 / 1080); theatre(g, i, s.crop ?? 640); g.restore();
+    g.save(); g.beginPath(); g.rect(120, y + 12, 840, ph - 24); g.clip(); g.translate(120, y + 12); g.scale(840 / 1080, 840 / 1080); s.art ? g.drawImage(ART[s.art], 0, -(s.crop ?? 330)) : theatre(g, i, s.crop ?? 640); g.restore();
     note(sl, s.body.map(p => `<p>${rich(p)}</p>`).join(''), { x: 108, w: 864, top: y + ph + 22, h: 1222 - (y + ph + 22) }, { cls: 'body' });
   },
   /* the legend on the left, the evidence on the right */
@@ -93,7 +107,7 @@ const LAYOUT = {
 
 async function build() {
   window.TL = { duration: 1e4, fps: 30, lines: [], words: [], caps: [], shots: POST.slides.map((s, i) => ({ set: 'rays', cam: 'hold', wipe: 'cut', at: i * 10, clouds: false, ...(s.scene || {}) })) };
-  await setup();
+  await setup(); POST.slides.forEach(loadArt); await Promise.all(Object.values(ART).map(a => a.decode()));
   POST.slides.forEach((s, i) => {
     const el = document.createElement('section'); el.id = 's' + (i + 1); const c = cv(PW, PH); el.append(c); document.body.append(el);
     const sl = { el, g: c.getContext('2d'), n: i + 1, boxes: [], late: [] }; if (!LAYOUT[s.layout]) throw new Error('unknown layout ' + s.layout); LAYOUT[s.layout](sl, s, i); sl.late.forEach(f => f());

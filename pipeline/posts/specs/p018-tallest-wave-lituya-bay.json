@@ -1,0 +1,23 @@
+{
+ "id": "p018-tallest-wave-lituya-bay",
+ "kind": "number",
+ "when": "2026-12-29T04:00Z",
+ "series": "Disasters, Solved",
+ "look": "wood",
+ "from": "s514-tallest-wave-lituya-bay",
+ "why": "Matches Disasters, Solved, whose Short goes out on 2026-12-29",
+ "cap": "524 metres. The highest any tsunami on record has climbed.\n\nLituya Bay, Alaska, 9 July 1958. An earthquake dropped 40 million cubic yards of rock into the bay, and the splash tore the forest off the opposite slope. A father and his seven-year-old son rode the wave in their fishing boat and lived.\n\nHow long would you have held on?\n\nPart of our series Disasters, Solved.\n\n#tsunami #alaska #history #nature",
+ "src": "Sources: Geology.com, World's Tallest Tsunami; Anchorage Daily News (2023); Wikipedia, 1958 Lituya Bay earthquake and megatsunami.",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s514-0",
+   "head": [
+    "524 metres"
+   ],
+   "say": "In 1958 water climbed this slope in Alaska, *higher than the Empire State Building*. No tsunami on record has gone higher.",
+   "alt": "Woodblock print of water rushing up a forested slope, higher than the Empire State Building beside it.",
+   "size": 180
+  }
+ ]
+}

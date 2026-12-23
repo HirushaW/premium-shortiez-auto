@@ -1,0 +1,62 @@
+{
+ "id": "p020-ada-blackjack",
+ "kind": "story",
+ "when": "2026-12-30T04:00Z",
+ "series": "One True Story",
+ "look": "oil",
+ "from": "s518-ada-blackjack",
+ "why": "Matches One True Story, whose Short goes out on 2026-12-30",
+ "cap": "Five people went to this Arctic island. Only she came back.\n\nAda Blackjack was a seamstress from Alaska who needed money for her sick son. In 1921 she joined four men on Wrangel Island. The supply ship never came. She taught herself everything she needed to stay alive.\n\nHad you heard her name before?\n\nPart of our series One True Story.\n\n#adablackjack #truestory #arctic #womeninhistory",
+ "src": "Sources: History.com, Ada Blackjack, the forgotten sole survivor of an odd Arctic expedition; US National Park Service; Wikipedia, Ada Blackjack.",
+ "slides": [
+  {
+   "layout": "art",
+   "art": "s518-0",
+   "head": [
+    "Only she",
+    "came back"
+   ],
+   "alt": "Oil painting of a woman in a fur hood with a roaring polar bear behind her."
+  },
+  {
+   "layout": "art",
+   "art": "s518-1",
+   "head": [
+    "1921"
+   ],
+   "say": "Ada Blackjack joined four men going to Wrangel Island. She needed the money for her *sick son*.",
+   "alt": "Five people on a sailing ship between ice floes."
+  },
+  {
+   "layout": "art",
+   "art": "s518-3",
+   "head": [
+    "No ship came"
+   ],
+   "say": "They had food for *six months*. Three of the men left over the ice for help. Nobody saw them again.",
+   "alt": "Three small figures walking away over the snow, leaving footprints."
+  },
+  {
+   "layout": "art",
+   "art": "s518-5",
+   "head": [
+    "Now alone"
+   ],
+   "say": "The last man died of scurvy. She taught herself to *trap foxes*, hunt seals and build a boat.",
+   "alt": "A white fox on the ice next to a trap at dusk."
+  },
+  {
+   "layout": "art",
+   "art": "s518-7",
+   "head": [
+    "She made it"
+   ],
+   "say": "After almost two years on the island a ship came. She took her son *to a hospital*. Did you know her name?",
+   "alt": "A smiling woman with her arm around her young son.",
+   "choice": [
+    "Yes",
+    "First time"
+   ]
+  }
+ ]
+}
