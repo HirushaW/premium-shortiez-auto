@@ -23,6 +23,7 @@ jobs:
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main }   # the newest main, also when this run had to wait: with old state a post could go out twice
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -35,3 +36,5 @@ jobs:
       - run: python3 autopost/tokenhealth.py
       - name: Save state
         run: bash autopost/save_state.sh "stats"
+      - name: Check the pipeline itself
+        run: python3 autopost/selfcheck.py

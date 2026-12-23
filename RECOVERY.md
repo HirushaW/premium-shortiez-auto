@@ -29,7 +29,7 @@ They only talk through files in `state/`. No laptop is involved.
 | `comments` | sends drafted replies, collects new comments | 04:06, 15:06, 19:06 |
 | `stats` | views, likes, followers, token health | 04:06, 15:06 |
 | `snapshot` | by hand: marks a stable version | |
-| `v2-sample`, `yt-api-upload-test`, `yt-token` | by hand: test render, YouTube upload test, one-time YouTube sign-in | |
+| `v2-sample`, `yt-api-upload-test`, `yt-move` | by hand: test render, YouTube upload test, moving a planned YouTube video to another time | |
 
 ## What is in this repo
 
@@ -56,18 +56,26 @@ They only talk through files in `state/`. No laptop is involved.
 
 ## Go back to the stable version
 
-Stable versions are under **Releases** and never change: `stable-v1.1` is the newest (new look, picture posts, 3 Shorts a day); `stable-v1.0` is older and still has the old posting numbers. This brings back the code but keeps `state/` and all Shorts written since:
+Stable versions are under **Releases** and never change: `stable-v1.2` is the newest (six animated playlists, 3 Shorts and 2 picture posts a day, self-check); `stable-v1.1` is from before the playlists; `stable-v1.0` is older and still has the old posting numbers. This brings back the code but keeps `state/` and all Shorts written since:
 
 ```bash
 git clone https://github.com/HirushaW/premium-shortiez-auto && cd premium-shortiez-auto
-git checkout stable-v1.1 -- .github autopost engine brand package.json package-lock.json requirements.txt BRAIN.md
-git checkout stable-v1.1 -- pipeline/build.py pipeline/ops pipeline/lib pipeline/v2 pipeline/posts
-git commit -m "Back to stable-v1.1" && git push
+git checkout stable-v1.2 -- .github autopost engine brand site tools package.json package-lock.json requirements.txt BRAIN.md
+git checkout stable-v1.2 -- pipeline/build.py pipeline/ops pipeline/lib pipeline/v2 pipeline/posts
+git commit -m "Back to stable-v1.2" && git push
 ```
 
 `git checkout <tag> -- folder` does not remove newer files, so newer scripts stay. A newer script that uses a scene added later may then fail to render; the brain has to rewrite it.
 
-**Mark a new stable version:** after a `render` run on main has passed and you have looked at the videos, open Actions > `snapshot` > Run workflow, and give it the next name, for example `stable-v1.2`.
+**Mark a new stable version:** after a `render` run on main has passed and you have looked at the videos, open Actions > `snapshot` > Run workflow, and give it the next name, for example `stable-v1.3`. It first runs the self-check and stops if something does not fit.
+
+## The self-check
+
+`python3 autopost/selfcheck.py` runs by itself after `stats` (twice a day) and before every stable version. It checks that all clocks know the same times, that no slot is booked twice, that all files can be read, and that no key got into a file. A red `stats` run whose last step is "Check the pipeline itself" says in plain words what does not fit; the statistics are saved all the same.
+
+## Who may see this repo
+
+Keep it private, and do not add friends to it. In a private repo of a personal account GitHub gives every collaborator **write** access, so a guest could change the pipeline or post to the channels. Give guests a separate copy without `state/`, history, keys or running jobs.
 
 ## Start the jobs by hand
 
@@ -97,7 +105,7 @@ Repo secrets are under Settings > Secrets and variables > Actions. Only Hirusha 
 |---|---|---|
 | `META_USER_TOKEN` (repo secret) | Facebook and Instagram | **Renew before 20 Feb 2027.** developers.facebook.com > Tools > Graph API Explorer > app "Premium Shortiez Auto" > Generate Access Token with the permissions listed below, choose the Page and the Instagram account. Then open the Access Token Debugger > Extend Access Token, and paste the long token as the secret |
 | `YT_CLIENT_ID`, `YT_CLIENT_SECRET` (repo secrets) | YouTube sign-in | console.cloud.google.com > project `premium-shortiez-auto` > Credentials > the Desktop client |
-| `YT_REFRESH_TOKEN` (repo secret) | YouTube | `python3 tools/google_setup.py CLIENT_ID CLIENT_SECRET` on a computer, signed in as the channel owner. Without a computer: the `yt-token` job; it shows the token in its log, so delete that run right after |
+| `YT_REFRESH_TOKEN` (repo secret) | YouTube | `python3 tools/google_setup.py CLIENT_ID CLIENT_SECRET` on a computer, signed in as the channel owner. (A `yt-token` job that printed the token in its log was removed on 23 Dec 2026: anyone who can open the repo could have read it) |
 | `GH_CLOCK_TOKEN` (Vercel environment variable, project `premium-shortiez`) | the Vercel clock | github.com > Settings > Developer settings > Fine-grained tokens: only this repo, only "Actions: Read and write". Paste in Vercel > Settings > Environment Variables, then redeploy |
 | `YT_API_UPLOAD` (repo **variable**, not secret) | set to `1` only after Google approves the YouTube audit | until then YouTube goes through vidIQ, because Google keeps API uploads private |
 

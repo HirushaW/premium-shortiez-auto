@@ -31,6 +31,7 @@ jobs:
       YT_API_UPLOAD: ${{ vars.YT_API_UPLOAD }}
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main }   # the newest main, also when this run had to wait: with old state a post could go out twice
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"

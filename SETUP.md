@@ -27,5 +27,5 @@ Workflows start by themselves: render (19:06 UTC daily), publish (slot times), c
 GitHub private repo: 2,000 Actions minutes/month free. The repo stays private (Hirusha's choice). Meta API: 100 Instagram and 30 Facebook API posts per day, we use 5 and 5 (3 Shorts and 2 picture posts).
 
 ## Security notes (22 Dec 2026)
-- The one-time `yt-token` workflow prints the YouTube refresh token in its run log. After the token is saved as the secret `YT_REFRESH_TOKEN`, delete that run (Actions -> the run -> "..." -> Delete workflow run). Do this BEFORE the repo is ever made public; old logs would otherwise be readable.
+- The one-time `yt-token` workflow printed the YouTube refresh token in its run log. It was removed on 23 Dec 2026 and no log that is still there holds a token (all runs checked that day). `tools/google_setup.py` does the same on a computer.
 - No token is ever committed to the repo. Meta: the Page token is derived at run time from the secret `META_USER_TOKEN` (long-lived, expires 20 Feb 2027, renew before then).
