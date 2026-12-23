@@ -110,6 +110,96 @@
    "src": "facebook-schedule",
    "when": "2026-12-28T00:00Z"
   },
+  "s513-whales-asleep-standing-up": {
+   "postId": "1188938593514509",
+   "src": "facebook-schedule",
+   "when": "2026-12-29T19:00Z"
+  },
+  "s514-tallest-wave-lituya-bay": {
+   "postId": "1883214576200051",
+   "src": "facebook-schedule",
+   "when": "2026-12-29T00:00Z"
+  },
+  "s515-the-real-kraken": {
+   "postId": "1166263532968848",
+   "src": "facebook-schedule",
+   "when": "2026-12-29T15:00Z"
+  },
+  "s516-pull-the-plug-on-the-ocean": {
+   "postId": "1171638062402255",
+   "src": "facebook-schedule",
+   "when": "2026-12-30T19:00Z"
+  },
+  "s517-gong-farmer-night-shift": {
+   "postId": "1594125396079799",
+   "src": "facebook-schedule",
+   "when": "2026-12-30T00:00Z"
+  },
+  "s518-ada-blackjack": {
+   "postId": "1565301288761311",
+   "src": "facebook-schedule",
+   "when": "2026-12-30T15:00Z"
+  },
+  "s519-giant-silver-spiral": {
+   "postId": "1676344903994120",
+   "src": "facebook-schedule",
+   "when": "2026-12-31T00:00Z"
+  },
+  "s520-lost-mongol-fleet": {
+   "postId": "2739343289812605",
+   "src": "facebook-schedule",
+   "when": "2026-12-31T15:00Z"
+  },
+  "s521-columbus-and-the-mermaids": {
+   "postId": "1213192227731469",
+   "src": "facebook-schedule",
+   "when": "2026-12-31T19:00Z"
+  },
+  "s522-what-if-earth-had-rings": {
+   "postId": "1764822598987598",
+   "src": "facebook-schedule",
+   "when": "2027-01-01T00:00Z"
+  },
+  "s523-stone-age-dentist": {
+   "postId": "1213120234399099",
+   "src": "facebook-schedule",
+   "when": "2027-01-01T15:00Z"
+  },
+  "s524-soldier-who-kept-fighting": {
+   "postId": "1109510428808366",
+   "src": "facebook-schedule",
+   "when": "2027-01-01T19:00Z"
+  },
+  "s525-the-night-the-sea-lit-up": {
+   "postId": "1479325690847942",
+   "src": "facebook-schedule",
+   "when": "2027-01-02T15:00Z"
+  },
+  "s526-three-keepers-gone": {
+   "postId": "1762246018654940",
+   "src": "facebook-schedule",
+   "when": "2027-01-02T19:00Z"
+  },
+  "s527-the-cyclops-skull": {
+   "postId": "1755075012901747",
+   "src": "facebook-schedule",
+   "when": "2027-01-02T00:00Z"
+  },
+  "s528-what-if-the-sahara-turned-green": {
+   "postId": "1127562616980163",
+   "src": "facebook-schedule",
+   "when": "2027-01-03T15:00Z"
+  },
+  "s529-locked-in-london-1665": {
+   "postId": "2370535813711266",
+   "src": "facebook-schedule",
+   "when": "2027-01-03T19:00Z"
+  },
+  "s530-the-man-who-survived-two-bombs": {
+   "postId": "2359780725422511",
+   "src": "facebook-schedule",
+   "when": "2027-01-03T00:00Z"
+  },
   "s560-the-man-who-did-nothing": {
    "postId": "2619080188572025",
    "src": "facebook-schedule",
