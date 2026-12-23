@@ -92,11 +92,6 @@
    "src": "vidiq",
    "when": "2027-01-17T19:00Z"
   },
-  "s115-fall-into-black-hole": {
-   "postId": "775c2df8-19e5-4bd6-80f6-575be8592f0c",
-   "src": "vidiq",
-   "when": "2027-01-06T19:00Z"
-  },
   "s116-oumuamua": {
    "postId": "f3d725eb-2f93-414c-a2ba-dfc4d0ac1626",
    "src": "vidiq",
@@ -316,6 +311,21 @@
    "postId": "7cb4d018-04ec-41d4-ab10-14b1949c2628",
    "src": "vidiq",
    "when": "2027-01-06T15:00Z"
+  },
+  "s539-thunderbird-and-whale": {
+   "postId": "8f72f045-2dfc-41fa-95a2-910a551a112b",
+   "src": "vidiq",
+   "when": "2027-01-06T19:00Z"
+  },
+  "s540-what-if-earth-spun-twice-as-fast": {
+   "postId": "21462541-4063-434e-90fc-75eec059ca81",
+   "src": "vidiq",
+   "when": "2027-01-07T00:00Z"
+  },
+  "s541-viking-winter-indoors": {
+   "postId": "fc8d3b31-a789-460c-871f-a64f608ac804",
+   "src": "vidiq",
+   "when": "2027-01-07T15:00Z"
   },
   "s64-light-speed": {
    "postId": "",
