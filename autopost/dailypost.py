@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
 """The designed picture posts (two a day, times in pipeline/ops/slots.json) on Facebook and Instagram (specs in pipeline/posts/specs, record in state/posts.json).
   dailypost.py status             how many finished posts are waiting
-  dailypost.py render             draw the pictures the next 44 h need and store them in the release "media" (render workflow)
-  dailypost.py keep               release files that must not be cleaned up yet
+  dailypost.py render             draw every new or changed post and keep its pictures and caption for good in the releases posts-001, posts-101, ... (render workflow)
   dailypost.py publish [--dry]    post what is due (publish workflow); a platform that failed is tried again by the next runs, 3 times at most
   dailypost.py check <id>         draw a post, let Facebook and Instagram accept the pictures, publish nothing, clean up
 Env for publish/check: META_PAGE_TOKEN FB_PAGE_ID IG_USER_ID"""
-import os, sys, json, glob, tempfile, datetime as dt
+import os, sys, json, glob, hashlib, tempfile, datetime as dt
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import ROOT, SLOTS, now, parse, iso, slots_between, sh
 SPECS = f'{ROOT}/pipeline/posts/specs'
@@ -33,11 +32,6 @@ def todo(S, t):
     w = waiting(S)
     return (w[0], {'when': iso(due[-1])}) if due and w else None
 
-def needed(S, hours=44):
-    t = now(); open_ = [i for i, v in S.items() if any(p not in v for p in BOTH) and v.get('tries', 0) < TRIES and parse(v['when']) > t - dt.timedelta(hours=WINDOW_H)]
-    n = len([s for s in slots_between('posts', t - dt.timedelta(hours=WINDOW_H), t + dt.timedelta(hours=hours)) if not any(parse(v['when']) == s for v in S.values())])
-    return open_ + waiting(S)[:n]
-
 def draw(pid, out):
     r = sh('node', f'{ROOT}/pipeline/posts/render.js', f'{SPECS}/{pid}.json', out, check=False)
     if r.returncode: raise RuntimeError((r.stderr or r.stdout)[-800:])
@@ -45,18 +39,48 @@ def draw(pid, out):
     for n, f in enumerate(fs, 1): os.replace(f'{out}/{n}.jpg', f)
     return fs
 
+def store(pid):
+    """The release that keeps this post for good: posts-001 holds p001 to p100, posts-101 the next hundred (GitHub allows 1,000 files in one)."""
+    return f"posts-{(int(pid[1:].split('-')[0]) - 1) // 100 * 100 + 1:03d}"
+
+def sheet(pid):
+    """The text file kept next to the pictures: caption, sources, picture descriptions. Its last line changes when anything in the post changes."""
+    sp = spec(pid); alts = '\n'.join(f'{n}. {s["alt"]}' for n, s in enumerate(sp['slides'], 1))
+    v = hashlib.sha256(json.dumps(sp, sort_keys=True).encode()).hexdigest()[:12]
+    return f'{caption(sp)}\n\n---\nPictures:\n{alts}\nVersion: {v}\n'
+
+def stored(rel):
+    """File name -> sha256 of what a release holds, {} if it does not exist yet."""
+    r = sh('gh', 'api', f'repos/{{owner}}/{{repo}}/releases/tags/{rel}', '--jq', '.id', check=False)
+    if r.returncode:
+        if '404' in r.stderr + r.stdout: return {}
+        raise RuntimeError(r.stderr)
+    out = sh('gh', 'api', '--paginate', f'repos/{{owner}}/{{repo}}/releases/{r.stdout.strip()}/assets?per_page=100', '--jq', '.[] | [.name, .digest] | @tsv').stdout
+    return dict(l.split('\t') for l in out.splitlines())
+
+def pictures(rel, pid):
+    """Download the pictures of a post from a release; None if they are not all there."""
+    d = tempfile.mkdtemp(); sh('gh', 'release', 'download', rel, '-p', f'{pid}.*.jpg', '-D', d, check=False); fs = [f'{d}/{n}' for n in files(pid)]
+    return fs if all(map(os.path.exists, fs)) else None
+
 def render(S):
-    bad = 0
-    have = {a['name'] for a in json.loads(sh('gh', 'release', 'view', 'media', '--json', 'assets').stdout)['assets']}
-    for pid in needed(S):
-        if set(files(pid)) <= have: print(pid, 'is ready'); continue
-        try: sh('gh', 'release', 'upload', 'media', *draw(pid, tempfile.mkdtemp()), '--clobber'); print(pid, 'drawn')
+    bad = 0; have = {r: stored(r) for r in {store(i) for i in ids()}}
+    for pid in ids():
+        rel = store(pid); txt = sheet(pid); h = have[rel]
+        same = h.get(f'{pid}.txt') == 'sha256:' + hashlib.sha256(txt.encode()).hexdigest()
+        if set(files(pid)) <= set(h) and (same or pid in S and f'{pid}.txt' in h): continue   # a published post stays as it was published
+        try:
+            if not h: sh('gh', 'release', 'create', rel, '--latest=false', '--title', f'designed picture posts from p{rel[6:]}', '--notes', 'Finished pictures and captions of the daily designed posts. Kept for good.', check=False)
+            h[f'{pid}.txt'] = 'new'  # the release exists now
+            d = tempfile.mkdtemp(); fs = (pid in S and pictures('media', pid)) or draw(pid, d)   # p001 went out from "media", keep exactly those pictures
+            with open(f'{d}/{pid}.txt', 'w') as f: f.write(txt)
+            sh('gh', 'release', 'upload', rel, *fs, f'{d}/{pid}.txt', '--clobber'); print(pid, 'drawn and stored in', rel)
         except Exception as e: print(f'::error::{pid}: {getattr(e, "stderr", None) or e}'); bad = 1
     return bad
 
 def fetch(pid):
-    d = tempfile.mkdtemp(); sh('gh', 'release', 'download', 'media', '-p', f'{pid}.*.jpg', '-D', d); fs = [f'{d}/{n}' for n in files(pid)]
-    if not all(map(os.path.exists, fs)): raise RuntimeError('pictures are missing in the release')
+    fs = pictures(store(pid), pid)
+    if not fs: raise RuntimeError('pictures are missing in the release')
     return fs
 
 def publish(S, dry):
@@ -95,7 +119,6 @@ def check(pid):
 if __name__ == '__main__':
     a = sys.argv[1:] or ['status']; S = load()
     if a[0] == 'render': sys.exit(render(S))
-    elif a[0] == 'keep': print('\n'.join(f for i in needed(S, 72) for f in files(i)))
     elif a[0] == 'publish': sys.exit(publish(S, '--dry' in a))
     elif a[0] == 'check': check(a[1])
     else:
