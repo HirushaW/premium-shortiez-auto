@@ -1,6 +1,7 @@
 {
  "buildCommand": null,
  "outputDirectory": "src",
+ "ignoreCommand": "test -n \"$VERCEL_GIT_PREVIOUS_SHA\" && git diff --quiet \"$VERCEL_GIT_PREVIOUS_SHA\" HEAD -- .",
  "crons": [
   {"path": "/api/clock", "schedule": "9 0 * * *"},
   {"path": "/api/clock", "schedule": "39 0 * * *"},
