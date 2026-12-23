@@ -137,11 +137,6 @@
    "src": "vidiq",
    "when": "2027-01-10T19:00Z"
   },
-  "s131-yellowstone": {
-   "postId": "3518fa30-c2e8-4e63-838d-7325f3cbd34e",
-   "src": "vidiq",
-   "when": "2026-12-30T00:00Z"
-  },
   "s138-boston-molasses-wave": {
    "postId": "1ee5e489-9745-437e-90da-a8268d830075",
    "src": "vidiq",
@@ -231,6 +226,11 @@
    "postId": "934418e2-5b13-45fc-ad2c-fbcd8034c283",
    "src": "vidiq",
    "when": "2026-12-29T15:00Z"
+  },
+  "s517-gong-farmer-night-shift": {
+   "postId": "1550f283-5b44-4d3d-a8e8-99da4de73755",
+   "src": "vidiq",
+   "when": "2026-12-30T00:00Z"
   },
   "s64-light-speed": {
    "postId": "",
