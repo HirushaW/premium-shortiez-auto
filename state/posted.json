@@ -97,11 +97,6 @@
    "src": "vidiq",
    "when": "2027-01-01T19:00Z"
   },
-  "s109-drive-to-sun": {
-   "postId": "4b663dba-7395-477f-b196-711b171c3a87",
-   "src": "vidiq",
-   "when": "2027-01-02T19:00Z"
-  },
   "s111-magellan-crew": {
    "postId": "3a1128d6-d8db-4a68-bc94-512cd9b5d4e8",
    "src": "vidiq",
@@ -266,6 +261,11 @@
    "postId": "1adc6b28-eea6-4f0e-9f73-0c507acb6ff0",
    "src": "vidiq",
    "when": "2027-01-02T15:00Z"
+  },
+  "s526-three-keepers-gone": {
+   "postId": "ffbb8d7d-c83c-4388-b246-5adc5bf88da6",
+   "src": "vidiq",
+   "when": "2027-01-02T19:00Z"
   },
   "s64-light-speed": {
    "postId": "",
