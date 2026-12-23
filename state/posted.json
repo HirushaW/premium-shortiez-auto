@@ -87,11 +87,6 @@
    "src": "vidiq",
    "when": "2027-01-17T19:00Z"
   },
-  "s120-point-nemo": {
-   "postId": "694f80b0-9403-4cf4-bf0b-d7ab5a86799a",
-   "src": "vidiq",
-   "when": "2027-01-10T19:00Z"
-  },
   "s138-boston-molasses-wave": {
    "postId": "1ee5e489-9745-437e-90da-a8268d830075",
    "src": "vidiq",
@@ -347,10 +342,20 @@
    "src": "vidiq",
    "when": "2027-01-09T00:00Z"
   },
+  "s549-anglerfish-husband": {
+   "postId": "d9caa0f4-29a2-419d-aa1a-62086efec021",
+   "src": "vidiq",
+   "when": "2027-01-10T19:00Z"
+  },
   "s550-lisbon-1755": {
    "postId": "42ac3ea8-4a7c-447a-9523-712ee7567959",
    "src": "vidiq",
    "when": "2027-01-10T00:00Z"
+  },
+  "s551-griffin-fossil": {
+   "postId": "ca95fe88-7ea3-42bb-ae09-3cc3fd4b6ab5",
+   "src": "vidiq",
+   "when": "2027-01-10T15:00Z"
   },
   "s555-vampire-squid-from-hell": {
    "postId": "1edaa729-86e5-4383-b345-152acdb476cf",
@@ -361,6 +366,11 @@
    "postId": "4d94d5a1-e821-4de0-9d65-90e9b08b8a9d",
    "src": "vidiq",
    "when": "2027-01-12T15:00Z"
+  },
+  "s557-phoenix-heron": {
+   "postId": "2fd38910-9a23-4771-9fd8-98422f5a72ca",
+   "src": "vidiq",
+   "when": "2027-01-12T19:00Z"
   },
   "s64-light-speed": {
    "postId": "",
