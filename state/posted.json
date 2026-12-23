@@ -87,11 +87,6 @@
    "src": "vidiq",
    "when": "2026-12-23T16:00Z"
   },
-  "s106-pisa-lean": {
-   "postId": "5f381460-bd30-4750-9350-651c5922594b",
-   "src": "vidiq",
-   "when": "2027-01-03T19:00Z"
-  },
   "s111-magellan-crew": {
    "postId": "3a1128d6-d8db-4a68-bc94-512cd9b5d4e8",
    "src": "vidiq",
@@ -276,6 +271,11 @@
    "postId": "17971b62-45e5-4256-a346-f8d8bcab3a72",
    "src": "vidiq",
    "when": "2027-01-03T15:00Z"
+  },
+  "s529-locked-in-london-1665": {
+   "postId": "3a5e50b0-55f0-4ee3-aa02-9a7e551b8e5a",
+   "src": "vidiq",
+   "when": "2027-01-03T19:00Z"
   },
   "s64-light-speed": {
    "postId": "",
