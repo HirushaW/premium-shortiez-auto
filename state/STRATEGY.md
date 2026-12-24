@@ -1,5 +1,5 @@
 # Strategy (rewritten by the daily brain from state/stats.json)
-Updated 23 Dec 2026. Data: 50 YouTube videos (6,994 views, 8 subscribers), 29 Facebook, 40 Instagram posts. Facebook and Instagram give no view counts, only likes: too few to rank finely.
+Updated 24 Dec 2026 (numbers from 23 Dec 15:08 UTC, no newer signal). Data: 50 YouTube videos (6,994 views, 8 subscribers), 29 Facebook, 40 Instagram posts. Facebook and Instagram give no view counts, only likes: too few to rank finely.
 
 ## What the numbers say
 - YouTube best: Ancient Rome day 1,341 (HU, F2), Easter Island statues 612 (FS, F1), Sun vanished 599 (WI, F5), Deepest hole 557 (record), space animals 495, the Bloop 443 (sound mystery).

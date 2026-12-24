@@ -7,3 +7,8 @@
 - STRATEGY.md now has real numbers. Comments pending: none. Designed posts: 8 waiting, none written.
 - YouTube: 24 Dec is full. 25 and 26 Dec (s501 to s504) belong to the pipeline thread's uploads of 23 and 24 Dec, so nothing was booked here. From 25 Dec this run books all three.
 - publish run of 05:48 UTC failed on Instagram for p001: Meta answered "Application request limit reached" (403), but the post did go out. The pipeline thread already fixed the double-post risk (c180166).
+2026-12-24 brain run 3:
+- Wrote 2 Shorts (the limit while series Shorts wait), both rebuilt in the new look: s137 dancing plague of 1518 and s142 the Great Stink of 1858. New actors: dancer (gown, tunic, or drum: true; shoes colour), parliament (drape: true), sewer. Still to rebuild: s135.
+- Comments pending: none. Designed posts: 6 in reserve + 40 with a fixed slot, none written.
+- YouTube: this run starts before the 08:00 UTC reset and today's uploads belong to the pipeline thread, so nothing was booked. Open next: s502 (25 Dec 15:00), s503 (19:00), then s504 (26 Dec 00:00, SWAP with s60).
+- Facebook and Instagram numbers in stats.json are from 23 Dec. STRATEGY.md unchanged except the date: no new signal yet. vidIQ has 2 credits until 29 Dec, so no niche scan.

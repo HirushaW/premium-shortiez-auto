@@ -1,0 +1,537 @@
+{
+ "id": "s137-dancing-plague-1518",
+ "series": "HU",
+ "lines": [
+  {
+   "say": "Four hundred people started dancing. And they could not stop.",
+   "gap": 0.25
+  },
+  {
+   "say": "Strasbourg, July, fifteen eighteen. A woman called Frau Troffea starts dancing in the street, and goes on for days."
+  },
+  {
+   "say": "Within a week, more than thirty people had joined her. Within a month, a chronicle says, four hundred."
+  },
+  {
+   "say": "Doctors blamed overheated blood. Their cure? More dancing."
+  },
+  {
+   "say": "So the city cleared its guild halls, and paid musicians to play."
+  },
+  {
+   "say": "It got worse. So the city banned almost all music until September."
+  },
+  {
+   "say": "The worst cases rode three days to a shrine, and were given red shoes. Slowly, it faded."
+  },
+  {
+   "say": "Historian John Waller blames hunger, fear, and a curse they all believed in."
+  },
+  {
+   "say": "All it took was one dancer.",
+   "gap": 0.1
+  }
+ ],
+ "captions": {
+  "Four hundred": "400",
+  "fifteen eighteen.": "1518.",
+  "thirty": "30",
+  "four hundred.": "400.",
+  "three days": "3 days"
+ },
+ "shots": [
+  {
+   "set": "town",
+   "mood": "dusk",
+   "cam": "push",
+   "actors": [
+    {
+     "what": "dancer",
+     "x": 0,
+     "h": 0.36,
+     "z": "near",
+     "seed": 0
+    },
+    {
+     "what": "dancer",
+     "x": -0.62,
+     "h": 0.27,
+     "z": 1500,
+     "seed": 1
+    },
+    {
+     "what": "dancer",
+     "x": 0.62,
+     "h": 0.27,
+     "z": 1500,
+     "seed": 3
+    },
+    {
+     "what": "dancer",
+     "x": -0.3,
+     "h": 0.2,
+     "z": 2000,
+     "seed": 4
+    },
+    {
+     "what": "dancer",
+     "x": 0.34,
+     "h": 0.2,
+     "z": 2000,
+     "seed": 2
+    },
+    {
+     "what": "dancer",
+     "x": -0.85,
+     "h": 0.19,
+     "z": 2100,
+     "seed": 6
+    },
+    {
+     "what": "dancer",
+     "x": 0.88,
+     "h": 0.19,
+     "z": 2100,
+     "seed": 5
+    }
+   ],
+   "text": [
+    {
+     "t": "400 PEOPLE",
+     "on": "start"
+    },
+    {
+     "t": "COULDN'T STOP",
+     "on": "start"
+    }
+   ]
+  },
+  {
+   "at": "1",
+   "set": "town",
+   "mood": "day",
+   "cam": "push",
+   "wipe": "iris",
+   "actors": [
+    {
+     "what": "dancer",
+     "x": 0.25,
+     "h": 0.34,
+     "z": "near",
+     "seed": 0
+    },
+    {
+     "what": "man",
+     "era": "medieval",
+     "seed": 3,
+     "x": 0.8,
+     "h": 0.24,
+     "z": 1700,
+     "flip": true,
+     "on": "1:street"
+    },
+    {
+     "what": "man",
+     "era": "medieval",
+     "seed": 2,
+     "x": -0.8,
+     "h": 0.24,
+     "z": 1700,
+     "on": "1:goes"
+    }
+   ],
+   "gauge": {
+    "type": "calendar",
+    "top": "JULY",
+    "big": "1518",
+    "on": "1:july",
+    "x": -0.4,
+    "y": 0.27
+   }
+  },
+  {
+   "at": "2",
+   "set": "plain",
+   "mood": "green",
+   "cam": "pull",
+   "wipe": "whip",
+   "actors": [
+    {
+     "what": "dancer",
+     "x": 0,
+     "h": 0.24,
+     "z": "near",
+     "seed": 0
+    },
+    {
+     "what": "dancer",
+     "x": -0.42,
+     "h": 0.24,
+     "z": "near",
+     "seed": 1,
+     "on": "2:thirty"
+    },
+    {
+     "what": "dancer",
+     "x": 0.42,
+     "h": 0.24,
+     "z": "near",
+     "seed": 2,
+     "on": "2:thirty+0.1"
+    },
+    {
+     "what": "dancer",
+     "x": -0.78,
+     "h": 0.2,
+     "z": 1500,
+     "seed": 3,
+     "on": "2:joined"
+    },
+    {
+     "what": "dancer",
+     "x": 0.8,
+     "h": 0.2,
+     "z": 1500,
+     "seed": 4,
+     "on": "2:joined+0.1"
+    },
+    {
+     "what": "dancer",
+     "x": -0.9,
+     "h": 0.15,
+     "z": 2000,
+     "seed": 5,
+     "on": "2:four+0.00"
+    },
+    {
+     "what": "dancer",
+     "x": -0.6000000000000001,
+     "h": 0.15,
+     "z": 2020,
+     "seed": 6,
+     "on": "2:four+0.07"
+    },
+    {
+     "what": "dancer",
+     "x": -0.30000000000000004,
+     "h": 0.15,
+     "z": 2040,
+     "seed": 7,
+     "on": "2:four+0.14"
+    },
+    {
+     "what": "dancer",
+     "x": -1.1102230246251565e-16,
+     "h": 0.15,
+     "z": 2060,
+     "seed": 8,
+     "on": "2:four+0.21"
+    },
+    {
+     "what": "dancer",
+     "x": 0.29999999999999993,
+     "h": 0.15,
+     "z": 2080,
+     "seed": 9,
+     "on": "2:four+0.28"
+    },
+    {
+     "what": "dancer",
+     "x": 0.6,
+     "h": 0.15,
+     "z": 2100,
+     "seed": 10,
+     "on": "2:four+0.35"
+    },
+    {
+     "what": "dancer",
+     "x": 0.8999999999999998,
+     "h": 0.15,
+     "z": 2120,
+     "seed": 11,
+     "on": "2:four+0.42"
+    }
+   ],
+   "text": [
+    {
+     "t": "1 WEEK: 30+",
+     "on": "2:thirty"
+    },
+    {
+     "t": "1 MONTH: 400",
+     "on": "2:four"
+    }
+   ]
+  },
+  {
+   "at": "3",
+   "set": "rays",
+   "mood": "dusk",
+   "cam": "push",
+   "wipe": "tear",
+   "sunx": 0,
+   "actors": [
+    {
+     "what": "man",
+     "era": "medieval",
+     "seed": 1,
+     "coat": "#2B2A33",
+     "x": -0.45,
+     "y": 0.56,
+     "h": 0.36,
+     "z": "near"
+    },
+    {
+     "what": "dancer",
+     "x": 0.36,
+     "h": 0.33,
+     "z": "near",
+     "seed": 4,
+     "y": 0.56,
+     "on": "3:more",
+     "in": "pop"
+    }
+   ],
+   "text": [
+    {
+     "t": "HOT BLOOD?",
+     "on": "3:overheated",
+     "out": "3:their"
+    },
+    {
+     "t": "MORE DANCING",
+     "on": "3:more",
+     "y": 0.18
+    }
+   ]
+  },
+  {
+   "at": "4",
+   "set": "town",
+   "mood": "night",
+   "cam": "rise+push",
+   "wipe": "whipup",
+   "actors": [
+    {
+     "what": "dancer",
+     "x": -0.45,
+     "h": 0.32,
+     "z": "near",
+     "seed": 1,
+     "drum": true,
+     "on": "4:paid",
+     "in": "left"
+    },
+    {
+     "what": "dancer",
+     "x": 0.45,
+     "h": 0.32,
+     "z": "near",
+     "seed": 5,
+     "drum": true,
+     "on": "4:musicians",
+     "in": "right"
+    },
+    {
+     "what": "dancer",
+     "x": 0,
+     "h": 0.2,
+     "z": 1900,
+     "seed": 2
+    },
+    {
+     "what": "dancer",
+     "x": -0.8,
+     "h": 0.19,
+     "z": 2000,
+     "seed": 4
+    },
+    {
+     "what": "dancer",
+     "x": 0.85,
+     "h": 0.19,
+     "z": 2000,
+     "seed": 3
+    }
+   ],
+   "text": [
+    {
+     "t": "HIRED A BAND",
+     "on": "4:musicians"
+    }
+   ]
+  },
+  {
+   "at": "5",
+   "set": "plain",
+   "mood": "storm",
+   "cam": "push",
+   "wipe": "tear",
+   "actors": [
+    {
+     "what": "dancer",
+     "x": -0.6,
+     "h": 0.25,
+     "z": 1500,
+     "seed": 3
+    },
+    {
+     "what": "dancer",
+     "x": 0.6,
+     "h": 0.25,
+     "z": 1500,
+     "seed": 6
+    },
+    {
+     "what": "dancer",
+     "x": 0,
+     "h": 0.3,
+     "z": "near",
+     "seed": 1,
+     "drum": true,
+     "move": {
+      "on": "5:banned",
+      "end": "5:until",
+      "x": 2.2
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "MUSIC BANNED",
+     "on": "5:banned"
+    }
+   ]
+  },
+  {
+   "at": "6",
+   "set": "mountains",
+   "mood": "day",
+   "cam": "push",
+   "wipe": "whip",
+   "actors": [
+    {
+     "what": "dancer",
+     "x": -0.4,
+     "h": 0.32,
+     "z": "near",
+     "seed": 2,
+     "shoes": "#E0261A",
+     "on": "6:red",
+     "in": "drop"
+    },
+    {
+     "what": "dancer",
+     "x": 0.4,
+     "h": 0.32,
+     "z": "near",
+     "seed": 7,
+     "shoes": "#E0261A",
+     "on": "6:red+0.15",
+     "in": "drop"
+    },
+    {
+     "what": "man",
+     "era": "medieval",
+     "seed": 4,
+     "x": -0.75,
+     "h": 0.15,
+     "z": 2200,
+     "move": {
+      "on": "6",
+      "end": "6:faded",
+      "x": 1.2
+     }
+    },
+    {
+     "what": "man",
+     "era": "medieval",
+     "seed": 2,
+     "x": -0.95,
+     "h": 0.15,
+     "z": 2250,
+     "move": {
+      "on": "6",
+      "end": "6:faded",
+      "x": 1.2
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "3-DAY RIDE",
+     "on": "6:three",
+     "out": "6:given"
+    },
+    {
+     "t": "RED SHOES",
+     "on": "6:red",
+     "y": 0.18
+    }
+   ]
+  },
+  {
+   "at": "7",
+   "set": "desert",
+   "mood": "night",
+   "cam": "push",
+   "wipe": "iris",
+   "actors": [
+    {
+     "what": "wheat",
+     "x": -0.72,
+     "h": 0.24,
+     "z": "near",
+     "act": "sway",
+     "on": "7:hunger"
+    },
+    {
+     "what": "wheat",
+     "x": -0.5,
+     "h": 0.2,
+     "z": "near",
+     "act": "sway",
+     "on": "7:hunger+0.1"
+    },
+    {
+     "what": "skull",
+     "x": 0.6,
+     "y": 0.6,
+     "h": 0.12,
+     "z": "near",
+     "on": "7:curse"
+    },
+    {
+     "what": "man",
+     "era": "medieval",
+     "seed": 4,
+     "x": 0,
+     "h": 0.28,
+     "z": 1450,
+     "act": "shake"
+    }
+   ],
+   "text": [
+    {
+     "t": "HUNGER + FEAR",
+     "on": "7:hunger"
+    },
+    {
+     "t": "+ A CURSE",
+     "on": "7:curse"
+    }
+   ]
+  },
+  {
+   "at": "8",
+   "loop": true,
+   "wipe": "iris",
+   "text": [
+    {
+     "t": "JUST ONE",
+     "on": "8:one"
+    }
+   ]
+  }
+ ]
+}

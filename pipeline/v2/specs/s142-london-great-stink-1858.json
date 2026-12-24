@@ -1,0 +1,407 @@
+{
+ "id": "s142-london-great-stink-1858",
+ "series": "HU",
+ "lines": [
+  {
+   "say": "In eighteen fifty eight, London smelled so bad that lawmakers ran from the room.",
+   "gap": 0.25
+  },
+  {
+   "say": "Two and a half million people, and their sewage went into the Thames. Then came a heatwave."
+  },
+  {
+   "say": "Parliament sits right beside the river. So they soaked the curtains in bleaching powder."
+  },
+  {
+   "say": "It did not help. So they passed a new law in just eighteen days."
+  },
+  {
+   "say": "Engineer Joseph Bazalgette used three hundred and eighteen million bricks to carry the waste away."
+  },
+  {
+   "say": "People blamed cholera on the smell. The real killer was in the water."
+  },
+  {
+   "say": "So by chasing a smell, they helped beat a disease by accident."
+  },
+  {
+   "say": "And London still flushes into his tunnels today.",
+   "gap": 0.1
+  }
+ ],
+ "captions": {
+  "eighteen fifty eight,": "1858,",
+  "Two and a half million": "2.5 million",
+  "eighteen days.": "18 days.",
+  "three hundred and eighteen million": "318 million"
+ },
+ "shots": [
+  {
+   "set": "plain",
+   "mood": "storm",
+   "cam": "push",
+   "actors": [
+    {
+     "what": "parliament",
+     "x": 0,
+     "h": 0.26,
+     "z": 2300
+    },
+    {
+     "what": "runner",
+     "era": "victorian",
+     "x": -0.75,
+     "h": 0.24,
+     "z": "near",
+     "seed": 2,
+     "move": {
+      "on": "0:lawmakers",
+      "x": 1.0
+     }
+    },
+    {
+     "what": "runner",
+     "era": "victorian",
+     "x": -0.2,
+     "h": 0.26,
+     "z": "near",
+     "seed": 1,
+     "move": {
+      "on": "0:lawmakers",
+      "x": 1.0
+     }
+    },
+    {
+     "what": "runner",
+     "era": "victorian",
+     "x": 0.4,
+     "h": 0.23,
+     "z": 1300,
+     "seed": 4,
+     "move": {
+      "on": "0:lawmakers",
+      "x": 1.0
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "TOO SMELLY",
+     "on": "start"
+    },
+    {
+     "t": "TO WORK",
+     "on": "start"
+    }
+   ],
+   "fx": [
+    {
+     "type": "dust",
+     "on": "0:smelled",
+     "x": 0,
+     "y": 0.6,
+     "size": 1.3
+    }
+   ]
+  },
+  {
+   "at": "1",
+   "set": "sea",
+   "mood": "dusk",
+   "cam": "rise+push",
+   "wipe": "tear",
+   "actors": [
+    {
+     "what": "house",
+     "seed": 2,
+     "x": -0.7,
+     "y": 0.48,
+     "h": 0.24,
+     "z": 2600
+    },
+    {
+     "what": "house",
+     "seed": 3,
+     "x": 0,
+     "y": 0.47,
+     "h": 0.26,
+     "z": 2600
+    },
+    {
+     "what": "house",
+     "seed": 5,
+     "x": 0.7,
+     "y": 0.48,
+     "h": 0.24,
+     "z": 2600
+    },
+    {
+     "what": "cut:barrel",
+     "x": -0.45,
+     "y": 0.64,
+     "h": 0.1,
+     "z": "near",
+     "act": "bob",
+     "on": "1:sewage"
+    },
+    {
+     "what": "cut:rubber_boot",
+     "x": 0.4,
+     "y": 0.66,
+     "h": 0.09,
+     "z": "near",
+     "act": "bob",
+     "rot": 1.2,
+     "on": "1:thames"
+    }
+   ],
+   "text": [
+    {
+     "t": "2.5 MILLION",
+     "on": "1:two",
+     "out": "1:then"
+    },
+    {
+     "t": "HEATWAVE",
+     "on": "1:heatwave",
+     "y": 0.18
+    }
+   ]
+  },
+  {
+   "at": "2",
+   "set": "town",
+   "mood": "day",
+   "cam": "push",
+   "wipe": "whip",
+   "actors": [
+    {
+     "what": "parliament",
+     "x": 0,
+     "h": 0.21,
+     "z": 1900
+    },
+    {
+     "what": "parliament",
+     "drape": true,
+     "x": 0,
+     "h": 0.21,
+     "z": 1890,
+     "on": "2:curtains",
+     "in": "none"
+    },
+    {
+     "what": "man",
+     "era": "victorian",
+     "x": 0.55,
+     "h": 0.17,
+     "z": "near",
+     "seed": 3
+    }
+   ],
+   "text": [
+    {
+     "t": "CURTAINS",
+     "on": "2:curtains"
+    },
+    {
+     "t": "IN BLEACH",
+     "on": "2:bleaching"
+    }
+   ]
+  },
+  {
+   "at": "3",
+   "set": "rays",
+   "mood": "green",
+   "cam": "push",
+   "wipe": "iris",
+   "sunx": 0,
+   "actors": [
+    {
+     "what": "cut:scales",
+     "x": 0,
+     "y": 0.57,
+     "h": 0.24,
+     "z": "near",
+     "on": "3:passed",
+     "in": "drop"
+    },
+    {
+     "what": "man",
+     "era": "victorian",
+     "x": -0.72,
+     "h": 0.26,
+     "z": 1400,
+     "seed": 1,
+     "y": 0.6
+    },
+    {
+     "what": "man",
+     "era": "victorian",
+     "x": 0.72,
+     "h": 0.26,
+     "z": 1400,
+     "seed": 2,
+     "y": 0.6,
+     "flip": true
+    }
+   ],
+   "gauge": {
+    "type": "calendar",
+    "top": "NEW LAW",
+    "big": "18",
+    "sub": "DAYS",
+    "on": "3:eighteen",
+    "x": 0,
+    "y": 0.27
+   }
+  },
+  {
+   "at": "4",
+   "set": "underground",
+   "mood": "day",
+   "cam": "push",
+   "wipe": "whipup",
+   "actors": [
+    {
+     "what": "sewer",
+     "x": 0,
+     "y": 0.58,
+     "h": 0.36,
+     "z": "near",
+     "on": "4:joseph",
+     "in": "zoom"
+    }
+   ],
+   "gauge": {
+    "type": "counter",
+    "value": 318000000,
+    "on": "4:three",
+    "end": "4:bricks",
+    "x": 0,
+    "y": 0.2
+   }
+  },
+  {
+   "at": "5",
+   "set": "town",
+   "mood": "storm",
+   "cam": "push",
+   "wipe": "tear",
+   "actors": [
+    {
+     "what": "cut:pump",
+     "x": -0.08,
+     "h": 0.32,
+     "z": "near"
+    },
+    {
+     "what": "man",
+     "era": "victorian",
+     "x": -0.62,
+     "h": 0.26,
+     "z": 1400,
+     "seed": 2
+    },
+    {
+     "what": "skull",
+     "x": 0.58,
+     "y": 0.6,
+     "h": 0.09,
+     "z": "near",
+     "on": "5:killer"
+    }
+   ],
+   "text": [
+    {
+     "t": "THE SMELL?",
+     "on": "5:smell",
+     "out": "5:real"
+    },
+    {
+     "t": "THE WATER",
+     "on": "5:water",
+     "y": 0.18
+    }
+   ]
+  },
+  {
+   "at": "6",
+   "set": "plain",
+   "mood": "green",
+   "cam": "push",
+   "wipe": "iris",
+   "actors": [
+    {
+     "what": "skull",
+     "x": 0,
+     "y": 0.55,
+     "h": 0.2,
+     "z": "near",
+     "move": {
+      "on": "6:beat",
+      "end": "6:accident",
+      "x": 2.2,
+      "rot": 3
+     }
+    },
+    {
+     "what": "man",
+     "era": "victorian",
+     "x": -0.6,
+     "h": 0.28,
+     "z": 1400,
+     "seed": 1
+    },
+    {
+     "what": "man",
+     "era": "victorian",
+     "x": -0.25,
+     "h": 0.24,
+     "z": 1700,
+     "seed": 3,
+     "on": "6:beat"
+    },
+    {
+     "what": "man",
+     "era": "victorian",
+     "x": 0.6,
+     "h": 0.28,
+     "z": 1400,
+     "seed": 2,
+     "flip": true,
+     "on": "6:disease"
+    }
+   ],
+   "text": [
+    {
+     "t": "BY ACCIDENT",
+     "on": "6:accident"
+    }
+   ]
+  },
+  {
+   "at": "7",
+   "set": "underground",
+   "mood": "dusk",
+   "cam": "dive",
+   "wipe": "tear",
+   "actors": [
+    {
+     "what": "sewer",
+     "x": 0,
+     "y": 0.56,
+     "h": 0.42,
+     "z": "near"
+    }
+   ],
+   "text": [
+    {
+     "t": "STILL IN USE",
+     "on": "7:still"
+    }
+   ]
+  }
+ ]
+}

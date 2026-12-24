@@ -2,53 +2,51 @@
  "id": "s142-london-great-stink-1858",
  "series": "HU",
  "format": "9:16",
+ "style": "v2",
  "stations": [
   {
-   "say": "London, summer eighteen fifty eight. The Thames was an open sewer, and a heatwave cooked it.",
-   "pic": "ship",
+   "say": "In eighteen fifty eight, London smelled so bad that lawmakers ran from the room.",
+   "pic": "fumes",
    "words": [
-    "LONDON",
-    "1858"
+    "LONDON 1858",
+    "!TOO SMELLY",
+    "TO WORK"
    ]
   },
   {
-   "say": "The smell was so bad that Parliament hung soaked curtains over the windows.",
-   "pic": "telegraph",
-   "words": [
-    "PARLIAMENT",
-    "FLED"
-   ]
+   "say": "Two and a half million people, and their sewage went into the Thames. Then came a heatwave.",
+   "pic": "",
+   "words": []
   },
   {
-   "say": "Lawmakers finally agreed to act, passing a sewer bill in just a few weeks.",
-   "pic": "scales",
-   "words": [
-    "ACTION"
-   ]
+   "say": "Parliament sits right beside the river. So they soaked the curtains in bleaching powder.",
+   "pic": "",
+   "words": []
   },
   {
-   "say": "Engineer Joseph Bazalgette built hundreds of miles of sewers, using over three hundred million bricks.",
-   "pic": "pump",
-   "words": [
-    "300 MILLION",
-    "BRICKS"
-   ]
+   "say": "It did not help. So they passed a new law in just eighteen days.",
+   "pic": "",
+   "words": []
   },
   {
-   "say": "The sewers carried waste downriver, away from the city, and cleaner water came back.",
-   "pic": "newspaper",
-   "words": [
-    "CLEANER",
-    "RIVER"
-   ]
+   "say": "Engineer Joseph Bazalgette used three hundred and eighteen million bricks to carry the waste away.",
+   "pic": "",
+   "words": []
   },
   {
-   "say": "Parts of his system still work today.",
-   "pic": "city_ruin",
-   "words": [
-    "STILL",
-    "WORKING"
-   ]
+   "say": "People blamed cholera on the smell. The real killer was in the water.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "So by chasing a smell, they helped beat a disease by accident.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "And London still flushes into his tunnels today.",
+   "pic": "",
+   "words": []
   }
  ]
 }

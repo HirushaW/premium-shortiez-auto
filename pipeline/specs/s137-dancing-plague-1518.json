@@ -2,52 +2,56 @@
  "id": "s137-dancing-plague-1518",
  "series": "HU",
  "format": "9:16",
+ "style": "v2",
  "stations": [
   {
-   "say": "Strasbourg, July fifteen eighteen. A woman steps into the street and starts to dance.",
+   "say": "Four hundred people started dancing. And they could not stop.",
    "pic": "float_person",
    "words": [
-    "JULY",
-    "1518"
+    "THEY COULDN'T",
+    "!STOP",
+    "DANCING"
    ]
   },
   {
-   "say": "Her name was Frau Troffea. She danced for days, with no music and no joy.",
-   "pic": "family",
-   "words": [
-    "FRAU",
-    "TROFFEA"
-   ]
+   "say": "Strasbourg, July, fifteen eighteen. A woman called Frau Troffea starts dancing in the street, and goes on for days.",
+   "pic": "",
+   "words": []
   },
   {
-   "say": "Within a month, records say about four hundred people had joined her.",
-   "pic": "newspaper",
-   "words": [
-    "400",
-    "DANCERS"
-   ]
+   "say": "Within a week, more than thirty people had joined her. Within a month, a chronicle says, four hundred.",
+   "pic": "",
+   "words": []
   },
   {
-   "say": "The city did not call a doctor. It built a stage and hired musicians.",
-   "pic": "tent",
-   "words": [
-    "A STAGE?"
-   ]
+   "say": "Doctors blamed overheated blood. Their cure? More dancing.",
+   "pic": "",
+   "words": []
   },
   {
-   "say": "Historians still argue about the cause. Stress, hunger and fear are the leading ideas.",
-   "pic": "hours_trade",
-   "words": [
-    "STRESS",
-    "HUNGER"
-   ]
+   "say": "So the city cleared its guild halls, and paid musicians to play.",
+   "pic": "",
+   "words": []
   },
   {
-   "say": "Be glad you were not there when the music started.",
-   "pic": "ghost_ship",
-   "words": [
-    "WHY?"
-   ]
+   "say": "It got worse. So the city banned almost all music until September.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "The worst cases rode three days to a shrine, and were given red shoes. Slowly, it faded.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Historian John Waller blames hunger, fear, and a curse they all believed in.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "All it took was one dancer.",
+   "pic": "",
+   "words": []
   }
  ]
 }
