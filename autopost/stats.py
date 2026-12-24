@@ -55,5 +55,10 @@ if E.get('YT_REFRESH_TOKEN'):
             s = v['statistics']; out['youtube'].append({'id': v['id'], 'short': short_for('youtube', v['id']), 'when': v['snippet']['publishedAt'], 'caption': v['snippet']['title'], 'views': int(s.get('viewCount', 0)), 'likes': int(s.get('likeCount', 0)), 'comments': int(s.get('commentCount', 0)),
                                    **{k: v['status'][k] for k in ('privacyStatus', 'uploadStatus', 'rejectionReason', 'publishAt') if k in v.get('status', {})}})  # private = still waiting for its slot, leave it out of averages
     except Exception as e: out['youtube_error'] = str(e)
+old = json.load(open(f'{ROOT}/state/stats.json')) if os.path.exists(f'{ROOT}/state/stats.json') else {}
+for name in ('facebook', 'instagram', 'youtube'):   # a platform that gave no answer keeps its last known numbers, with the time they are from
+    if out[name] or not old.get(name): continue
+    for k in [k for k in old if k.startswith(name) and not k.endswith(('_error', '_from'))]: out[k] = out.get(k) or old[k]
+    out[f'{name}_from'] = old.get(f'{name}_from', old['at'])
 json.dump(out, open(f'{ROOT}/state/stats.json', 'w'), indent=1)
 print({k: len(v) for k, v in out.items() if isinstance(v, list)})

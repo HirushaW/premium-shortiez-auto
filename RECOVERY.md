@@ -133,6 +133,14 @@ Meta permissions: `pages_show_list`, `pages_read_engagement`, `pages_manage_post
 
 Fixed ids, not secret, written in the workflows: Facebook Page 1468225873041192, Instagram 17841461189500263, YouTube channel UCnUDjkboQDXLe53kORkDP2A. Do not add them as secrets: a wrong one there once broke posting.
 
+## Meta does not accept the key
+
+If Meta does not accept the key, `publish`, `comments`, `stats` and `fb-schedule` skip Facebook and Instagram, still do the rest, save, and end red with Meta's error code. `state/stats.json` keeps the last known numbers (`facebook_from`, `instagram_from` say from when) and `state/token_health.json` has the code under `refused` (200 = the app or account is blocked, 190 = the key has expired or was reset).
+
+1. Look at the app page on developers.facebook.com for an alert, and follow what it asks. Do not make a second app to get around it.
+2. Until it is lifted, book by hand in advance: Facebook in Buffer, Instagram in vidIQ. Record every booking in `state/posted.json` (Shorts) or `state/posts.json` (picture posts), so nothing goes out twice.
+3. When it is lifted, run `stats`: green means Meta lets us in again.
+
 ## Rebuild from nothing
 
 1. **Repo.** Create a GitHub repo and push a copy of this one to it. If the name or owner changes, change it in `autopost/clock.py`, `site/api/clock.js`, `BRAIN.md` and `docs/tasks/`.

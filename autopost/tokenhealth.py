@@ -3,7 +3,8 @@ import os, json, time, requests
 u = os.environ.get('META_USER_TOKEN', '').strip(); out = {'checked': time.strftime('%Y-%m-%d', time.gmtime())}
 if u:
     try:
-        d = requests.get('https://graph.facebook.com/v24.0/debug_token', params={'input_token': u, 'access_token': u}, timeout=30).json().get('data', {})
+        d = requests.get('https://graph.facebook.com/v24.0/debug_token', params={'input_token': u, 'access_token': u}, timeout=30).json(); err = d.get('error', {}).get('code'); d = d.get('data', {})
+        if err: out['refused'] = err
         now = time.time()
         out.update(valid=d.get('is_valid'), expires_days=round((d.get('expires_at', 0) - now) / 86400) if d.get('expires_at') else None,
                    data_access_days=round((d.get('data_access_expires_at', 0) - now) / 86400) if d.get('data_access_expires_at') else None)

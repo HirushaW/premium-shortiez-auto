@@ -40,3 +40,7 @@ jobs:
         run: python3 autopost/fb_schedule.py check
       - name: Check the pipeline itself
         run: python3 autopost/selfcheck.py
+      - name: Did Meta let us in
+        if: ${{ always() && env.META_REFUSED != '' }}
+        run: |
+          echo "::error::Facebook and Instagram were skipped: Meta did not accept the key, code $META_REFUSED (RECOVERY.md says what to do)"; exit 1
