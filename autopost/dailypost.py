@@ -12,7 +12,7 @@ SPECS = f'{ROOT}/pipeline/posts/specs'
 STATE = f'{ROOT}/state/posts.json'
 WINDOW_H = 12  # a missed slot is caught up for this long (the clock may only come round again in the afternoon)
 TRIES = 3
-BOTH = ('facebook', 'instagram')
+BOTH = tuple(p for p in ('facebook', 'instagram') if p not in SLOTS['posts'].get('paused_on', []))   # where picture posts go now
 
 def load(): return json.load(open(STATE)) if os.path.exists(STATE) else {}
 def save(S): json.dump(S, open(STATE, 'w'), indent=1, sort_keys=True)
@@ -96,7 +96,7 @@ def publish(S, dry):
     page, ig, tok = os.environ['FB_PAGE_ID'], os.environ['IG_USER_ID'], os.environ['META_PAGE_TOKEN']; alts = [s['alt'] for s in sp['slides']]; bad = 0
     if rec.get('tries'):  # an earlier run got an error: look first whether the post is live after all
         for name, find in (('instagram', lambda: PF.ig_find(ig, tok, caption(sp))), ('facebook', lambda: PF.fb_find(page, tok, caption(sp)))):
-            if name in rec: continue
+            if name in rec or name not in BOTH: continue
             live = find()  # if even this fails, the run stops here: better no post than the same post twice
             if live: rec[name] = live; rec.setdefault('postedAt', iso(now())); S[pid] = rec; save(S); print(name, 'was live already ->', live)
         if all(p in rec for p in BOTH): return 0
@@ -104,7 +104,7 @@ def publish(S, dry):
     except Exception as e: print(f'::error::daily post {pid}: {e}'); photos = None; bad = 1
     rec['tries'] = rec.get('tries', 0) + 1
     for name, go in (('instagram', lambda: PF.ig_images(ig, tok, [p['url'] for p in photos], caption(sp), alts)), ('facebook', lambda: PF.fb_photo_post(page, tok, [p['id'] for p in photos], caption(sp)))):
-        if name in rec or not photos: continue
+        if name in rec or name not in BOTH or not photos: continue
         try: rec[name] = go(); rec['postedAt'] = iso(now()); print(name, '->', rec[name])
         except Exception as e: print(f'::error::daily post {name} {pid}: {e}'); bad = 1
         S[pid] = rec; save(S)

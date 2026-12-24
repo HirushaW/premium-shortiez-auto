@@ -96,6 +96,9 @@
  },
  "posts": {
   "via": "Graph API, Facebook and Instagram",
+  "paused_on": [
+   "instagram"
+  ],
   "per_day": 2,
   "times_utc": [
    "04:00",

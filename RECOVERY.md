@@ -111,6 +111,8 @@ To change a booked Short: Facebook in Meta Business Suite > Planner, the others 
 
 ## The two daily designed posts
 
+Platforms listed under `posts`, `paused_on` in `pipeline/ops/slots.json` get no picture posts; empty the list to start them again.
+
 On Facebook and Instagram at 04:00 and 17:00 UTC (9:30 AM and 10:30 PM in Sri Lanka), in the gaps between the Shorts. A missed one is caught up for 12 hours. The daily brain keeps 8 waiting. Finished pictures and captions of all posts, published or waiting, are under **Releases** in `posts-001` (then `posts-101`, and so on). They are never cleaned up.
 
 Pause it: set `"times_utc": []` under `posts` in `pipeline/ops/slots.json`. Test one without publishing: Actions > `publish` > Run workflow, and give the post's id. The pictures go to Facebook first as hidden photos and Instagram reads them from there.
