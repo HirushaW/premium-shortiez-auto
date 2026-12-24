@@ -619,6 +619,24 @@
    "videoId": "YvjIUy-2eBo",
    "when": "2026-12-25T00:00Z"
   },
+  "s502-orphan-tsunami-1700": {
+   "postId": "6357bbf9-cbd7-46ab-97f1-423f267e4adb",
+   "src": "vidiq",
+   "videoId": "Ek46pmwIzZo",
+   "when": "2026-12-25T15:00Z"
+  },
+  "s503-unicorn-horns": {
+   "postId": "4e5d1450-1d28-4bad-b96d-018f33020482",
+   "src": "vidiq",
+   "videoId": "1LYC8gfRKeU",
+   "when": "2026-12-25T19:00Z"
+  },
+  "s504-all-the-ice-melted": {
+   "postId": "9a308ada-0b99-4f33-bd87-3c3adeb9c7b2",
+   "src": "vidiq",
+   "videoId": "lPrXhlV_3n4",
+   "when": "2026-12-26T00:00Z"
+  },
   "s505-sailor-in-1740": {
    "postId": "6b2b8ee5bb9e79a598df65da",
    "src": "buffer",
@@ -682,7 +700,7 @@
   "s60-mammoth-pyramids": {
    "postId": "428c6d00-e87b-4256-88dd-d0f394dfc70f",
    "src": "seed",
-   "when": "2026-12-26T00:00Z"
+   "when": "2027-01-24T00:00Z"
   },
   "s62-dinosaur-impact": {
    "postId": "aa765eff-0e78-4046-b053-c03b7638a109",
