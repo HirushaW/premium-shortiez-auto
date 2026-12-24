@@ -1,0 +1,36 @@
+name: yt-playlist
+run-name: "yt-playlist ${{ inputs.title }}"
+# Makes a public YouTube playlist if it does not exist yet, and puts videos in it (see autopost/yt_playlist.py).
+on:
+  workflow_dispatch:
+    inputs:
+      title:
+        description: "Title of the playlist"
+        required: true
+      description:
+        description: "Its description, used only when it is made"
+        default: ""
+      videos:
+        description: "Video ids to put in it, separated by spaces"
+        default: ""
+permissions:
+  contents: read
+jobs:
+  playlist:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      TITLE: ${{ inputs.title }}
+      DESCRIPTION: ${{ inputs.description }}
+      VIDEOS: ${{ inputs.videos }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests==2.34.2
+      - run: python3 autopost/yt_playlist.py "$TITLE" "$DESCRIPTION" $VIDEOS
