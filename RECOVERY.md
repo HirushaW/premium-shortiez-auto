@@ -30,7 +30,7 @@ They only talk through files in `state/`. No laptop is involved.
 | `stats` | views, likes, followers, token health | 04:06, 15:06 |
 | `snapshot` | by hand: marks a stable version | |
 | `fb-schedule` | by hand or by the brain: gives playlist Shorts to Facebook ahead of time | |
-| `v2-sample`, `yt-api-upload-test`, `yt-move` | by hand: test render, YouTube upload test, moving a planned YouTube video to another time | |
+| `v2-sample`, `yt-api-upload-test`, `yt-move`, `yt-playlist` | by hand: test render, YouTube upload test, moving a planned YouTube video to another time, making a YouTube playlist and filling it | |
 
 ## What is in this repo
 
