@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T15:08Z",
+ "at": "2026-12-24T20:32Z",
  "facebook": [
   {
    "id": "1492927868925309",
@@ -567,12 +567,23 @@
  ],
  "youtube": [
   {
+   "id": "R-Df4wu_8Zc",
+   "short": null,
+   "when": "2026-12-24T19:00:24Z",
+   "caption": "The Moon Is Leaving Us (Right Now) #shorts",
+   "views": 696,
+   "likes": 7,
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
+  },
+  {
    "id": "ASgeaov4eQ4",
    "short": null,
    "when": "2026-12-24T15:00:09Z",
    "caption": "The Day Boston Was Hit By A Wave Of Syrup #shorts",
-   "views": 0,
-   "likes": 0,
+   "views": 285,
+   "likes": 2,
    "comments": 0,
    "privacyStatus": "public",
    "uploadStatus": "processed"
@@ -618,23 +629,11 @@
    "short": null,
    "when": "2026-12-24T00:00:28Z",
    "caption": "The Year There Was No Summer #shorts",
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "comments": 0,
    "privacyStatus": "public",
    "uploadStatus": "processed"
-  },
-  {
-   "id": "R-Df4wu_8Zc",
-   "short": null,
-   "when": "2026-12-23T08:22:17Z",
-   "caption": "The Moon Is Leaving Us (Right Now) #shorts",
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "privacyStatus": "private",
-   "uploadStatus": "processed",
-   "publishAt": "2026-12-24T19:00:00Z"
   },
   {
    "id": "YvjIUy-2eBo",
@@ -653,8 +652,8 @@
    "short": null,
    "when": "2026-12-23T00:00:27Z",
    "caption": "The 2,000-Year-Old Computer Found in a Shipwreck #shorts",
-   "views": 0,
-   "likes": 0,
+   "views": 1,
+   "likes": 1,
    "comments": 0,
    "privacyStatus": "public",
    "uploadStatus": "processed"
@@ -734,8 +733,8 @@
    "short": null,
    "when": "2026-12-21T00:00:04Z",
    "caption": "The Deepest Hole Ever Dug #shorts",
-   "views": 557,
-   "likes": 7,
+   "views": 558,
+   "likes": 8,
    "comments": 0,
    "privacyStatus": "public",
    "uploadStatus": "processed"
@@ -781,8 +780,8 @@
    "short": null,
    "when": "2026-12-20T00:00:33Z",
    "caption": "How Easter Island's Statues Walked #shorts",
-   "views": 612,
-   "likes": 6,
+   "views": 614,
+   "likes": 7,
    "comments": 0,
    "privacyStatus": "public",
    "uploadStatus": "processed"
@@ -828,7 +827,7 @@
    "short": null,
    "when": "2026-12-19T00:00:36Z",
    "caption": "On Venus, a Day Is Longer Than a Year #shorts",
-   "views": 33,
+   "views": 34,
    "likes": 0,
    "comments": 0,
    "privacyStatus": "public",
@@ -862,7 +861,7 @@
    "short": null,
    "when": "2026-12-17T00:00:22Z",
    "caption": "Andromeda Is Bigger in Our Sky Than the Moon #shorts",
-   "views": 11,
+   "views": 12,
    "likes": 1,
    "comments": 0,
    "privacyStatus": "public",
@@ -873,7 +872,7 @@
    "short": null,
    "when": "2026-12-16T00:00:06Z",
    "caption": "The Bermuda Triangle, Finally Explained #shorts",
-   "views": 199,
+   "views": 200,
    "likes": 0,
    "comments": 0,
    "privacyStatus": "public",
@@ -884,7 +883,7 @@
    "short": null,
    "when": "2026-12-15T00:00:08Z",
    "caption": "The Wow! Signal May Finally Have an Answer #shorts",
-   "views": 22,
+   "views": 23,
    "likes": 0,
    "comments": 0,
    "privacyStatus": "public",
@@ -1135,10 +1134,10 @@
   }
  ],
  "youtube_channel": {
-  "viewCount": "6996",
-  "subscriberCount": "8",
+  "viewCount": "6998",
+  "subscriberCount": "9",
   "hiddenSubscriberCount": false,
-  "videoCount": "42"
+  "videoCount": "43"
  },
  "facebook_followers": 22,
  "facebook_posts": [
