@@ -1,0 +1,338 @@
+{
+ "id": "s135-voynich-manuscript-age",
+ "series": "FS",
+ "lines": [
+  {
+   "say": "This book has about thirty eight thousand words. Nobody can read a single one.",
+   "gap": 0.25
+  },
+  {
+   "say": "It is the Voynich manuscript. Strange plants, star charts, and letters found nowhere else."
+  },
+  {
+   "say": "A book dealer, Wilfrid Voynich, bought it in nineteen twelve. Some said he faked it."
+  },
+  {
+   "say": "So scientists cut four tiny strips from four pages, and dated them."
+  },
+  {
+   "say": "The pages are from the early fourteen hundreds. Five centuries before Voynich."
+  },
+  {
+   "say": "Then came the codebreakers. People who broke codes in World War Two tried it, and failed."
+  },
+  {
+   "say": "In twenty twenty five, a writer made a cipher with dice and playing cards. It looks a lot like this. But it cannot read it."
+  },
+  {
+   "say": "So we know its age. Just not one word of what it says.",
+   "gap": 0.1
+  }
+ ],
+ "captions": {
+  "thirty eight thousand": "38,000",
+  "nineteen twelve.": "1912.",
+  "four tiny strips": "4 tiny strips",
+  "fourteen hundreds.": "1400s.",
+  "World War Two": "World War 2",
+  "twenty twenty five,": "2025,"
+ },
+ "shots": [
+  {
+   "set": "rays",
+   "mood": "dusk",
+   "cam": "push",
+   "sunx": 0,
+   "actors": [
+    {
+     "what": "book",
+     "x": 0,
+     "y": 0.52,
+     "h": 0.34,
+     "z": "mid",
+     "act": "float"
+    }
+   ],
+   "text": [
+    {
+     "t": "38,000 WORDS",
+     "on": "start"
+    },
+    {
+     "t": "NOBODY CAN READ",
+     "on": "start"
+    }
+   ]
+  },
+  {
+   "at": "1",
+   "set": "plain",
+   "mood": "green",
+   "cam": "push",
+   "wipe": "iris",
+   "actors": [
+    {
+     "what": "vpage",
+     "x": 0,
+     "y": 0.52,
+     "h": 0.38,
+     "z": "near",
+     "on": "1",
+     "in": "rise"
+    }
+   ],
+   "text": [
+    {
+     "t": "VOYNICH",
+     "on": "1:voynich"
+    }
+   ]
+  },
+  {
+   "at": "2",
+   "set": "town",
+   "mood": "day",
+   "cam": "right+push",
+   "wipe": "tear",
+   "actors": [
+    {
+     "what": "man",
+     "x": -0.35,
+     "h": 0.36,
+     "z": "near",
+     "seed": 2,
+     "era": "victorian"
+    },
+    {
+     "what": "book",
+     "x": 0.45,
+     "y": 0.58,
+     "h": 0.14,
+     "z": "near",
+     "on": "2:bought",
+     "in": "drop"
+    }
+   ],
+   "text": [
+    {
+     "t": "1912",
+     "on": "2:nineteen"
+    },
+    {
+     "t": "A FAKE?",
+     "on": "2:faked"
+    }
+   ]
+  },
+  {
+   "at": "3",
+   "set": "rays",
+   "mood": "snow",
+   "cam": "push",
+   "wipe": "whip",
+   "sunx": 0,
+   "actors": [
+    {
+     "what": "vpage",
+     "x": 0.25,
+     "y": 0.49,
+     "h": 0.36,
+     "z": "mid"
+    },
+    {
+     "what": "vpage",
+     "cuts": true,
+     "x": 0.25,
+     "y": 0.49,
+     "h": 0.36,
+     "z": 1740,
+     "on": "3:strips",
+     "in": "none"
+    },
+    {
+     "what": "man",
+     "x": -0.62,
+     "y": 0.55,
+     "h": 0.27,
+     "z": "mid",
+     "seed": 4,
+     "era": "modern"
+    }
+   ],
+   "text": [
+    {
+     "t": "4 TINY STRIPS",
+     "on": "3:four"
+    }
+   ],
+   "fx": [
+    {
+     "type": "dust",
+     "on": "3:strips",
+     "x": 0.6,
+     "y": 0.5,
+     "size": 0.6
+    }
+   ]
+  },
+  {
+   "at": "4",
+   "set": "desert",
+   "mood": "dusk",
+   "cam": "push",
+   "wipe": "iris",
+   "actors": [
+    {
+     "what": "book",
+     "x": 0,
+     "y": 0.63,
+     "h": 0.17,
+     "z": "near"
+    }
+   ],
+   "gauge": {
+    "type": "timeline",
+    "range": [
+     1350,
+     2000
+    ],
+    "y": 0.42,
+    "on": "4",
+    "marks": [
+     {
+      "at": 1421,
+      "label": "1404-1438",
+      "on": "4:early"
+     },
+     {
+      "at": 1912,
+      "label": "VOYNICH",
+      "on": "4:five",
+      "up": false
+     }
+    ]
+   },
+   "text": [
+    {
+     "t": "NOT HIS FAKE",
+     "on": "4:before"
+    }
+   ]
+  },
+  {
+   "at": "5",
+   "set": "mountains",
+   "mood": "storm",
+   "cam": "pull",
+   "wipe": "tear",
+   "actors": [
+    {
+     "what": "vpage",
+     "x": 0,
+     "y": 0.42,
+     "h": 0.32,
+     "z": 2100
+    },
+    {
+     "what": "man",
+     "x": -0.62,
+     "h": 0.25,
+     "z": 1450,
+     "seed": 1,
+     "era": "victorian",
+     "on": "5:codebreakers",
+     "in": "left"
+    },
+    {
+     "what": "man",
+     "x": 0.62,
+     "h": 0.25,
+     "z": 1450,
+     "seed": 3,
+     "era": "victorian",
+     "on": "5:people",
+     "in": "right"
+    }
+   ],
+   "text": [
+    {
+     "t": "CODEBREAKERS",
+     "on": "5:codebreakers",
+     "out": "5:failed"
+    },
+    {
+     "t": "FAILED",
+     "on": "5:failed",
+     "y": 0.18
+    }
+   ]
+  },
+  {
+   "at": "6",
+   "set": "rays",
+   "mood": "night",
+   "cam": "push",
+   "wipe": "whipup",
+   "sunx": 0,
+   "actors": [
+    {
+     "what": "dice",
+     "x": -0.42,
+     "y": 0.36,
+     "h": 0.12,
+     "z": "mid",
+     "on": "6",
+     "in": "drop",
+     "act": "sway"
+    },
+    {
+     "what": "dice",
+     "x": 0.42,
+     "y": 0.38,
+     "h": 0.1,
+     "z": "mid",
+     "rot": 0.6,
+     "on": "6:writer",
+     "in": "drop",
+     "act": "sway"
+    },
+    {
+     "what": "vpage",
+     "x": 0,
+     "y": 0.59,
+     "h": 0.27,
+     "z": "mid",
+     "on": "6:cipher",
+     "in": "rise"
+    }
+   ],
+   "text": [
+    {
+     "t": "2025",
+     "on": "6:twenty",
+     "out": "6:looks"
+    },
+    {
+     "t": "LOOKS LIKE IT",
+     "on": "6:looks",
+     "y": 0.18
+    }
+   ]
+  },
+  {
+   "at": "7",
+   "loop": true,
+   "wipe": "iris",
+   "text": [
+    {
+     "t": "600 YEARS OLD",
+     "on": "7:age"
+    },
+    {
+     "t": "0 WORDS READ",
+     "on": "7:word"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,445 @@
+{
+ "id": "s144-mediterranean-dried-up",
+ "series": "WI",
+ "lines": [
+  {
+   "say": "This sea once dried up. Then an ocean came pouring back in.",
+   "gap": 0.25
+  },
+  {
+   "say": "Almost six million years ago, the Mediterranean was cut off from the Atlantic."
+  },
+  {
+   "say": "The sun did the rest. By some estimates, the water fell more than a kilometre, leaving thick beds of salt."
+  },
+  {
+   "say": "Then, five point three million years ago, the Atlantic broke through near Gibraltar."
+  },
+  {
+   "say": "One study puts the peak at a thousand Amazon rivers."
+  },
+  {
+   "say": "The sea may have risen ten metres in a day. Enough to cover this building."
+  },
+  {
+   "say": "Near Sicily, over three hundred ridges still show which way it ran."
+  },
+  {
+   "say": "Most of it may have been back within two years. Others say longer."
+  },
+  {
+   "say": "Swim there today, and that old salt is still deep below you.",
+   "gap": 0.1
+  }
+ ],
+ "captions": {
+  "six million": "6 million",
+  "a kilometre,": "1 km,",
+  "five point three million": "5.3 million",
+  "ten metres": "10 metres",
+  "three hundred ridges": "300 ridges",
+  "two years.": "2 years.",
+  "a thousand Amazon": "1,000 Amazon"
+ },
+ "shots": [
+  {
+   "set": "rays",
+   "mood": "dusk",
+   "cam": "push",
+   "sunx": -0.6,
+   "actors": [
+    {
+     "what": "strait",
+     "x": 0,
+     "y": 0.55,
+     "h": 0.46,
+     "z": "mid",
+     "open": true,
+     "salt": true,
+     "level": [
+      0.05,
+      0.3
+     ]
+    }
+   ],
+   "text": [
+    {
+     "t": "THIS SEA",
+     "on": "start"
+    },
+    {
+     "t": "DRIED UP",
+     "on": "start"
+    }
+   ]
+  },
+  {
+   "at": "1",
+   "set": "rays",
+   "mood": "day",
+   "cam": "push",
+   "wipe": "iris",
+   "sunx": 0.5,
+   "actors": [
+    {
+     "what": "strait",
+     "x": 0,
+     "y": 0.55,
+     "h": 0.46,
+     "z": "mid",
+     "level": [
+      0.97,
+      0.97
+     ]
+    },
+    {
+     "what": "ship",
+     "x": 0.35,
+     "y": 0.405,
+     "h": 0.09,
+     "z": "mid",
+     "act": "sway"
+    }
+   ],
+   "text": [
+    {
+     "t": "CUT OFF",
+     "on": "1:cut"
+    }
+   ]
+  },
+  {
+   "at": "2",
+   "set": "rays",
+   "mood": "mars",
+   "cam": "hold",
+   "wipe": "tear",
+   "sunx": 0.4,
+   "actors": [
+    {
+     "what": "sun",
+     "x": 0.5,
+     "y": 0.3,
+     "h": 0.13,
+     "z": "far",
+     "act": "pulse"
+    },
+    {
+     "what": "strait",
+     "x": -0.45,
+     "y": 0.6,
+     "h": 0.62,
+     "z": "mid",
+     "salt": true,
+     "level": [
+      0.95,
+      0.08
+     ],
+     "k": {
+      "on": "2:sun",
+      "end": "2:kilometre"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "1 KM DOWN",
+     "on": "2:kilometre",
+     "out": "2:beds"
+    },
+    {
+     "t": "ONLY SALT",
+     "on": "2:beds",
+     "y": 0.13
+    }
+   ]
+  },
+  {
+   "at": "3",
+   "set": "rays",
+   "mood": "storm",
+   "cam": "dive",
+   "wipe": "whip",
+   "sunx": 0,
+   "shake": {
+    "on": "3:broke"
+   },
+   "actors": [
+    {
+     "what": "strait",
+     "x": 0.35,
+     "y": 0.58,
+     "h": 0.62,
+     "z": "mid",
+     "open": true,
+     "salt": true,
+     "level": [
+      0.03,
+      0.12
+     ]
+    }
+   ],
+   "text": [
+    {
+     "t": "5.3 M YEARS AGO",
+     "on": "3:five"
+    },
+    {
+     "t": "GIBRALTAR",
+     "on": "3:gibraltar"
+    }
+   ]
+  },
+  {
+   "at": "4",
+   "set": "sea",
+   "mood": "storm",
+   "cam": "push",
+   "wipe": "whipup",
+   "actors": [
+    {
+     "what": "ship",
+     "x": 0.1,
+     "y": 0.52,
+     "h": 0.2,
+     "z": "mid",
+     "act": [
+      "bob",
+      "sway"
+     ],
+     "move": {
+      "x": 0.3
+     }
+    }
+   ],
+   "gauge": {
+    "type": "counter",
+    "value": 1000,
+    "on": "4:peak",
+    "y": 0.31
+   },
+   "text": [
+    {
+     "t": "AMAZON RIVERS",
+     "on": "4:amazon",
+     "y": 0.15
+    }
+   ]
+  },
+  {
+   "at": "5",
+   "set": "town",
+   "mood": "dusk",
+   "cam": "rise",
+   "wipe": "tear",
+   "actors": [
+    {
+     "what": "house",
+     "seed": 3,
+     "x": 0.3,
+     "h": 0.3,
+     "z": "mid"
+    },
+    {
+     "what": "man",
+     "x": -0.5,
+     "h": 0.053,
+     "z": "mid",
+     "seed": 2,
+     "era": "modern"
+    }
+   ],
+   "fx": [
+    {
+     "type": "arrow",
+     "on": "5:ten",
+     "x": -0.12,
+     "y": 0.62,
+     "rot": -1.5708,
+     "len": 0.42
+    }
+   ],
+   "text": [
+    {
+     "t": "+10 M",
+     "on": "5:ten"
+    },
+    {
+     "t": "IN ONE DAY",
+     "on": "5:day"
+    }
+   ]
+  },
+  {
+   "at": "6",
+   "set": "deep",
+   "cam": "push",
+   "wipe": "ink",
+   "actors": [
+    {
+     "what": "flint",
+     "seed": 0,
+     "x": -0.65,
+     "y": 0.62,
+     "h": 0.07,
+     "z": "mid",
+     "rot": -0.45,
+     "on": "6:three+0.00",
+     "in": "pop"
+    },
+    {
+     "what": "flint",
+     "seed": 1,
+     "x": -0.15,
+     "y": 0.65,
+     "h": 0.06,
+     "z": "mid",
+     "rot": -0.45,
+     "on": "6:three+0.08",
+     "in": "pop"
+    },
+    {
+     "what": "flint",
+     "seed": 2,
+     "x": 0.35,
+     "y": 0.6,
+     "h": 0.07,
+     "z": "mid",
+     "rot": -0.45,
+     "on": "6:three+0.16",
+     "in": "pop"
+    },
+    {
+     "what": "flint",
+     "seed": 3,
+     "x": -0.45,
+     "y": 0.5,
+     "h": 0.055,
+     "z": "mid",
+     "rot": -0.45,
+     "on": "6:three+0.24",
+     "in": "pop"
+    },
+    {
+     "what": "flint",
+     "seed": 4,
+     "x": 0.05,
+     "y": 0.52,
+     "h": 0.06,
+     "z": "mid",
+     "rot": -0.45,
+     "on": "6:three+0.32",
+     "in": "pop"
+    },
+    {
+     "what": "flint",
+     "seed": 5,
+     "x": 0.6,
+     "y": 0.48,
+     "h": 0.05,
+     "z": "mid",
+     "rot": -0.45,
+     "on": "6:three+0.40",
+     "in": "pop"
+    },
+    {
+     "what": "flint",
+     "seed": 6,
+     "x": -0.2,
+     "y": 0.41,
+     "h": 0.045,
+     "z": "mid",
+     "rot": -0.45,
+     "on": "6:three+0.48",
+     "in": "pop"
+    },
+    {
+     "what": "flint",
+     "seed": 7,
+     "x": 0.3,
+     "y": 0.39,
+     "h": 0.045,
+     "z": "mid",
+     "rot": -0.45,
+     "on": "6:three+0.56",
+     "in": "pop"
+    },
+    {
+     "what": "whale",
+     "x": -0.7,
+     "y": 0.3,
+     "h": 0.05,
+     "z": "far",
+     "act": "bob",
+     "move": {
+      "x": 0.8
+     }
+    }
+   ],
+   "fx": [
+    {
+     "type": "arrow",
+     "on": "6:way",
+     "x": -0.5,
+     "y": 0.6,
+     "rot": -0.6,
+     "len": 0.55
+    }
+   ],
+   "text": [
+    {
+     "t": "300 RIDGES",
+     "on": "6:three"
+    }
+   ]
+  },
+  {
+   "at": "7",
+   "set": "rays",
+   "mood": "green",
+   "cam": "hold",
+   "wipe": "whip",
+   "sunx": 0.6,
+   "actors": [
+    {
+     "what": "strait",
+     "x": 0,
+     "y": 0.55,
+     "h": 0.46,
+     "z": "mid",
+     "open": true,
+     "salt": true,
+     "level": [
+      0.15,
+      0.97
+     ],
+     "k": {
+      "on": "7",
+      "end": "7:years"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "2 YEARS?",
+     "on": "7:two"
+    }
+   ]
+  },
+  {
+   "at": "8",
+   "loop": true,
+   "wipe": "iris",
+   "text": [
+    {
+     "t": "SALT IS STILL",
+     "on": "8:still"
+    },
+    {
+     "t": "DOWN THERE",
+     "on": "8:deep"
+    }
+   ]
+  }
+ ]
+}

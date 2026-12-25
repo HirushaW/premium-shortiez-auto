@@ -1,0 +1,56 @@
+{
+ "id": "s144-mediterranean-dried-up",
+ "series": "WI",
+ "format": "9:16",
+ "style": "v2",
+ "stations": [
+  {
+   "say": "This sea once dried up. Then an ocean came pouring back in.",
+   "pic": "ship_wreck_plain",
+   "words": [
+    "THE SEA THAT",
+    "!DRIED UP"
+   ]
+  },
+  {
+   "say": "Almost six million years ago, the Mediterranean was cut off from the Atlantic.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "The sun did the rest. By some estimates, the water fell more than a kilometre, leaving thick beds of salt.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Then, five point three million years ago, the Atlantic broke through near Gibraltar.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "One study puts the peak at a thousand Amazon rivers.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "The sea may have risen ten metres in a day. Enough to cover this building.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Near Sicily, over three hundred ridges still show which way it ran.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Most of it may have been back within two years. Others say longer.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Swim there today, and that old salt is still deep below you.",
+   "pic": "",
+   "words": []
+  }
+ ]
+}

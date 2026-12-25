@@ -12,3 +12,9 @@
 - Comments pending: none. Designed posts: 6 in reserve + 40 with a fixed slot, none written.
 - YouTube: this run starts before the 08:00 UTC reset and today's uploads belong to the pipeline thread, so nothing was booked. Open next: s502 (25 Dec 15:00), s503 (19:00), then s504 (26 Dec 00:00, SWAP with s60).
 - Facebook and Instagram numbers in stats.json are from 23 Dec. STRATEGY.md unchanged except the date: no new signal yet. vidIQ has 2 credits until 29 Dec, so no niche scan.
+2026-12-25 brain run 4:
+- Wrote 2 Shorts (the limit while series Shorts wait): s135 Voynich manuscript rebuilt in the new look (all old-style leftovers are now done) and new s144, the Mediterranean that dried up and refilled. New actors: vpage (cuts: true), dice, strait (level: [from, to], open, salt). Full test render of s143 fine. New look waiting: 7.
+- TRAP: cut:magnifier has a play button in it, cut:mountains is a framed square, bars under 1% of the biggest are not drawn. Do not use them for that.
+- STRATEGY.md: first new-look numbers are strong (957, 930, 296, 30 on YouTube). Hook class 4 added.
+- Comments pending: none (they cannot be read while Meta refuses access; YouTube had none). Designed posts: 38 with a fixed slot, 6 in reserve, none written.
+- YouTube: 25 Dec to 26 Dec 00:00 are uploaded, then Buffer. Today's 2 vidIQ uploads (s509, s507 for 27 Dec) are booked by the pipeline thread at 09:40 UTC, after the 08:00 reset, so none here. Red publish/stats/comments runs are the known Meta block.

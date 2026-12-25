@@ -2,50 +2,50 @@
  "id": "s135-voynich-manuscript-age",
  "series": "FS",
  "format": "9:16",
+ "style": "v2",
  "stations": [
   {
-   "say": "There is a book in Yale's library that no one on Earth can read.",
-   "pic": "book_doyle",
+   "say": "This book has about thirty eight thousand words. Nobody can read a single one.",
+   "pic": "question",
    "words": [
-    "NO ONE",
-    "CAN READ IT"
+    "NOBODY CAN",
+    "!READ THIS"
    ]
   },
   {
-   "say": "It is called the Voynich manuscript. About two hundred and forty pages of strange plants and star charts.",
-   "pic": "magnifier",
-   "words": [
-    "240",
-    "PAGES"
-   ]
-  },
-  {
-   "say": "Some said it was a modern fake. So in two thousand nine, scientists tested the vellum.",
-   "pic": "stopwatch_plain",
-   "words": [
-    "TESTED"
-   ]
-  },
-  {
-   "say": "Radiocarbon dating put the pages between fourteen oh four and fourteen thirty eight.",
+   "say": "It is the Voynich manuscript. Strange plants, star charts, and letters found nowhere else.",
    "pic": "",
    "words": []
   },
   {
-   "say": "So it is real, and it is over five hundred years old. Its writing matches no known language.",
-   "pic": "cipher_grid",
-   "words": [
-    "NO KNOWN",
-    "LANGUAGE"
-   ]
+   "say": "A book dealer, Wilfrid Voynich, bought it in nineteen twelve. Some said he faked it.",
+   "pic": "",
+   "words": []
   },
   {
-   "say": "We know when it was made. We still do not know what it says.",
-   "pic": "question",
-   "words": [
-    "STILL",
-    "UNREAD"
-   ]
+   "say": "So scientists cut four tiny strips from four pages, and dated them.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "The pages are from the early fourteen hundreds. Five centuries before Voynich.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Then came the codebreakers. People who broke codes in World War Two tried it, and failed.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "In twenty twenty five, a writer made a cipher with dice and playing cards. It looks a lot like this. But it cannot read it.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "So we know its age. Just not one word of what it says.",
+   "pic": "",
+   "words": []
   }
  ]
 }
