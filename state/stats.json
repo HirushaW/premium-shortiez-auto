@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T11:27Z",
+ "at": "2026-12-25T15:08Z",
  "facebook": [
   {
    "id": "1492927868925309",
@@ -567,6 +567,17 @@
  ],
  "youtube": [
   {
+   "id": "Ek46pmwIzZo",
+   "short": null,
+   "when": "2026-12-25T15:00:19Z",
+   "caption": "The Tsunami That Hit Japan With No Earthquake #shorts",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
+  },
+  {
    "id": "zbUr_DtCqu0",
    "short": null,
    "when": "2026-12-25T08:29:00Z",
@@ -607,7 +618,7 @@
    "short": null,
    "when": "2026-12-25T00:00:19Z",
    "caption": "This Fish Has a See-Through Head #shorts",
-   "views": 1026,
+   "views": 1056,
    "likes": 13,
    "comments": 0,
    "privacyStatus": "public",
@@ -618,7 +629,7 @@
    "short": null,
    "when": "2026-12-24T19:00:24Z",
    "caption": "The Moon Is Leaving Us (Right Now) #shorts",
-   "views": 976,
+   "views": 978,
    "likes": 1,
    "comments": 0,
    "privacyStatus": "public",
@@ -629,7 +640,7 @@
    "short": null,
    "when": "2026-12-24T15:00:09Z",
    "caption": "The Day Boston Was Hit By A Wave Of Syrup #shorts",
-   "views": 301,
+   "views": 300,
    "likes": 2,
    "comments": 0,
    "privacyStatus": "public",
@@ -646,18 +657,6 @@
    "privacyStatus": "private",
    "uploadStatus": "processed",
    "publishAt": "2026-12-25T19:00:00Z"
-  },
-  {
-   "id": "Ek46pmwIzZo",
-   "short": null,
-   "when": "2026-12-24T09:51:22Z",
-   "caption": "The Tsunami That Hit Japan With No Earthquake #shorts",
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "privacyStatus": "private",
-   "uploadStatus": "processed",
-   "publishAt": "2026-12-25T15:00:00Z"
   },
   {
    "id": "lPrXhlV_3n4",
@@ -1139,7 +1138,7 @@
   "viewCount": "8220",
   "subscriberCount": "8",
   "hiddenSubscriberCount": false,
-  "videoCount": "44"
+  "videoCount": "45"
  },
  "facebook_followers": 22,
  "facebook_posts": [
