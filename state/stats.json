@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T04:20Z",
+ "at": "2026-12-25T08:23Z",
  "facebook": [
   {
    "id": "1492927868925309",
@@ -567,12 +567,24 @@
  ],
  "youtube": [
   {
+   "id": "P_UueFm8HBw",
+   "short": null,
+   "when": "2026-12-25T08:21:27Z",
+   "caption": "You Died in Ancient Egypt. Now the Hard Part Starts",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacyStatus": "private",
+   "uploadStatus": "processed",
+   "publishAt": "2026-12-27T17:00:00Z"
+  },
+  {
    "id": "YvjIUy-2eBo",
    "short": null,
    "when": "2026-12-25T00:00:19Z",
    "caption": "This Fish Has a See-Through Head #shorts",
-   "views": 957,
-   "likes": 15,
+   "views": 998,
+   "likes": 13,
    "comments": 0,
    "privacyStatus": "public",
    "uploadStatus": "processed"
@@ -582,7 +594,7 @@
    "short": null,
    "when": "2026-12-24T19:00:24Z",
    "caption": "The Moon Is Leaving Us (Right Now) #shorts",
-   "views": 930,
+   "views": 975,
    "likes": 1,
    "comments": 0,
    "privacyStatus": "public",
@@ -593,7 +605,7 @@
    "short": null,
    "when": "2026-12-24T15:00:09Z",
    "caption": "The Day Boston Was Hit By A Wave Of Syrup #shorts",
-   "views": 296,
+   "views": 301,
    "likes": 2,
    "comments": 0,
    "privacyStatus": "public",
@@ -640,7 +652,7 @@
    "short": null,
    "when": "2026-12-24T00:00:28Z",
    "caption": "The Year There Was No Summer #shorts",
-   "views": 30,
+   "views": 34,
    "likes": 0,
    "comments": 0,
    "privacyStatus": "public",
@@ -1119,21 +1131,10 @@
    "comments": 0,
    "privacyStatus": "public",
    "uploadStatus": "processed"
-  },
-  {
-   "id": "d6LFUq7fy-I",
-   "short": null,
-   "when": "2026-12-05T08:00:20Z",
-   "caption": "The Zodiac Code Nobody Could Crack for 51 Years #shorts",
-   "views": 51,
-   "likes": 1,
-   "comments": 0,
-   "privacyStatus": "public",
-   "uploadStatus": "processed"
   }
  ],
  "youtube_channel": {
-  "viewCount": "6998",
+  "viewCount": "8220",
   "subscriberCount": "8",
   "hiddenSubscriberCount": false,
   "videoCount": "44"
