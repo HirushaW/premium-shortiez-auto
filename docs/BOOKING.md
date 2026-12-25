@@ -44,7 +44,7 @@ It prints everything to book and to check today, both kinds of video. Do what it
 Then start `stats`, look in `state/yt_schedule.json` whether YouTube shows the same times, run `python3 autopost/selfcheck.py`, commit and push both repos.
 
 ## 5. Check yesterday
-Open what `today.py` lists under CHECK (vidIQ status and analytics, Buffer `sent`, the YouTube link). A missing one: look twice, then book it again the same day.
+Open what `today.py` lists under CHECK (vidIQ status and analytics, Buffer `sent`, the YouTube link). A missing one: look twice, then book it again the same day. The day after a long story came out, also look at its cover on YouTube: a private video does not show it, so a wrong or missing one is only seen then.
 
 A long story that is out on all three platforms is no longer secret: copy its folder from the storeroom to `long/stories/<name>/` here.
 
