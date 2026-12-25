@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T20:32Z",
+ "at": "2026-12-25T04:20Z",
  "facebook": [
   {
    "id": "1492927868925309",
@@ -567,12 +567,23 @@
  ],
  "youtube": [
   {
+   "id": "YvjIUy-2eBo",
+   "short": null,
+   "when": "2026-12-25T00:00:19Z",
+   "caption": "This Fish Has a See-Through Head #shorts",
+   "views": 957,
+   "likes": 15,
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
+  },
+  {
    "id": "R-Df4wu_8Zc",
    "short": null,
    "when": "2026-12-24T19:00:24Z",
    "caption": "The Moon Is Leaving Us (Right Now) #shorts",
-   "views": 696,
-   "likes": 7,
+   "views": 930,
+   "likes": 1,
    "comments": 0,
    "privacyStatus": "public",
    "uploadStatus": "processed"
@@ -582,7 +593,7 @@
    "short": null,
    "when": "2026-12-24T15:00:09Z",
    "caption": "The Day Boston Was Hit By A Wave Of Syrup #shorts",
-   "views": 285,
+   "views": 296,
    "likes": 2,
    "comments": 0,
    "privacyStatus": "public",
@@ -629,23 +640,11 @@
    "short": null,
    "when": "2026-12-24T00:00:28Z",
    "caption": "The Year There Was No Summer #shorts",
-   "views": 5,
+   "views": 30,
    "likes": 0,
    "comments": 0,
    "privacyStatus": "public",
    "uploadStatus": "processed"
-  },
-  {
-   "id": "YvjIUy-2eBo",
-   "short": null,
-   "when": "2026-12-23T08:22:17Z",
-   "caption": "This Fish Has a See-Through Head #shorts",
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "privacyStatus": "private",
-   "uploadStatus": "processed",
-   "publishAt": "2026-12-25T00:00:00Z"
   },
   {
    "id": "5GJtALb2cWo",
@@ -698,8 +697,8 @@
    "short": null,
    "when": "2026-12-22T00:00:18Z",
    "caption": "The Tomb Nobody Believed Existed #shorts",
-   "views": 0,
-   "likes": 0,
+   "views": 1,
+   "likes": 1,
    "comments": 0,
    "privacyStatus": "public",
    "uploadStatus": "processed"
@@ -733,7 +732,7 @@
    "short": null,
    "when": "2026-12-21T00:00:04Z",
    "caption": "The Deepest Hole Ever Dug #shorts",
-   "views": 558,
+   "views": 559,
    "likes": 8,
    "comments": 0,
    "privacyStatus": "public",
@@ -1135,9 +1134,9 @@
  ],
  "youtube_channel": {
   "viewCount": "6998",
-  "subscriberCount": "9",
+  "subscriberCount": "8",
   "hiddenSubscriberCount": false,
-  "videoCount": "43"
+  "videoCount": "44"
  },
  "facebook_followers": 22,
  "facebook_posts": [
