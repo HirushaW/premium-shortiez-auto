@@ -123,5 +123,18 @@
  "_rules": "from = first slot this pipeline handles. min_id = lowest Short number it may take (lower ones may already be out there). also = older Shorts checked as never posted on that platform. new_look_time = the slot that always takes a new-look Short first; the others use older ones while fewer than new_look_reserve new ones wait.",
  "series_from": "2026-12-25T00:00Z",
  "new_look_time": "15:00",
- "new_look_reserve": 4
+ "new_look_reserve": 4,
+ "long": {
+  "via": "vidIQ (YouTube, Instagram) and Buffer (Facebook), by the daily booking run",
+  "days": [
+   "Sunday",
+   "Tuesday",
+   "Friday"
+  ],
+  "youtube_utc": "17:00",
+  "social_utc": "21:30",
+  "book_from": "2026-12-28T12:00Z",
+  "note": "the long stories (long/README.md). Their list is schedule.json in the private repo premium-shortiez-long. book_from = before this the long-video thread still books them itself, so nothing is booked twice"
+ },
+ "vidiq_youtube_uploads_per_day": 3
 }

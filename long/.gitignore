@@ -1,0 +1,7 @@
+node_modules/
+voice-model/
+out/
+__pycache__/
+*.wav
+*.mp4
+*.m4a

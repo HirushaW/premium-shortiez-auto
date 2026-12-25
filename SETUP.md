@@ -18,7 +18,7 @@ Instagram app > Settings > Account type and tools > Switch to professional (Crea
 2. OAuth consent screen: External, add yourself as test user, then click **Publish app** (otherwise the token dies every 7 days). Unverified-app warning on sign-in is expected, choose Advanced > continue.
 3. Credentials > Create OAuth client ID > Desktop app. Copy client id and secret.
 4. `python3 tools/google_setup.py CLIENT_ID CLIENT_SECRET` (opens a browser, sign in as the channel owner). Add secrets YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN, (the channel id is written in the workflow).
-5. YouTube uploads: Google locks videos uploaded through an unaudited API project to PRIVATE. Submit the free "YouTube API Services audit and quota extension" form for the project. Until it is approved, YouTube keeps posting through the vidIQ connector via the daily Claude task (BRAIN.md section 3). When approved, add repository variable `YT_API_UPLOAD` = `1` and the GitHub workflow takes over.
+5. YouTube uploads: Google locks videos uploaded through an unaudited API project to PRIVATE. Submit the free "YouTube API Services audit and quota extension" form for the project. Until it is approved, YouTube keeps posting through the vidIQ connector via the daily booking run (docs/BOOKING.md). When approved, add repository variable `YT_API_UPLOAD` = `1` and the GitHub workflow takes over.
 
 ## 4. Done
 Workflows start by themselves: render (19:06 UTC daily), publish (slot times), comments (3 times a day), stats (twice a day). GitHub's own timer is unreliable for this repo, so set up a second clock too, see `RECOVERY.md`. The daily Claude scheduled task writes new Shorts and comment replies. Check progress any time: repo > Actions, or `state/BRAIN_LOG.md`.

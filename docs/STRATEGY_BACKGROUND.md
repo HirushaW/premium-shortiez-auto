@@ -4,7 +4,7 @@ The daily brain keeps the current strategy in `state/STRATEGY.md`. This page is 
 
 ## Decisions by Hirusha
 - Platforms: YouTube, Facebook and Instagram only. TikTok was dropped for good on 12 Dec 2026 (every post there got 0 views).
-- Shorts only, no long videos. Free plans only: never buy or upgrade anything.
+- Two kinds of video since 23 Dec 2026: 3 Shorts a day and 3 long animated stories a week (`long/`). Before that, from 30 Nov, it was Shorts only. Free plans only: never buy or upgrade anything.
 - Never: chemistry, politics, religion, kids content. Business stories (EF) and sci-fi (SF) are blocked too, because they lost badly.
 - Every Short gets a series cover. The "paper theatre" look was approved on 22 Dec 2026.
 - Claude may schedule and publish without asking first, and writes only when something truly needs Hirusha, apart from a morning and a night update.

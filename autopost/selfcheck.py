@@ -28,7 +28,7 @@ for p in PLATFORMS + ['posts']:
 for f in glob.glob(f'{ROOT}/state/*.json') + glob.glob(f'{ROOT}/pipeline/specs/*.json') + glob.glob(f'{ROOT}/videos/*/meta.json'):
     try: json.load(open(f))
     except Exception as e: bad.append(f'{os.path.relpath(f, ROOT)}: {e}')
-for f in glob.glob(f'{ROOT}/autopost/*.py') + glob.glob(f'{ROOT}/pipeline/*.py') + glob.glob(f'{ROOT}/pipeline/v2/*.py'):
+for f in glob.glob(f'{ROOT}/autopost/*.py') + glob.glob(f'{ROOT}/pipeline/*.py') + glob.glob(f'{ROOT}/pipeline/v2/*.py') + glob.glob(f'{ROOT}/long/**/*.py', recursive=True):
     try: compile(open(f).read(), f, 'exec')
     except Exception as e: bad.append(f'{os.path.relpath(f, ROOT)}: {e}')
 
@@ -41,6 +41,14 @@ for p in PLATFORMS:
         if v['when'] in seen: bad.append(f'{p} {v["when"]}: booked twice, {seen[v["when"]]} and {fid}')
         seen[v['when']] = fid
         if not meta(fid): bad.append(f'{p} {fid}: booked, but videos/{fid}/meta.json is missing')
+
+# Long stories: their times keep clear of Shorts and picture posts, and nothing is here before its day (this repo is public)
+for p in PLATFORMS + ['posts']:
+    for t in (SLOTS['long']['youtube_utc'],) if p == 'youtube' else (SLOTS['long']['social_utc'],):
+        if t in SLOTS[p]['times_utc']: bad.append(f'{p}: a long story and another post share the {t} slot')
+for f in glob.glob(f'{ROOT}/long/stories/*/'):
+    m = f'{f}meta.json'
+    if not os.path.exists(m) or parse(json.load(open(m))['publishAt']) > now(): bad.append(f'{os.path.relpath(f, ROOT)}: this story is not published yet and must stay in the private repo')
 
 # 4. No key and no personal email in any file (names the file only, never what was found: job logs are public)
 MAIL = re.compile(r'[\w.+-]+@(?:gmail|yahoo|outlook|hotmail|icloud|proton)\.\w+', re.I)

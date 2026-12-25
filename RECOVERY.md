@@ -16,7 +16,8 @@ The easiest way in every case: open the Claude project, and write "Read RECOVERY
 
 ## How it works
 
-1. **The brain** is a scheduled Claude task, once a day at 11:17 AM Sri Lanka time. It reads the results, adjusts the strategy, writes new Shorts, drafts comment replies and books YouTube. Its rules are in `BRAIN.md`.
+1. **The brain** is a scheduled Claude task, once a day at 11:17 AM Sri Lanka time. It reads the results, adjusts the strategy, writes new Shorts and drafts comment replies. Its rules are in `BRAIN.md`.
+   **The booking run**, a second task at 5:47 PM, puts Shorts and long stories on the platforms wherever Actions cannot. Its rules are in `docs/BOOKING.md`, and `python3 autopost/today.py` prints its list.
 2. **The muscle** is GitHub Actions in this repo. It renders the videos, posts them, collects comments and statistics.
 3. **The clock** starts the muscle on time. See below.
 
@@ -36,8 +37,9 @@ They only talk through files in `state/`. No laptop is involved.
 
 | Folder | Content |
 |---|---|
-| `BRAIN.md` | rules for the daily Claude task |
+| `BRAIN.md`, `docs/BOOKING.md` | rules for the two daily Claude tasks: writing, and booking |
 | `autopost/` | planner, posting, comments, statistics, `newshort.py`, `clock.py` |
+| `long/` | the long stories (3 a week): engine and guide. Stories that are not out yet, their schedule and all finished long videos are in the private repo `premium-shortiez-long` (the storeroom) |
 | `pipeline/v2/` | the "paper theatre" look: scenes, cast, sound, fonts, all scripts written in it |
 | `pipeline/posts/` | the designed picture posts (two a day) for Facebook and Instagram: layouts, pictures and all posts written; p010 to p049 have fixed times from 25 Dec 2026 to 13 Jan 2027 |
 | `pipeline/specs/`, `pipeline/build.py`, `engine/` | scripts of every Short and the older look |
@@ -49,27 +51,27 @@ They only talk through files in `state/`. No laptop is involved.
 | `docs/tasks/` | the prompts of the scheduled Claude tasks |
 | `docs/STRATEGY_BACKGROUND.md`, `viral/` | what we learned, how to find viral formulas |
 | `docs/images/` | the pictures of the README; `node docs/images/src/draw.js` draws them again |
-| `archive/` | nothing here is used any more: old batch scripts, meme reel tools, records of the 5 long videos (that format was dropped), first market research |
+| `archive/` | nothing here is used any more: old batch scripts, meme reel tools, records of the 5 first long videos of November (an older format, not the stories in `long/`), first market research |
 | `docs/youtube-audit/` | what was sent to Google for the YouTube audit |
 
-**Not in the repo, because of size:** the finished videos (7 GB). They are in the Claude project's files under `videos/<id>/` (`video.mp4`, `video_cover.mp4`), and everything already posted is on the channels too. A lost video can be made again from its script with the `render` job. Videos waiting to be posted sit in the release called `media` and delete themselves afterwards. The 60 playlist videos (s501 to s560) are in the release called `series`. **It holds the only full set: never delete it or overwrite its files without a backup.**
+**Not in the repo, because of size:** the finished videos (7 GB). They are in the Claude project's files under `videos/<id>/` (`video.mp4`, `video_cover.mp4`), and everything already posted is on the channels too. A lost video can be made again from its script with the `render` job. Videos waiting to be posted sit in the release called `media` and delete themselves afterwards. The 60 playlist videos (s501 to s560) are in the release called `series`. **It holds the only full set: never delete it or overwrite its files without a backup.** The long stories are in the release `videos` of `premium-shortiez-long`, a big and a small copy of each: the same rule.
 
 **Outside parts** that a render downloads: the voice model Kokoro, Python packages, npm packages, the Chromium browser and ffmpeg. Versions are fixed in `requirements.txt` and the two `package-lock.json` files. Each stable release also holds our own copy of the voice model and the Python packages, and `render` uses that copy of the voice model by itself if the public one disappears.
 
 ## Go back to the stable version
 
-The stable version is under **Releases**: `stable-v1.0`, the complete system of 23 Dec 2026 (new look, six animated playlists, 3 Shorts and 2 picture posts a day, self-check). It never changes. This brings back the code but keeps `state/` and all Shorts written since:
+The stable version is the newest `stable-v…` under **Releases**. It never changes. `stable-v2.0` is the first with Shorts and long stories in one pipeline. This brings back the code but keeps `state/` and all Shorts written since:
 
 ```bash
 git clone https://github.com/HirushaW/premium-shortiez-auto && cd premium-shortiez-auto
-git checkout stable-v1.0 -- .github autopost engine brand site tools package.json package-lock.json requirements.txt BRAIN.md
-git checkout stable-v1.0 -- pipeline/build.py pipeline/ops pipeline/lib pipeline/v2 pipeline/posts
-git commit -m "Back to stable-v1.0" && git push
+git checkout stable-v2.0 -- .github autopost engine brand site tools long docs package.json package-lock.json requirements.txt BRAIN.md
+git checkout stable-v2.0 -- pipeline/build.py pipeline/ops pipeline/lib pipeline/v2 pipeline/posts
+git commit -m "Back to stable-v2.0" && git push
 ```
 
 `git checkout <tag> -- folder` does not remove newer files, so newer scripts stay. A newer script that uses a scene added later may then fail to render; the brain has to rewrite it.
 
-**Mark a new stable version:** after a `render` run on main has passed and you have looked at the videos, open Actions > `snapshot` > Run workflow, and give it the next name, for example `stable-v1.1`. It first runs the self-check and stops if something does not fit.
+**Mark a new stable version:** after a `render` run on main has passed and you have looked at the videos, open Actions > `snapshot` > Run workflow, and give it the next name, for example `stable-v2.1`. It first runs the self-check and stops if something does not fit.
 
 ## The self-check
 
@@ -143,19 +145,23 @@ If Meta does not accept the key, `publish`, `comments`, `stats` and `fb-schedule
 2. Until it is lifted, book by hand in advance: Facebook in Buffer, Instagram in vidIQ. Record every booking in `state/posted.json` (Shorts) or `state/posts.json` (picture posts), so nothing goes out twice.
 3. When it is lifted, run `stats`: green means Meta lets us in again.
 
+## The long stories
+
+Three a week: Sunday, Tuesday, Friday, YouTube 17:00 UTC, Facebook and Instagram 21:30 UTC. `schedule.json` in `premium-shortiez-long` is their one list. To make a video again: Actions > `make` in that repo, with the story's folder name; it takes the engine from `long/` here, and replaces a finished video only if you tick `replace`. If that repo is ever lost, the engine and all published stories are here, and every booked video also waits in vidIQ and Buffer.
+
 ## Rebuild from nothing
 
 1. **Repo.** Create a GitHub repo and push a copy of this one to it. If the name or owner changes, change it in `autopost/clock.py`, `site/api/clock.js`, `BRAIN.md` and `docs/tasks/`.
 2. **Keys.** Add the secrets from the table. First-time setup of the Meta and Google apps: `SETUP.md`.
 3. **Test the machine.** Actions > `stats` > Run workflow: it should be green and `state/stats.json` should have fresh numbers. Then Actions > `render` with an id, for example `s138-boston-molasses-wave`: green in about 5 to 10 minutes, and the video appears in the `media` release.
-4. **Brain and clock.** In a Claude project with GitHub connected (and vidIQ, for YouTube), create the tasks from `docs/tasks/`.
+4. **Brain, booking run and clock.** In a Claude project with GitHub, vidIQ and Buffer connected, create the tasks from `docs/tasks/`.
 5. **Website.** Deploy `site/` to Vercel as project `premium-shortiez`, and add `GH_CLOCK_TOKEN`. Google's audit points at this website, so keep the address alive.
 6. **Check after a day.** `python3 autopost/plan.py status` shows what is posted and how many Shorts are left; Actions should show runs at the times above.
 
 ## Limits of the free plans
 
 - GitHub: Actions minutes are free and unlimited while the repo is public; a private repo gets 2,000 a month. A Short in the new look takes about 2 minutes plus about 1 minute of preparation per run.
-- vidIQ: 3 YouTube uploads a day.
+- vidIQ: 3 YouTube uploads a day, Shorts and long stories together.
 - Never upgrade a plan. If minutes run short, post less often or render fewer Shorts.
 
 ## Posting plan (Hirusha's permanent setting, 22 Dec 2026)
