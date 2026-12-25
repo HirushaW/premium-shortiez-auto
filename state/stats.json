@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T15:08Z",
+ "at": "2026-12-25T20:28Z",
  "facebook": [
   {
    "id": "1492927868925309",
@@ -567,12 +567,23 @@
  ],
  "youtube": [
   {
+   "id": "1LYC8gfRKeU",
+   "short": null,
+   "when": "2026-12-25T19:00:39Z",
+   "caption": "Unicorn Horns Were Real. Just Not From Unicorns #shorts",
+   "views": 107,
+   "likes": 3,
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
+  },
+  {
    "id": "Ek46pmwIzZo",
    "short": null,
    "when": "2026-12-25T15:00:19Z",
    "caption": "The Tsunami That Hit Japan With No Earthquake #shorts",
-   "views": 0,
-   "likes": 0,
+   "views": 209,
+   "likes": 2,
    "comments": 0,
    "privacyStatus": "public",
    "uploadStatus": "processed"
@@ -629,7 +640,7 @@
    "short": null,
    "when": "2026-12-24T19:00:24Z",
    "caption": "The Moon Is Leaving Us (Right Now) #shorts",
-   "views": 978,
+   "views": 965,
    "likes": 1,
    "comments": 0,
    "privacyStatus": "public",
@@ -645,18 +656,6 @@
    "comments": 0,
    "privacyStatus": "public",
    "uploadStatus": "processed"
-  },
-  {
-   "id": "1LYC8gfRKeU",
-   "short": null,
-   "when": "2026-12-24T09:51:22Z",
-   "caption": "Unicorn Horns Were Real. Just Not From Unicorns #shorts",
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "privacyStatus": "private",
-   "uploadStatus": "processed",
-   "publishAt": "2026-12-25T19:00:00Z"
   },
   {
    "id": "lPrXhlV_3n4",
@@ -675,7 +674,7 @@
    "short": null,
    "when": "2026-12-24T00:00:28Z",
    "caption": "The Year There Was No Summer #shorts",
-   "views": 43,
+   "views": 45,
    "likes": 0,
    "comments": 0,
    "privacyStatus": "public",
@@ -1135,10 +1134,10 @@
   }
  ],
  "youtube_channel": {
-  "viewCount": "8220",
+  "viewCount": "9366",
   "subscriberCount": "8",
   "hiddenSubscriberCount": false,
-  "videoCount": "45"
+  "videoCount": "46"
  },
  "facebook_followers": 22,
  "facebook_posts": [
