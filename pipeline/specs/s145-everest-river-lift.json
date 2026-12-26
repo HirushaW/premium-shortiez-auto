@@ -1,0 +1,56 @@
+{
+ "id": "s145-everest-river-lift",
+ "series": "WI",
+ "format": "9:16",
+ "style": "v2",
+ "stations": [
+  {
+   "say": "Mount Everest is still growing. And a river may be helping.",
+   "pic": "mountains",
+   "words": [
+    "STILL",
+    "!GROWING"
+   ]
+  },
+  {
+   "say": "Satellite measurements show it rising by about two millimetres a year.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "That's roughly one coin, every year.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "The main push comes from India, still crashing into Asia.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "But seventy five kilometres away, a river is cutting a deep gorge.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "It carries the rock away. The crust gets lighter, and the land floats up.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "One study says that alone lifted Everest fifteen to fifty metres, in eighty nine thousand years.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Not every expert trusts those numbers.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Still, climb it next year, and you could stand one coin higher.",
+   "pic": "",
+   "words": []
+  }
+ ]
+}

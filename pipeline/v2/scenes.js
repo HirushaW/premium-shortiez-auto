@@ -67,7 +67,7 @@ function actorLayer(a, i, sh, cam, t, u) {
     else cam.put(g, sp, X + dx, Y + dy, Z, { ay: grounded ? 1 : .5, sc: k, rot, a: al, sx: a.flip ? -1 : 1 });
   } };
 }
-const LIVE_H = { runner: 340, tides: 850, eclipse: 1000, finger: 900, pitch: 900, strait: 900 };
+const LIVE_H = { runner: 340, tides: 850, eclipse: 1000, finger: 900, pitch: 900, strait: 900, crust: 900, condor: 810 };
 
 /* ---------- effects ---------- */
 function effect(g, t, f, sh) { // weather without an "on" also runs in the closing loop

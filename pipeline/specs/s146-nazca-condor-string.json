@@ -1,0 +1,56 @@
+{
+ "id": "s146-nazca-condor-string",
+ "series": "FS",
+ "format": "9:16",
+ "style": "v2",
+ "stations": [
+  {
+   "say": "This bird is longer than a football field. Some said only aliens could draw it.",
+   "pic": "desert",
+   "words": [
+    "WHO DREW",
+    "!THIS BIRD?"
+   ]
+  },
+  {
+   "say": "It lies in Peru, and it is at least fifteen hundred years old.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Move the dark stones, and paler ground shows underneath.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "But how do you draw it this big, without a view from above?",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "In nineteen eighty two, a team tried it in Kentucky. Six people, wooden stakes, and string.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "They marked one hundred and sixty five points in about nine hours.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Then they traced it in white, and photographed it from a plane. It worked.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "In twenty twenty four, AI helped find three hundred and three more figures.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "So, no aliens. Just very good string.",
+   "pic": "",
+   "words": []
+  }
+ ]
+}

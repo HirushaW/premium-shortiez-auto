@@ -1,0 +1,369 @@
+{
+ "id": "s145-everest-river-lift",
+ "series": "WI",
+ "lines": [
+  {
+   "say": "Mount Everest is still growing. And a river may be helping.",
+   "gap": 0.22
+  },
+  {
+   "say": "Satellite measurements show it rising by about two millimetres a year."
+  },
+  {
+   "say": "That's roughly one coin, every year."
+  },
+  {
+   "say": "The main push comes from India, still crashing into Asia."
+  },
+  {
+   "say": "But seventy five kilometres away, a river is cutting a deep gorge."
+  },
+  {
+   "say": "It carries the rock away. The crust gets lighter, and the land floats up."
+  },
+  {
+   "say": "One study says that alone lifted Everest fifteen to fifty metres, in eighty nine thousand years."
+  },
+  {
+   "say": "Not every expert trusts those numbers."
+  },
+  {
+   "say": "Still, climb it next year, and you could stand one coin higher.",
+   "gap": 0.1
+  }
+ ],
+ "captions": {
+  "two millimetres": "2 mm",
+  "seventy five kilometres": "75 km",
+  "fifteen to fifty metres,": "15 to 50 metres,",
+  "eighty nine thousand": "89,000"
+ },
+ "shots": [
+  {
+   "set": "mountains",
+   "mood": "snow",
+   "cam": "push",
+   "sunx": -0.6,
+   "actors": [
+    {
+     "what": "everest",
+     "x": 0,
+     "y": 0.53,
+     "h": 0.36,
+     "z": 3000,
+     "move": {
+      "y": -0.035
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "EVEREST IS",
+     "on": "start"
+    },
+    {
+     "t": "STILL GROWING",
+     "on": "start"
+    }
+   ]
+  },
+  {
+   "at": "1",
+   "set": "plain",
+   "mood": "night",
+   "cam": "rise",
+   "wipe": "whipup",
+   "sunx": 0.6,
+   "clouds": false,
+   "actors": [
+    {
+     "what": "cut:dish",
+     "x": -0.35,
+     "h": 0.24,
+     "z": "mid"
+    },
+    {
+     "what": "tree",
+     "x": 0.7,
+     "h": 0.2,
+     "z": 2300,
+     "pine": true
+    }
+   ],
+   "fx": [
+    {
+     "type": "beam",
+     "on": "1:satellite",
+     "x": -0.35,
+     "y": 0.45,
+     "tx": 0.7,
+     "ty": 0.2,
+     "period": 2
+    }
+   ],
+   "gauge": {
+    "type": "ruler",
+    "value": 2,
+    "max": 5,
+    "unit": "MM",
+    "on": "1:two",
+    "end": "1:year",
+    "y": 0.335
+   },
+   "text": [
+    {
+     "t": "+2 MM A YEAR",
+     "on": "1:two",
+     "y": 0.22,
+     "size": 170
+    }
+   ]
+  },
+  {
+   "at": "2",
+   "set": "rays",
+   "mood": "dusk",
+   "cam": "push",
+   "wipe": "iris",
+   "sunx": 0,
+   "actors": [
+    {
+     "what": "cut:coin",
+     "x": 0,
+     "y": 0.5,
+     "h": 0.3,
+     "z": "mid",
+     "in": "drop",
+     "on": "2",
+     "act": "sway"
+    }
+   ],
+   "text": [
+    {
+     "t": "ONE COIN",
+     "on": "2:one"
+    },
+    {
+     "t": "EVERY YEAR",
+     "on": "2:every"
+    }
+   ]
+  },
+  {
+   "at": "3",
+   "set": "mountains",
+   "mood": "dusk",
+   "cam": "push",
+   "wipe": "tear",
+   "sunx": 0.5,
+   "shake": {
+    "on": "3:crashing"
+   },
+   "actors": [
+    {
+     "what": "everest",
+     "x": 0,
+     "y": 0.545,
+     "h": 0.3,
+     "z": 3000,
+     "move": {
+      "on": "3:crashing",
+      "y": -0.03
+     }
+    }
+   ],
+   "fx": [
+    {
+     "type": "arrow",
+     "on": "3:india",
+     "x": -0.95,
+     "y": 0.66,
+     "len": 0.36,
+     "color": "#D9381E"
+    },
+    {
+     "type": "arrow",
+     "on": "3:asia",
+     "x": 0.95,
+     "y": 0.66,
+     "len": 0.36,
+     "rot": 3.1416,
+     "color": "#F2A71B"
+    }
+   ],
+   "text": [
+    {
+     "t": "INDIA",
+     "on": "3:india"
+    },
+    {
+     "t": "HITS ASIA",
+     "on": "3:asia"
+    }
+   ]
+  },
+  {
+   "at": "4",
+   "set": "rays",
+   "mood": "day",
+   "cam": "dive",
+   "wipe": "whip",
+   "sunx": 0.4,
+   "actors": [
+    {
+     "what": "crust",
+     "x": -0.6,
+     "y": 0.6,
+     "h": 0.75,
+     "z": "mid",
+     "from": 0,
+     "to": 0.45
+    }
+   ],
+   "text": [
+    {
+     "t": "75 KM AWAY",
+     "on": "4:seventy"
+    },
+    {
+     "t": "A GORGE",
+     "on": "4:gorge"
+    }
+   ]
+  },
+  {
+   "at": "5",
+   "set": "rays",
+   "mood": "storm",
+   "cam": "hold",
+   "wipe": "tear",
+   "sunx": -0.4,
+   "actors": [
+    {
+     "what": "crust",
+     "x": 0,
+     "y": 0.62,
+     "h": 0.5,
+     "z": "mid",
+     "from": 0.25,
+     "to": 1,
+     "k": {
+      "on": "5:rock",
+      "end": "5:up+0.3"
+     }
+    }
+   ],
+   "fx": [
+    {
+     "type": "arrow",
+     "on": "5:floats",
+     "x": -0.4,
+     "y": 0.73,
+     "rot": -1.5708,
+     "len": 0.24,
+     "color": "#F2C14E"
+    }
+   ],
+   "text": [
+    {
+     "t": "LESS ROCK",
+     "on": "5:lighter"
+    },
+    {
+     "t": "SO IT RISES",
+     "on": "5:floats"
+    }
+   ]
+  },
+  {
+   "at": "6",
+   "set": "mountains",
+   "mood": "day",
+   "cam": "push",
+   "wipe": "whipup",
+   "sunx": 0.7,
+   "actors": [
+    {
+     "what": "everest",
+     "x": 0,
+     "y": 0.53,
+     "h": 0.24,
+     "z": 3000
+    }
+   ],
+   "gauge": {
+    "type": "bars",
+    "y": 0.5,
+    "bars": [
+     {
+      "label": "AT LEAST",
+      "value": 15,
+      "text": "15 M",
+      "on": "6:fifteen"
+     },
+     {
+      "label": "AT MOST",
+      "value": 50,
+      "text": "50 M",
+      "on": "6:fifty"
+     }
+    ]
+   },
+   "text": [
+    {
+     "t": "89,000 YEARS",
+     "on": "6:eighty",
+     "y": 0.13
+    }
+   ]
+  },
+  {
+   "at": "7",
+   "set": "plain",
+   "mood": "green",
+   "cam": "right+push",
+   "wipe": "whip",
+   "sunx": 0.3,
+   "actors": [
+    {
+     "what": "man",
+     "era": "modern",
+     "seed": 2,
+     "x": -0.45,
+     "h": 0.24,
+     "z": "mid"
+    },
+    {
+     "what": "man",
+     "era": "modern",
+     "seed": 4,
+     "x": 0.45,
+     "h": 0.24,
+     "z": "mid",
+     "flip": true
+    }
+   ],
+   "gauge": {
+    "type": "stamp",
+    "text": "DEBATED",
+    "on": "7:trusts",
+    "y": 0.3
+   }
+  },
+  {
+   "at": "8",
+   "loop": true,
+   "wipe": "iris",
+   "text": [
+    {
+     "t": "ONE COIN",
+     "on": "8:one"
+    },
+    {
+     "t": "HIGHER",
+     "on": "8:higher"
+    }
+   ]
+  }
+ ]
+}

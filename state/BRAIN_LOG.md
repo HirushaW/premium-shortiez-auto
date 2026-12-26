@@ -18,3 +18,9 @@
 - STRATEGY.md: first new-look numbers are strong (957, 930, 296, 30 on YouTube). Hook class 4 added.
 - Comments pending: none (they cannot be read while Meta refuses access; YouTube had none). Designed posts: 38 with a fixed slot, 6 in reserve, none written.
 - YouTube: 25 Dec to 26 Dec 00:00 are uploaded, then Buffer. Today's 2 vidIQ uploads (s509, s507 for 27 Dec) are booked by the pipeline thread at 09:40 UTC, after the 08:00 reset, so none here. Red publish/stats/comments runs are the known Meta block.
+2026-12-26 brain run 5:
+- Wrote 2 Shorts (the limit while series Shorts wait): s145 Mount Everest still growing (F8) and s146 the Nazca condor copied with string in 1982 (F1). New actors: everest, crust (from, to), condor (full, field, stakes, bare). Full test render of s146 fine. New look waiting: 9.
+- Comments: 1 reply drafted (what if Earth was tilted differently), the other one was just "No".
+- STRATEGY.md: series and new look keep winning on YouTube, median 870 over 7 videos. Dated disasters are the weak ones.
+- Designed posts: 36 with a fixed slot, 6 in reserve, none written. No niche scan: vidIQ credits return 29 Dec.
+- Red publish/stats/comments runs are still the known Meta block, no code bug.

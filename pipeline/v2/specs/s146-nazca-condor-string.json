@@ -1,0 +1,468 @@
+{
+ "id": "s146-nazca-condor-string",
+ "series": "FS",
+ "lines": [
+  {
+   "say": "This bird is longer than a football field. Some said only aliens could draw it.",
+   "gap": 0.22
+  },
+  {
+   "say": "It lies in Peru, and it is at least fifteen hundred years old."
+  },
+  {
+   "say": "Move the dark stones, and paler ground shows underneath."
+  },
+  {
+   "say": "But how do you draw it this big, without a view from above?"
+  },
+  {
+   "say": "In nineteen eighty two, a team tried it in Kentucky. Six people, wooden stakes, and string."
+  },
+  {
+   "say": "They marked one hundred and sixty five points in about nine hours."
+  },
+  {
+   "say": "Then they traced it in white, and photographed it from a plane. It worked."
+  },
+  {
+   "say": "In twenty twenty four, AI helped find three hundred and three more figures."
+  },
+  {
+   "say": "So, no aliens. Just very good string.",
+   "gap": 0.1
+  }
+ ],
+ "captions": {
+  "fifteen hundred": "1,500",
+  "nineteen eighty two,": "1982,",
+  "one hundred and sixty five": "165",
+  "twenty twenty four,": "2024,",
+  "three hundred and three": "303",
+  "nine hours": "9 hours",
+  "Six people,": "6 people,"
+ },
+ "shots": [
+  {
+   "set": "rays",
+   "mood": "day",
+   "cam": "pull",
+   "actors": [
+    {
+     "what": "condor",
+     "x": 0,
+     "y": 0.505,
+     "h": 0.36,
+     "z": "mid",
+     "full": true
+    }
+   ],
+   "text": [
+    {
+     "t": "WHO DREW",
+     "on": "start"
+    },
+    {
+     "t": "THIS BIRD?",
+     "on": "start"
+    }
+   ]
+  },
+  {
+   "at": "1",
+   "set": "desert",
+   "mood": "dusk",
+   "cam": "left+push",
+   "wipe": "iris",
+   "sunx": 0.4,
+   "actors": [
+    {
+     "what": "man",
+     "era": "ancient",
+     "seed": 1,
+     "x": -0.4,
+     "h": 0.2,
+     "z": "mid"
+    },
+    {
+     "what": "man",
+     "era": "ancient",
+     "seed": 3,
+     "x": 0.45,
+     "h": 0.15,
+     "z": 2300,
+     "flip": true
+    }
+   ],
+   "text": [
+    {
+     "t": "PERU",
+     "on": "1:peru"
+    },
+    {
+     "t": "1,500+ YEARS OLD",
+     "on": "1:fifteen"
+    }
+   ]
+  },
+  {
+   "at": "2",
+   "set": "rays",
+   "mood": "dusk",
+   "cam": "push",
+   "wipe": "tear",
+   "actors": [
+    {
+     "what": "condor",
+     "x": -2.8,
+     "y": 0.98,
+     "h": 2.6,
+     "z": "mid",
+     "full": true
+    },
+    {
+     "what": "flint",
+     "seed": 0,
+     "x": -0.8,
+     "y": 0.53,
+     "h": 0.075,
+     "z": "near",
+     "rot": 0.0,
+     "move": {
+      "on": "2:move",
+      "end": "2:paler",
+      "x": -0.25,
+      "y": 0.1
+     }
+    },
+    {
+     "what": "flint",
+     "seed": 1,
+     "x": -0.5,
+     "y": 0.51,
+     "h": 0.075,
+     "z": "near",
+     "rot": 0.7,
+     "move": {
+      "on": "2:move",
+      "end": "2:paler",
+      "x": -0.2,
+      "y": -0.1
+     }
+    },
+    {
+     "what": "flint",
+     "seed": 2,
+     "x": -0.2,
+     "y": 0.52,
+     "h": 0.075,
+     "z": "near",
+     "rot": 1.4,
+     "move": {
+      "on": "2:move",
+      "end": "2:paler",
+      "x": -0.1,
+      "y": 0.12
+     }
+    },
+    {
+     "what": "flint",
+     "seed": 3,
+     "x": 0.1,
+     "y": 0.5,
+     "h": 0.075,
+     "z": "near",
+     "rot": 2.0999999999999996,
+     "move": {
+      "on": "2:move",
+      "end": "2:paler",
+      "x": 0.05,
+      "y": -0.11
+     }
+    },
+    {
+     "what": "flint",
+     "seed": 4,
+     "x": 0.4,
+     "y": 0.51,
+     "h": 0.075,
+     "z": "near",
+     "rot": 2.8,
+     "move": {
+      "on": "2:move",
+      "end": "2:paler",
+      "x": 0.1,
+      "y": 0.12
+     }
+    },
+    {
+     "what": "flint",
+     "seed": 5,
+     "x": 0.7,
+     "y": 0.49,
+     "h": 0.075,
+     "z": "near",
+     "rot": 3.5,
+     "move": {
+      "on": "2:move",
+      "end": "2:paler",
+      "x": 0.1,
+      "y": -0.1
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "MOVE STONES",
+     "on": "2:move"
+    },
+    {
+     "t": "PALE GROUND",
+     "on": "2:paler"
+    }
+   ]
+  },
+  {
+   "at": "3",
+   "set": "desert",
+   "mood": "night",
+   "cam": "rise+push",
+   "wipe": "whipup",
+   "sunx": -0.5,
+   "actors": [
+    {
+     "what": "man",
+     "era": "ancient",
+     "seed": 0,
+     "x": -0.35,
+     "h": 0.25,
+     "z": "mid"
+    },
+    {
+     "what": "cut:question",
+     "x": 0.4,
+     "y": 0.45,
+     "h": 0.2,
+     "z": "mid",
+     "on": "3:view",
+     "in": "pop",
+     "act": "sway"
+    }
+   ],
+   "text": [
+    {
+     "t": "NO VIEW",
+     "on": "3:view"
+    },
+    {
+     "t": "FROM ABOVE",
+     "on": "3:above"
+    }
+   ]
+  },
+  {
+   "at": "4",
+   "set": "plain",
+   "mood": "green",
+   "cam": "right+push",
+   "wipe": "whip",
+   "sunx": 0.5,
+   "actors": [
+    {
+     "what": "man",
+     "era": "modern",
+     "seed": 0,
+     "x": -0.6,
+     "h": 0.17,
+     "z": 1750,
+     "on": "4:team+0.0",
+     "flip": false
+    },
+    {
+     "what": "man",
+     "era": "modern",
+     "seed": 1,
+     "x": -0.35,
+     "h": 0.19,
+     "z": 1690,
+     "on": "4:team+0.1",
+     "flip": true
+    },
+    {
+     "what": "man",
+     "era": "modern",
+     "seed": 2,
+     "x": -0.09999999999999998,
+     "h": 0.17,
+     "z": 1750,
+     "on": "4:team+0.2",
+     "flip": false
+    },
+    {
+     "what": "man",
+     "era": "modern",
+     "seed": 3,
+     "x": 0.15000000000000002,
+     "h": 0.19,
+     "z": 1690,
+     "on": "4:team+0.3",
+     "flip": true
+    },
+    {
+     "what": "man",
+     "era": "modern",
+     "seed": 4,
+     "x": 0.4,
+     "h": 0.17,
+     "z": 1750,
+     "on": "4:team+0.4",
+     "flip": false
+    },
+    {
+     "what": "man",
+     "era": "modern",
+     "seed": 5,
+     "x": 0.65,
+     "h": 0.19,
+     "z": 1690,
+     "on": "4:team+0.5",
+     "flip": true
+    }
+   ],
+   "text": [
+    {
+     "t": "1982",
+     "on": "4:nineteen"
+    },
+    {
+     "t": "6 PEOPLE + STRING",
+     "on": "4:six"
+    }
+   ]
+  },
+  {
+   "at": "5",
+   "set": "rays",
+   "mood": "green",
+   "cam": "push",
+   "wipe": "iris",
+   "actors": [
+    {
+     "what": "condor",
+     "x": 0,
+     "y": 0.505,
+     "h": 0.36,
+     "z": "mid",
+     "field": true,
+     "stakes": true,
+     "k": {
+      "on": "4:string",
+      "end": "5:hours"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "165 POINTS",
+     "on": "5:one"
+    },
+    {
+     "t": "9 HOURS",
+     "on": "5:nine"
+    }
+   ]
+  },
+  {
+   "at": "6",
+   "set": "rays",
+   "mood": "day",
+   "cam": "pull",
+   "wipe": "cut",
+   "actors": [
+    {
+     "what": "condor",
+     "x": 0,
+     "y": 0.505,
+     "h": 0.36,
+     "z": "mid",
+     "field": true,
+     "stakes": true,
+     "full": true
+    },
+    {
+     "what": "condor",
+     "x": 0,
+     "y": 0.505,
+     "h": 0.36,
+     "z": "mid",
+     "field": true,
+     "bare": true,
+     "k": {
+      "on": "6",
+      "end": "6:photo"
+     }
+    }
+   ],
+   "fx": [
+    {
+     "type": "flash",
+     "on": "6:photo"
+    }
+   ],
+   "text": [
+    {
+     "t": "FROM A PLANE",
+     "on": "6:plane"
+    }
+   ]
+  },
+  {
+   "at": "7",
+   "set": "desert",
+   "mood": "day",
+   "cam": "left+push",
+   "wipe": "tear",
+   "sunx": 0.5,
+   "actors": [
+    {
+     "what": "runner",
+     "era": "modern",
+     "seed": 2,
+     "x": -0.7,
+     "h": 0.2,
+     "z": "mid",
+     "move": {
+      "x": 1.1
+     }
+    }
+   ],
+   "gauge": {
+    "type": "counter",
+    "value": 303,
+    "on": "7:three",
+    "y": 0.4
+   },
+   "text": [
+    {
+     "t": "NEW FIGURES",
+     "on": "7:figures",
+     "y": 0.23
+    }
+   ]
+  },
+  {
+   "at": "8",
+   "loop": true,
+   "wipe": "iris",
+   "text": [
+    {
+     "t": "NO ALIENS",
+     "on": "8:aliens"
+    },
+    {
+     "t": "JUST STRING",
+     "on": "8:string"
+    }
+   ]
+  }
+ ]
+}
