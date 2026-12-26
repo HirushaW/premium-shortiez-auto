@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T04:20Z",
+ "at": "2026-12-26T10:55Z",
  "facebook": [
   {
    "id": "1492927868925309",
@@ -571,9 +571,9 @@
    "short": null,
    "when": "2026-12-26T00:00:12Z",
    "caption": "What If All the Ice on Earth Melted? #shorts",
-   "views": 1056,
+   "views": 1089,
    "likes": 9,
-   "comments": 2,
+   "comments": 3,
    "privacyStatus": "public",
    "uploadStatus": "processed"
   },
@@ -582,8 +582,8 @@
    "short": null,
    "when": "2026-12-25T19:00:39Z",
    "caption": "Unicorn Horns Were Real. Just Not From Unicorns #shorts",
-   "views": 870,
-   "likes": 9,
+   "views": 892,
+   "likes": 8,
    "comments": 0,
    "privacyStatus": "public",
    "uploadStatus": "processed"
@@ -593,7 +593,7 @@
    "short": null,
    "when": "2026-12-25T15:00:19Z",
    "caption": "The Tsunami That Hit Japan With No Earthquake #shorts",
-   "views": 235,
+   "views": 237,
    "likes": 2,
    "comments": 0,
    "privacyStatus": "public",
@@ -640,7 +640,7 @@
    "short": null,
    "when": "2026-12-25T00:00:19Z",
    "caption": "This Fish Has a See-Through Head #shorts",
-   "views": 1067,
+   "views": 1068,
    "likes": 13,
    "comments": 0,
    "privacyStatus": "public",
@@ -662,7 +662,7 @@
    "short": null,
    "when": "2026-12-24T15:00:09Z",
    "caption": "The Day Boston Was Hit By A Wave Of Syrup #shorts",
-   "views": 333,
+   "views": 360,
    "likes": 2,
    "comments": 0,
    "privacyStatus": "public",
@@ -1133,7 +1133,7 @@
   }
  ],
  "youtube_channel": {
-  "viewCount": "9366",
+  "viewCount": "10267",
   "subscriberCount": "8",
   "hiddenSubscriberCount": false,
   "videoCount": "47"
