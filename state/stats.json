@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T20:28Z",
+ "at": "2026-12-26T04:20Z",
  "facebook": [
   {
    "id": "1492927868925309",
@@ -567,12 +567,23 @@
  ],
  "youtube": [
   {
+   "id": "lPrXhlV_3n4",
+   "short": null,
+   "when": "2026-12-26T00:00:12Z",
+   "caption": "What If All the Ice on Earth Melted? #shorts",
+   "views": 1056,
+   "likes": 9,
+   "comments": 2,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
+  },
+  {
    "id": "1LYC8gfRKeU",
    "short": null,
    "when": "2026-12-25T19:00:39Z",
    "caption": "Unicorn Horns Were Real. Just Not From Unicorns #shorts",
-   "views": 107,
-   "likes": 3,
+   "views": 870,
+   "likes": 9,
    "comments": 0,
    "privacyStatus": "public",
    "uploadStatus": "processed"
@@ -582,7 +593,7 @@
    "short": null,
    "when": "2026-12-25T15:00:19Z",
    "caption": "The Tsunami That Hit Japan With No Earthquake #shorts",
-   "views": 209,
+   "views": 235,
    "likes": 2,
    "comments": 0,
    "privacyStatus": "public",
@@ -629,7 +640,7 @@
    "short": null,
    "when": "2026-12-25T00:00:19Z",
    "caption": "This Fish Has a See-Through Head #shorts",
-   "views": 1056,
+   "views": 1067,
    "likes": 13,
    "comments": 0,
    "privacyStatus": "public",
@@ -640,8 +651,8 @@
    "short": null,
    "when": "2026-12-24T19:00:24Z",
    "caption": "The Moon Is Leaving Us (Right Now) #shorts",
-   "views": 965,
-   "likes": 1,
+   "views": 1026,
+   "likes": 2,
    "comments": 0,
    "privacyStatus": "public",
    "uploadStatus": "processed"
@@ -651,30 +662,18 @@
    "short": null,
    "when": "2026-12-24T15:00:09Z",
    "caption": "The Day Boston Was Hit By A Wave Of Syrup #shorts",
-   "views": 300,
+   "views": 333,
    "likes": 2,
    "comments": 0,
    "privacyStatus": "public",
    "uploadStatus": "processed"
   },
   {
-   "id": "lPrXhlV_3n4",
-   "short": null,
-   "when": "2026-12-24T09:51:22Z",
-   "caption": "What If All the Ice on Earth Melted? #shorts",
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "privacyStatus": "private",
-   "uploadStatus": "processed",
-   "publishAt": "2026-12-26T00:00:00Z"
-  },
-  {
    "id": "_wBygKnuvWA",
    "short": null,
    "when": "2026-12-24T00:00:28Z",
    "caption": "The Year There Was No Summer #shorts",
-   "views": 45,
+   "views": 49,
    "likes": 0,
    "comments": 0,
    "privacyStatus": "public",
@@ -1137,7 +1136,7 @@
   "viewCount": "9366",
   "subscriberCount": "8",
   "hiddenSubscriberCount": false,
-  "videoCount": "46"
+  "videoCount": "47"
  },
  "facebook_followers": 22,
  "facebook_posts": [
