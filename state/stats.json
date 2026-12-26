@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T12:24Z",
+ "at": "2026-12-26T15:08Z",
  "facebook": [
   {
    "id": "1492927868925309",
@@ -567,6 +567,17 @@
  ],
  "youtube": [
   {
+   "id": "WUxXrbd-_x8",
+   "short": null,
+   "when": "2026-12-26T15:04:38Z",
+   "caption": "You're a Sailor in 1740. Your Old Scars Are Opening #shorts",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
+  },
+  {
    "id": "gwHuuIQXBlY",
    "short": null,
    "when": "2026-12-26T12:23:11Z",
@@ -664,7 +675,7 @@
    "short": null,
    "when": "2026-12-25T00:00:19Z",
    "caption": "This Fish Has a See-Through Head #shorts",
-   "views": 1068,
+   "views": 1069,
    "likes": 13,
    "comments": 0,
    "privacyStatus": "public",
@@ -686,7 +697,7 @@
    "short": null,
    "when": "2026-12-24T15:00:09Z",
    "caption": "The Day Boston Was Hit By A Wave Of Syrup #shorts",
-   "views": 360,
+   "views": 362,
    "likes": 2,
    "comments": 0,
    "privacyStatus": "public",
@@ -1121,24 +1132,13 @@
    "comments": 0,
    "privacyStatus": "public",
    "uploadStatus": "processed"
-  },
-  {
-   "id": "KwanBtA3fP4",
-   "short": null,
-   "when": "2026-12-07T00:03:27Z",
-   "caption": "What If the Sun Vanished? #shorts",
-   "views": 599,
-   "likes": 11,
-   "comments": 2,
-   "privacyStatus": "public",
-   "uploadStatus": "processed"
   }
  ],
  "youtube_channel": {
-  "viewCount": "10267",
+  "viewCount": "10639",
   "subscriberCount": "8",
   "hiddenSubscriberCount": false,
-  "videoCount": "47"
+  "videoCount": "48"
  },
  "facebook_followers": 22,
  "facebook_posts": [
