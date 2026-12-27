@@ -23,7 +23,7 @@ def check(o):
     if o['series'] not in ('FS', 'WI', 'HU'): p.append('series must be FS, WI or HU')
     say = [l['say'] for l in o['lines']]; words = sum(len(s.split()) for s in say)
     if not 5 <= len(say) <= 9: p.append(f'{len(say)} lines (want 5-9)')
-    if not 55 <= words <= 125: p.append(f'{words} spoken words (want 55-125 for 25-45 s)')
+    if not 90 <= words <= 110: p.append(f'{words} spoken words (want 90-110 for 28-37 s)')
     if re.search(r'\d', ' '.join(say)): p.append('write numbers as words in the lines and as digits in "captions"')
     cw, cp = o['cover']
     if not 1 <= len(cw) <= 3 or any(len(w.lstrip('!')) > 14 for w in cw): p.append(f'cover words {cw} (1-3 lines of max 14 chars)')

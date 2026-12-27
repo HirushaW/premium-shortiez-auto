@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Hand a finished Short of an animated series to the pipeline. These are made elsewhere, so nothing is rendered here.
 Usage: addseries.py <folder> [--check | --test] [--replace]     (folder holds video.mp4, thumb.jpg and meta.json;
---check looks at the files here, --test sends them through the workflow without adding the Short; --replace = a corrected version of one that is in the pipeline but not posted yet; bookings at Buffer or vidIQ hold their own copy and must be changed by hand)
+--check looks at the files here, --test sends them through the workflow without adding the Short; --replace = a corrected version of one that is in the pipeline but not posted yet, the old one is kept as <id>.v1; bookings at Buffer or vidIQ hold their own copy and must be changed by hand)
 meta.json: {"id":"s501-orphan-tsunami","series":"Living Woodblock","title":"... #shorts","cap":"line 1\\nquestion? #tag #tag",
             "src":"Sources: ...","tags":["topic of this one video","history"],"credit":"Original woodblock-style animation."}
 The files travel on a throwaway branch ready/<id>; the series workflow checks them again, puts the video in the release

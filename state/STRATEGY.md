@@ -8,13 +8,15 @@ Updated 27 Dec 2026 (YouTube numbers from 27 Dec 04:20 UTC; Facebook and Instagr
 - YouTube best before that: Ancient Rome day 1,341 (HU, F2), Easter Island statues 612 (FS, F1), Sun vanished 599 (WI, F5), Deepest hole 557 (record), space animals 495, the Bloop 443 (sound mystery).
 - YouTube weakest: company stories, codes, wars and disasters by date: Halifax 38, Emu war 39, Zodiac code 51, black hole Sun 54.
 - Facebook: only two posts moved: the Bloop 21 likes, Tunguska 17. Both are unexplained natural events. Company stories: 0.
-- Instagram: 0 to 2 likes on everything, no signal yet (2 followers).
+- Instagram has a signal now (reel analytics, 27 Dec): sailor in 1740 1,838 views and all the ice melted 1,841, against about 120 normally. They are the only two watched past half on average (57% and 52%). Reels of 40 s or more were watched only 9 to 27%.
+- YouTube, 28 days: 43.5% stayed to watch, 56.5% swiped away. Best: sailor 68.6%, orphan tsunami 65.7%, Moon 57.9%.
 - Many YouTube rows show 0 views because the video is still private and waiting for its slot: leave them out of medians.
 
 ## Mix
 WI 35 / FS 30 / HU 25 / free 10. Unchanged: one hit per series is not proof. The animated series (s501 to s560) takes all slots 25 Dec to 13 Jan.
 
 ## Hooks to copy
+0. Line 1 continues the danger or question of line 0, no restart with a date or place. 90 to 110 words, 28 to 37 s. Both from 27 Dec, from watch data; still to be proven: compare on 10 January.
 1. "You" dropped into a place or time that would beat you (Ancient Rome).
 2. An old legend or a strange event with a real answer (Easter Island, the Bloop, Tunguska).
 3. One extreme record with a number on frame 1 (deepest hole, tallest volcano).

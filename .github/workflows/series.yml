@@ -42,6 +42,7 @@ jobs:
         if: ${{ !inputs.test }}
         run: |
           gh release view series >/dev/null 2>&1 || gh release create series --latest=false --title "animated series" --notes "Finished videos of the animated series. Kept, because the pipeline cannot render them again."
+          if [ -n "$REPLACE" ]; then bash autopost/keep_old.sh "$ID"; fi
           mv /tmp/in/video.mp4 "/tmp/in/$ID.mp4"; mv /tmp/in/thumb.jpg "/tmp/in/$ID.jpg"
           gh release upload series "/tmp/in/$ID.mp4" "/tmp/in/$ID.jpg" --clobber
           ln -s "$ID.mp4" /tmp/in/video.mp4; ln -s "$ID.jpg" /tmp/in/thumb.jpg
