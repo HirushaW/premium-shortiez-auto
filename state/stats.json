@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T12:24Z",
+ "at": "2026-12-27T15:08Z",
  "facebook": [
   {
    "id": "1492927868925309",
@@ -567,6 +567,17 @@
  ],
  "youtube": [
   {
+   "id": "zbUr_DtCqu0",
+   "short": null,
+   "when": "2026-12-27T15:00:08Z",
+   "caption": "Nobody Can Explain This Sound From the Pacific #shorts",
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
+  },
+  {
    "id": "ElCjWw0wvK8",
    "short": null,
    "when": "2026-12-27T12:23:12Z",
@@ -594,7 +605,7 @@
    "short": null,
    "when": "2026-12-27T00:00:17Z",
    "caption": "This Dragon Has the Skull of a Real Animal #shorts",
-   "views": 941,
+   "views": 943,
    "likes": 6,
    "comments": 0,
    "privacyStatus": "public",
@@ -617,7 +628,7 @@
    "short": null,
    "when": "2026-12-26T15:04:38Z",
    "caption": "You're a Sailor in 1740. Your Old Scars Are Opening #shorts",
-   "views": 1064,
+   "views": 1065,
    "likes": 18,
    "comments": 0,
    "privacyStatus": "public",
@@ -674,23 +685,11 @@
    "short": null,
    "when": "2026-12-25T15:00:19Z",
    "caption": "The Tsunami That Hit Japan With No Earthquake #shorts",
-   "views": 242,
+   "views": 245,
    "likes": 2,
    "comments": 0,
    "privacyStatus": "public",
    "uploadStatus": "processed"
-  },
-  {
-   "id": "zbUr_DtCqu0",
-   "short": null,
-   "when": "2026-12-25T08:29:00Z",
-   "caption": "Nobody Can Explain This Sound From the Pacific #shorts",
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "privacyStatus": "private",
-   "uploadStatus": "processed",
-   "publishAt": "2026-12-27T15:00:00Z"
   },
   {
    "id": "P_UueFm8HBw",
@@ -709,7 +708,7 @@
    "short": null,
    "when": "2026-12-25T00:00:19Z",
    "caption": "This Fish Has a See-Through Head #shorts",
-   "views": 1073,
+   "views": 1074,
    "likes": 13,
    "comments": 0,
    "privacyStatus": "public",
@@ -720,7 +719,7 @@
    "short": null,
    "when": "2026-12-24T19:00:24Z",
    "caption": "The Moon Is Leaving Us (Right Now) #shorts",
-   "views": 1028,
+   "views": 1029,
    "likes": 2,
    "comments": 0,
    "privacyStatus": "public",
@@ -1139,7 +1138,7 @@
   "viewCount": "12792",
   "subscriberCount": "9",
   "hiddenSubscriberCount": false,
-  "videoCount": "50"
+  "videoCount": "51"
  },
  "facebook_followers": 22,
  "facebook_posts": [
