@@ -95,7 +95,7 @@ GitHub's own timer did not start one single job in this repo's first 7 hours on 
 
 1. GitHub's own timer (the `cron` lines in the workflows). Check with Actions > filter "Event: schedule".
 2. The scheduled Claude task "Pipeline clock" (`docs/tasks/pipeline-clock.md`). **Switched off since 23 Dec 2026**, kept as a spare: turn it on again if the Vercel clock ever fails. The daily brain also runs `autopost/clock.py` once at its end. The job times are grouped so that 5 short runs a day are enough (00:08, 04:08, 15:08, 17:08, 19:08). If the Claude limit is reached, a run is skipped and the next one catches up (a post can wait up to 9 hours, then its slot is skipped).
-3. The Vercel clock, `site/api/clock.js`. **This is the one doing the work now** (first jobs started by itself on 23 Dec 2026, 15:08 UTC). It runs twice an hour (48 daily lines in `site/vercel.json`, because the free plan runs each line once a day at any minute of its hour; a job starts at most about an hour late). It needs a key called `GH_CLOCK_TOKEN`, which starts with `github_pat_`. https://premium-shortiez-hirusha-s-projects1.vercel.app/api/clock says how it is doing: "fine" or "started" for each job, "no key yet", "the saved key is not a GitHub key", or "GitHub answered 401" when the key is wrong or has expired. The Vercel project is linked to this repo with Root Directory `site`: a push that changes `site/` publishes it by itself, any other push is skipped (`ignoreCommand` in `site/vercel.json`). Without that Root Directory every push takes the website offline (it happened on 23 Dec 2026). After changing the key, press Redeploy in Vercel or change something in `site/`. `keyExpires` on that address is the last day of the key: make a new one before then.
+3. The Vercel clock, `site/api/clock.js`. **This is the one doing the work now** (first jobs started by itself on 23 Dec 2026, 15:08 UTC). It runs twice an hour (48 daily lines in `site/vercel.json`, because the free plan runs each line once a day at any minute of its hour; a job starts at most about an hour late). It needs a key called `GH_CLOCK_TOKEN`, which starts with `github_pat_`. https://premium-shortiez-hirusha-s-projects1.vercel.app/api/clock says how it is doing: "fine" or "started" for each job, "no key yet", "the saved key is not a GitHub key", or "GitHub answered 401" when the key is wrong or has expired. The Vercel project is linked to this repo with Root Directory `site`: a push that changes `site/` publishes it by itself, any other push is skipped (`site/skip-build.sh`), and other branches are never published. Without that Root Directory every push takes the website offline (it happened on 23 Dec 2026). After changing the key, press Redeploy in Vercel or change something in `site/`. `keyExpires` on that address is the last day of the key: make a new one before then.
 
 If the times change, change them in the workflow, in `autopost/clock.py` and in `site/api/clock.js`.
 
@@ -139,11 +139,11 @@ Fixed ids, not secret, written in the workflows: Facebook Page 1468225873041192,
 
 ## Meta does not accept the key
 
-If Meta does not accept the key, `publish`, `comments`, `stats` and `fb-schedule` skip Facebook and Instagram, still do the rest, save, and end red with Meta's error code. `state/stats.json` keeps the last known numbers (`facebook_from`, `instagram_from` say from when) and `state/token_health.json` has the code under `refused` (200 = the app or account is blocked, 190 = the key has expired or was reset).
+If Meta does not accept the key, `publish`, `comments`, `stats` and `fb-schedule` skip Facebook and Instagram, still do the rest, save, and end green with a warning that has Meta's error code (not red, because GitHub sends an email for every red run). `state/stats.json` keeps the last known numbers (`facebook_from`, `instagram_from` say from when) and `state/token_health.json` has the code under `refused` (200 = the app or account is blocked, 190 = the key has expired or was reset).
 
 1. Look at the app page on developers.facebook.com for an alert, and follow what it asks. Do not make a second app to get around it.
 2. Until it is lifted, book by hand in advance: Facebook in Buffer, Instagram in vidIQ. Record every booking in `state/posted.json` (Shorts) or `state/posts.json` (picture posts), so nothing goes out twice.
-3. When it is lifted, run `stats`: green means Meta lets us in again.
+3. When it is lifted, run `stats`: when `refused` is gone from `state/token_health.json`, Meta lets us in again.
 
 ## The long stories
 
@@ -153,7 +153,7 @@ Three a week: Sunday, Tuesday, Friday, YouTube 17:00 UTC, Facebook and Instagram
 
 1. **Repo.** Create a GitHub repo and push a copy of this one to it. If the name or owner changes, change it in `autopost/clock.py`, `site/api/clock.js`, `BRAIN.md` and `docs/tasks/`.
 2. **Keys.** Add the secrets from the table. First-time setup of the Meta and Google apps: `SETUP.md`.
-3. **Test the machine.** Actions > `stats` > Run workflow: it should be green and `state/stats.json` should have fresh numbers. Then Actions > `render` with an id, for example `s138-boston-molasses-wave`: green in about 5 to 10 minutes, and the video appears in the `media` release.
+3. **Test the machine.** Actions > `stats` > Run workflow: it should be green, `state/stats.json` should have fresh numbers and `state/token_health.json` should have no `refused`. Then Actions > `render` with an id, for example `s138-boston-molasses-wave`: green in about 5 to 10 minutes, and the video appears in the `media` release.
 4. **Brain, booking run and clock.** In a Claude project with GitHub, vidIQ and Buffer connected, create the tasks from `docs/tasks/`.
 5. **Website.** Deploy `site/` to Vercel as project `premium-shortiez`, and add `GH_CLOCK_TOKEN`. Google's audit points at this website, so keep the address alive.
 6. **Check after a day.** `python3 autopost/plan.py status` shows what is posted and how many Shorts are left; Actions should show runs at the times above.

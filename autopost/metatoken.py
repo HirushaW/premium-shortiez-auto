@@ -27,8 +27,8 @@ if __name__ == '__main__':
     if t:
         print(f'::add-mask::{t}')
         with open(os.environ['GITHUB_ENV'], 'a') as f: f.write(f'META_PAGE_TOKEN={t}\n')
-    elif REFUSED:   # the run goes on without Facebook and Instagram (YouTube and the state still count); its last step turns it red
-        print(f'::error::Meta did not accept the key, code {REFUSED}')
+    elif REFUSED:   # the run goes on without Facebook and Instagram (YouTube and the state still count); its last step says so in a warning
+        print(f'::warning::Meta did not accept the key, code {REFUSED}')
         with open(os.environ['GITHUB_ENV'], 'a') as f: f.write(f'META_REFUSED={REFUSED}\n')
     else:
         print('metatoken: no Meta credentials yet (skipping Facebook/Instagram)')
