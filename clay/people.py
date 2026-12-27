@@ -169,7 +169,8 @@ def body(arms, legs=None, shirt=0, h=.045, col=(.11, .12, .075), lean=(0, 0, 0),
         f.add(f.path([m - u * .3, w], [.24, .165]), .025, SKIN)
     if legs:
         for s, (an, hint) in zip((-1, 1), legs):
-            H = np.array([s * .55, .12, -5.0]); kn = elbow(H, an, hint, 2.75, 2.65); an = np.array(an); f.add(f.path([H, kn, an], [.58, .42, .30]), .08, hose); f.add(E(an + (0, -.38, -.18), (.33, .66, .25)), .12, (.05, .028, .016)); f.add(C(an + (0, 0, .25), an + (0, 0, -.1), .36, .33), .06, (.05, .028, .016))
+            H = np.array([s * .55, .12, -5.0]); kn = elbow(H, an, hint, 2.75, 2.65); an = np.array(an); th = H + (kn - H) * .56; f.add(f.path([th, kn, an], [.44, .41, .30]), .04, hose); f.add(f.path([H, th], [.58, .53]), .06, col if skirt else hose);   # the tunic lies over the thigh
+            f.add(E(an + (0, -.38, -.18), (.33, .66, .25)), .12, (.05, .028, .016)); f.add(C(an + (0, 0, .25), an + (0, 0, -.1), .36, .33), .06, (.05, .028, .016))
     if soak is not None:   # wet to just above the muck, and dirty over that
         e_ = Z - soak - .62 - .10 * np.sin(a * 3 + seed) - .07 * np.sin(a * 8 + 2 * Z) - .03 * np.sin(a * 21)
         f.c += (np.array((.050, .027, .010), np.float32) - f.c) * np.clip(np.clip(1 - (e_ - .16) / .10, 0, 1) * .93 + np.clip(1 - e_ / 1.1, 0, 1) * .38, 0, .95)[..., None].astype(np.float32)
