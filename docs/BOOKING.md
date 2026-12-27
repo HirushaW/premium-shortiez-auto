@@ -29,7 +29,7 @@ It prints everything to book and to check today, both kinds of video. Do what it
 
 ## 3. Never forget
 - **Before publishing a vidIQ draft, look at `scheduledFor`.** Without the right time there, the video goes public at once.
-- vidIQ takes 3 YouTube uploads from 08:00 to 08:00 UTC, both kinds together. Instagram files up to 104,857,600 bytes. Buffer: files up to 100 MB, 10 waiting per channel, one YouTube Short per day. Its day is not the Sri Lankan one: on 26 Dec 2026 a post at 15:00 UTC went out and the one at 19:00 UTC was refused ("daily posting limit"). So never two Buffer YouTube posts on one UTC day.
+- vidIQ takes 3 YouTube uploads from 08:00 to 08:00 UTC, both kinds together. Not right after 08:00 UTC: on 27 Dec 2026 YouTube answered "rateLimitExceeded" for more than ten minutes, and vidIQ got it through by itself on the sixth try. Never make a second draft while one is still trying. Instagram files up to 104,857,600 bytes. Buffer: files up to 100 MB, 10 waiting per channel, one YouTube Short per day. Its day is not the Sri Lankan one: on 26 Dec 2026 a post at 15:00 UTC went out and the one at 19:00 UTC was refused ("daily posting limit"). So never two Buffer YouTube posts on one UTC day.
 - A post can be live although vidIQ or Buffer reports an error (it happened twice on Instagram). Look at the account first, never post again blindly.
 - To move or change a vidIQ booking, send text and media again with it, or the booking is lost. A YouTube video that is already uploaded is moved with `yt-move.yml`.
 - Reels given directly to Facebook (`facebook-schedule` in `state/posted.json`) are not booked anywhere else. Add one in Buffer only after its time has passed and it did not appear.
