@@ -37,6 +37,8 @@ def book(limit, only):
     print(f'scheduled {done}'); return 0
 
 def check():
+    if os.environ.get('META_REFUSED'):   # without the key nothing can be seen: that is not the same as "not out"
+        print("Meta did not accept the key, so Facebook can't be asked. Look with Buffer's list_posts (docs/BOOKING.md)."); return 0
     t = now(); bad = 0
     for fid, v in load_posted()['facebook'].items():
         if v.get('src') != SRC: continue
