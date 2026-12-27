@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T04:20Z",
+ "at": "2026-12-27T09:45Z",
  "facebook": [
   {
    "id": "1492927868925309",
@@ -567,11 +567,23 @@
  ],
  "youtube": [
   {
+   "id": "NuRjkz4GVdA",
+   "short": null,
+   "when": "2026-12-27T08:22:47Z",
+   "caption": "She Fell 3 Kilometres From a Plane and Lived #shorts",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacyStatus": "private",
+   "uploadStatus": "processed",
+   "publishAt": "2026-12-27T10:00:00Z"
+  },
+  {
    "id": "6Uy3KLkphkE",
    "short": null,
    "when": "2026-12-27T00:00:17Z",
    "caption": "This Dragon Has the Skull of a Real Animal #shorts",
-   "views": 771,
+   "views": 933,
    "likes": 6,
    "comments": 0,
    "privacyStatus": "public",
@@ -594,7 +606,7 @@
    "short": null,
    "when": "2026-12-26T15:04:38Z",
    "caption": "You're a Sailor in 1740. Your Old Scars Are Opening #shorts",
-   "views": 1055,
+   "views": 1060,
    "likes": 18,
    "comments": 0,
    "privacyStatus": "public",
@@ -629,7 +641,7 @@
    "short": null,
    "when": "2026-12-26T00:00:12Z",
    "caption": "What If All the Ice on Earth Melted? #shorts",
-   "views": 1091,
+   "views": 1094,
    "likes": 9,
    "comments": 3,
    "privacyStatus": "public",
@@ -640,7 +652,7 @@
    "short": null,
    "when": "2026-12-25T19:00:39Z",
    "caption": "Unicorn Horns Were Real. Just Not From Unicorns #shorts",
-   "views": 940,
+   "views": 1024,
    "likes": 8,
    "comments": 0,
    "privacyStatus": "public",
@@ -686,7 +698,7 @@
    "short": null,
    "when": "2026-12-25T00:00:19Z",
    "caption": "This Fish Has a See-Through Head #shorts",
-   "views": 1071,
+   "views": 1072,
    "likes": 13,
    "comments": 0,
    "privacyStatus": "public",
@@ -1118,17 +1130,6 @@
    "caption": "The Mary Celeste's Most Famous Detail Is Fake #shorts",
    "views": 176,
    "likes": 2,
-   "comments": 0,
-   "privacyStatus": "public",
-   "uploadStatus": "processed"
-  },
-  {
-   "id": "QH_poGijYPQ",
-   "short": null,
-   "when": "2026-12-07T16:00:03Z",
-   "caption": "Blockbuster's $800 Million Late Fee Machine #shorts",
-   "views": 17,
-   "likes": 0,
    "comments": 0,
    "privacyStatus": "public",
    "uploadStatus": "processed"
