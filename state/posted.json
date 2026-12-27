@@ -692,6 +692,13 @@
    "src": "buffer",
    "when": "2026-12-29T19:00Z"
   },
+  "s514-tallest-wave-lituya-bay": {
+   "postId": "cba5d890-65fa-4d73-8871-27353aed9a7b",
+   "src": "vidiq",
+   "up": "2026-12-27",
+   "videoId": "ElCjWw0wvK8",
+   "when": "2026-12-29T00:00Z"
+  },
   "s516-pull-the-plug-on-the-ocean": {
    "postId": "6b2b8f8bb205fc5c2e3020d9",
    "src": "buffer",
@@ -726,6 +733,16 @@
    "postId": "79de6af1-56be-48e0-a980-67d55d69e380",
    "src": "seed",
    "when": "2026-12-20T00:00Z"
+  },
+  "s531-a-dead-whale-becomes-a-city": {
+   "postId": "6b310319e1a66c0620bdfaf0",
+   "src": "buffer",
+   "when": "2027-01-04T19:00Z"
+  },
+  "s534-what-if-every-insect-died": {
+   "postId": "6b3103197b4f623d9269401f",
+   "src": "buffer",
+   "when": "2027-01-05T19:00Z"
   },
   "s60-mammoth-pyramids": {
    "postId": "428c6d00-e87b-4256-88dd-d0f394dfc70f",
