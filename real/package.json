@@ -1,0 +1,1 @@
+{"name": "real-places", "private": true, "type": "module", "dependencies": {"@fontsource/barlow-condensed": "^5.2.0", "puppeteer-core": "^25.12.0", "three": "^0.188.0"}}
