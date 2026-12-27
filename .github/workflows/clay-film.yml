@@ -1,0 +1,25 @@
+name: clay-film
+# Films a clay scene (Blender Cycles) on 18 machines at once and leaves the pictures in the release "clay-work".
+# Starts when clay/film.txt changes: size in percent, samples, pictures per second.
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["clay/film.txt"]
+permissions: { contents: write }
+concurrency: { group: clay-film, cancel-in-progress: true }
+jobs:
+  film:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 16
+      matrix: { part: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13", cache: pip, cache-dependency-path: clay/requirements.txt }
+      - run: pip install -q -r clay/requirements.txt && sudo apt-get install -yq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libsm6 libxkbcommon0 > /dev/null
+      - run: mkdir out && read P S F < clay/film.txt && python clay/gong/shots.py film ${{ matrix.part }} 16 out $P $S $F | grep -E 'jpg [0-9]+s|Error' 
+      - run: tar cf gong-${{ matrix.part }}.tar -C out . && (gh release view clay-work > /dev/null 2>&1 || gh release create clay-work --prerelease -t "Work files of the clay films" -n "Pictures on their way to a film; safe to delete." || true) && gh release upload clay-work gong-${{ matrix.part }}.tar --clobber
+        env: { GH_TOKEN: "${{ github.token }}" }
