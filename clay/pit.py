@@ -30,10 +30,12 @@ def beam(par, a, b, w, d=None, m=None, seed=0, n=14):
     o = obj('beam', v, f, m or mat('wood', wood_mat), parent=par); o.location = (a + b) / 2; o.rotation_mode = 'QUATERNION'; o.rotation_quaternion = Vector(b - a).to_track_quat('Z', 'Y'); return o
 def muck_mat():
     m = Mat('muck', (.050, .027, .010), rough=.3); m.b.inputs["Specular IOR Level"].default_value = .32; m.mul(m.ramp(m.noise(1.3, 8, .7), [(.3, (.45, .42, .35)), (.7, (1.6, 1.45, 1.1))])); m.rough(m.ramp(m.noise(1.5, 6), [(.40, (.22,) * 3), (.65, (.65,) * 3)])); m.bump(m.noise(3.5, 8, .7), .5, .06); m.bump(m.noise(22, 5, .7), .4, .015); return m.m
-def muck(par, w, d, t=0, seed=0, rings=(), n=150, lumps=.10):
+def muck(par, w, d, t=0, seed=0, rings=(), n=150, lumps=.10, hug=()):
     x, y = np.meshgrid(np.linspace(-w / 2, w / 2, n), np.linspace(-d / 2, d / 2, n), indexing='ij'); p = np.stack([x.ravel(), y.ravel(), 0 * x.ravel()], 1)
     z = lumps * (noise3(p + (.10 * t, .05 * t, 0), 1.1, seed) + .55 * np.abs(noise3(p, 2.7, seed + 2)) + .3 * noise3(p, 6.1, seed + 4))
     for (cx, cy, amp, ph) in rings: r = np.hypot(p[:, 0] - cx, p[:, 1] - cy); z += amp * np.sin(r * 4.2 - ph) * np.exp(-r * .55) + amp * .9 * np.exp(-((r - 1.25 - .25 * noise3(p, 1.7, 3)) / .30) ** 2) * (1 + .7 * noise3(p, 2.3, 8))
+    for (cx, cy, rx, ry) in hug:   # it clings to whatever stands in it
+        e = np.maximum((np.hypot((p[:, 0] - cx) / rx, (p[:, 1] - cy) / ry) - 1) * min(rx, ry), 0); z = z * (1 - .6 * np.exp(-e / .3)) + (.20 + .10 * noise3(p, 2.1, 5) + .06 * noise3(p, 6.3, 6)) * np.exp(-(e / .26) ** 1.3) - .07 * np.exp(-((e - .62) / .22) ** 2)
     p[:, 2] = z; i = np.arange(n * n).reshape(n, n); f = np.stack([i[:-1, :-1], i[1:, :-1], i[1:, 1:], i[:-1, 1:]], -1).reshape(-1, 4); return obj('muck', p, f, mat('muck', muck_mat), parent=par)
 def lathe(prof, n=40, wob=0, seed=0):
     a = np.linspace(0, 2 * np.pi, n, endpoint=False); P = np.array(prof, float); v = np.stack([np.outer(P[:, 0], np.cos(a)), np.outer(P[:, 0], np.sin(a)), np.repeat(P[:, 1:], n, 1)], -1).reshape(-1, 3); m = len(P); f = np.array([(i * n + j, i * n + (j + 1) % n, (i + 1) * n + (j + 1) % n, (i + 1) * n + j) for i in range(m - 1) for j in range(n)])

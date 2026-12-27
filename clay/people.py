@@ -133,14 +133,14 @@ def hand(curl=(.3, .3, .35, .4), thumb=.3, spread=.12, side=1, skin=SKIN, h=.020
         f.tint(f.ell(pts[1], (R * 1.3,) * 3), red, .1, .5); f.tint(f.ell(pts[3], (R * 1.2,) * 3), red, .1, .45)
         nl = pts[3] + up * R * .62 + dx * .015; f.add(f.ell(nl, (R * .60, R * .42, R * .66)), .012, (.58, .40, .28)); tips.append(p)
     b = np.array([-.24 * side, -.10, .16]); t1 = b + np.array([-.21 * side * (1 - thumb * .5), -.10 - .18 * thumb, .24]); t2 = t1 + np.array([(-.08 + .22 * thumb) * side, -.05 - .10 * thumb, .19]); t3 = t2 + np.array([(.0 + .16 * thumb) * side, -.02 - .03 * thumb, .14])
-    f.add(f.path([b, t1, t2, t3], [.13, .105, .092, .072]), .06); f.tint(f.ell(t2, (.12,) * 3), red, .1, .5)
-    for L_ in ([(-.30, .30), (-.10, .40), (.10, .36), (.30, .42)], [(-.27, .22), (-.05, .24), (.14, .12), (.22, .02)], [(-.22, .28), (-.09, .16), (-.06, .0), (-.08, -.08)]): f.cut(f.path([(x * side, -.150 - .03 * (x < -.05) - .02 * (abs(x) < .2), z) for x, z in L_], [.006, .010, .010, .006]), .035)   # lines of the palm
+    f.add(f.path([b, t1, t2, t3], [.13, .105, .092, .072]), .10); f.tint(f.ell(t2, (.12,) * 3), red, .1, .5)
+    for L_ in ([(-.30, .30), (-.10, .40), (.10, .36), (.30, .42)], [(-.02, .255), (.06, .22), (.15, .12), (.22, .02)]): f.cut(f.path([(x * side, -.150 - .03 * (x < -.05) - .02 * (abs(x) < .2), z) for x, z in L_], [.006, .010, .010, .006]), .035)   # lines of the palm
     if dirt:
         smear(f, dirt, 3)
     v, F_, c = f.mesh(); return v * scale, F_, c
 def elbow(s, w, hint, L1=1.95, L2=1.75):
     s, w, hint = map(lambda q: np.array(q, float), (s, w, hint)); d = w - s; n = np.linalg.norm(d); n2 = min(n, (L1 + L2) * .995); u = d / n; a = (L1 ** 2 - L2 ** 2 + n2 ** 2) / (2 * n2); k = np.sqrt(max(L1 ** 2 - a * a, 0)); hint = hint - u * (hint @ u); hint = hint / np.linalg.norm(hint); return s + u * a + hint * k
-def body(arms, legs=None, shirt=0, h=.045, col=(.11, .12, .075), lean=(0, 0, 0), sleeve=.55, seed=2, skirt=1, belt=(.07, .035, .018), hose=(.12, .075, .045), fat=0, patches=1):
+def body(arms, legs=None, shirt=0, h=.045, col=(.11, .12, .075), lean=(0, 0, 0), sleeve=.55, seed=2, skirt=1, belt=(.07, .035, .018), hose=(.12, .075, .045), fat=0, patches=1, soak=None):
     """arms: [(wrist, elbow hint), ...] in body space (neck at 0,.15,-1.6). legs: [(ankle, knee hint), ...]"""
     lo = np.array([-2.0, -1.4, -6.8]); hi = np.array([2.0, 1.5, -1.3]); P = [np.array(a[0]) for a in arms]
     for q in P: lo = np.minimum(lo, q - .8); hi = np.maximum(hi, q + .8)
@@ -149,18 +149,18 @@ def body(arms, legs=None, shirt=0, h=.045, col=(.11, .12, .075), lean=(0, 0, 0),
     lo = np.minimum(lo, [-2.6, -1.6, -7]); hi = np.maximum(hi, [2.6, 1.6, -1.2])
     f = Field(lo, hi, h); E, C = f.ell, f.cap; W = 1 + .35 * fat; f.has = False
     f.add(E((0, .15, -2.75), (1.28 * W, .82 * W, 1.05)), .1, col); f.add(E((0, .10, -3.9), (1.05 * W, .74 * W + .3 * fat, 1.1)), .4)
-    if skirt: f.add(C((0, .12, -4.6), (0, .12, -6.3), 1.0 * W, 1.32 * W), .35)
+    if skirt: f.add(C((0, .12, -4.6), (0, .12, -6.9), 1.0 * W, 1.36 * W), .35)
     A = []
     for s, (w, hint) in zip((-1, 1), arms):
         S = np.array([s * 1.22 * W, .15, -2.25]); e = elbow(S, w, hint); w = np.array(w); m = e + (w - e) * sleeve; f.add(f.path([S, e], [.50, .40]), .28); f.add(f.path([e, m], [.41, .37]), .12); u = (m - e) / np.linalg.norm(m - e); A.append((e, m, w, u)); f.add(f.path([m - u * .16, m + u * .02], [.42, .42]), .05)
     X, Y, Z = f.x, f.y, f.z; a = np.arctan2(X, -Y); r = .045 * np.sin(a * 8 + seed + .8 * np.sin(Z * 1.4)) * np.clip((-4.3 - Z), 0, 1) + .030 * np.sin(Z * 6.5 + 2.2 * np.sin(X * 2.1 + seed)) * np.exp(-((Z + 4.0) / .55) ** 2) + .012 * np.sin(Z * 5 + 3 * np.sin(X * 1.7 + seed) + 2 * Y)
     f.d = (f.d + r).astype(np.float32)
-    if skirt: f.cut(C((0, .12, -5.9), (0, .12, -7.4), 1.05 * W, 1.4 * W), .06)
-    t = np.linspace(0, 2 * np.pi, 19); f.add(f.path([(1.10 * W * np.sin(q), .10 - (.80 * W + .3 * fat) * np.cos(q), -4.45 + .04 * np.sin(q * 2)) for q in t], [.13] * 19), .03, belt)
+    if skirt: f.cut(f.z + 6.62 + .07 * np.sin(a * 5 + seed) + .04 * np.sin(a * 11), .05); f.cut(C((0, .12, -7.3), (0, .12, -7.9), 1.12 * W, 1.2 * W), .05)   # hem, open below
+    t = np.linspace(0, 2 * np.pi, 19); f.add(f.path([(1.08 * W * np.sin(q), .12 - 1.03 * W * np.cos(q), -4.45 + .04 * np.sin(q * 2)) for q in t], [.13] * 19), .03, belt)
     for (px, pz, sx, sz, cc) in ((.55, -3.55, .34, .30, (.16, .11, .065)), (-.50, -5.45, .38, .42, (.07, .085, .10))):
         q = np.maximum(np.abs(X - px + .1 * (Z - pz)) - sx, np.abs(Z - pz) - sz); on = (Y < 0); f.d = np.where(on, f.d - .022 * np.clip(-q / .04, 0, 1), f.d).astype(np.float32); t_ = (np.clip(-q / .03, 0, 1) * on)[..., None] if patches else 0; f.c += (np.array(cc, np.float32) - f.c) * t_
         st = (np.abs(q + .045) < .014) & on & (np.sin((X + Z) * 60) > 0); f.c = np.where(st[..., None] & bool(patches), np.float32(.35), f.c)
-    f.add(E((-.72 * W, -.92 * W, -4.95), (.27, .17, .36)), .04, belt)
+    f.add(E((-.66 * W, -.86 * W, -4.95), (.27, .20, .36)), .04, belt); f.add(f.cap((-.66 * W, -.88 * W, -4.4), (-.66 * W, -.92 * W, -4.75), .07), .04, belt)
     if shirt:   # linen shirt: a band at the neck, a slit with a lace, gathers
         f.d = (f.d + .020 * np.sin(X * 17 + 1.5 * np.sin(Z * 2)) * np.clip((Z + 3.4) / 1.2, 0, 1) * (Y < 0)).astype(np.float32); q = np.linspace(0, 2 * np.pi, 21); f.add(f.path([(.56 * np.sin(k), .14 - .52 * np.cos(k), -1.86 - .10 * np.cos(k)) for k in q], [.085] * 21), .05, tuple(np.array(col) * 1.12))
         f.cut(f.cap((0, -.55, -1.95), (.02, -.80, -2.95), .035, .012), .06, tuple(np.array(col) * .35))
@@ -170,4 +170,7 @@ def body(arms, legs=None, shirt=0, h=.045, col=(.11, .12, .075), lean=(0, 0, 0),
     if legs:
         for s, (an, hint) in zip((-1, 1), legs):
             H = np.array([s * .55, .12, -5.0]); kn = elbow(H, an, hint, 2.75, 2.65); an = np.array(an); f.add(f.path([H, kn, an], [.58, .42, .30]), .08, hose); f.add(E(an + (0, -.38, -.18), (.33, .66, .25)), .12, (.05, .028, .016)); f.add(C(an + (0, 0, .25), an + (0, 0, -.1), .36, .33), .06, (.05, .028, .016))
+    if soak is not None:   # wet to just above the muck, and dirty over that
+        e_ = Z - soak - .62 - .10 * np.sin(a * 3 + seed) - .07 * np.sin(a * 8 + 2 * Z) - .03 * np.sin(a * 21)
+        f.c += (np.array((.050, .027, .010), np.float32) - f.c) * np.clip(np.clip(1 - (e_ - .16) / .10, 0, 1) * .93 + np.clip(1 - e_ / 1.1, 0, 1) * .38, 0, .95)[..., None].astype(np.float32)
     return f.mesh()
