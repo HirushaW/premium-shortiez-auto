@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T11:04Z",
+ "at": "2026-12-27T12:24Z",
  "facebook": [
   {
    "id": "1492927868925309",
@@ -567,12 +567,24 @@
  ],
  "youtube": [
   {
+   "id": "ElCjWw0wvK8",
+   "short": null,
+   "when": "2026-12-27T12:23:12Z",
+   "caption": "The Wave That Climbed Higher Than the Empire State Building #shorts",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacyStatus": "private",
+   "uploadStatus": "processed",
+   "publishAt": "2026-12-29T00:00:00Z"
+  },
+  {
    "id": "NuRjkz4GVdA",
    "short": null,
    "when": "2026-12-27T10:00:39Z",
    "caption": "She Fell 3 Kilometres From a Plane and Lived #shorts",
-   "views": 28,
-   "likes": 0,
+   "views": 31,
+   "likes": 1,
    "comments": 0,
    "privacyStatus": "public",
    "uploadStatus": "processed"
@@ -651,7 +663,7 @@
    "short": null,
    "when": "2026-12-25T19:00:39Z",
    "caption": "Unicorn Horns Were Real. Just Not From Unicorns #shorts",
-   "views": 1022,
+   "views": 1025,
    "likes": 8,
    "comments": 0,
    "privacyStatus": "public",
@@ -662,7 +674,7 @@
    "short": null,
    "when": "2026-12-25T15:00:19Z",
    "caption": "The Tsunami That Hit Japan With No Earthquake #shorts",
-   "views": 243,
+   "views": 242,
    "likes": 2,
    "comments": 0,
    "privacyStatus": "public",
@@ -1118,17 +1130,6 @@
    "caption": "The Bloop: The Ocean Sound Nobody Could Explain #shorts",
    "views": 443,
    "likes": 10,
-   "comments": 0,
-   "privacyStatus": "public",
-   "uploadStatus": "processed"
-  },
-  {
-   "id": "AWIHb-2DGjQ",
-   "short": null,
-   "when": "2026-12-08T00:03:40Z",
-   "caption": "The Mary Celeste's Most Famous Detail Is Fake #shorts",
-   "views": 176,
-   "likes": 2,
    "comments": 0,
    "privacyStatus": "public",
    "uploadStatus": "processed"
