@@ -29,7 +29,7 @@ It prints everything to book and to check today, both kinds of video. Do what it
 
 ## 3. Never forget
 - **Before publishing a vidIQ draft, look at `scheduledFor`.** Without the right time there, the video goes public at once.
-- vidIQ takes 3 YouTube uploads from 08:00 to 08:00 UTC, both kinds together. Instagram files up to 104,857,600 bytes. Buffer: files up to 100 MB, 10 waiting per channel, one YouTube Short per Sri Lanka day.
+- vidIQ takes 3 YouTube uploads from 08:00 to 08:00 UTC, both kinds together. Instagram files up to 104,857,600 bytes. Buffer: files up to 100 MB, 10 waiting per channel, one YouTube Short per day. Its day is not the Sri Lankan one: on 26 Dec 2026 a post at 15:00 UTC went out and the one at 19:00 UTC was refused ("daily posting limit"). So never two Buffer YouTube posts on one UTC day.
 - A post can be live although vidIQ or Buffer reports an error (it happened twice on Instagram). Look at the account first, never post again blindly.
 - To move or change a vidIQ booking, send text and media again with it, or the booking is lost. A YouTube video that is already uploaded is moved with `yt-move.yml`.
 - Reels given directly to Facebook (`facebook-schedule` in `state/posted.json`) are not booked anywhere else. Add one in Buffer only after its time has passed and it did not appear.
@@ -44,7 +44,7 @@ It prints everything to book and to check today, both kinds of video. Do what it
 Then start `stats`, look in `state/yt_schedule.json` whether YouTube shows the same times, run `python3 autopost/selfcheck.py`, commit and push both repos.
 
 ## 5. Check yesterday
-Open what `today.py` lists under CHECK (vidIQ status and analytics, Buffer `sent`, the YouTube link). A missing one: look twice, then book it again the same day. The day after a long story came out, also look at its cover on YouTube: a private video does not show it, so a wrong or missing one is only seen then.
+Open what `today.py` lists under CHECK (vidIQ status and analytics, Buffer `sent`, the YouTube link). Buffer's `list_posts` also shows what it did not post itself (`via` = `network`), for Facebook and YouTube: that is how to see a reel given directly to Facebook without Meta's key. Ask by time, without a status filter, so that posts with `error` show too. A missing one: look twice, then book it again the same day. The day after a long story came out, also look at its cover on YouTube: a private video does not show it, so a wrong or missing one is only seen then.
 
 A long story that is out on all three platforms is no longer secret: copy its folder from the storeroom to `long/stories/<name>/` here.
 

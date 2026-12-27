@@ -32,7 +32,7 @@ def build(t, P, posts, stories, yt, blocked):
     rows = sorted([(s, f'{iso(s)}  {fid}') for s, fid in assign(P, 'youtube', sl)] + plan.swaps(P, t, end))
     wait = sum(v.get('src') == 'buffer' and parse(v['when']) > t for v in P['youtube'].values())
     for s, r in rows:
-        if s.hour == 19 and s > t + H(36):      # these go through Buffer: one a Sri Lanka day, 10 waiting at most
+        if s.hour == 19 and s > t + H(36):      # these go through Buffer: one a UTC day, 10 waiting at most
             if wait < 10: out['youtube'].append('Buffer Short ' + r); wait += 1
         elif left > 0: out['youtube'].append('vidIQ  Short ' + r); left -= 1
     # Facebook and Instagram: while Meta refuses our key everything goes through Buffer (10 places) and vidIQ; otherwise `publish` does the rest
