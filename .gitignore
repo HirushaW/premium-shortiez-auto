@@ -5,4 +5,3 @@ brand/thumbnails/out/
 node_modules/
 __pycache__/
 *.pyc
-real/out/
