@@ -33,7 +33,7 @@ def frame(i, cover=False):
     im = Image.composite(im, Image.new('RGB', (W, H), (6, 4, 6)), VI)
     for a, b, s1, s2 in HEAD:
         if a <= t < b:
-            k = min(1, (t - a) / .18) if a > 0 else 1; y = 262 - int(26 * (1 - k) ** 2); words(im, [(s1, (255, 240, 214))], y, font(BIG, 104)); 
+            k = min(1, (t - a) / .18) if a > 0 else 1; y = 222 - int(26 * (1 - k) ** 2); words(im, [(s1, (255, 240, 214))], y, font(BIG, 104)); 
             if s2: words(im, [(s2, (255, 196, 66))], y + 128, font(BIG, 104))
     if not cover:
         c = next((q for j, q in enumerate(CH) if t >= q[0]['t0'] - .06 and (j + 1 == len(CH) or t < CH[j + 1][0]['t0'] - .06)), None)
