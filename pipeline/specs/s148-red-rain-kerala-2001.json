@@ -1,0 +1,56 @@
+{
+ "id": "s148-red-rain-kerala-2001",
+ "series": "FS",
+ "format": "9:16",
+ "style": "v2",
+ "stations": [
+  {
+   "say": "In two thousand one, the rain in India turned red.",
+   "pic": "question",
+   "words": [
+    "IT RAINED",
+    "!RED"
+   ]
+  },
+  {
+   "say": "It came in short bursts, on and off, for about two months.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "People had feared this for thousands of years. In Homer's Iliad, a rain of blood warns of slaughter.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "The first guess was dust, from an exploding meteor.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Then scientists looked closer. Every millilitre held about nine million tiny red specks.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "They grew them in a lab. They were spores, from an alga that lives on trees.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "And where the red rain fell, almost every tree was covered in it.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "One puzzle is left. Nobody has fully explained how so many got into the clouds at once.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "So the sky never bled. The trees did.",
+   "pic": "",
+   "words": []
+  }
+ ]
+}

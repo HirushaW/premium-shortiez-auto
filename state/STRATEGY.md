@@ -1,8 +1,10 @@
 # Strategy (rewritten by the daily brain from state/stats.json)
-Updated 26 Dec 2026 (YouTube numbers from 26 Dec 04:20 UTC; Facebook and Instagram still from 23 Dec 15:08 UTC). Facebook and Instagram give no view counts, only likes: too few to rank finely.
+Updated 27 Dec 2026 (YouTube numbers from 27 Dec 04:20 UTC; Facebook and Instagram still from 23 Dec 15:08 UTC). Facebook and Instagram give no view counts, only likes: too few to rank finely.
 
 ## What the numbers say
-- NEW and strong, all under 3 days old: see-through fish 1,067 (series), all the ice melted 1,056 in 4 h (series, WI), the Moon is leaving us 1,026 (WI, new look), unicorn horns 870 in 9 h (series, myth with a real answer). Then the syrup wave 333, orphan tsunami 235, year without summer 49.
+- NEW and strong, all under 4 days old: all the ice melted 1,091 (series, WI), see-through fish 1,071 (series), sailor in 1740 1,055 with 18 likes in 13 h (series, "you" in the past), the Moon is leaving us 1,027 (WI, new look), unicorn horns 940 (series, myth with a real answer), dragon skull 771 in 4 h (series, myth). Then the syrup wave 370, orphan tsunami 240, year without summer 49.
+- Most of these stop near 1,000 views: that looks like the size of YouTube's first test audience, so likes and watch time now tell more than views. The sailor has the most likes.
+- The sailor was posted at 15:00 UTC, so that slot is not weak by itself: the two weak Shorts there were dated disasters.
 - YouTube best before that: Ancient Rome day 1,341 (HU, F2), Easter Island statues 612 (FS, F1), Sun vanished 599 (WI, F5), Deepest hole 557 (record), space animals 495, the Bloop 443 (sound mystery).
 - YouTube weakest: company stories, codes, wars and disasters by date: Halifax 38, Emu war 39, Zodiac code 51, black hole Sun 54.
 - Facebook: only two posts moved: the Bloop 21 likes, Tunguska 17. Both are unexplained natural events. Company stories: 0.
@@ -26,4 +28,4 @@ Company origin stories, code-breaking, war and disaster anniversaries without a 
 
 ## Experiment of the week (23 to 30 Dec)
 New look against old look on YouTube: compare views 72 h after posting, median against median.
-Second look, 26 Dec, most not yet 72 h old: new look and series 1,067, 1,056, 1,026, 870, 333, 235, 49 (median 870, 7 videos). The two weakest are dated disasters, the four best are nature or a myth. Judge on 30 Dec.
+Third look, 27 Dec, most not yet 72 h old: 1,091, 1,071, 1,055, 1,027, 940, 771, 370, 240, 49 (median 940, 9 videos). The weakest are still dated disasters and events, the best are nature, a myth, or "you" in the past. Judge on 30 Dec.

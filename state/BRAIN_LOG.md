@@ -24,3 +24,9 @@
 - STRATEGY.md: series and new look keep winning on YouTube, median 870 over 7 videos. Dated disasters are the weak ones.
 - Designed posts: 36 with a fixed slot, 6 in reserve, none written. No niche scan: vidIQ credits return 29 Dec.
 - Red publish/stats/comments runs are still the known Meta block, no code bug.
+2026-12-27 brain run 6:
+- Wrote 2 Shorts (the limit while series Shorts wait): s147 the underwater waterfall between Greenland and Iceland (WI) and s148 the red rain of Kerala 2001 (FS, old legend with a real answer). New actors: cataract (from, to), spores, trunk (k spreads the alga). Rain can now have a `color`. New look waiting: 11.
+- Fact notes: s147 uses about 2,000 m of fall and about 3 million cubic metres a second; many pages say 3,500 m, which is the drop along the whole slope. In s148 the way the spores reached the clouds is still open, and the Short says so.
+- Comments: one waiting, just "No", so no reply. Designed posts: 34 with a fixed slot, 6 in reserve, none written.
+- STRATEGY.md: median 940 over 9 videos. The sailor (15:00 UTC) did as well as the other slots. No niche scan: vidIQ credits return 29 Dec.
+- Red publish/stats/comments runs are the known Meta block.

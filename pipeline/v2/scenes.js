@@ -67,7 +67,7 @@ function actorLayer(a, i, sh, cam, t, u) {
     else cam.put(g, sp, X + dx, Y + dy, Z, { ay: grounded ? 1 : .5, sc: k, rot, a: al, sx: a.flip ? -1 : 1 });
   } };
 }
-const LIVE_H = { runner: 340, tides: 850, eclipse: 1000, finger: 900, pitch: 900, strait: 900, crust: 900, condor: 810 };
+const LIVE_H = { runner: 340, tides: 850, eclipse: 1000, finger: 900, pitch: 900, strait: 900, crust: 900, condor: 810, cataract: 900, spores: 900, trunk: 1500 };
 
 /* ---------- effects ---------- */
 function effect(g, t, f, sh) { // weather without an "on" also runs in the closing loop
@@ -78,7 +78,7 @@ function effect(g, t, f, sh) { // weather without an "on" also runs in the closi
   if (f.type === 'flash' && p < .18) { g.fillStyle = `rgba(255,244,215,${.9 * (1 - p / .18)})`; g.fillRect(0, 0, W, H); }
   if (f.type === 'arrow') { const L = (f.len || .3) * W * outBack(clamp(T / .35)), an = f.rot || 0; g.save(); g.translate(x, y); g.rotate(an); const q = new Path2D(), w = 22; q.moveTo(0, -w); q.lineTo(L - 60, -w); q.lineTo(L - 60, -w * 2.6); q.lineTo(L, 0); q.lineTo(L - 60, w * 2.6); q.lineTo(L - 60, w); q.lineTo(0, w); q.closePath(); if (L > 80) cut(g, q, f.color || '#D9381E', { rim: 6 }); g.restore(); }
   if (f.type === 'splat') { splat(g, x, y, 1500 * outCubic(clamp(T / .8)) * (f.size || .5), 5, f.color || '#3F2B28', { rim: 7, sh: .5 }); }
-  if (f.type === 'snow') flakes(g, t, 60, { speed: 90 }); if (f.type === 'embers') flakes(g, -t, 40, { color: '#FFB347', speed: 120, a: .9, min: 2, max: 7 }); if (f.type === 'rain') { g.save(); g.strokeStyle = 'rgba(220,235,240,.5)'; g.lineWidth = 4; g.beginPath(); for (let i = 0; i < 70; i++) { const yy = (((rnd(i) * 2000 + t * 2300) % 2050) + 2050) % 2050 - 60, xx = ((rnd(i + 9) * 1300 - t * 420) % 1300 + 1300) % 1300 - 100; g.moveTo(xx, yy); g.lineTo(xx - 12, yy + 64); } g.stroke(); g.restore(); }
+  if (f.type === 'snow') flakes(g, t, 60, { speed: 90 }); if (f.type === 'embers') flakes(g, -t, 40, { color: '#FFB347', speed: 120, a: .9, min: 2, max: 7 }); if (f.type === 'rain') { g.save(); g.strokeStyle = f.color || 'rgba(220,235,240,.5)'; g.lineWidth = f.color ? 7 : 4; g.beginPath(); for (let i = 0; i < (f.color ? 140 : 70); i++) { const yy = (((rnd(i) * 2000 + t * 2300) % 2050) + 2050) % 2050 - 60, xx = ((rnd(i + 9) * 1300 - t * 420) % 1300 + 1300) % 1300 - 100; g.moveTo(xx, yy); g.lineTo(xx - 12, yy + 64); } g.stroke(); g.restore(); }
 }
 
 /* ---------- gauges: the number made visible ---------- */

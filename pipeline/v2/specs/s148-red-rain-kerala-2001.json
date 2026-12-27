@@ -1,0 +1,395 @@
+{
+ "id": "s148-red-rain-kerala-2001",
+ "series": "FS",
+ "lines": [
+  {
+   "say": "In two thousand one, the rain in India turned red.",
+   "gap": 0.22
+  },
+  {
+   "say": "It came in short bursts, on and off, for about two months."
+  },
+  {
+   "say": "People had feared this for thousands of years. In Homer's Iliad, a rain of blood warns of slaughter."
+  },
+  {
+   "say": "The first guess was dust, from an exploding meteor."
+  },
+  {
+   "say": "Then scientists looked closer. Every millilitre held about nine million tiny red specks."
+  },
+  {
+   "say": "They grew them in a lab. They were spores, from an alga that lives on trees."
+  },
+  {
+   "say": "And where the red rain fell, almost every tree was covered in it."
+  },
+  {
+   "say": "One puzzle is left. Nobody has fully explained how so many got into the clouds at once."
+  },
+  {
+   "say": "So the sky never bled. The trees did.",
+   "gap": 0.1
+  }
+ ],
+ "captions": {
+  "two thousand one,": "2001,",
+  "two months.": "2 months.",
+  "nine million": "9 million"
+ },
+ "shots": [
+  {
+   "set": "plain",
+   "mood": "green",
+   "cam": "push",
+   "sunx": 0.5,
+   "actors": [
+    {
+     "what": "tree",
+     "x": -0.75,
+     "h": 0.32,
+     "z": 2100
+    },
+    {
+     "what": "tree",
+     "x": 0.85,
+     "h": 0.27,
+     "z": 2400
+    },
+    {
+     "what": "man",
+     "era": "modern",
+     "seed": 2,
+     "x": 0.1,
+     "h": 0.27,
+     "z": "mid"
+    }
+   ],
+   "fx": [
+    {
+     "type": "rain",
+     "color": "rgba(200,30,20,.85)"
+    }
+   ],
+   "text": [
+    {
+     "t": "IT RAINED",
+     "on": "start"
+    },
+    {
+     "t": "RED",
+     "on": "start",
+     "size": 260
+    }
+   ]
+  },
+  {
+   "at": "1",
+   "set": "sea",
+   "mood": "storm",
+   "cam": "rise+push",
+   "wipe": "tear",
+   "gauge": [
+    {
+     "type": "calendar",
+     "top": "JULY",
+     "big": "25",
+     "sub": "2001",
+     "on": "1:short",
+     "y": 0.47
+    }
+   ],
+   "fx": [
+    {
+     "type": "rain",
+     "color": "rgba(200,30,20,.85)"
+    }
+   ],
+   "text": [
+    {
+     "t": "ON AND OFF",
+     "on": "1:on"
+    },
+    {
+     "t": "2 MONTHS",
+     "on": "1:two"
+    }
+   ]
+  },
+  {
+   "at": "2",
+   "set": "desert",
+   "mood": "dusk",
+   "cam": "right+push",
+   "wipe": "whip",
+   "sunx": 0.6,
+   "actors": [
+    {
+     "what": "temple",
+     "x": 0.3,
+     "h": 0.27,
+     "z": 2300
+    },
+    {
+     "what": "man",
+     "era": "ancient",
+     "seed": 1,
+     "x": -0.5,
+     "h": 0.25,
+     "z": "mid"
+    }
+   ],
+   "fx": [
+    {
+     "type": "rain",
+     "on": "2:homer",
+     "color": "rgba(190,25,20,.85)"
+    }
+   ],
+   "text": [
+    {
+     "t": "HOMER'S ILIAD",
+     "on": "2:homer"
+    },
+    {
+     "t": "RAIN OF BLOOD",
+     "on": "2:rain"
+    }
+   ]
+  },
+  {
+   "at": "3",
+   "set": "mountains",
+   "mood": "storm",
+   "cam": "tilt+push",
+   "wipe": "iris",
+   "clouds": false,
+   "sunx": -0.7,
+   "actors": [
+    {
+     "what": "cut:fireball",
+     "x": 0.55,
+     "y": 0.33,
+     "h": 0.16,
+     "z": "far",
+     "move": {
+      "on": "3",
+      "end": "3:meteor",
+      "x": -0.55,
+      "y": 0.12
+     }
+    }
+   ],
+   "fx": [
+    {
+     "type": "flash",
+     "on": "3:meteor"
+    },
+    {
+     "type": "embers",
+     "on": "3:meteor"
+    }
+   ],
+   "text": [
+    {
+     "t": "A METEOR?",
+     "on": "3:guess"
+    }
+   ],
+   "gauge": {
+    "type": "stamp",
+    "text": "NO",
+    "on": "3:meteor",
+    "y": 0.6
+   }
+  },
+  {
+   "at": "4",
+   "set": "rays",
+   "mood": "day",
+   "cam": "push",
+   "wipe": "iris",
+   "sunx": 0,
+   "actors": [
+    {
+     "what": "spores",
+     "x": 0,
+     "y": 0.48,
+     "h": 0.38,
+     "z": "mid",
+     "k": {
+      "on": "4:looked",
+      "end": "4:specks"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "9 MILLION",
+     "on": "4:nine",
+     "y": 0.12
+    },
+    {
+     "t": "IN EVERY ML",
+     "on": "4:million",
+     "y": 0.205,
+     "size": 140
+    }
+   ]
+  },
+  {
+   "at": "5",
+   "set": "rays",
+   "mood": "green",
+   "cam": "hold",
+   "wipe": "whipup",
+   "sunx": -0.5,
+   "actors": [
+    {
+     "what": "trunk",
+     "x": 0.1,
+     "y": 0.58,
+     "h": 1.25,
+     "z": "mid",
+     "k": {
+      "on": "5:grew",
+      "end": "5:trees"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "SPORES",
+     "on": "5:spores"
+    },
+    {
+     "t": "FROM TREES",
+     "on": "5:trees"
+    }
+   ]
+  },
+  {
+   "at": "6",
+   "set": "plain",
+   "mood": "dusk",
+   "cam": "left+push",
+   "wipe": "tear",
+   "sunx": 0.2,
+   "actors": [
+    {
+     "what": "tree",
+     "x": -0.7,
+     "h": 0.36,
+     "z": 2000
+    },
+    {
+     "what": "tree",
+     "x": 0.05,
+     "h": 0.3,
+     "z": 2500
+    },
+    {
+     "what": "tree",
+     "x": 0.75,
+     "h": 0.36,
+     "z": 1900
+    },
+    {
+     "what": "trunk",
+     "x": -0.75,
+     "y": 0.55,
+     "h": 1.25,
+     "z": "near",
+     "on": "6:almost",
+     "in": "left",
+     "k": {
+      "on": "6:almost",
+      "end": "6:covered"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "ALMOST",
+     "on": "6:almost"
+    },
+    {
+     "t": "EVERY TREE",
+     "on": "6:every"
+    }
+   ]
+  },
+  {
+   "at": "7",
+   "set": "mountains",
+   "mood": "green",
+   "cam": "fall+push",
+   "wipe": "whip",
+   "actors": [
+    {
+     "what": "tree",
+     "x": -0.6,
+     "h": 0.3,
+     "z": 2200
+    },
+    {
+     "what": "tree",
+     "x": 0.6,
+     "h": 0.3,
+     "z": 2200
+    }
+   ],
+   "fx": [
+    {
+     "type": "arrow",
+     "on": "7:explained",
+     "x": -0.25,
+     "y": 0.72,
+     "rot": -1.5708,
+     "len": 0.55,
+     "color": "#D9581F"
+    },
+    {
+     "type": "arrow",
+     "on": "7:many",
+     "x": 0.25,
+     "y": 0.72,
+     "rot": -1.5708,
+     "len": 0.55,
+     "color": "#E98B34"
+    }
+   ],
+   "gauge": {
+    "type": "stamp",
+    "text": "UNSOLVED",
+    "on": "7:once",
+    "y": 0.5
+   },
+   "text": [
+    {
+     "t": "HOW DID THEY",
+     "on": "7:how"
+    },
+    {
+     "t": "GET UP THERE?",
+     "on": "7:clouds"
+    }
+   ]
+  },
+  {
+   "at": "8",
+   "loop": true,
+   "wipe": "iris",
+   "text": [
+    {
+     "t": "NOT BLOOD",
+     "on": "8:never"
+    },
+    {
+     "t": "TREES",
+     "on": "8:trees"
+    }
+   ]
+  }
+ ]
+}

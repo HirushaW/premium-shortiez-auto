@@ -1,0 +1,345 @@
+{
+ "id": "s147-underwater-waterfall",
+ "series": "WI",
+ "lines": [
+  {
+   "say": "The biggest waterfall on Earth is underwater.",
+   "gap": 0.22
+  },
+  {
+   "say": "It hides between Greenland and Iceland. Sail right over it, and you'd see nothing."
+  },
+  {
+   "say": "Down there, icy water from the north meets warmer water. Cold water is heavier, so it sinks."
+  },
+  {
+   "say": "It drops about two kilometres. That's twice the height of Angel Falls, the tallest on land."
+  },
+  {
+   "say": "And every second, about three million cubic metres pour through."
+  },
+  {
+   "say": "That's more than double all the rivers on Earth, combined."
+  },
+  {
+   "say": "But it isn't a sheer drop. It creeps down a long slope, slower than you walk."
+  },
+  {
+   "say": "And that cold water helps drive the great currents of the Atlantic."
+  },
+  {
+   "say": "The greatest waterfall on Earth. And not one splash.",
+   "gap": 0.1
+  }
+ ],
+ "captions": {
+  "two kilometres.": "2 km.",
+  "three million": "3 million"
+ },
+ "shots": [
+  {
+   "set": "rays",
+   "mood": "snow",
+   "cam": "push",
+   "sunx": 0.6,
+   "actors": [
+    {
+     "what": "cataract",
+     "x": 0,
+     "y": 0.56,
+     "h": 0.46,
+     "z": "mid"
+    },
+    {
+     "what": "ship",
+     "x": 0.4,
+     "y": 0.375,
+     "h": 0.1,
+     "z": 1740,
+     "act": "sway"
+    }
+   ],
+   "text": [
+    {
+     "t": "THE BIGGEST",
+     "on": "start",
+     "y": 0.11
+    },
+    {
+     "t": "WATERFALL",
+     "on": "start",
+     "y": 0.21
+    }
+   ]
+  },
+  {
+   "at": "1",
+   "set": "sea",
+   "mood": "dusk",
+   "cam": "right+push",
+   "wipe": "iris",
+   "sunx": -0.5,
+   "actors": [
+    {
+     "what": "ship",
+     "x": -0.35,
+     "y": 0.52,
+     "h": 0.2,
+     "z": "mid",
+     "act": [
+      "bob",
+      "sway"
+     ],
+     "move": {
+      "x": 0.6
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "GREENLAND",
+     "on": "1:greenland"
+    },
+    {
+     "t": "AND ICELAND",
+     "on": "1:iceland"
+    }
+   ]
+  },
+  {
+   "at": "2",
+   "set": "rays",
+   "mood": "night",
+   "cam": "hold",
+   "wipe": "tear",
+   "sunx": 0,
+   "actors": [
+    {
+     "what": "cataract",
+     "x": 0.15,
+     "y": 0.58,
+     "h": 0.56,
+     "z": "mid",
+     "from": 0,
+     "to": 1,
+     "k": {
+      "on": "2:icy",
+      "end": "3"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "COLD = HEAVY",
+     "on": "2:cold",
+     "y": 0.1
+    },
+    {
+     "t": "IT SINKS",
+     "on": "2:sinks",
+     "y": 0.185
+    }
+   ]
+  },
+  {
+   "at": "3",
+   "set": "mountains",
+   "mood": "green",
+   "cam": "push",
+   "wipe": "whipup",
+   "sunx": 0.95,
+   "gauge": {
+    "type": "bars",
+    "y": 0.52,
+    "bars": [
+     {
+      "label": "THIS ONE",
+      "value": 2000,
+      "text": "2,000 M",
+      "on": "3:drops"
+     },
+     {
+      "label": "ANGEL FALLS",
+      "value": 979,
+      "text": "979 M",
+      "on": "3:angel"
+     }
+    ]
+   },
+   "text": [
+    {
+     "t": "2X AS TALL",
+     "on": "3:angel+0.3",
+     "y": 0.1
+    }
+   ]
+  },
+  {
+   "at": "4",
+   "set": "deep",
+   "cam": "push",
+   "wipe": "ink",
+   "actors": [
+    {
+     "what": "whale",
+     "x": -0.5,
+     "y": 0.6,
+     "h": 0.13,
+     "z": "mid",
+     "act": "bob",
+     "move": {
+      "x": 0.9
+     },
+     "flip": true
+    }
+   ],
+   "gauge": {
+    "type": "counter",
+    "value": 3000000,
+    "on": "4:three",
+    "end": "4:metres",
+    "y": 0.4
+   },
+   "text": [
+    {
+     "t": "EVERY SECOND",
+     "on": "4:every",
+     "y": 0.15
+    },
+    {
+     "t": "CUBIC METRES",
+     "on": "4:cubic",
+     "y": 0.26,
+     "size": 150
+    }
+   ]
+  },
+  {
+   "at": "5",
+   "set": "space",
+   "cam": "pull",
+   "wipe": "iris",
+   "actors": [
+    {
+     "what": "earth",
+     "x": 0,
+     "y": 0.52,
+     "h": 0.36,
+     "z": "mid",
+     "move": {
+      "rot": -0.3
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "ALL RIVERS",
+     "on": "5:all"
+    },
+    {
+     "t": "MORE THAN X2",
+     "on": "5:combined"
+    }
+   ]
+  },
+  {
+   "at": "6",
+   "set": "plain",
+   "mood": "snow",
+   "cam": "left",
+   "wipe": "whip",
+   "sunx": 0.3,
+   "actors": [
+    {
+     "what": "man",
+     "era": "modern",
+     "seed": 2,
+     "x": -0.6,
+     "h": 0.26,
+     "z": "mid",
+     "move": {
+      "x": 1.1
+     }
+    }
+   ],
+   "fx": [
+    {
+     "type": "arrow",
+     "on": "6:creeps",
+     "x": -0.75,
+     "y": 0.42,
+     "len": 0.3,
+     "rot": 0.25,
+     "color": "#2B6E97"
+    }
+   ],
+   "text": [
+    {
+     "t": "HALF A METRE",
+     "on": "6:creeps"
+    },
+    {
+     "t": "PER SECOND",
+     "on": "6:slower"
+    }
+   ]
+  },
+  {
+   "at": "7",
+   "set": "rays",
+   "mood": "dusk",
+   "cam": "dive",
+   "wipe": "tear",
+   "sunx": -0.4,
+   "actors": [
+    {
+     "what": "cataract",
+     "x": -0.5,
+     "y": 0.6,
+     "h": 0.7,
+     "z": "mid"
+    }
+   ],
+   "fx": [
+    {
+     "type": "arrow",
+     "on": "7:drive",
+     "x": -0.7,
+     "y": 0.42,
+     "len": 0.6,
+     "rot": 0.12,
+     "color": "#F2A71B"
+    }
+   ],
+   "text": [
+    {
+     "t": "IT DRIVES",
+     "on": "7:drive",
+     "y": 0.1
+    },
+    {
+     "t": "THE ATLANTIC",
+     "on": "7:atlantic",
+     "y": 0.185
+    }
+   ]
+  },
+  {
+   "at": "8",
+   "loop": true,
+   "wipe": "iris",
+   "text": [
+    {
+     "t": "NOT ONE",
+     "on": "8:not",
+     "y": 0.11
+    },
+    {
+     "t": "SPLASH",
+     "on": "8:splash",
+     "y": 0.21
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "id": "s147-underwater-waterfall",
+ "series": "WI",
+ "format": "9:16",
+ "style": "v2",
+ "stations": [
+  {
+   "say": "The biggest waterfall on Earth is underwater.",
+   "pic": "ship",
+   "words": [
+    "THE BIGGEST",
+    "!WATERFALL",
+    "IS UNDERWATER"
+   ]
+  },
+  {
+   "say": "It hides between Greenland and Iceland. Sail right over it, and you'd see nothing.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Down there, icy water from the north meets warmer water. Cold water is heavier, so it sinks.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "It drops about two kilometres. That's twice the height of Angel Falls, the tallest on land.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "And every second, about three million cubic metres pour through.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "That's more than double all the rivers on Earth, combined.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "But it isn't a sheer drop. It creeps down a long slope, slower than you walk.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "And that cold water helps drive the great currents of the Atlantic.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "The greatest waterfall on Earth. And not one splash.",
+   "pic": "",
+   "words": []
+  }
+ ]
+}
