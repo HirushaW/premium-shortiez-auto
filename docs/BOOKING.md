@@ -33,7 +33,7 @@ It prints everything to book and to check today, both kinds of video. Do what it
 - A post can be live although vidIQ or Buffer reports an error (it happened twice on Instagram). Look at the account first, never post again blindly.
 - To move or change a vidIQ booking, send text and media again with it, or the booking is lost. A YouTube video that is already uploaded is moved with `yt-move.yml`.
 - Reels given directly to Facebook (`facebook-schedule` in `state/posted.json`) are not booked anywhere else. Add one in Buffer only after its time has passed and it did not appear.
-- When Meta accepts our key again (`stats` is green), run `fb-schedule` with `inputs[what]=25`; from then on `publish` does Shorts and pictures by itself and this run is short.
+- When Meta accepts our key again (no `refused` in `state/token_health.json` after a `stats` run), run `fb-schedule` with `inputs[what]=25`; from then on `publish` does Shorts and pictures by itself and this run is short.
 - When Google has approved the YouTube audit (`YT_API_UPLOAD` = 1), `publish` uploads the Shorts too, and only the long stories stay here.
 
 ## 4. Write it down
