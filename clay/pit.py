@@ -29,7 +29,7 @@ def beam(par, a, b, w, d=None, m=None, seed=0, n=14):
     a, b = np.array(a, float), np.array(b, float); L = np.linalg.norm(b - a); v, f = block((w, d or w, L), seed, 10, min(w, d or w) * .22, .018); v = v + np.c_[noise3(v, .7, seed), noise3(v, .6, seed + 9), v[:, 2] * 0] * .04
     o = obj('beam', v, f, m or mat('wood', wood_mat), parent=par); o.location = (a + b) / 2; o.rotation_mode = 'QUATERNION'; o.rotation_quaternion = Vector(b - a).to_track_quat('Z', 'Y'); return o
 def muck_mat():
-    m = Mat('muck', (.050, .027, .010), rough=.22); m.b.inputs['Specular IOR Level'].default_value = .5; m.mul(m.ramp(m.noise(1.3, 8, .7), [(.3, (.45, .42, .35)), (.7, (1.6, 1.45, 1.1))])); m.rough(m.ramp(m.noise(1.5, 6), [(.40, (.10,) * 3), (.65, (.55,) * 3)])); m.bump(m.noise(3.5, 8, .7), .5, .06); m.bump(m.noise(22, 5, .7), .4, .015); return m.m
+    m = Mat('muck', (.050, .027, .010), rough=.3); m.b.inputs["Specular IOR Level"].default_value = .32; m.mul(m.ramp(m.noise(1.3, 8, .7), [(.3, (.45, .42, .35)), (.7, (1.6, 1.45, 1.1))])); m.rough(m.ramp(m.noise(1.5, 6), [(.40, (.22,) * 3), (.65, (.65,) * 3)])); m.bump(m.noise(3.5, 8, .7), .5, .06); m.bump(m.noise(22, 5, .7), .4, .015); return m.m
 def muck(par, w, d, t=0, seed=0, rings=(), n=150, lumps=.10):
     x, y = np.meshgrid(np.linspace(-w / 2, w / 2, n), np.linspace(-d / 2, d / 2, n), indexing='ij'); p = np.stack([x.ravel(), y.ravel(), 0 * x.ravel()], 1)
     z = lumps * (noise3(p + (.10 * t, .05 * t, 0), 1.1, seed) + .55 * np.abs(noise3(p, 2.7, seed + 2)) + .3 * noise3(p, 6.1, seed + 4))

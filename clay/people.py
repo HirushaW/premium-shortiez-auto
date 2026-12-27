@@ -21,7 +21,7 @@ def smear(f, amt, seed=0):   # dirt lies in patches and streaks, not evenly
     x, y, z = f.x + seed, f.y, f.z; n = np.sin(x * 5.1 + 1.7 * np.sin(z * 3.3) + 1) * np.sin(z * 4.3 + 1.9 * np.sin(x * 2.7 + 2) + y) + .55 * np.sin(x * 13 + 2 * np.sin(z * 9)) * np.sin(z * 11 + 2.2 * np.sin(y * 7 + x * 5)) + .25 * np.sin(x * 31 + z * 9) * np.sin(z * 27 - x * 12)
     t = np.clip((n - .05) / 1.15, 0, 1) ** 1.3 * amt * .85 * (1 + .25 * np.sin(x * 47 + 3 * np.sin(z * 31)) * np.sin(z * 53 + y * 21)); t = np.clip(t, 0, .88); f.c += (np.array(DIRT, np.float32) - f.c) * t[..., None]
 def head(p, who=None, h=.022, dirt=.6):
-    w = dict(skin=SKIN, nose=1., nosew=1., jaw=1., cheek=1., age=1., fat=0., chin=1.); w.update(who or {}); sk = w['skin']; red = tuple(np.array(sk) * (1.0, .62, .60)); o = p['open']; jd = o * .30 + p['jaw'] * .1
+    w = dict(skin=SKIN, nose=1., nosew=1., jaw=1., cheek=1., age=1., fat=0., chin=1.); w.update(who or {}); sk = w['skin']; red = tuple(np.array(sk) * (1.0, .62, .60)); o = p['open']; jd = o * .24 + p['jaw'] * .1
     f = Field([-1.02, -1.45, -2.0], [1.02, 1.12, 1.18], h); E, C = f.ell, f.cap
     f.add(E((0, .10, .26), (.80, .95, .84)), .1, sk)
     f.add(E((0, -.14, -.36), (.60 + .12 * w['fat'], .66, .74)), .25)
@@ -32,6 +32,10 @@ def head(p, who=None, h=.022, dirt=.6):
         if w['fat'] < .3: f.cut(E((s * .60, -.62, -.50 - jd * .4), (.12, .16, .20)), .22)
     f.add(E((0, -.62, -.99 - jd), (.25 * w['chin'], .20, .17)), .22)
     f.add(E((0, -.70, -.62 - jd * .4), (.33, .20, .24)), .18)     # muzzle
+    if jd > .001:   # the jaw drops as one piece: flesh from the cheeks to the chin
+        g_ = min(1, jd / .09)
+        for s in (-1, 1): f.add(f.path([(s * .45, -.34, -.62), (s * .36, -.52, -.80 - jd * .7), (s * .12, -.66, -.98 - jd)], [.155 * g_ - .12 * (1 - g_)] * 3), .16)
+        f.add(f.cap((-.16, -.50, -.92 - jd * .9), (.16, -.50, -.92 - jd * .9), .21 * g_ - .12 * (1 - g_)), .16)
     f.cut(C((-.10, -.95, -.83 - jd * .8), (.10, -.95, -.83 - jd * .8), .05), .10)   # hollow under the lip
     for s in (-1, 1):   # brows, sockets
         a = p['asym'] * (s > 0); bi, bo = .235 + p['brow_in'] + a * .06, .225 + p['brow_out'] + a * .06
@@ -56,24 +60,26 @@ def head(p, who=None, h=.022, dirt=.6):
         if p['brow_in'] < -.03:
             for s in (-1, 1): f.cut(C((s * .045, -.93, .20), (s * .055, -.90, .34), .010, .008), .05)
     # mouth: opening first, then lips along its edge
-    m = np.array([[t * cx, 0, 0] for t in np.linspace(-1, 1, 9)]); u = np.linspace(-1, 1, 9); dep = -.905 - .05 * p['pout'] + .16 * u ** 2
+    u = np.sin(np.linspace(-np.pi / 2, np.pi / 2, 13)); m = np.array([[t * cx, 0, 0] for t in u]); dep = -.905 - .05 * p['pout'] + .16 * u ** 2
     asy = p['asym'] * np.clip(u, 0, 1) ** 1.5 * .06; arch = p['smile'] * (.10 + .16 * o * (p['smile'] > 0)) * (u ** 2) ; mid = -.625 - jd * .28
     up = np.stack([m[:, 0], dep, mid + arch + asy + (o * .16 + .012) * (1 - u ** 2) ** .8], 1); lo = np.stack([m[:, 0], dep + .015 + jd * .1, mid + arch + asy - (o * .30 + .012) * (1 - u ** 2) ** .8], 1)
     if o > .04:   # a real mouth: dark inside, worn teeth, a tongue
         zc = mid - .07 * o; hh = .20 * o + .02
-        mp = (up + lo) / 2; rr = (up[:, 2] - lo[:, 2]) / 2 * .98 + .006
-        for dy in (.0, .10, .22): f.cut(f.path(mp + (0, dy - .02, 0), rr), .02, INNER)
-        zc = mp[4, 2]; hh = rr[4]
-        for i in range(-3, 4):
-            if i == 2: continue
-            w_ = .062 * (1 + p['wide'] * 1.5); q = i * w_ / cx; top = np.interp(q, u, up[:, 2])
-            f.add(C((i * w_, -.80 + .012 * i * i, top + .02), (i * w_, -.81 + .012 * i * i, top - .30 * hh - .02), .030, .026), .006, (.42, .31, .15))
+        zc = (up[6, 2] + lo[6, 2]) / 2; hh = (up[6, 2] - lo[6, 2]) / 2; hole = None
+        for t_ in np.sin(np.linspace(-1.27, 1.27, 19)):
+            a_, b_ = (np.array([np.interp(t_, u, q[:, k]) for k in range(3)]) for q in (up, lo)); X_, Z_ = f.x - a_[0], f.z; zc_ = np.clip(Z_, b_[2] + .012, a_[2] - .012) if a_[2] - b_[2] > .024 else (a_[2] + b_[2]) / 2
+            Y_ = f.y - np.clip(f.y, a_[1] - .10, -.62); w_ = np.sqrt(X_ ** 2 + (Z_ - zc_) ** 2 + Y_ ** 2) - .022; hole = w_ if hole is None else smin(hole, w_, .03)
+        f.cut(hole.astype(np.float32), .015, INNER)
+        tw = .052; ln = min(max(.42 * hh, .018), .062); nt = int(cx * .80 / tw)   # a row of upper teeth, one of them short and dark
+        for i in range(-nt, nt + 1):
+            q = i * tw / cx; top = .7 * up[6, 2] + .3 * np.interp(q, u, up[:, 2]); y_ = np.interp(q, u, dep) + .075; bad = i == 2
+            f.add(C((i * tw, y_, top + .06), (i * tw, y_ + .004, top - ln * (.35 if bad else 1 - .05 * (i % 2)) + .012), .0285, .0265), .004, (.40, .28, .13) if bad else (.60, .50, .33))
         f.add(E((0, -.64, zc - hh * .75), (cx * .55, .18, hh * .42)), .02, (.36, .10, .08))
     lr = .034 + .014 * p['pout'] - .010 * max(p['wide'], 0) * 2
     th = 1 - .62 * np.abs(u) ** 1.6
     f.add(f.path(up + (0, 0, lr * .72), lr * th * .92), .028); f.add(f.path(lo - (0, .0, lr * .85), lr * th * 1.18), .028)
     f.tint(np.minimum(f.path(up + (0, 0, lr * .72), lr * th * .92), f.path(lo - (0, .0, lr * .85), lr * th * 1.18)), tuple(np.array(sk) * (.80, .55, .52)), .035, .85)
-    if o <= .04: f.cut(f.path((up + lo) / 2 + (0, -.045, 0), [.004] * 9), .022, tuple(np.array(sk) * .22))
+    if o <= .04: f.cut(f.path((up + lo) / 2 + (0, -.045, 0), [.004] * 13), .022, tuple(np.array(sk) * .22))
     # eyelids wrap the eyeball
     for s in (-1, 1):
         e = EYE(s); f.cut(f.ell(e, (ER + .004,) * 3), .012, (.35, .10, .08)); a = p['asym'] * (s > 0) * .1
@@ -91,7 +97,7 @@ def head(p, who=None, h=.022, dirt=.6):
         smear(f, dirt)
     return f.mesh()
 
-def hood(h=.030, col=(.16, .055, .035), up=1, seed=1):
+def hood(h=.030, col=(.16, .055, .035), up=1, seed=1, jd=0):
     f = Field([-2.1, -1.75, -3.1], [2.1, 1.75, 1.75], h); E = f.ell
     if up:
         f.add(E((0, .13, .19), (1.0, 1.13, 1.05)), .1, col); f.add(f.path([(0, .75, .55), (0, 1.15, .30), (.08, 1.35, -.35), (.1, 1.3, -1.0)], [.34, .22, .13, .09]), .25)
@@ -104,8 +110,8 @@ def hood(h=.030, col=(.16, .055, .035), up=1, seed=1):
     if up:   # soft wool: gathers round the crown and the throat
         b = np.arctan2(f.x, z - .1); f.d = (f.d + (.018 * np.sin(b * 11 + 2.4 * np.sin(f.y * 3 + seed)) + .016 * np.sin(z * 15 + 3 * np.sin(a * 2 + seed))) * np.clip(1.6 - np.abs(z + .3), 0, 1)).astype(np.float32)
         f.cut(E((0, .06, .10), (.885, 1.0, .97)), .04); f.cut(f.cap((0, .16, -.6), (0, .16, -1.6), .62, .72), .1)
-        op = E((0, -1.12, -.20), (.70, .82, .93)); f.cut(op, .06)
-        t = np.linspace(0, 2 * np.pi, 25); f.add(f.path([(.735 * np.sin(q), -.68 + .22 * abs(np.sin(q)) ** 2 + .10 * max(0, np.cos(q)) + .02 * np.sin(q * 11), -.20 + .955 * np.cos(q)) for q in t], [.082 + .010 * np.sin(q * 7) for q in t]), .09)
+        op = E((0, -1.12, -.20 - jd * .55), (.70, .82, .93 + jd * .55)); f.cut(op, .06)
+        t = np.linspace(0, 2 * np.pi, 25); f.add(f.path([(.735 * np.sin(q), -.68 + .22 * abs(np.sin(q)) ** 2 + .10 * max(0, np.cos(q)) + .02 * np.sin(q * 11), -.20 - jd * .55 + (.955 + jd * .55) * np.cos(q)) for q in t], [.082 + .010 * np.sin(q * 7) for q in t]), .09)
     f.cut(f.ell((0, .14, -2.75), (1.70, 1.06, .85)), .08)
     return f.mesh()
 def coif(h=.026, col=(.48, .42, .32)):
@@ -113,7 +119,7 @@ def coif(h=.026, col=(.48, .42, .32)):
     a = np.arctan2(f.x, f.z); f.d = (f.d + .004 * np.sin(a * 13 + 3 * np.sin(f.y * 5))).astype(np.float32); return f.mesh()
 def hand(curl=(.3, .3, .35, .4), thumb=.3, spread=.12, side=1, skin=SKIN, h=.020, dirt=.8, scale=1):
     """Wrist at 0, fingers along +z, palm faces -y; curl 0 = straight, 1 = fist. side=1: thumb at -x"""
-    f = Field([-.75, -.95, -.55], [.75, .45, 1.55], h); f.add(f.cap((0, 0, -.5), (0, 0, .05), .165, .175), .1, skin)
+    f = Field([-.75, -.95, -.62], [.75, .45, 1.55], h); f.add(f.cap((0, 0, -.22), (0, 0, .05), .150, .175), .1, skin)
     f.add(f.ell((0, 0, .34), (.32, .15, .36)), .14); f.add(f.ell((-.20 * side, -.09, .22), (.15, .14, .24)), .10); f.add(f.ell((.20 * side, -.05, .22), (.11, .12, .24)), .1)
     red = tuple(np.array(skin) * (.95, .60, .56)); tips = []
     for i, (L, R) in enumerate(((.44, .088), (.50, .092), (.46, .086), (.36, .074))):
@@ -122,21 +128,24 @@ def hand(curl=(.3, .3, .35, .4), thumb=.3, spread=.12, side=1, skin=SKIN, h=.020
             th += curl[i] * (1.45, 1.55, 1.05)[j]; dx = np.array([np.sin(ang) * np.cos(th), -np.sin(th), np.cos(ang) * np.cos(th)]); p = p + dx * L * q * 1.28; pts.append(p); rs.append(R * (.98, .92, .78)[j])
         f.add(f.path(pts, rs), .045); up = np.cross(dx, (side, 0, 0)); up = up / np.linalg.norm(up); up = up if up[1] > 0 or th > 1.5 else -up
         for q in pts[1:3]: f.add(f.ell(q + np.array([0, .02, 0]), (R * 1.02,) * 3), .05)
+        for q in pts[:3]:   # creases where the finger folds
+            w_ = np.array([np.cos(ang), 0, -np.sin(ang)]) * R * .75; c_ = q - up * R * .98; f.cut(f.cap(c_ - w_, c_ + w_, .009, .009), .035, None)
         f.tint(f.ell(pts[1], (R * 1.3,) * 3), red, .1, .5); f.tint(f.ell(pts[3], (R * 1.2,) * 3), red, .1, .45)
         nl = pts[3] + up * R * .62 + dx * .015; f.add(f.ell(nl, (R * .60, R * .42, R * .66)), .012, (.58, .40, .28)); tips.append(p)
     b = np.array([-.24 * side, -.10, .16]); t1 = b + np.array([-.21 * side * (1 - thumb * .5), -.10 - .18 * thumb, .24]); t2 = t1 + np.array([(-.08 + .22 * thumb) * side, -.05 - .10 * thumb, .19]); t3 = t2 + np.array([(.0 + .16 * thumb) * side, -.02 - .03 * thumb, .14])
     f.add(f.path([b, t1, t2, t3], [.13, .105, .092, .072]), .06); f.tint(f.ell(t2, (.12,) * 3), red, .1, .5)
+    for L_ in ([(-.30, .30), (-.10, .40), (.10, .36), (.30, .42)], [(-.27, .22), (-.05, .24), (.14, .12), (.22, .02)], [(-.22, .28), (-.09, .16), (-.06, .0), (-.08, -.08)]): f.cut(f.path([(x * side, -.150 - .03 * (x < -.05) - .02 * (abs(x) < .2), z) for x, z in L_], [.006, .010, .010, .006]), .035)   # lines of the palm
     if dirt:
         smear(f, dirt, 3)
     v, F_, c = f.mesh(); return v * scale, F_, c
 def elbow(s, w, hint, L1=1.95, L2=1.75):
     s, w, hint = map(lambda q: np.array(q, float), (s, w, hint)); d = w - s; n = np.linalg.norm(d); n2 = min(n, (L1 + L2) * .995); u = d / n; a = (L1 ** 2 - L2 ** 2 + n2 ** 2) / (2 * n2); k = np.sqrt(max(L1 ** 2 - a * a, 0)); hint = hint - u * (hint @ u); hint = hint / np.linalg.norm(hint); return s + u * a + hint * k
-def body(arms, legs=None, h=.045, col=(.11, .12, .075), lean=(0, 0, 0), sleeve=.55, seed=2, skirt=1, belt=(.07, .035, .018), hose=(.12, .075, .045), fat=0, patches=1):
+def body(arms, legs=None, shirt=0, h=.045, col=(.11, .12, .075), lean=(0, 0, 0), sleeve=.55, seed=2, skirt=1, belt=(.07, .035, .018), hose=(.12, .075, .045), fat=0, patches=1):
     """arms: [(wrist, elbow hint), ...] in body space (neck at 0,.15,-1.6). legs: [(ankle, knee hint), ...]"""
     lo = np.array([-2.0, -1.4, -6.8]); hi = np.array([2.0, 1.5, -1.3]); P = [np.array(a[0]) for a in arms]
     for q in P: lo = np.minimum(lo, q - .8); hi = np.maximum(hi, q + .8)
     if legs:
-        for a in legs: lo = np.minimum(lo, np.array(a[0]) - .8); hi = np.maximum(hi, np.array(a[0]) + .8)
+        for a in legs: lo = np.minimum(lo, np.array(a[0]) - .8); hi = np.maximum(hi, np.array(a[0]) + .8); kn = elbow(np.array([0, .12, -5.0]), a[0], a[1], 2.75, 2.65); lo = np.minimum(lo, kn - 1.3); hi = np.maximum(hi, kn + 1.3)
     lo = np.minimum(lo, [-2.6, -1.6, -7]); hi = np.maximum(hi, [2.6, 1.6, -1.2])
     f = Field(lo, hi, h); E, C = f.ell, f.cap; W = 1 + .35 * fat; f.has = False
     f.add(E((0, .15, -2.75), (1.28 * W, .82 * W, 1.05)), .1, col); f.add(E((0, .10, -3.9), (1.05 * W, .74 * W + .3 * fat, 1.1)), .4)
@@ -152,6 +161,10 @@ def body(arms, legs=None, h=.045, col=(.11, .12, .075), lean=(0, 0, 0), sleeve=.
         q = np.maximum(np.abs(X - px + .1 * (Z - pz)) - sx, np.abs(Z - pz) - sz); on = (Y < 0); f.d = np.where(on, f.d - .022 * np.clip(-q / .04, 0, 1), f.d).astype(np.float32); t_ = (np.clip(-q / .03, 0, 1) * on)[..., None] if patches else 0; f.c += (np.array(cc, np.float32) - f.c) * t_
         st = (np.abs(q + .045) < .014) & on & (np.sin((X + Z) * 60) > 0); f.c = np.where(st[..., None] & bool(patches), np.float32(.35), f.c)
     f.add(E((-.72 * W, -.92 * W, -4.95), (.27, .17, .36)), .04, belt)
+    if shirt:   # linen shirt: a band at the neck, a slit with a lace, gathers
+        f.d = (f.d + .020 * np.sin(X * 17 + 1.5 * np.sin(Z * 2)) * np.clip((Z + 3.4) / 1.2, 0, 1) * (Y < 0)).astype(np.float32); q = np.linspace(0, 2 * np.pi, 21); f.add(f.path([(.56 * np.sin(k), .14 - .52 * np.cos(k), -1.86 - .10 * np.cos(k)) for k in q], [.085] * 21), .05, tuple(np.array(col) * 1.12))
+        f.cut(f.cap((0, -.55, -1.95), (.02, -.80, -2.95), .035, .012), .06, tuple(np.array(col) * .35))
+        for z_ in (-2.2, -2.45, -2.7): f.add(f.cap((-.10, -.52 - .30 * (-1.9 - z_), z_ + .04), (.11, -.52 - .30 * (-1.9 - z_), z_ - .04), .020), .015, (.20, .13, .07))
     for e, m, w, u in A:   # bare forearm
         f.add(f.path([m - u * .3, w], [.24, .165]), .025, SKIN)
     if legs:

@@ -1,0 +1,10 @@
+# Clay films
+
+Claymation in Blender Cycles, all in Python. Same clay style as before, better made (Hirusha, 27 Dec 2026).
+
+- `sdf.py` shapes that melt together; `people.py` heads that act (`MOOD`), hoods, hands with joints, bodies; `man.py` puts a person together; `pit.py`, `town.py` sets and props; `stage.py` materials, light, camera.
+- `gong/` one film: `shots.py` (every shot has `set()` once and `act(u, t)` per picture), `plan.json` (word times the shots are planned on), `timeline.json` (word times of the voice in use; same words, `retime()` fits the shots to it), `voice.json` (script and sounds).
+- Stills: `python shots.py stills 1.0,7.4 out%06d.jpg 30 12` (percent of 1080x1920, samples).
+- Whole film: change `clay/film.txt` (percent, samples, pictures a second) on a `claude/` branch and push: 16 machines film it and put the pictures in the release `clay-work`. Then `comp.py` adds words and sound.
+
+Before a film goes out, look at every shot at full size: feet on the ground, wrists joined, teeth, fingers, nothing cut off, no jumps between two pictures, and the picture shows what the voice says.

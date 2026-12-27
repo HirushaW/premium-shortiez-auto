@@ -18,11 +18,11 @@ def head(par, mood, gaze=(0, 0), rot=(0, 0, 0), who=None, hair=(.030, .017, .010
     if stubble: bristles(roots(v, f, lambda q: (q[:, 1] < .15) & (q[:, 2] < -.40 - .25 * np.clip(.3 - np.abs(q[:, 0]), 0, 1)) & (q[:, 2] > -1.45) & ~((np.abs(q[:, 0]) < .33 + .06 * p['wide']) & (np.abs(q[:, 2] + .64 + p['open'] * .13) < .10 + .26 * p['open']) & (q[:, 1] < -.6)) & ~((np.abs(q[:, 0]) < .2) & (q[:, 2] > -.45)), stubble, 3), .046, .0030, H, g, seed=3)
     def brow(s):
         a = p['asym'] * (s > 0) * .06
-        def m(q): x = np.abs(q[:, 0]); L = .275 + a + p['brow_in'] + (p['brow_out'] - p['brow_in']) * (x - .1) / .46 - .45 * (x - .33) ** 2; return (q[:, 0] * s > .09) & (x < .58) & (np.abs(q[:, 2] - L) < .05 - .03 * np.clip((x - .35) / .2, 0, 1)) & (q[:, 1] < -.4)
+        def m(q): x = np.abs(q[:, 0]); L = .275 + a + p['brow_in'] + (p['brow_out'] - p['brow_in']) * (x - .1) / .46 - .45 * (x - .33) ** 2; return (q[:, 0] * s > .09) & (x < .58) & (np.abs(q[:, 2] - L) < .05 * np.clip((x - .06) / .09, .25, 1) - .03 * np.clip((x - .35) / .2, 0, 1)) & (q[:, 1] < -.4)
         return m
-    for s in (-1, 1): bristles(roots(v, f, brow(s), 1300, 5), .12, .0042, H, g, seed=5, grav=(s * 1.0, .12, .16), bend=2.6, var=.18)
+    for s in (-1, 1): bristles(roots(v, f, brow(s), 1300, 5), .095, .0042, H, g, seed=5, grav=(s * 1.0, .12, .16), bend=2.6, var=.18)
     if coif: v, f, c = P.coif(); obj('coif', v, f, mat('linen', lambda: cloth_mat('linen', (.40, .34, .25), 70, .8)), parent=g)
-    if hood: v, f, c = P.hood(up=hoodup); obj('hood', v, f, mat('hood%s' % (hoodc,), lambda: cloth_mat('hood', hoodc)), parent=g if hoodup else par)
+    if hood: v, f, c = P.hood(up=hoodup, jd=p['open'] * .24); obj('hood', v, f, mat('hood%s' % (hoodc,), lambda: cloth_mat('hood', hoodc)), parent=g if hoodup else par)
     return g
 def aim(fwd, palm):
     """Rotation for a hand whose fingers point along fwd and whose palm faces palm"""
@@ -30,7 +30,7 @@ def aim(fwd, palm):
 def person(par, mood='neutral', arms=None, legs=None, hands=None, cloth=(.11, .12, .075), headkw={}, body={}, skin=P.SKIN):
     """arms = [(wrist, elbow hint)] ; hands = [(dict for P.hand, rotation matrix columns or euler deg)]"""
     v, f, c = P.body(arms, legs, col=cloth, **body)
-    m = mat('body', body_mat); obj('body', v, f, m, c, parent=par)
+    m = mat('body', body_mat); o = obj('body', v, f, m, c, parent=par); o.data.materials.append(mat('skin', skin_mat)); bare = np.abs(c - np.array(P.SKIN)).max(1) < .09; o.data.polygons.foreach_set('material_index', bare[f].all(1).astype(np.int32))
     for s, (w, _), (kw, rot) in zip((-1, 1), arms, hands):
         if kw is None: continue
         v, f, c = P.hand(side=s, skin=skin, **kw); e = empty(par, w); e.rotation_euler = (rot if isinstance(rot, Matrix) else Matrix([[1,0,0],[0,1,0],[0,0,1]])).to_euler(); obj('hand', v, f, mat('skin', skin_mat), c, parent=e)
