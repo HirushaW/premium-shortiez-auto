@@ -4,6 +4,7 @@ Live since 22 Dec 2026 (approved by Hirusha). `autopost/newshort.py` writes the 
 
 - `kit.js`, `parts.js`: cut-paper sprites, multiplane camera, cut-out lettering, captions, light, people and buildings.
 - `actors.js`: the drawn cast. `scenes.js`: sets, cameras, wipes, effects and number displays. Both are driven by the `shots` list of a spec, so a Short needs no code.
+- `cast.js`: people with adult proportions and acting faces (`figure`: moods calm, startled, strain, fear, relief), and the sets built round them (`mire`, `hungcar`). Use and extend these instead of `man` for anyone seen close up.
 - `shots/<id>.js`: only for a hand-made Short (s138). If the file exists it is used instead of the library.
 - `sfx.py`: music and effects made in code. `build2.py`: voice, word timing, mix, render. Speech stays about 14 dB clear of everything else. Sounds follow from the shots.
 
@@ -19,6 +20,7 @@ Copy the shape of `specs/s136-gobekli-tepe-oldest.json` or `specs/s140-moon-drif
 - `actors`: `what` is any name in `ACT` or `LIVE` in `actors.js`, or `cut:<name>` for a picture in `pipeline/lib/cut`. `x` runs -1..1. Leave `y` out to stand on the ground. `h` = share of screen height. `z` = far, mid, near, front. `in` = rise, drop, pop, left, right, zoom. `act` = float, spin, shake, sway, pulse, bob. `move` = {on, end, x, y, scale, rot}.
 - `scan` on an underground shot = {on, end}; actors with `scan: true` appear as the light passes them. `loop: true` on the last shot returns to the first picture.
 - People (`man`, `runner`) need an `era`: victorian, stone, ancient, medieval, modern. It must fit the story.
+- `voice` (top level of a batch item): deep, velvet, british or warm. The four warm narrators, take turns and match the story.
 - `gauge`: counter {value}, ruler {value, max, unit}, timeline {range: [from, to], marks: [{at, label, on, up}]}, bars {bars: [{label, value, on}]}, dial {value, max}, calendar {top, big, sub}, stamp {text}. All take `on`, `end`, `x`, `y`. `fx`: dust, beam, flash, arrow, splat, snow, embers, rain.
 - `text`: at most two boards per shot.
 

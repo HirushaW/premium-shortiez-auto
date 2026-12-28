@@ -15,6 +15,10 @@ SCR = os.environ.get('PS_WORK', '/tmp/ps_work')
 SR = 24000
 VOICE = {'FS': ('am_michael', 1.10), 'WI': ('am_fenrir', 1.12), 'HU': ('bm_george', 1.10)}
 
+# "voice" in a spec picks one of the four warm narrators; without it the series keeps its old voice
+WARM = {'deep': ({'am_onyx': .65, 'am_michael': .35}, 1.04), 'velvet': ({'af_bella': .6, 'af_nicole': .4}, 1.04), 'british': ({'bm_george': .6, 'am_onyx': .4}, 1.06), 'warm': ({'af_heart': .75, 'af_nicole': .25}, 1.04)}
+WARM_EQ = 'equalizer=f=160:t=q:w=1:g=2.5,equalizer=f=3200:t=q:w=1:g=1.5,acompressor=threshold=-20dB:ratio=2.2:attack=12:release=160,'
+
 _k = None
 def speak(text, voice, speed):
     global _k
@@ -24,6 +28,7 @@ def speak(text, voice, speed):
         if _k is None:
             from kokoro_onnx import Kokoro
             _k = Kokoro(f'{SCR}/tts/kokoro-q8.onnx', f'{SCR}/tts/voices.bin')
+        if isinstance(voice, dict): voice = sum(_k.get_voice_style(n) * w for n, w in voice.items())
         a, sr = _k.create(text, voice=voice, speed=speed, lang='en-us'); sf.write(p, a, sr)
     return sf.read(p)[0].astype(np.float32)
 
@@ -87,7 +92,7 @@ def auto_sfx(shots):
     return out
 
 def build(spec_path, only_audio=False, out=None, cover=None):
-    spec = json.load(open(spec_path)); vid = spec['id']; voice, speed = VOICE[spec['series']]
+    spec = json.load(open(spec_path)); vid = spec['id']; voice, speed = WARM[spec['voice']] if spec.get('voice') else VOICE[spec['series']]
     work = os.path.join(SCR, 'build', vid + '-v2'); os.makedirs(work, exist_ok=True); out = out or work; os.makedirs(out, exist_ok=True)
     t = .05; words, lines, chunks = [], [], [np.zeros(int(t * SR), np.float32)]
     for i, ln in enumerate(spec['lines']):
@@ -122,7 +127,7 @@ def build(spec_path, only_audio=False, out=None, cover=None):
     mix = v * .95 + bg * gain; f = int(.12 * SR); mix[-f:] *= np.linspace(1, 0, f)
     if os.environ.get('PS_DEBUG'): np.savez(f'{work}/stems.npz', v=v, bg=bg * gain)
     mix = np.tanh(mix * 1.05); sf.write(f'{work}/mix.wav', mix, SR)
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{work}/mix.wav', '-af', 'loudnorm=I=-14:TP=-1.5', '-ar', '44100', '-c:a', 'aac', '-b:a', '192k', f'{work}/audio.m4a'], check=True)
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{work}/mix.wav', '-af', (WARM_EQ if spec.get('voice') else '') + 'loudnorm=I=-14:TP=-1.5', '-ar', '44100', '-c:a', 'aac', '-b:a', '192k', f'{work}/audio.m4a'], check=True)
     json.dump(tl, open(f'{work}/timeline.json', 'w'), indent=1); print(f'{dur:.1f}s, {len(words)} words')
     if only_audio: return
     subprocess.run(['node', f'{HERE}/render2.js', vid, f'{work}/timeline.json', f'{work}/audio.m4a', f'{out}/video.mp4', os.environ.get('PS_CONC', '2'), cover or ''], check=True)

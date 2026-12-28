@@ -30,3 +30,9 @@
 - Comments: one waiting, just "No", so no reply. Designed posts: 34 with a fixed slot, 6 in reserve, none written.
 - STRATEGY.md: median 940 over 9 videos. The sailor (15:00 UTC) did as well as the other slots. No niche scan: vidIQ credits return 29 Dec.
 - Red publish/stats/comments runs are the known Meta block.
+2026-12-28 brain run 7:
+- Wrote 1 Short, on purpose (quality rule; 39 series and 12 new-look Shorts wait): s149 quicksand, "you" in danger, line 1 goes straight on. New file pipeline/v2/cast.js: adults with real proportions, five acting faces, hands, clothes; sets mire and hungcar. Specs can now name a warm narrator (`voice`). Full test renders of s149 and s147 fine.
+- Fact notes: the 10,000 N to free a foot is for pulling at about 1 cm a second (Nature 2005), so the Short says "can take". Next idea, facts already checked, in niche.md: the elevator that fell 75 floors.
+- Comments: one waiting, just "No", so no reply. Designed posts: 32 with a fixed slot, 6 in reserve, none written.
+- YouTube: the four newest Shorts have 0 to 58 views after 4 to 18 h, against 771 in 4 h the day before. Noted in STRATEGY.md, too early for a verdict. No niche scan: vidIQ credits return 29 Dec.
+- Workflows all green; Meta still refuses the key.

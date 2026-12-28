@@ -9,7 +9,10 @@ def _keys(src, name):
     return set(re.findall(r'^  (\w+):', body, re.M))
 _a = _src('actors.js')
 ACTORS = _keys(_a, 'ACT') | _keys(_a, 'LIVE') | set(re.findall(r'^ACT\.(\w+) =', _a, re.M))
+ACTORS |= set(re.findall(r'^  (\w+): \(g, t, k, o\)', _src('cast.js'), re.M))  # people that act
 ANIMALS = _keys(_a, 'relief')
+POSES = _keys(_src('cast.js'), 'POSES')
+FACES = set('calm startled strain fear relief'.split())
 ERAS = _keys(_src('parts.js'), 'ERA')
 SETS = set('desert plain mountains sea moon town rays space deep underground'.split())
 MOODS = set('day dusk night storm snow green mars space'.split())
@@ -64,6 +67,9 @@ def problems(spec, others=()):
             else: known(n, ACTORS, w + ' actor')
             if n in ('man', 'runner'): known(a.get('era'), ERAS, v + ' era')
             for x in aslist(a.get('animals')): known(x, ANIMALS, v + ' animals')
+            if n == 'mire':
+                known(a.get('pose', 'hold'), POSES, v + ' pose')
+                for x in a.get('moods', [a.get('mood', 'calm')]): known(x, FACES, v + ' mood')
             if a.get('in'): known(a['in'], ENTER, v + ' in')
             for x in aslist(a.get('act')): known(x, ACTS, v + ' act')
             if isinstance(a.get('z'), str): known(a['z'], {'far', 'mid', 'near', 'front'}, v + ' z')
