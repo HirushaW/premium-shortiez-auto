@@ -6,7 +6,7 @@ Claymation in Blender Cycles, all in Python. Same clay style as before, better m
 - `gong/` one film: `shots.py` (every shot has `set()` once and `act(u, t)` per picture), `plan.json` (word times the shots are planned on), `timeline.json` (word times of the voice in use; same words, `retime()` fits the shots to it), `voice.json` (script and sounds).
 - `dentist/` second film (15 shots). `film.py` helpers every film shares and the `main()` that films it; `stone.py` Stone Age kit: hair, beards, fur, fire, flint, teeth, bow drill, goats, mud-brick houses. Headings for the words on screen are in `<film>/heads.py`.
 - Stills: `python shots.py stills 1.0,7.4 out%06d.jpg 30 12` (percent of 1080x1920, samples).
-- Whole film: change `clay/film.txt` (percent, samples, pictures a second, film folder) on a `claude/` branch and push: 16 machines film it and put the pictures in the release `clay-work`. Then `comp.py` adds words and sound.
+- Whole film: change `clay/film.txt` (percent, samples, pictures a second, film folder, and if only some shots changed their seconds: `80 16 30 dentist 5.4-9.5,31-33`) on a `claude/` branch and push: 16 machines film it and put the pictures in the release `clay-work`. Then `comp.py` adds words and sound.
 
 Film it small first (`36 6 10 dentist`, about 10 minutes): movement, timing and holes in the hair show there, not in single stills. `jump.py` lists sudden changes between pictures.
 

@@ -132,7 +132,7 @@ def hand(curl=(.3, .3, .35, .4), thumb=.3, spread=.12, side=1, skin=SKIN, h=.020
         for q in pts[:3]:   # creases where the finger folds
             w_ = np.array([np.cos(ang), 0, -np.sin(ang)]) * R * .75; c_ = q - up * R * .98; f.cut(f.cap(c_ - w_, c_ + w_, .009, .009), .035, None)
         f.tint(f.ell(pts[1], (R * 1.3,) * 3), red, .1, .5); f.tint(f.ell(pts[3], (R * 1.2,) * 3), red, .1, .45)
-        nl = pts[3] + up * R * .62 + dx * .015; f.add(f.ell(nl, (R * .60, R * .42, R * .66)), .012, (.58, .40, .28)); tips.append(p)
+        nl = pts[3] + up * R * .62 + dx * .015; f.add(f.ell(nl, (R * .60, R * .42, R * .66)), .012, (.58, .40, .28)); f.tint(f.ell(pts[3] - up * R * .55, (R * 1.05, R * 1.0, R * 1.35)), tuple(.6 * np.array(skin) + .4 * np.array(red)), .05, 1.0); tips.append(p)   # the nail's colour stays on its own side
     b = np.array([-.24 * side, -.10, .16]); t1 = b + np.array([-.21 * side * (1 - thumb * .5), -.10 - .18 * thumb, .24]); t2 = t1 + np.array([(-.08 + .22 * thumb) * side, -.05 - .10 * thumb, .19]); t3 = t2 + np.array([(.0 + .16 * thumb) * side, -.02 - .03 * thumb, .14])
     f.add(f.path([b, t1, t2, t3], [.13, .105, .092, .072]), .10); f.tint(f.ell(t2, (.12,) * 3), red, .1, .5)
     for L_ in ([(-.30, .30), (-.10, .40), (.10, .36), (.30, .42)], [(-.02, .255), (.06, .22), (.15, .12), (.22, .02)]): f.cut(f.path([(x * side, -.150 - .03 * (x < -.05) - .02 * (abs(x) < .2), z) for x, z in L_], [.006, .010, .010, .006]), .035)   # lines of the palm

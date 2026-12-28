@@ -54,7 +54,7 @@ class C:   # and this is your dentist
 class D:   # no drill, no injection: only this
     d = (5.42, 9.42)
     def set(s, r): 
-        floor(empty(r, (0, 0, -3.1)), 14, 14, 9, 70, .15); light('AREA', (-3.6, 1.6, 4.0), (0, 0, 0), 230, (1, .56, .26), 1).parent = r; light('AREA', (3.8, 1.5, 4.4), (0, 0, 0), 150, (.46, .62, 1), 1.6).parent = r; light('AREA', (0, 5, 2.2), (0, 0, 0), 60, (1, .75, .5), 1.4).parent = r
+        floor(empty(r, (0, 0, -3.1)), 14, 14, 9, 70, .15); light('AREA', (-3.6, 1.6, 4.0), (0, 0, 0), 230, (1, .56, .26), 1).parent = r; light('AREA', (3.8, 1.5, 4.4), (0, 0, 0), 150, (.46, .62, 1), 1.6).parent = r; light('AREA', (0, 5, 2.2), (0, 0, 0), 14, (1, .75, .5), 1.4).parent = r
     def act(s, r, u, t):
         sh = math.sin(u * 12) * .5 * (ss(.25, .4, u) * (1 - ss(.6, .8, u)) + ss(.9, 1.05, u) * (1 - ss(1.3, 1.5, u))); la = 2.10; k = u - la; hit = math.exp(-max(k, 0) * 9) * math.sin(max(k, 0) * 26) if k > 0 else 0; m = empty(r, (.10 + .12 * sh, -1.05, .04 * math.sin(u * 3) - .09 * hit), (0, 5 * math.sin(u * 1.4) + 7 * sh, 0)); cl = .05 * ss(0, .3, k) + .02 * math.sin(u * 2.2)
         v, f, c = P.hand(curl=tuple(a + cl for a in (.10, .07, .10, .17)), thumb=.06 + cl, spread=.13, side=-1, h=.013, dirt=.8, skin=DOC['skin']); q = empty(m); q.rotation_euler = aim((0, 1, .12), (0, 0, 1)).to_euler(); obj('hand', v, f, mat('skin', skin_mat), c, parent=q)

@@ -1,6 +1,6 @@
 name: clay-film
 # Films a clay scene (Blender Cycles) on 16 machines at once and leaves the pictures in the release "clay-work".
-# Starts when clay/film.txt changes: size in percent, samples, pictures per second, film folder.
+# Starts when clay/film.txt changes: size in percent, samples, pictures per second, film folder, and optionally the seconds to film again (5.4-9.5,31-33).
 on:
   push:
     branches: ["claude/**"]
@@ -20,6 +20,6 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.13", cache: pip, cache-dependency-path: clay/requirements.txt }
       - run: pip install -q -r clay/requirements.txt && sudo apt-get install -yq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libsm6 libxkbcommon0 > /dev/null
-      - run: mkdir out && read P S F D < clay/film.txt && python clay/$D/shots.py film ${{ matrix.part }} 16 out $P $S $F | grep -E 'jpg [0-9]+s|Error' 
-      - run: read P S F D < clay/film.txt && tar cf $D-${{ matrix.part }}.tar -C out . && (gh release view clay-work > /dev/null 2>&1 || gh release create clay-work --prerelease -t "Work files of the clay films" -n "Pictures on their way to a film; safe to delete." || true) && gh release upload clay-work $D-${{ matrix.part }}.tar --clobber
+      - run: mkdir out && read P S F D T < clay/film.txt && python clay/$D/shots.py film ${{ matrix.part }} 16 out $P $S $F $T | grep -E 'jpg [0-9]+s|Error' 
+      - run: read P S F D T < clay/film.txt && tar cf $D-${{ matrix.part }}.tar -C out . && (gh release view clay-work > /dev/null 2>&1 || gh release create clay-work --prerelease -t "Work files of the clay films" -n "Pictures on their way to a film; safe to delete." || true) && gh release upload clay-work $D-${{ matrix.part }}.tar --clobber
         env: { GH_TOKEN: "${{ github.token }}" }

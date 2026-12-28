@@ -27,7 +27,7 @@ def retime(here):
     """The shots are planned on plan.json; the voice may be another one: same words, other times"""
     import json; a, b = (json.load(open(f'{here}/{f}.json')) for f in ('plan', 'timeline')); wa, wb = a['words'], b['words']; assert [w['w'] for w in wa] == [w['w'] for w in wb]
     X = [0] + [w['t0'] for w in wb] + [wb[-1]['t1'], b['duration']]; Y = [0] + [w['t0'] for w in wa] + [wa[-1]['t1'], a['duration']]; return b, lambda t: float(np.interp(t, X, Y))
-def main(SHOTS, here):   # shots.py stills 1.0,2.5 out%06d.jpg pct spp   |   shots.py film <part> <parts> <folder> pct spp fps
+def main(SHOTS, here):   # shots.py stills 1.0,2.5 out%06d.jpg pct spp   |   shots.py film <part> <parts> <folder> pct spp fps [seconds to film again, 5.4-9.5,31-33]
     if sys.argv[1] == 'stills': run(SHOTS, [(round(float(x) * 1000), float(x)) for x in sys.argv[2].split(',')], sys.argv[3], int(sys.argv[4]), int(sys.argv[5]))
     else:
-        k, n, out, pct, spp, fps = int(sys.argv[2]), int(sys.argv[3]), sys.argv[4], *map(int, sys.argv[5:8]); tl, f = retime(here); N = round(tl['duration'] * fps); run(SHOTS, [(i, f(i / fps)) for i in range(k, N, n)], out + '/f_%05d.jpg', pct, spp)
+        k, n, out, pct, spp, fps = int(sys.argv[2]), int(sys.argv[3]), sys.argv[4], *map(int, sys.argv[5:8]); tl, f = retime(here); N = round(tl['duration'] * fps); R = [tuple(map(float, q.split('-'))) for q in sys.argv[8].split(',')] if len(sys.argv) > 8 and sys.argv[8] else [(0, 1e9)]; I = [i for i in range(N) if any(a <= i / fps < b for a, b in R)]; run(SHOTS, [(i, f(i / fps)) for i in I[k::n]], out + '/f_%05d.jpg', pct, spp)
