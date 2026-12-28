@@ -1,6 +1,6 @@
 """Blender side: meshes in, materials, light, render."""
 import bpy, numpy as np, math, time, sys
-from mathutils import Vector, Matrix
+from mathutils import Vector, Matrix, Quaternion
 def reset(w=1080, h=1920, spp=32, pct=100):
     bpy.ops.wm.read_factory_settings(use_empty=True); s = bpy.context.scene; r = s.render; r.engine = 'CYCLES'; c = s.cycles
     r.resolution_x, r.resolution_y, r.resolution_percentage = w, h, pct; c.samples = spp; c.use_adaptive_sampling = True; c.adaptive_threshold = .05; c.seed = 7; c.use_light_tree = True; c.use_denoising = True; c.denoiser = 'OPENIMAGEDENOISE'; c.max_bounces = 4; c.diffuse_bounces = 2; c.glossy_bounces = 2; c.transmission_bounces = 2; c.sample_clamp_indirect = 4; c.caustics_reflective = c.caustics_refractive = False; r.use_persistent_data = True
@@ -12,7 +12,7 @@ def obj(name, v, f, mat, col=None, smooth=True, parent=None):
     me = bpy.data.meshes.new(name); me.vertices.add(len(v)); me.vertices.foreach_set('co', np.asarray(v, np.float32).ravel()); f = np.asarray(f, np.int32); n = f.shape[1]
     me.loops.add(f.size); me.loops.foreach_set('vertex_index', f.ravel()); me.polygons.add(len(f)); me.polygons.foreach_set('loop_start', np.arange(0, f.size, n)); me.update(calc_edges=True); me.validate()
     if col is not None: a = me.color_attributes.new('Col', 'FLOAT_COLOR', 'POINT'); a.data.foreach_set('color', np.c_[col, np.ones(len(col))].astype(np.float32).ravel())
-    if smooth: me.polygons.foreach_set('use_smooth', [True] * len(f))
+    me.polygons.foreach_set('use_smooth', [bool(smooth)] * len(f))
     o = bpy.data.objects.new(name, me); bpy.context.collection.objects.link(o); me.materials.append(mat); o.parent = parent; return o
 class Mat:
     def __init__(s, name, color=None, rough=.6, sss=0, metal=0, attr=False):

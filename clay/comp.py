@@ -4,10 +4,10 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from multiprocessing import Pool
 FD, TLF, AU, OUT = sys.argv[1:5]; FPS = int(sys.argv[5]) if len(sys.argv) > 5 else 30; W, H = 1080, 1920
-TL = json.load(open(TLF)); FT = os.environ.get('FONTS', os.path.expanduser('~/fonts')); BIG = f'{FT}/Rozha.ttf'; CAP = f'{FT}/InterDisplay-Black.otf'
-def at(l, w): return next(x['t0'] for x in TL['words'] if x['line'] == l and x['w'].lower().strip('.,?!').startswith(w))
+TL = json.load(open(TLF)); FT = os.environ.get('FONTS', '/tmp/w/fonts'); BIG = f'{FT}/Rozha.ttf'; CAP = f'{FT}/InterDisplay-Black.otf'
+def at(l, w, n=0): return [x['t0'] for x in TL['words'] if x['line'] == l and x['w'].lower().strip('.,?!').startswith(w)][n]
 L = [x[0] for x in TL['lines']]
-HEAD = [(-1, L[1] - .25, 'YOUR JOB TONIGHT', 'EMPTY THE TOILETS'), (at(1, 'gong'), at(1, 'means') - .1, 'GONG FARMER', None), (at(2, 'from'), at(2, 'so') - .15, '9 PM TO 5 AM', None), (at(3, 'knees'), at(3, 'waist') - .15, 'KNEES', None), (at(3, 'waist'), at(3, 'neck') - .15, 'WAIST', None), (at(3, 'neck'), L[4] - .1, 'NECK', None), (at(4, 'thirteen'), at(4, 'fell') - .1, 'LONDON, 1326', None), (at(5, 'barrel'), at(5, 'filled') - .1, 'HIS OWN BARREL', None), (at(6, 'sixpence'), L[7] - .15, 'SIX PENNIES', 'A DAY'), (at(7, 'take'), 99, 'WOULD YOU?', None)]
+import importlib.util; _s = importlib.util.spec_from_file_location('heads', os.path.join(os.path.dirname(os.path.abspath(TLF)), 'heads.py')); _m = importlib.util.module_from_spec(_s); _s.loader.exec_module(_m); HEAD = _m.heads(at, L)   # headings live next to the timeline
 def chunks(caps):
     C, q = [], []
     for w in caps:

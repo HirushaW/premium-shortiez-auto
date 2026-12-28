@@ -1,21 +1,10 @@
 """The story, shot by shot. Every shot: set() once, act(u, t) for each pose (u = seconds into the shot)."""
 import os, sys; sys.path[:0] = [os.path.dirname(os.path.abspath(__file__)), os.path.dirname(os.path.dirname(os.path.abspath(__file__)))]
-from town import *
-ss = lambda a, b, x: (lambda q: q * q * (3 - 2 * q))(min(1, max(0, (x - a) / (b - a)))); lerp = lambda a, b, t: a + (b - a) * t; V3 = lambda a, b, t: tuple(lerp(np.array(a, float), np.array(b, float), t))
-F = P.face; M = lambda a, b, t: P.mix(F(a) if isinstance(a, str) else a, F(b) if isinstance(b, str) else b, t)
-def blink(p, u, at): k = max([1 - abs(u - a) / .13 for a in at] + [0]); q = dict(p); q['lid_up'] = p['lid_up'] * (1 - k); q['lid_lo'] = p['lid_lo'] * (1 - .5 * k); return q
-FIST = dict(curl=(.62, .66, .70, .74), thumb=.75); GRIP = dict(curl=(.70, .72, .74, .78), thumb=.95); OPEN = dict(curl=(.10, .06, .10, .16), thumb=.1, spread=.16); REST = dict(curl=(.25, .3, .36, .42), thumb=.35)
+from town import *; from film import *
 def pitset(root, front=1, seed=1, lad=(.9, 2.2)):
     wall(empty(root, (0, 3.2, -11)), 13, 26, seed, 19, slime=9)
     for s in (-1, 1): wall(empty(root, (s * 4.3, -1, -11), (0, 0, -s * 90)), 17, 26, seed + 4 + s, 19, slime=9)
     if lad: ladder(root, lad[0], lad[1], -11, 16, lean=-3)
-def turn(a, b, t): return a.to_quaternion().slerp(b.to_quaternion(), min(1, max(0, t))).to_matrix()
-def grip(a, b, t):
-    d = dict(curl=(.3, .3, .35, .4), thumb=.3, spread=.12, dirt=.8); a, b = {**d, **a}, {**d, **b}; return {k: tuple(lerp(p, q, t) for p, q in zip(a[k], b[k])) if k == 'curl' else lerp(a[k], b[k], t) for k in d}
-def plant(p, a, dy=0, dz=0):
-    """Where a foot is, seen from a body that leans a degrees forward: the foot stays on the ground"""
-    a = math.radians(a); y, z = p[1] - dy, p[2] - dz; return (p[0], y * math.cos(a) + z * math.sin(a), -y * math.sin(a) + z * math.cos(a))
-def flick(t): return 1 + .10 * math.sin(t * 11) + .07 * math.sin(t * 23 + 1)
 def pitlight(root, lan=(-2.75, .4, 1.4), k=1):
     light('AREA', (1.2, 1.6, 13), (0, 0, -1), 2300 * k, (.42, .60, 1), 2.4).parent = root; light('AREA', (3.7, 1.8, 3.2), (0, 0, -.8), 420 * k, (.40, .58, 1), 1).parent = root; light('AREA', (-2.2, -8.5, 2.4), (0, 0, -.8), 620 * k, (1, .62, .34), 1.6).parent = root
 class A:   # your job tonight
@@ -166,24 +155,5 @@ class N:   # would you take the job?
         k = ss(.1, .75, u); m = empty(r, (-.35, .3, .05), (2, 0, 6)); muck(r, 9, 12, t, rings=[(-.3, .3, .05, t * 5)], hug=[(-.35, 1.95, 1.12, 1.0)]).location = (0, -1.5, -4.0); rw = V3((1.6, -1.2, -3.0), (2.15, -2.3, -2.3), k); mood = blink(M('tired', F('wry'), ss(.5, 1.0, u)), u, (.35, 1.75))
         person(m, mood, [((-1.9, -.5, -4.75), (-1, .4, -.6)), (rw, (1, .4, -.7))], hands=[(REST, aim((-.2, -1, -.1), (0, 0, -1))), (GRIP, aim((-.8, -.6, .1), (-.55, .75, 0)))], headkw=dict(rot=(-2 + 5 * ss(.5, 1, u), 7 * ss(.5, 1, u), 3), gaze=(3, 2), dirt=1), body=dict(sleeve=.35, soak=-4.05))
         e = empty(m, (rw[0] - .35, rw[1] - .38, rw[2] - .9), (6, -7, 0)); spade(e, 6.2); lantern(empty(r, (-2.75, .6, 1.3), (0, 0, 20)), 1, 520 * flick(t)); flies(r, 8, t, (0, -1.6, 0), (2, 1, 1.3)); cam((.1, lerp(-11, -10.2, u / 2.5), .3), (0, 0, -.85), 46, 1.6, (0, -.8, 0))
-SHOTS = [A, B, C, D, E1, E2, G, H, I, J, K, L, N]; FPS = 30
-def run(times, name, pct=100, spp=16):
-    """times: list of (number for the file name, second in the shot plan)"""
-    cur = None
-    for n, t in times:
-        if os.path.exists(name % n) and sys.argv[1] == 'film': continue
-        i = max(j for j, s in enumerate(SHOTS) if t >= s.d[0] - 1e-6)
-        if i != cur: MATS.clear(); reset(spp=spp, pct=pct); st = empty(); sh = SHOTS[i](); sh.set(st); cur = i; dyn = []
-        for o in dyn: bpy.data.objects.remove(o)
-        for b in (bpy.data.meshes, bpy.data.lights, bpy.data.cameras):
-            for q in [q for q in b if q.users == 0]: b.remove(q)
-        old = set(bpy.data.objects); r = empty(); sh.act(r, t - sh.d[0], t); dyn = [o for o in bpy.data.objects if o not in old]; render(name % n)
-def retime(here):
-    """The shots are planned on plan.json; the voice may be another one: same words, other times"""
-    import json; a, b = (json.load(open(f'{here}/{f}.json')) for f in ('plan', 'timeline')); wa, wb = a['words'], b['words']; assert [w['w'] for w in wa] == [w['w'] for w in wb]
-    X = [0] + [w['t0'] for w in wb] + [wb[-1]['t1'], b['duration']]; Y = [0] + [w['t0'] for w in wa] + [wa[-1]['t1'], a['duration']]; return b, lambda t: float(np.interp(t, X, Y))
-if __name__ == '__main__':   # shots.py stills 1.0,2.5 out%06d.jpg pct spp   |   shots.py film <part> <parts> <folder> pct spp fps
-    here = os.path.dirname(os.path.abspath(__file__))
-    if sys.argv[1] == 'stills': run([(round(float(x) * 1000), float(x)) for x in sys.argv[2].split(',')], sys.argv[3], int(sys.argv[4]), int(sys.argv[5]))
-    else:
-        k, n, out, pct, spp, fps = int(sys.argv[2]), int(sys.argv[3]), sys.argv[4], *map(int, sys.argv[5:8]); tl, f = retime(here); N = round(tl['duration'] * fps); run([(i, f(i / fps)) for i in range(k, N, n)], out + '/f_%05d.jpg', pct, spp)
+SHOTS = [A, B, C, D, E1, E2, G, H, I, J, K, L, N]
+if __name__ == '__main__': main(SHOTS, os.path.dirname(os.path.abspath(__file__)))

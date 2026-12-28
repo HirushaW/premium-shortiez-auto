@@ -13,17 +13,17 @@ def block(sz, seed, sub=9, rnd=.16, lump=.07):   # a stone: rounded cube, knocke
         for s in (-1, 1):
             a, b = np.meshgrid(g, g, indexing='ij'); p = np.zeros((sub * sub, 3)); p[:, ax] = s; p[:, (ax + 1) % 3] = a.ravel(); p[:, (ax + 2) % 3] = b.ravel(); k = len(V) * sub * sub; V.append(p); i = np.arange(sub * sub).reshape(sub, sub); q = np.stack([i[:-1, :-1], i[1:, :-1], i[1:, 1:], i[:-1, 1:]], -1).reshape(-1, 4) + k; F_.append(q if s > 0 else q[:, ::-1])
     v = np.concatenate(V) * np.array(sz) / 2; c = np.clip(v, -(np.array(sz) / 2 - rnd), np.array(sz) / 2 - rnd); d = v - c; n = np.linalg.norm(d, axis=1)[:, None]; v = c + d / np.maximum(n, 1e-6) * np.minimum(n, rnd); v += (v / (np.linalg.norm(v, axis=1)[:, None] + 1e-6)) * (lump * noise3(v, 1.6, seed) + lump * .5 * noise3(v, 4.3, seed + 5))[:, None]; return v, np.concatenate(F_)
-def wall(par, w, h, seed=0, rows=9, base=(.21, .175, .135), depth=.8, slime=None):
+def wall(par, w, h, seed=0, rows=9, base=(.21, .175, .135), depth=.8, slime=None, ratio=(1.0, 2.3), mortar=(.045, .036, .026), mw=2):
     """Rubble courses in one mesh, dark mortar behind. Faces -y; bottom at z=0"""
     r = np.random.RandomState(seed); V, F_, C = [], [], []; k = 0; z = 0
     while z < h:
         rh = h / rows * r.uniform(.75, 1.25); x = -w / 2 - r.uniform(0, 1)
         while x < w / 2:
-            L = rh * r.uniform(1.0, 2.3); v, f = block((L - .07, depth * r.uniform(.8, 1.2), rh - .07), r.randint(999)); v = v + (x + L / 2, r.uniform(-.09, .09), z + rh / 2); c = np.array(base) * r.uniform(.62, 1.25) * np.array([1, r.uniform(.94, 1.03), r.uniform(.85, 1.05)]); c = np.tile(c, (len(v), 1))
+            L = rh * r.uniform(*ratio); v, f = block((L - .07, depth * r.uniform(.8, 1.2), rh - .07), r.randint(999)); v = v + (x + L / 2, r.uniform(-.09, .09), z + rh / 2); c = np.array(base) * r.uniform(.62, 1.25) * np.array([1, r.uniform(.94, 1.03), r.uniform(.85, 1.05)]); c = np.tile(c, (len(v), 1))
             if slime is not None: t = np.clip((slime + .7 * noise3(v, .9, 3) - v[:, 2]) / 1.2, 0, 1)[:, None]; c = c * (1 - t) + np.array([.055, .045, .016]) * t
             V.append(v); F_.append(f + k); C.append(c); k += len(v); x += L
         z += rh
-    o = obj('wall', np.concatenate(V), np.concatenate(F_), mat('stone', stone_mat), np.concatenate(C), parent=par); m = Mat('mortar', (.045, .036, .026), rough=1).m; v, f = block((w + 2, .3, h + 1), 1, 2, .01, 0); obj('mortar', v + (0, .28, h / 2), f, m, parent=par); return o
+    o = obj('wall', np.concatenate(V), np.concatenate(F_), mat('stone', stone_mat), np.concatenate(C), parent=par); m = Mat('mortar', mortar, rough=1).m; v, f = block((w + mw, .3, h + 1 if mw > 0 else h), 1, 2, .01, 0); obj('mortar', v + (0, .28, h / 2), f, m, parent=par); return o
 def beam(par, a, b, w, d=None, m=None, seed=0, n=14):
     """A hewn timber from a to b"""
     a, b = np.array(a, float), np.array(b, float); L = np.linalg.norm(b - a); v, f = block((w, d or w, L), seed, 10, min(w, d or w) * .22, .018); v = v + np.c_[noise3(v, .7, seed), noise3(v, .6, seed + 9), v[:, 2] * 0] * .04

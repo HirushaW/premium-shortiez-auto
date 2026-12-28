@@ -1,0 +1,33 @@
+"""What every clay film shares: small movement helpers and the picture loop. A shot has d = (from, to) in plan seconds, set(root) once, act(root, u, t) for each picture."""
+import os, sys
+from pit import *
+ss = lambda a, b, x: (lambda q: q * q * (3 - 2 * q))(min(1, max(0, (x - a) / (b - a)))); lerp = lambda a, b, t: a + (b - a) * t; V3 = lambda a, b, t: tuple(lerp(np.array(a, float), np.array(b, float), t))
+F = P.face; M = lambda a, b, t: P.mix(F(a) if isinstance(a, str) else a, F(b) if isinstance(b, str) else b, t)
+def blink(p, u, at): k = max([1 - abs(u - a) / .13 for a in at] + [0]); q = dict(p); q['lid_up'] = p['lid_up'] * (1 - k); q['lid_lo'] = p['lid_lo'] * (1 - .5 * k); return q
+FIST = dict(curl=(.62, .66, .70, .74), thumb=.75); GRIP = dict(curl=(.70, .72, .74, .78), thumb=.95); OPEN = dict(curl=(.10, .06, .10, .16), thumb=.1, spread=.16); REST = dict(curl=(.25, .3, .36, .42), thumb=.35)
+def turn(a, b, t): return a.to_quaternion().slerp(b.to_quaternion(), min(1, max(0, t))).to_matrix()
+def grip(a, b, t):
+    d = dict(curl=(.3, .3, .35, .4), thumb=.3, spread=.12, dirt=.8); a, b = {**d, **a}, {**d, **b}; return {k: tuple(lerp(p, q, t) for p, q in zip(a[k], b[k])) if k == 'curl' else lerp(a[k], b[k], t) for k in d}
+def plant(p, a, dy=0, dz=0):
+    """Where a foot is, seen from a body that leans a degrees forward: the foot stays on the ground"""
+    a = math.radians(a); y, z = p[1] - dy, p[2] - dz; return (p[0], y * math.cos(a) + z * math.sin(a), -y * math.sin(a) + z * math.cos(a))
+def flick(t): return 1 + .10 * math.sin(t * 11) + .07 * math.sin(t * 23 + 1)
+def run(SHOTS, times, name, pct=100, spp=16):
+    """times: list of (number for the file name, second in the shot plan)"""
+    cur = None
+    for n, t in times:
+        if os.path.exists(name % n) and sys.argv[1] == 'film': continue
+        i = max(j for j, s in enumerate(SHOTS) if t >= s.d[0] - 1e-6)
+        if i != cur: MATS.clear(); reset(spp=spp, pct=pct); st = empty(); sh = SHOTS[i](); sh.set(st); cur = i; dyn = []
+        for o in dyn: bpy.data.objects.remove(o)
+        for b in (bpy.data.meshes, bpy.data.lights, bpy.data.cameras):
+            for q in [q for q in b if q.users == 0]: b.remove(q)
+        old = set(bpy.data.objects); r = empty(); sh.act(r, t - sh.d[0], t); dyn = [o for o in bpy.data.objects if o not in old]; render(name % n)
+def retime(here):
+    """The shots are planned on plan.json; the voice may be another one: same words, other times"""
+    import json; a, b = (json.load(open(f'{here}/{f}.json')) for f in ('plan', 'timeline')); wa, wb = a['words'], b['words']; assert [w['w'] for w in wa] == [w['w'] for w in wb]
+    X = [0] + [w['t0'] for w in wb] + [wb[-1]['t1'], b['duration']]; Y = [0] + [w['t0'] for w in wa] + [wa[-1]['t1'], a['duration']]; return b, lambda t: float(np.interp(t, X, Y))
+def main(SHOTS, here):   # shots.py stills 1.0,2.5 out%06d.jpg pct spp   |   shots.py film <part> <parts> <folder> pct spp fps
+    if sys.argv[1] == 'stills': run(SHOTS, [(round(float(x) * 1000), float(x)) for x in sys.argv[2].split(',')], sys.argv[3], int(sys.argv[4]), int(sys.argv[5]))
+    else:
+        k, n, out, pct, spp, fps = int(sys.argv[2]), int(sys.argv[3]), sys.argv[4], *map(int, sys.argv[5:8]); tl, f = retime(here); N = round(tl['duration'] * fps); run(SHOTS, [(i, f(i / fps)) for i in range(k, N, n)], out + '/f_%05d.jpg', pct, spp)

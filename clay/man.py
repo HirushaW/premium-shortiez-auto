@@ -29,8 +29,8 @@ def aim(fwd, palm):
     z = Vector(fwd).normalized(); y = -Vector(palm); y = (y - z * y.dot(z)).normalized(); x = y.cross(z); return Matrix((x, y, z)).transposed()
 def person(par, mood='neutral', arms=None, legs=None, hands=None, cloth=(.11, .12, .075), headkw={}, body={}, skin=P.SKIN):
     """arms = [(wrist, elbow hint)] ; hands = [(dict for P.hand, rotation matrix columns or euler deg)]"""
-    v, f, c = P.body(arms, legs, col=cloth, **body)
-    m = mat('body', body_mat); o = obj('body', v, f, m, c, parent=par); o.data.materials.append(mat('skin', skin_mat)); bare = np.abs(c - np.array(P.SKIN)).max(1) < .09; o.data.polygons.foreach_set('material_index', bare[f].all(1).astype(np.int32))
+    v, f, c = P.body(arms, legs, col=cloth, skin=skin, **body)
+    m = mat('body', body_mat); o = obj('body', v, f, m, c, parent=par); o.data.materials.append(mat('skin', skin_mat)); bare = np.abs(c - np.array(skin)).max(1) < min(.09, .35 * skin[0]); o.data.polygons.foreach_set('material_index', bare[f].all(1).astype(np.int32))
     for s, (w, _), (kw, rot) in zip((-1, 1), arms, hands):
         if kw is None: continue
         v, f, c = P.hand(side=s, skin=skin, **kw); e = empty(par, w); e.rotation_euler = (rot if isinstance(rot, Matrix) else Matrix([[1,0,0],[0,1,0],[0,0,1]])).to_euler(); obj('hand', v, f, mat('skin', skin_mat), c, parent=e)

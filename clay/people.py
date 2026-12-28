@@ -37,6 +37,7 @@ def head(p, who=None, h=.022, dirt=.6):
         for s in (-1, 1): f.add(f.path([(s * .45, -.34, -.62), (s * .36, -.52, -.80 - jd * .7), (s * .12, -.66, -.98 - jd)], [.155 * g_ - .12 * (1 - g_)] * 3), .16)
         f.add(f.cap((-.16, -.50, -.92 - jd * .9), (.16, -.50, -.92 - jd * .9), .21 * g_ - .12 * (1 - g_)), .16)
     f.cut(C((-.10, -.95, -.83 - jd * .8), (.10, -.95, -.83 - jd * .8), .05), .10)   # hollow under the lip
+    if w.get('swell'): e_ = E((-.50, -.44, -.60), (.33, .30, .33 )); f.add(e_ + .33 * (1 - w['swell']), .22); f.tint(e_, (sk[0] * 1.15, sk[1] * .62, sk[2] * .60), .30, .55)   # a bad tooth
     for s in (-1, 1):   # brows, sockets
         a = p['asym'] * (s > 0); bi, bo = .235 + p['brow_in'] + a * .06, .225 + p['brow_out'] + a * .06
         f.cut(E((s * .29, -.90, .03), (.19, .13, .13)), .12)
@@ -114,8 +115,8 @@ def hood(h=.030, col=(.16, .055, .035), up=1, seed=1, jd=0):
         t = np.linspace(0, 2 * np.pi, 25); f.add(f.path([(.735 * np.sin(q), -.68 + .22 * abs(np.sin(q)) ** 2 + .10 * max(0, np.cos(q)) + .02 * np.sin(q * 11), -.20 - jd * .55 + (.955 + jd * .55) * np.cos(q)) for q in t], [.082 + .010 * np.sin(q * 7) for q in t]), .09)
     f.cut(f.ell((0, .14, -2.75), (1.70, 1.06, .85)), .08)
     return f.mesh()
-def coif(h=.026, col=(.48, .42, .32)):
-    f = Field([-1, -1.1, -1], [1, 1.2, 1.25], h); f.add(f.ell((0, .10, .26), (.835, .985, .88)), .05, col); f.add(f.ell((0, .0, -.2), (.86, .85, .75)), .15); f.cut(f.ell((0, .10, .26), (.80, .95, .845)), .02); f.cut(f.ell((0, -.14, -.36), (.70, .72, .74)), .02); f.cut(f.ell((0, -.98, -.42), (.95, 1.05, 1.02)), .03)
+def coif(h=.026, col=(.48, .42, .32), up=0):
+    f = Field([-1, -1.1, -1], [1, 1.2, 1.25], h); f.add(f.ell((0, .10, .26), (.835, .985, .88)), .05, col); f.add(f.ell((0, .0, -.2), (.86, .85, .75)), .15); f.cut(f.ell((0, .10, .26), (.80, .95, .845)), .02); f.cut(f.ell((0, -.14, -.36), (.70, .72, .74)), .02); f.cut(f.ell((0, -.98, -.42 + up), (.95, 1.05, 1.02)), .03)
     a = np.arctan2(f.x, f.z); f.d = (f.d + .004 * np.sin(a * 13 + 3 * np.sin(f.y * 5))).astype(np.float32); return f.mesh()
 def hand(curl=(.3, .3, .35, .4), thumb=.3, spread=.12, side=1, skin=SKIN, h=.020, dirt=.8, scale=1):
     """Wrist at 0, fingers along +z, palm faces -y; curl 0 = straight, 1 = fist. side=1: thumb at -x"""
@@ -140,9 +141,10 @@ def hand(curl=(.3, .3, .35, .4), thumb=.3, spread=.12, side=1, skin=SKIN, h=.020
     v, F_, c = f.mesh(); return v * scale, F_, c
 def elbow(s, w, hint, L1=1.95, L2=1.75):
     s, w, hint = map(lambda q: np.array(q, float), (s, w, hint)); d = w - s; n = np.linalg.norm(d); n2 = min(n, (L1 + L2) * .995); u = d / n; a = (L1 ** 2 - L2 ** 2 + n2 ** 2) / (2 * n2); k = np.sqrt(max(L1 ** 2 - a * a, 0)); hint = hint - u * (hint @ u); hint = hint / np.linalg.norm(hint); return s + u * a + hint * k
-def body(arms, legs=None, shirt=0, h=.045, col=(.11, .12, .075), lean=(0, 0, 0), sleeve=.55, seed=2, skirt=1, belt=(.07, .035, .018), hose=(.12, .075, .045), fat=0, patches=1, soak=None):
+def body(arms, legs=None, shirt=0, h=.045, col=(.11, .12, .075), lean=(0, 0, 0), sleeve=.55, seed=2, skirt=1, belt=(.07, .035, .018), hose=(.12, .075, .045), fat=0, patches=1, soak=None, skin=SKIN, purse=1):
     """arms: [(wrist, elbow hint), ...] in body space (neck at 0,.15,-1.6). legs: [(ankle, knee hint), ...]"""
     lo = np.array([-2.0, -1.4, -6.8]); hi = np.array([2.0, 1.5, -1.3]); P = [np.array(a[0]) for a in arms]
+    P += [elbow(np.array([s * 1.22 * (1 + .35 * fat), .15, -2.25]), a[0], a[1]) for s, a in zip((-1, 1), arms)]
     for q in P: lo = np.minimum(lo, q - .8); hi = np.maximum(hi, q + .8)
     if legs:
         for a in legs: lo = np.minimum(lo, np.array(a[0]) - .8); hi = np.maximum(hi, np.array(a[0]) + .8); kn = elbow(np.array([0, .12, -5.0]), a[0], a[1], 2.75, 2.65); lo = np.minimum(lo, kn - 1.3); hi = np.maximum(hi, kn + 1.3)
@@ -160,13 +162,13 @@ def body(arms, legs=None, shirt=0, h=.045, col=(.11, .12, .075), lean=(0, 0, 0),
     for (px, pz, sx, sz, cc) in ((.55, -3.55, .34, .30, (.16, .11, .065)), (-.50, -5.45, .38, .42, (.07, .085, .10))):
         q = np.maximum(np.abs(X - px + .1 * (Z - pz)) - sx, np.abs(Z - pz) - sz); on = (Y < 0); f.d = np.where(on, f.d - .022 * np.clip(-q / .04, 0, 1), f.d).astype(np.float32); t_ = (np.clip(-q / .03, 0, 1) * on)[..., None] if patches else 0; f.c += (np.array(cc, np.float32) - f.c) * t_
         st = (np.abs(q + .045) < .014) & on & (np.sin((X + Z) * 60) > 0); f.c = np.where(st[..., None] & bool(patches), np.float32(.35), f.c)
-    f.add(E((-.66 * W, -.86 * W, -4.95), (.27, .20, .36)), .04, belt); f.add(f.cap((-.66 * W, -.88 * W, -4.4), (-.66 * W, -.92 * W, -4.75), .07), .04, belt)
+    if purse: f.add(E((-.66 * W, -.86 * W, -4.95), (.27, .20, .36)), .04, belt); f.add(f.cap((-.66 * W, -.88 * W, -4.4), (-.66 * W, -.92 * W, -4.75), .07), .04, belt)
     if shirt:   # linen shirt: a band at the neck, a slit with a lace, gathers
         f.d = (f.d + .020 * np.sin(X * 17 + 1.5 * np.sin(Z * 2)) * np.clip((Z + 3.4) / 1.2, 0, 1) * (Y < 0)).astype(np.float32); q = np.linspace(0, 2 * np.pi, 21); f.add(f.path([(.56 * np.sin(k), .14 - .52 * np.cos(k), -1.86 - .10 * np.cos(k)) for k in q], [.085] * 21), .05, tuple(np.array(col) * 1.12))
         f.cut(f.cap((0, -.55, -1.95), (.02, -.80, -2.95), .035, .012), .06, tuple(np.array(col) * .35))
         for z_ in (-2.2, -2.45, -2.7): f.add(f.cap((-.10, -.52 - .30 * (-1.9 - z_), z_ + .04), (.11, -.52 - .30 * (-1.9 - z_), z_ - .04), .020), .015, (.20, .13, .07))
     for e, m, w, u in A:   # bare forearm
-        f.add(f.path([m - u * .3, w], [.24, .165]), .025, SKIN)
+        f.add(f.path([m - u * .3, w], [.24, .165]), .025, skin)
     if legs:
         for s, (an, hint) in zip((-1, 1), legs):
             H = np.array([s * .55, .12, -5.0]); kn = elbow(H, an, hint, 2.75, 2.65); an = np.array(an); th = H + (kn - H) * .56; f.add(f.path([th, kn, an], [.44, .41, .30]), .04, hose); f.add(f.path([H, th], [.58, .53]), .06, col if skirt else hose);   # the tunic lies over the thigh
