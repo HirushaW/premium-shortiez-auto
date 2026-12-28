@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T19:33Z",
+ "at": "2026-12-28T04:21Z",
  "facebook": [
   {
    "id": "1492927868925309",
@@ -567,6 +567,17 @@
  ],
  "youtube": [
   {
+   "id": "3h4NvpBEvbY",
+   "short": null,
+   "when": "2026-12-28T00:00:38Z",
+   "caption": "He Survived 133 Days Alone on This Raft #shorts",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
+  },
+  {
    "id": "hnTyFbRlFL4",
    "short": null,
    "when": "2026-12-27T19:21:13Z",
@@ -583,8 +594,8 @@
    "short": null,
    "when": "2026-12-27T19:04:47Z",
    "caption": "He Set Fire to the Rice to Save His Village #shorts",
-   "views": 0,
-   "likes": 0,
+   "views": 7,
+   "likes": 1,
    "comments": 0,
    "privacyStatus": "public",
    "uploadStatus": "processed"
@@ -605,7 +616,7 @@
    "short": null,
    "when": "2026-12-27T15:00:08Z",
    "caption": "Nobody Can Explain This Sound From the Pacific #shorts",
-   "views": 2,
+   "views": 6,
    "likes": 0,
    "comments": 0,
    "privacyStatus": "public",
@@ -628,8 +639,8 @@
    "short": null,
    "when": "2026-12-27T10:00:39Z",
    "caption": "She Fell 3 Kilometres From a Plane and Lived #shorts",
-   "views": 40,
-   "likes": 1,
+   "views": 58,
+   "likes": 2,
    "comments": 0,
    "privacyStatus": "public",
    "uploadStatus": "processed"
@@ -639,7 +650,7 @@
    "short": null,
    "when": "2026-12-27T00:00:17Z",
    "caption": "This Dragon Has the Skull of a Real Animal #shorts",
-   "views": 938,
+   "views": 944,
    "likes": 6,
    "comments": 0,
    "privacyStatus": "public",
@@ -662,7 +673,7 @@
    "short": null,
    "when": "2026-12-26T15:04:38Z",
    "caption": "You're a Sailor in 1740. Your Old Scars Are Opening #shorts",
-   "views": 1062,
+   "views": 1067,
    "likes": 18,
    "comments": 0,
    "privacyStatus": "public",
@@ -681,18 +692,6 @@
    "publishAt": "2026-12-28T15:00:00Z"
   },
   {
-   "id": "3h4NvpBEvbY",
-   "short": null,
-   "when": "2026-12-26T12:23:10Z",
-   "caption": "He Survived 133 Days Alone on This Raft #shorts",
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "privacyStatus": "private",
-   "uploadStatus": "processed",
-   "publishAt": "2026-12-28T00:00:00Z"
-  },
-  {
    "id": "lPrXhlV_3n4",
    "short": null,
    "when": "2026-12-26T00:00:12Z",
@@ -708,7 +707,7 @@
    "short": null,
    "when": "2026-12-25T19:00:39Z",
    "caption": "Unicorn Horns Were Real. Just Not From Unicorns #shorts",
-   "views": 1025,
+   "views": 1026,
    "likes": 8,
    "comments": 0,
    "privacyStatus": "public",
@@ -719,7 +718,7 @@
    "short": null,
    "when": "2026-12-25T15:00:19Z",
    "caption": "The Tsunami That Hit Japan With No Earthquake #shorts",
-   "views": 247,
+   "views": 250,
    "likes": 2,
    "comments": 0,
    "privacyStatus": "public",
