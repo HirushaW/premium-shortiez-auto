@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T12:57Z",
+ "at": "2026-12-28T15:09Z",
  "facebook": [
   {
    "id": "1492927868925309",
@@ -567,6 +567,17 @@
  ],
  "youtube": [
   {
+   "id": "gwHuuIQXBlY",
+   "short": null,
+   "when": "2026-12-28T15:00:26Z",
+   "caption": "What If Every Human Vanished Right Now? #shorts",
+   "views": 2,
+   "likes": 0,
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
+  },
+  {
    "id": "P3fpPkO7WKE",
    "short": null,
    "when": "2026-12-28T12:24:40Z",
@@ -630,7 +641,7 @@
    "short": null,
    "when": "2026-12-27T19:04:47Z",
    "caption": "He Set Fire to the Rice to Save His Village #shorts",
-   "views": 7,
+   "views": 8,
    "likes": 1,
    "comments": 0,
    "privacyStatus": "public",
@@ -686,7 +697,7 @@
    "short": null,
    "when": "2026-12-27T00:00:17Z",
    "caption": "This Dragon Has the Skull of a Real Animal #shorts",
-   "views": 1012,
+   "views": 1010,
    "likes": 6,
    "comments": 0,
    "privacyStatus": "public",
@@ -714,18 +725,6 @@
    "comments": 0,
    "privacyStatus": "public",
    "uploadStatus": "processed"
-  },
-  {
-   "id": "gwHuuIQXBlY",
-   "short": null,
-   "when": "2026-12-26T12:23:11Z",
-   "caption": "What If Every Human Vanished Right Now? #shorts",
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "privacyStatus": "private",
-   "uploadStatus": "processed",
-   "publishAt": "2026-12-28T15:00:00Z"
   },
   {
    "id": "lPrXhlV_3n4",
@@ -1140,7 +1139,7 @@
   "viewCount": "13969",
   "subscriberCount": "9",
   "hiddenSubscriberCount": false,
-  "videoCount": "54"
+  "videoCount": "55"
  },
  "facebook_followers": 22,
  "facebook_posts": [
