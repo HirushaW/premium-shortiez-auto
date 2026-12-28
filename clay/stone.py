@@ -28,16 +28,22 @@ def locks(style, seed=1):
         nk = q[:, :2] - np.array((0, .18)); nn = np.linalg.norm(nk, axis=1)[:, None]; low = np.clip((-.55 - q[:, 2:]) / .3, 0, 1); q[:, :2] = np.where((nn < .60) & (q[:, 2:] < -.55), q[:, :2] + nk / nn * (.60 - nn) * low, q[:, :2]); out.append(q)
     P_ = np.stack(out, 1); t = np.linspace(0, 1, K); R_ = th * r.uniform(.7, 1.25, N)[:, None] * (np.clip(t / .12, .5, 1) * (1 - .82 * t ** 2.2))[None]; return tubes(P_, R_)
 def cap_(col): v, f, _ = P.coif(col=col, up=.30); return v, f
+def nap(th, n=2600, seed=3):
+    """Short strands lying on the cap, combed back, so that short hair has no smooth patch"""
+    v, f = cap_((0, 0, 0)); d = P_normals(v, f); c = np.array((0, .10, .26)); o = np.where(((v - c) * d).sum(1) > .3)[0]; r = np.random.RandomState(seed); I = r.choice(o, n); p, d = v[I] * (1.012, 1.012, 1.0), d[I]; K = 6; l = r.uniform(.22, .36, n)[:, None] / (K - 1); w = r.normal(0, .22, (n, 3)); q = p - d * .012; out = [q]
+    g = np.stack([0 * p[:, 0], 1.0 + 0 * p[:, 0], -.45 - .5 * np.clip(p[:, 1], 0, 1)], 1) + w; g = unit(g - d * (g * d).sum(1, keepdims=True))
+    for k in range(1, K): e = (q + g * l - c) / (.845, .997, .89); m = np.linalg.norm(e, axis=1)[:, None]; q = c + e / m * (1.012 + .012 * k / K) * (.845, .997, .89); out.append(q)
+    t = np.linspace(0, 1, K); return tubes(np.stack(out, 1), th * .72 * r.uniform(.7, 1.2, n)[:, None] * (np.clip(t / .2, .6, 1) * (1 - .8 * t ** 2))[None], 5)
 def beard(who, L=.55, n=700, seed=5, mous=1, th=.024):
     """Roots on the resting face, once; they ride on the jaw later"""
     v, f, _ = P.head(P.face('neutral'), who, dirt=0, h=.030); r = np.random.RandomState(seed); x, y, z = v.T
-    side = (np.abs(x) > .42) & (z < -.22) & (y < -.02) & (z > -1.3) & (np.abs(z + .62) > 0) & ~((y < -.45) & (z > -.50)); chin = (z < -.80) & (z > -1.32) & (y < -.20); mu = (np.abs(z + .545) < .045) & (np.abs(x) < .36) & (y < -.72) if mous else np.zeros(len(v), bool)
+    side = (np.abs(x) > .42) & (z < -.22) & (y < -.02) & (z > -1.3) & (np.abs(z + .62) > 0) & ~((y < -.45) & (z > -.50)); chin = (z < -.80) & (z > -1.32) & (y < -.20); mu = (np.abs(z + .515) < .045) & (np.abs(x) < .36) & (y < -.72) if mous else np.zeros(len(v), bool)
     N = P_normals(v, f); ok = np.where(side | chin)[0]; w_ = np.clip((-.18 - z[ok]) / (.75 if L < .3 else .35), 0, 1) * np.clip((.02 - y[ok]) / .3, .05, 1); t_ = np.clip((-.28 - y[ok]) / .25, 0, 1); w_ = w_ * (1 - t_ + t_ * np.clip((-.52 - z[ok]) / .32, 0, 1)); w_ = w_ / w_.sum(); I = np.concatenate([r.choice(ok, n, p=w_), r.choice(np.where(mu)[0], n // 6)] if mous else [r.choice(ok, n, p=w_)]); p = v[I]; d = N[I]; m = np.arange(len(I)) >= n; return p, d, m, L, seed, th
 from stage import normals as P_normals
 def grow(b, jd, tree, tv):
     p, d, m, L, seed, th = b; r = np.random.RandomState(seed + 1); n = len(p); w = np.clip((-.56 - p[:, 2]) / .22, 0, 1); q = p + np.stack([0 * w, 0 * w, -jd * w], 1); q = tv[tree.query(q)[1]]; K = 8; out = [q - d * .02]; l = np.where(m, .17, L * r.uniform(.6, 1.15, n) * np.where(p[:, 2] < -.75, 1, .55))[:, None] / (K - 1); w = r.normal(0, .22, (n, 3)); ph = r.rand(n) * 6.3; q = out[0]
     for k in range(1, K):
-        t = k / (K - 1); g = d * (.9 - .75 * t) + np.array((0, -.42, -1.)) * (.45 + 1.1 * t) + w * .8 + np.stack([np.sin(ph + k), 0 * ph, 0 * ph], 1) * .22; mg = d * .35 + np.stack([np.sign(p[:, 0]) * 1.2, 0 * ph + .05, -.35 - .6 * t + 0 * ph], 1) + w * .3; q = q + unit(np.where(m[:, None], mg, g)) * l; out.append(q)
+        t = k / (K - 1); g = d * (.9 - .75 * t) + np.array((0, -.42, -1.)) * (.45 + 1.1 * t) + w * .8 + np.stack([np.sin(ph + k), 0 * ph, 0 * ph], 1) * .22; mg = d * .35 + np.stack([np.sign(p[:, 0]) * 1.2, 0 * ph + .05, -.10 - .55 * t + 0 * ph], 1) + w * .3; q = q + unit(np.where(m[:, None], mg, g)) * l; out.append(q)
     P_ = np.stack(out, 1); t = np.linspace(0, 1, K); return tubes(P_, th * r.uniform(.7, 1.2, n)[:, None] * np.where(m, .8, 1)[:, None] * (1 - .80 * t ** 1.8)[None], 5)
 def fur_mat(c, name='fur'):
     m = Mat(name, c, rough=.75); m.b.inputs['Sheen Weight'].default_value = .4; m.mul(m.ramp(m.noise(1.6, 5), [(.32, (.40, .34, .30)), (.66, (1.5, 1.4, 1.25))])); return m.m
@@ -53,6 +59,7 @@ def caveman(par, mood, arms, hands, legs=None, who={}, hair=(2.0, .16, .034, 900
     """A person in sewn hides with their own hair. Returns the head's empty"""
     who = dict(who, skin=skin); p = P.face(mood) if not isinstance(mood, dict) else mood; hk = dict(dict(hood=0, coif=0, hair=hcol, stubble=0, who=who, iris=iris, dirt=.35), **headkw); g = person(par, p, arms, legs, hands, cloth, hk, dict(dict(patches=0, sleeve=.62, hose=(.15, .085, .045), purse=0, belt=(.10, .05, .025)), **body), skin)
     H = mat('lock%s' % (hcol,), lambda: hair_mat(hcol)); a, b = geo('cap', lambda: cap_((0, 0, 0))); obj('cap', a * (1.012, 1.012, 1.0), b, H, parent=g); a, b = geo('locks%s%d' % (hair, seed), lambda: locks(hair, seed)); obj('locks', a, b, H, parent=g)
+    if hair[0] < 1.1: a, b = geo('nap%s' % (hair,), lambda: nap(hair[2])); obj('nap', a, b, H, parent=g)   # short hair: no bare cap at the temples
     if brd:
         root = geo('beard%s%s' % (sorted(who.items()), brd), lambda: beard(who, *brd)); hm = [o for o in g.children if o.name.startswith('head')][0].data; tv = np.empty(len(hm.vertices) * 3, np.float32); hm.vertices.foreach_get('co', tv); tv = tv.reshape(-1, 3); a, b = grow(root, p['open'] * .24 + p['jaw'] * .1, cKDTree(tv), tv); obj('beard', a, b, H, parent=g)
     if fur: mantle(par, furc, seed)
@@ -145,7 +152,7 @@ def tonguem():
     m = Mat('tongue', (.42, .115, .10), rough=.38, sss=.35); m.b.inputs['Coat Weight'].default_value = .4; m.bump(m.noise(9, 2, .5, kind='ShaderNodeTexVoronoi'), .5, .05); m.bump(m.noise(2, 3), .4, .08); return m.m
 def cloth_arm(par, a, b, r0, r1, col, seed=0, key=None):
     """A sleeve from a (wrist) to b, with folds"""
-    a, b = np.array(a, float), np.array(b, float); f = P.Field(np.minimum(a, b) - r1 - .2, np.maximum(a, b) + r1 + .2, .04); f.add(f.path([a, (a + b) / 2, b], [r0, (r0 + r1) / 2, r1]), .1, col); u = unit(b - a); s = f.x * u[0] + f.y * u[1] + f.z * u[2]; f.d = (f.d + .025 * np.sin(s * 8 + 2 * np.sin(f.x * 4 + f.z * 3 + seed))).astype(np.float32); f.cut(f.cap(a - u * .4, a + u * .12, r0 * .80), .04); v, q, c = f.mesh(); return obj('sleeve', v, q, mat('body', body_mat), c, parent=par)
+    a, b = np.array(a, float), np.array(b, float); f = P.Field(np.minimum(a, b) - r1 - .2, np.maximum(a, b) + r1 + .2, .032); f.add(f.path([a, (a + b) / 2, b], [r0, (r0 + r1) / 2, r1]), .1, col); u = unit(b - a); s = f.x * u[0] + f.y * u[1] + f.z * u[2]; f.d = (f.d + .025 * np.sin(s * 8 + 2 * np.sin(f.x * 4 + f.z * 3 + seed))).astype(np.float32); f.cut(f.cap(a - u * .4, a + u * .12, r0 * .64), .05); v, q, c = f.mesh(); return obj('sleeve', v, q, mat('body', body_mat), c, parent=par)
 
 def incisor(w=.86, d=.70, hole=0, h=.02, seed=0):
     """Upper front tooth worn almost flat: thin enamel rim round soft brown dentine. hole = radius of the opening into the pulp"""

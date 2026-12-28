@@ -1,1 +1,1 @@
-36 6 10 dentist
+80 16 30 dentist

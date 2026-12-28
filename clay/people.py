@@ -116,7 +116,7 @@ def hood(h=.030, col=(.16, .055, .035), up=1, seed=1, jd=0):
     f.cut(f.ell((0, .14, -2.75), (1.70, 1.06, .85)), .08)
     return f.mesh()
 def coif(h=.026, col=(.48, .42, .32), up=0):
-    f = Field([-1, -1.1, -1], [1, 1.2, 1.25], h); f.add(f.ell((0, .10, .26), (.835, .985, .88)), .05, col); f.add(f.ell((0, .0, -.2), (.86, .85, .75)), .15); f.cut(f.ell((0, .10, .26), (.80, .95, .845)), .02); f.cut(f.ell((0, -.14, -.36), (.70, .72, .74)), .02); f.cut(f.ell((0, -.98, -.42 + up), (.95, 1.05, 1.02)), .03)
+    f = Field([-1, -1.1, -1], [1, 1.2, 1.25], h); f.add(f.ell((0, .10, .26), (.835, .985, .88)), .05, col); up or f.add(f.ell((0, .0, -.2), (.86, .85, .75)), .15); f.cut(f.ell((0, .10, .26), (.80, .95, .845)), .02); f.cut(f.ell((0, -.14, -.36), (.70, .72, .74)), .02); f.cut(f.ell((0, -.98, -.42 + up), (.95, 1.05, 1.02)), .03)
     a = np.arctan2(f.x, f.z); f.d = (f.d + .004 * np.sin(a * 13 + 3 * np.sin(f.y * 5))).astype(np.float32); return f.mesh()
 def hand(curl=(.3, .3, .35, .4), thumb=.3, spread=.12, side=1, skin=SKIN, h=.020, dirt=.8, scale=1):
     """Wrist at 0, fingers along +z, palm faces -y; curl 0 = straight, 1 = fist. side=1: thumb at -x"""

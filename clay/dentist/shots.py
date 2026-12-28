@@ -40,10 +40,10 @@ class B:   # fourteen thousand years ago: the shelter over the valley
         w = u * 1.0; ph = t * 4.2; b = .14 * abs(math.cos(ph)); m = empty(r, (-5.6 + w * 1.5, 1.6 - .2 * w, .05 + b), (6, 1.5 * math.sin(ph), 74)); L = lambda k: ((k * .5, -1.3 * math.sin(ph) * -k, -10.2 - b + .8 * max(0, -math.cos(ph) * k)), (0, -1, 0))
         caveman(m, 'neutral', [((-1.5, -1.4 + .5 * math.sin(ph), -4.0), (-1, .5, -.5)), ((1.45, -2.0, -2.9), (1, .5, -.5))], [(REST, aim((0, -.4, -1), (1, 0, 0))), (GRIP, aim((-.3, -1, .1), (-1, 0, 0)))], legs=[L(-1), L(1)], headkw=dict(rot=(8, 0, 0)), **DOC)
         cam((.5, -30 + 1.6 * u, -5.4), (0, 0, -4.2), 41, None)
-def lean(r, t, u, grin, bl, k=1, tilt=0, reach=0, wag=0, m0=None):
+def lean(r, t, u, grin, bl, k=1, tilt=0, reach=0, wag=0, m0=None, beck=0):
     """The dentist, seen from the patient's place: he leans over you with the stone in his hand"""
     m = m0 or empty(r, (0, .2, 0), (20, 0, 4)); rw = (-1.55 + .55 * reach, -2.75 - .5 * reach, -1.95 + .15 * math.sin(u * 2.6) + wag); e = aim((.35, -.35, .85), (.75, -.25, -.35)); gr = dict(curl=(.52, .66, .74, .80), thumb=.98, dirt=.9)
-    g = caveman(m, bl, [(rw, (-1, .5, -.8)), ((1.7, -1.6, -3.9), (1, .5, -.6))], [(gr, e), (dict(REST, dirt=.9), aim((-.2, -1, .1), (0, .1, -1)))], headkw=dict(rot=(13 + 3 * tilt, -7 * tilt, 5), gaze=(-1, -9)), **DOC)
+    g = caveman(m, bl, [(rw, (-1, .5, -.8)), (V3((1.7, -1.6, -3.9), (1.45, -2.55, -2.75), beck), (1, .5, -.6))], [(gr, e), (dict(REST, dirt=.9, curl=tuple(lerp(a, .30 + .32 * (.5 + .5 * math.sin(u * 6.5 - i * .35)), beck) for i, a in enumerate(REST['curl']))), turn(aim((-.2, -1, .1), (0, .1, -1)), aim((-.25, -.75, .55), (-.2, .45, .85)), beck))], headkw=dict(rot=(13 + 3 * tilt, -7 * tilt, 5), gaze=(-1, -9)), **DOC)
     h = empty(m, rw); h.rotation_euler = e.to_euler(); return m, h
 class C:   # and this is your dentist
     d = (3.16, 5.42)
@@ -102,11 +102,11 @@ class G:   # and you feel all of it
     def act(s, r, u, t):
         k = ss(.15, .55, u); sh = math.sin(u * 31) * .012 * k; mood = M(F('gag', open=.35, lid_up=.03), F('dread', open=1.0, lid_up=1.0, brow_in=.15, wide=.30, smile=-.55, squint=.2), k); mood = M(mood, F('gag', open=.85, wide=.35, lid_up=.0, squint=1), ss(1.0, 1.25, u) * .9); m = empty(r, (sh * 3, 0, sh), (-9, 0, 5))
         g = caveman(m, mood, [((-1.55, -1.6, -3.7), (-1, .4, -.5)), ((1.55, -1.6, -3.7), (1, .4, -.5))], [(dict(FIST, dirt=.6), aim((.2, -.3, 1), (.2, 1, 0))), (dict(FIST, dirt=.6), aim((-.2, -.3, 1), (-.2, 1, 0)))], headkw=dict(rot=(-13 - 4 * k, 5 + sh * 60, -6), gaze=(-18 * k, -10 * k)), **dict(YOU))
-        for sd, w, fw, pl, kw, b in ((1, (.98, -.98, .60), (-.86, -.10, .10), (.1, 1, -.45), dict(curl=(.20, .18, .20, .26), thumb=.2, spread=.14, dirt=.9), (5.2, -1.6, 2.6)), (-1, (-1.32, -2.25, -.30), (.62, .48, -.40), (.40, .25, -.85), dict(curl=(.42, .58, .66, .72), thumb=.95, dirt=.9), (-5.2, -3.4, .6))):
+        for sd, w, fw, pl, kw, b in ((1, (1.02, -1.02, .62), (-.86, -.10, .10), (.1, 1, -.45), dict(curl=(.20, .18, .20, .26), thumb=.2, spread=.14, dirt=.9), (5.2, -1.6, 2.6)), (-1, (-1.32, -2.25, -.30), (.62, .48, -.40), (.40, .25, -.85), dict(curl=(.42, .58, .66, .72), thumb=.95, dirt=.9), (-5.2, -3.4, .6))):
             v, f, c = P.hand(side=sd, skin=DOC['skin'], **kw); e = empty(r, w); e.rotation_euler = aim(fw, pl).to_euler(); obj('hand', v, f, mat('skin', skin_mat), c, parent=e); d_ = unit(np.array(b) - np.array(w)); cloth_arm(r, tuple(np.array(w) + d_ * .35), b, .30, .52, (.13, .08, .05)); 
             if sd < 0: a_, b_ = np.array((-1.12, -2.45, -.62)), np.array((-.12, -1.45, -.66)); q = empty(r, tuple(a_)); q.rotation_mode = 'QUATERNION'; q.rotation_quaternion = Vector(tuple(b_ - a_)).to_track_quat('Z', 'X'); blade(q, 1.35, .11, .075)
         for i in range(9): R = np.random.RandomState(i); c_ = (u * 1.5 + R.rand()) % 1; v, f = ico(.022, 2); obj('sweat', v * (1, 1, 1.4) + (R.uniform(-.7, .7), -.92 + .3 * abs(R.uniform(-.7, .7)), .55 - .5 * R.rand() - .1 * c_), f, mat('sweat', sweatm), parent=m) if 0 else None
-        firelight(r, (-4.6, -5.5, -2.6), t, 780, 1.4); light('AREA', (3.6, 3.0, 3.4), (0, 0, -.4), 420, (.45, .60, 1), 1.2).parent = r; cam((.1, lerp(-10.2, -9.2, u / 2), -.5), (0, 0, -.62), 46, 1.7, (0, -.8, 0))
+        firelight(r, (-4.2, -6.5, -2.4), t, 1100, 1.4); light("AREA", (2.2, -8.0, 1.0), (0, -.8, -.2), 260, (1, .72, .46), 1.6).parent = r; light('AREA', (3.6, 3.0, 3.4), (0, 0, -.4), 420, (.45, .60, 1), 1.2).parent = r; cam((.1, lerp(-10.2, -9.2, u / 2), -.5), (0, 0, -.62), 46, 1.7, (0, -.8, 0))
 class H0:   # the tooth was found, in Italy
     d = (15.05, 17.62)
     def set(s, r):
@@ -151,12 +151,12 @@ class I:   # a thousand years later: two front teeth, cleaned and filled with ta
     def act(s, r, u, t):
         g = empty(r, (0, 0, 0), (0, 180, 0)); hx = (.87, -.87)   # left and right hole as the camera sees them: x turns round with the group
         def tool(p, ax): e = empty(g, tuple(p)); e.rotation_mode = 'QUATERNION'; e.rotation_quaternion = Vector(tuple(ax)).to_track_quat('Z', 'X'); return e
-        c = ss(1.15, 1.6, u) * (1 - ss(3.25, 3.6, u)); w = math.sin(u * 8.5); sd = ss(2.25, 2.55, u); hop = math.sin(3.1416 * sd)
+        c = ss(.45, 1.15, u) * (1 - ss(3.25, 3.6, u)); w = math.sin(u * 8.5); sd = ss(2.25, 2.55, u); hop = math.sin(3.1416 * sd)
         if u < 3.6:
             x = lerp(hx[0], hx[1], sd); tip = np.array((x + .13 * w * c, .02 + .10 * math.cos(u * 11) * c, lerp(4.5, -.42 + .10 * w, c) + 1.0 * hop * c)); ax = unit(np.array((.38 + .10 * w * c, -.55, .80))); e = tool(tip + ax * 10, -ax); blade(e, 10, .58, .40, 3, mat('flint', lambda: flintm(.6)))
             R = np.random.RandomState(8)
             for i in range(20):
-                t0 = 1.6 + i * .08; q = u - t0
+                t0 = 1.25 + i * .10; q = u - t0
                 if 0 < q < .7: xx = hx[0] if t0 < 2.35 else hx[1]; a = R.uniform(0, 6.3); crumb(g, (xx + R.uniform(.3, 1) * math.cos(a) * q, -.1 - R.uniform(.5, 1.4) * q, .1 + 1.2 * q + 5 * q * q), R.uniform(.025, .06), i)
         for i, t0 in enumerate((4.02, 4.95)):   # tar goes in, one hole after the other
             k = ss(t0, t0 + .42, u)
@@ -251,7 +251,7 @@ class L:   # scientists tried it
         n = int(60 * k)   # powder heaps up round the hole
         R = np.random.RandomState(3)
         for i in range(n): a = R.rand() * 6.3; d_ = .36 + abs(R.normal(0, .22)); s_ = R.uniform(.02, .055); v, f = ico(1, 1); obj('heap', v * s_ + (.10 + d_ * math.cos(a), d_ * math.sin(a), -.10 - .25 * max(0, d_ - .75) + .08 * math.exp(-((d_ - .4) / .15) ** 2) * R.rand()), f, mat('dustm', lambda: Mat('dustm', (.80, .74, .62), rough=.9).m), parent=r)
-        watch(empty(r, (3.9, 5.6, -.3), (-12, 0, -10)), lerp(0, 50, ss(.35, 3.4, u) * .5 + .5 * min(1, max(0, (u - .35) / 3.05)))); q = ss(0, 4.4, u); cam((lerp(-1.4, -.6, q), lerp(-17.5, -14.2, q), lerp(7.4, 8.0, q) + 2.4 * up), (1.35, 0, lerp(.75, .55, q)), 44, 5, (.5, 0, 0))
+        watch(empty(r, (3.9, 5.6, -.3), (-12, 0, -10)), lerp(0, 50, ss(.35, 3.4, u) * .5 + .5 * min(1, max(0, (u - .35) / 3.05)))); q = ss(0, 4.4, u); cam((lerp(-1.4, -.6, q), lerp(-17.5, -14.2, q) + 3.4 * up, lerp(7.4, 8.0, q) + 1.6 * up), (lerp(1.35, .75, up), 0, lerp(.75, .55, q) - .15 * up), 44, 5, (.5, 0, 0))
 def plastm(): m = Mat('plast', (.70, .68, .64), rough=.9); m.bump(m.noise(2, 5), .3, .06); m.bump(m.noise(14, 4), .4, .02); return m.m
 def glassm(): m = Mat('glass', (.75, .85, .9), rough=.05); m.b.inputs['Alpha'].default_value = .22; return m.m
 def watch(par, sec):
@@ -265,7 +265,7 @@ class N:   # remember this one
     d = (39.62, 44.3)
     def set(s, r): cave(r, 6, .9, 7)
     def act(s, r, u, t):
-        k = ss(1.9, 2.6, u); mood = M(F('neutral', lid_up=.62, smile=.25), F('laugh', open=.28, squint=.35, lid_up=.55, wide=.42, smile=1.0), k); mood = blink(mood, u, (.7, 1.6, 3.35)); wag = .10 * math.sin(u * 8) * ss(2.3, 2.5, u) * (1 - ss(3.3, 3.6, u)); m = empty(r, (0, .2 - .35 * ss(0, 4, u), 0), (19 + 3 * ss(0, 3.5, u), 0, 4)); m, h = lean(r, t, u, 1, mood, tilt=1.4 * k - .3, reach=.25 * k, wag=wag, m0=m)
-        b = empty(h, (-.03, -.42, .62), (62, 0, 0)); blade(b, 1.25, .115, .075); firelight(r, (-4.8, -5.2, -4.6), t, 900, 1.5); light('AREA', (3.4, 3.6, 4), (0, 0, 0), 520, (.45, .60, 1), 1.4).parent = r; cam((.25, lerp(-9.4, -8.7, u / 4.5), -3.9), (0, -.6, -1.55), 45, 1.7, (0, -1.0, 0))
+        k = ss(1.9, 2.6, u); mood = M(F('neutral', lid_up=.62, smile=.25), F('laugh', open=.42, squint=.35, lid_up=.55, wide=.42, smile=1.0), k); mood = blink(mood, u, (.7, 1.6, 3.35)); wag = .10 * math.sin(u * 8) * ss(2.3, 2.5, u) * (1 - ss(3.3, 3.6, u)); m = empty(r, (0, .2 - .35 * ss(0, 4, u), 0), (19 + 3 * ss(0, 3.5, u), 0, 4)); m, h = lean(r, t, u, 1, mood, tilt=1.4 * k - .3, reach=.25 * k, wag=wag, m0=m, beck=ss(1.5, 2.2, u))
+        b = empty(h, (-.03, -.42, .62), (62, 0, 0)); blade(b, 1.25, .115, .075); firelight(r, (-4.8, -5.2, -4.6), t, 900, 1.5); light('AREA', (3.4, 3.6, 4), (0, 0, 0), 520, (.45, .60, 1), 1.4).parent = r; q = ss(.2, 3.4, u); cam((.25, lerp(-9.4, -7.9, q), lerp(-3.9, -3.3, q)), (0, -.7, lerp(-1.55, -1.45, q)), 45, 2.0, (0, -1.4, -.4))
 SHOTS = [A, B, C, D, E, G, H0, H, I, J, K1, K2, K3, L, N]
 if __name__ == '__main__': main(SHOTS, os.path.dirname(os.path.abspath(__file__)))
