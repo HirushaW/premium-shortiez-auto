@@ -1,0 +1,52 @@
+{
+ "id": "s149-quicksand-tide",
+ "series": "WI",
+ "format": "9:16",
+ "style": "v2",
+ "stations": [
+  {
+   "say": "Quicksand can't swallow you. That isn't how it kills you.",
+   "pic": "quicksand_hiker",
+   "words": [
+    "QUICKSAND",
+    "!CAN'T SWALLOW",
+    "YOU"
+   ]
+  },
+  {
+   "say": "The ground feels solid. Then you shift your weight, and it turns to soup.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "You sink to about your waist. And there, you stop. The sand is twice as dense as your body.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "But now it settles around your feet, and packs tight.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Pulling one foot out, even slowly, can take the force that lifts a car.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "And a lot of quicksand lies near the sea. The tide is coming back.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "So don't pull. Lean back, and wiggle your legs, slowly. Water seeps in, and the sand lets go.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "The sand won't take you under. It just holds you, until the sea does.",
+   "pic": "",
+   "words": []
+  }
+ ]
+}

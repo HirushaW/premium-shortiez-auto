@@ -1,0 +1,333 @@
+{
+ "id": "s149-quicksand-tide",
+ "series": "WI",
+ "voice": "deep",
+ "lines": [
+  {
+   "say": "Quicksand can't swallow you. That isn't how it kills you.",
+   "gap": 0.2
+  },
+  {
+   "say": "The ground feels solid. Then you shift your weight, and it turns to soup."
+  },
+  {
+   "say": "You sink to about your waist. And there, you stop. The sand is twice as dense as your body."
+  },
+  {
+   "say": "But now it settles around your feet, and packs tight."
+  },
+  {
+   "say": "Pulling one foot out, even slowly, can take the force that lifts a car."
+  },
+  {
+   "say": "And a lot of quicksand lies near the sea. The tide is coming back."
+  },
+  {
+   "say": "So don't pull. Lean back, and wiggle your legs, slowly. Water seeps in, and the sand lets go."
+  },
+  {
+   "say": "The sand won't take you under. It just holds you, until the sea does.",
+   "gap": 0.1
+  }
+ ],
+ "captions": {},
+ "shots": [
+  {
+   "set": "sea",
+   "mood": "dusk",
+   "cam": "push",
+   "sunx": 0.6,
+   "actors": [
+    {
+     "what": "mire",
+     "x": 0,
+     "y": 0.63,
+     "h": 0.62,
+     "z": 1150,
+     "from": 500,
+     "to": 530,
+     "pose": "up",
+     "mood": "fear"
+    }
+   ],
+   "text": [
+    {
+     "t": "QUICKSAND",
+     "on": "start",
+     "y": 0.1
+    },
+    {
+     "t": "CAN'T SWALLOW YOU",
+     "on": "start",
+     "y": 0.19
+    }
+   ]
+  },
+  {
+   "at": "1",
+   "set": "sea",
+   "mood": "day",
+   "cam": "push",
+   "wipe": "tear",
+   "sunx": -0.5,
+   "actors": [
+    {
+     "what": "mire",
+     "x": 0,
+     "y": 0.66,
+     "h": 0.4,
+     "z": 1150,
+     "from": 0,
+     "to": 270,
+     "k": {
+      "on": "1:turns",
+      "end": "1:soup+0.3"
+     },
+     "pose": "walk",
+     "moods": [
+      "calm",
+      "startled"
+     ],
+     "turn": 0.1,
+     "walkon": true
+    }
+   ],
+   "text": [
+    {
+     "t": "SOLID...",
+     "on": "1:solid",
+     "out": "1:turns",
+     "y": 0.13
+    },
+    {
+     "t": "SOUP",
+     "on": "1:soup",
+     "y": 0.13
+    }
+   ]
+  },
+  {
+   "at": "2",
+   "set": "rays",
+   "mood": "green",
+   "cam": "rise",
+   "wipe": "whipup",
+   "sunx": 0,
+   "actors": [
+    {
+     "what": "mire",
+     "x": 0,
+     "y": 0.58,
+     "h": 0.42,
+     "z": "mid",
+     "from": 270,
+     "to": 520,
+     "k": {
+      "on": "2",
+      "end": "2:waist"
+     },
+     "pose": "hold",
+     "moods": [
+      "fear",
+      "startled"
+     ]
+    }
+   ],
+   "text": [
+    {
+     "t": "WAIST. STOP.",
+     "on": "2:stop",
+     "y": 0.12
+    },
+    {
+     "t": "SAND: 2X DENSER",
+     "on": "2:twice",
+     "y": 0.21
+    }
+   ]
+  },
+  {
+   "at": "3",
+   "set": "rays",
+   "mood": "dusk",
+   "cam": "push",
+   "wipe": "iris",
+   "sunx": 0,
+   "actors": [
+    {
+     "what": "mire",
+     "x": 0,
+     "y": 0.36,
+     "h": 0.55,
+     "z": "mid",
+     "from": 520,
+     "to": 520,
+     "pose": "hold",
+     "mood": "fear",
+     "packed": true,
+     "k": {
+      "on": "3:settles",
+      "end": "3:tight"
+     }
+    }
+   ]
+  },
+  {
+   "at": "4",
+   "set": "rays",
+   "mood": "storm",
+   "cam": "hold",
+   "wipe": "whip",
+   "sunx": 0,
+   "actors": [
+    {
+     "what": "mire",
+     "x": -0.46,
+     "y": 0.62,
+     "h": 0.43,
+     "z": "mid",
+     "from": 520,
+     "to": 508,
+     "pose": "pull",
+     "mood": "strain"
+    },
+    {
+     "what": "hungcar",
+     "x": 0.42,
+     "y": 0.47,
+     "h": 0.165,
+     "z": 1700,
+     "in": "right",
+     "on": "4:one",
+     "rise": 170,
+     "k": {
+      "on": "4:force",
+      "end": "4:car+0.4"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "1 FOOT OUT",
+     "on": "4:one",
+     "y": 0.12
+    },
+    {
+     "t": "= 1 CAR UP",
+     "on": "4:lifts",
+     "y": 0.21
+    }
+   ]
+  },
+  {
+   "at": "5",
+   "set": "sea",
+   "mood": "storm",
+   "cam": "push",
+   "wipe": "tear",
+   "sunx": 0.6,
+   "actors": [
+    {
+     "what": "mire",
+     "x": 0,
+     "y": 0.63,
+     "h": 0.52,
+     "z": 1150,
+     "from": 520,
+     "to": 520,
+     "pose": "hold",
+     "moods": [
+      "startled",
+      "fear"
+     ],
+     "look": [
+      1,
+      0
+     ],
+     "water": [
+      -20,
+      190
+     ]
+    }
+   ],
+   "fx": [
+    {
+     "type": "rain"
+    }
+   ],
+   "text": [
+    {
+     "t": "THE TIDE",
+     "on": "5:tide"
+    },
+    {
+     "t": "IS COMING BACK",
+     "on": "5:coming"
+    }
+   ]
+  },
+  {
+   "at": "6",
+   "set": "sea",
+   "mood": "snow",
+   "cam": "push",
+   "wipe": "whip",
+   "sunx": -0.5,
+   "actors": [
+    {
+     "what": "mire",
+     "x": 0,
+     "y": 0.6,
+     "h": 0.4,
+     "z": 1150,
+     "from": 520,
+     "to": 400,
+     "pose": "lie",
+     "moods": [
+      "strain",
+      "relief"
+     ],
+     "turn": 0.3,
+     "tip": [
+      0,
+      -1.22
+     ],
+     "wiggle": true,
+     "k": {
+      "on": "6:lean",
+      "end": "6:sand"
+     },
+     "fx": 12,
+     "wide": 160
+    }
+   ],
+   "text": [
+    {
+     "t": "LEAN BACK",
+     "on": "6:lean"
+    },
+    {
+     "t": "WIGGLE SLOWLY",
+     "on": "6:wiggle"
+    }
+   ]
+  },
+  {
+   "at": "7",
+   "loop": true,
+   "wipe": "iris",
+   "text": [
+    {
+     "t": "UNTIL THE SEA",
+     "on": "7:until",
+     "y": 0.1
+    },
+    {
+     "t": "DOES",
+     "on": "7:does",
+     "y": 0.19
+    }
+   ]
+  }
+ ]
+}

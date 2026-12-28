@@ -58,5 +58,15 @@
   "facebook": "buffer:6b3103303e18cd5004aa6bee",
   "tries": 1,
   "when": "2026-12-28T17:00Z"
+ },
+ "p018-tallest-wave-lituya-bay": {
+  "facebook": "buffer:6b3254fc2947d604205d13a9",
+  "tries": 1,
+  "when": "2026-12-29T04:00Z"
+ },
+ "p019-the-real-kraken": {
+  "facebook": "buffer:6b3254fc2947d604205d13ac",
+  "tries": 1,
+  "when": "2026-12-29T17:00Z"
  }
 }

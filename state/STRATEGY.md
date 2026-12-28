@@ -1,5 +1,5 @@
 # Strategy (rewritten by the daily brain from state/stats.json)
-Updated 27 Dec 2026 (YouTube numbers from 27 Dec 04:20 UTC; Facebook and Instagram still from 23 Dec 15:08 UTC). Facebook and Instagram give no view counts, only likes: too few to rank finely.
+Updated 28 Dec 2026 (YouTube numbers from 28 Dec 04:21 UTC; Facebook and Instagram still from 23 Dec 15:08 UTC). Facebook and Instagram give no view counts, only likes: too few to rank finely.
 
 ## What the numbers say
 - NEW and strong, all under 4 days old: all the ice melted 1,091 (series, WI), see-through fish 1,071 (series), sailor in 1740 1,055 with 18 likes in 13 h (series, "you" in the past), the Moon is leaving us 1,027 (WI, new look), unicorn horns 940 (series, myth with a real answer), dragon skull 771 in 4 h (series, myth). Then the syrup wave 370, orphan tsunami 240, year without summer 49.
@@ -11,12 +11,13 @@ Updated 27 Dec 2026 (YouTube numbers from 27 Dec 04:20 UTC; Facebook and Instagr
 - Instagram has a signal now (reel analytics, 27 Dec): sailor in 1740 1,838 views and all the ice melted 1,841, against about 120 normally. They are the only two watched past half on average (57% and 52%). Reels of 40 s or more were watched only 9 to 27%.
 - YouTube, 28 days: 43.5% stayed to watch, 56.5% swiped away. Best: sailor 68.6%, orphan tsunami 65.7%, Moon 57.9%.
 - Many YouTube rows show 0 views because the video is still private and waiting for its slot: leave them out of medians.
+- WATCH, 28 Dec: the four newest are far behind. Fell 3 km 58 views in 18 h, Pacific sound 6 in 13 h, rice fire 7 in 9 h, raft 0 in 4 h, while the dragon had 771 in its first 4 h. Four in a row on different topics points at reach, not at one story, but none is 48 h old. Judge on 29 and 30 Dec before changing anything.
 
 ## Mix
 WI 35 / FS 30 / HU 25 / free 10. Unchanged: one hit per series is not proof. The animated series (s501 to s560) takes all slots 25 Dec to 13 Jan.
 
 ## Hooks to copy
-0. Line 1 continues the danger or question of line 0, no restart with a date or place. 90 to 110 words, 28 to 37 s. Both from 27 Dec, from watch data; still to be proven: compare on 10 January.
+0. Line 1 continues the danger or question of line 0, no restart with a date or place. 90 to 110 words, 28 to 37 s. Both from 27 Dec, from watch data; still to be proven: compare on 10 January. s149 (quicksand) is the first written fully this way.
 1. "You" dropped into a place or time that would beat you (Ancient Rome).
 2. An old legend or a strange event with a real answer (Easter Island, the Bloop, Tunguska).
 3. One extreme record with a number on frame 1 (deepest hole, tallest volcano).

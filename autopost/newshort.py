@@ -21,6 +21,7 @@ def check(o):
         if any(o['id'] in v for v in load_posted().values()): p.append('already posted or booked, leave it as it is')
     elif o['id'] in spec_ids(): p.append('id exists')
     if o['series'] not in ('FS', 'WI', 'HU'): p.append('series must be FS, WI or HU')
+    if o.get('voice') and o['voice'] not in ('deep', 'velvet', 'british', 'warm'): p.append('voice must be deep, velvet, british or warm')
     say = [l['say'] for l in o['lines']]; words = sum(len(s.split()) for s in say)
     if not 5 <= len(say) <= 9: p.append(f'{len(say)} lines (want 5-9)')
     if not 75 <= words <= 130: p.append(f'{words} spoken words (aim for 90-110, 28-37 s; 75-130 is the limit)')
@@ -50,7 +51,7 @@ def main(path):
         o['lines'] = [dict(say=l) if isinstance(l, str) else l for l in o.get('lines', [])]
         pr = check(o)
         if pr: print('REJECT', o['id'], *pr, sep='\n  '); bad += 1; continue
-        v2 = {k: o[k] for k in ('id', 'series', 'lines', 'captions', 'shots', 'sfx', 'drops', 'tail') if k in o}
+        v2 = {k: o[k] for k in ('id', 'series', 'voice', 'lines', 'captions', 'shots', 'sfx', 'drops', 'tail') if k in o}
         json.dump(v2, open(f'{ROOT}/pipeline/v2/specs/{o["id"]}.json', 'w'), indent=1)
         json.dump(index_entry(o), open(f'{ROOT}/pipeline/specs/{o["id"]}.json', 'w'), indent=1)
         d = f'{ROOT}/videos/{o["id"]}'; os.makedirs(d, exist_ok=True)
