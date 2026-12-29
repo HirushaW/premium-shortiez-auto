@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T04:58Z",
+ "at": "2026-12-29T09:09Z",
  "facebook": [
   {
    "id": "1492927868925309",
@@ -567,11 +567,23 @@
  ],
  "youtube": [
   {
+   "id": "qKc2csOYi8A",
+   "short": null,
+   "when": "2026-12-29T09:06:02Z",
+   "caption": "The Worst Night Shift in Medieval London #shorts",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacyStatus": "private",
+   "uploadStatus": "processed",
+   "publishAt": "2026-12-30T00:00:00Z"
+  },
+  {
    "id": "ElCjWw0wvK8",
    "short": null,
    "when": "2026-12-29T00:00:01Z",
    "caption": "The Wave That Climbed Higher Than the Empire State Building #shorts",
-   "views": 3,
+   "views": 9,
    "likes": 0,
    "comments": 0,
    "privacyStatus": "public",
@@ -582,7 +594,7 @@
    "short": null,
    "when": "2026-12-28T19:06:07Z",
    "caption": "Why Barbers Used to Pull Teeth and Drain Blood #shorts",
-   "views": 1033,
+   "views": 1036,
    "likes": 15,
    "comments": 1,
    "privacyStatus": "public",
@@ -593,7 +605,7 @@
    "short": null,
    "when": "2026-12-28T15:00:26Z",
    "caption": "What If Every Human Vanished Right Now? #shorts",
-   "views": 82,
+   "views": 115,
    "likes": 0,
    "comments": 0,
    "privacyStatus": "public",
@@ -620,8 +632,7 @@
    "likes": 0,
    "comments": 0,
    "privacyStatus": "private",
-   "uploadStatus": "processed",
-   "publishAt": "2026-12-30T00:00:00Z"
+   "uploadStatus": "processed"
   },
   {
    "id": "Zepfu3nlFdI",
@@ -696,7 +707,7 @@
    "short": null,
    "when": "2026-12-27T10:00:39Z",
    "caption": "She Fell 3 Kilometres From a Plane and Lived #shorts",
-   "views": 77,
+   "views": 82,
    "likes": 3,
    "comments": 0,
    "privacyStatus": "public",
@@ -730,7 +741,7 @@
    "short": null,
    "when": "2026-12-26T15:04:38Z",
    "caption": "You're a Sailor in 1740. Your Old Scars Are Opening #shorts",
-   "views": 1068,
+   "views": 1070,
    "likes": 18,
    "comments": 0,
    "privacyStatus": "public",
@@ -1120,22 +1131,10 @@
    "comments": 0,
    "privacyStatus": "public",
    "uploadStatus": "processed"
-  },
-  {
-   "id": "ABzErZYrHbE",
-   "short": null,
-   "when": "2026-12-11T00:04:37Z",
-   "caption": "What Really Happened on the Mary Celeste #shorts",
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "privacyStatus": "private",
-   "uploadStatus": "processed",
-   "publishAt": "2027-01-20T00:00:00Z"
   }
  ],
  "youtube_channel": {
-  "viewCount": "14057",
+  "viewCount": "15139",
   "subscriberCount": "9",
   "hiddenSubscriberCount": false,
   "videoCount": "57"
