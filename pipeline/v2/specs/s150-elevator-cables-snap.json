@@ -1,0 +1,429 @@
+{
+ "id": "s150-elevator-cables-snap",
+ "series": "WI",
+ "voice": "warm",
+ "lines": [
+  {
+   "say": "Every cable on your elevator just snapped. And you're probably fine.",
+   "gap": 0.15
+  },
+  {
+   "say": "The floor drops away. You fall, faster and faster."
+  },
+  {
+   "say": "But high above, a wheel is timing you."
+  },
+  {
+   "say": "Too fast, and it grabs a rope. Steel jaws bite the rails. You stop."
+  },
+  {
+   "say": "And that's the backup. Of four to eight cables, one can hold the car."
+  },
+  {
+   "say": "So how did one woman fall seventy-five floors? A plane hit the Empire State Building, and cut the cables, and that rope too."
+  },
+  {
+   "say": "Nothing to catch her. Just piled cable, and trapped air under the car."
+  },
+  {
+   "say": "It broke her neck, back and pelvis. She lived.",
+   "gap": 0.65
+  },
+  {
+   "say": "Five months later, she rode an elevator there again. Would you?",
+   "gap": 0.1
+  }
+ ],
+ "captions": {
+  "four to eight cables,": "4 to 8 cables,",
+  "seventy-five floors?": "75 floors?",
+  "Five months": "5 months"
+ },
+ "shots": [
+  {
+   "set": "rays",
+   "mood": "storm",
+   "cam": "push",
+   "actors": [
+    {
+     "what": "lift",
+     "x": 0,
+     "y": 0.6,
+     "h": 0.47,
+     "z": "mid",
+     "snapped": true,
+     "hang": true,
+     "pose": "brace",
+     "mood": "fear",
+     "look": [
+      0,
+      -1
+     ]
+    }
+   ],
+   "text": [
+    {
+     "t": "EVERY CABLE",
+     "on": "start",
+     "y": 0.1
+    },
+    {
+     "t": "SNAPPED",
+     "on": "start",
+     "y": 0.185
+    }
+   ]
+  },
+  {
+   "at": "1",
+   "set": "rays",
+   "mood": "dusk",
+   "cam": "hold",
+   "wipe": "cut",
+   "actors": [
+    {
+     "what": "lift",
+     "x": 0,
+     "y": 0.5,
+     "h": 0.56,
+     "z": "mid",
+     "snapped": true,
+     "pose": "up",
+     "moods": [
+      "startled",
+      "fear"
+     ],
+     "cue": {
+      "fall": "1",
+      "turn": "1:fall"
+     }
+    }
+   ]
+  },
+  {
+   "at": "2",
+   "set": "rays",
+   "mood": "night",
+   "cam": "push",
+   "wipe": "whipup",
+   "actors": [
+    {
+     "what": "governor",
+     "x": 0,
+     "y": 0.42,
+     "h": 0.47,
+     "z": "mid",
+     "cue": {
+      "fast": "2:timing",
+      "grab": "3:grabs"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "THE GOVERNOR",
+     "on": "2:wheel",
+     "y": 0.12
+    }
+   ]
+  },
+  {
+   "at": "3:steel",
+   "set": "rays",
+   "mood": "storm",
+   "cam": "push",
+   "wipe": "whip",
+   "actors": [
+    {
+     "what": "lift",
+     "x": 0,
+     "y": 0.43,
+     "h": 0.47,
+     "z": "mid",
+     "snapped": true,
+     "jaws": true,
+     "poses": [
+      "brace",
+      "stand"
+     ],
+     "moods": [
+      "fear",
+      "relief"
+     ],
+     "cue": {
+      "fall": "3",
+      "catch": "3:bite",
+      "turn": "3:stop"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "STOP",
+     "on": "3:stop",
+     "y": 0.11
+    }
+   ]
+  },
+  {
+   "at": "4",
+   "set": "rays",
+   "mood": "green",
+   "cam": "pull",
+   "wipe": "iris",
+   "actors": [
+    {
+     "what": "lift",
+     "x": 0,
+     "y": 0.78,
+     "h": 0.52,
+     "z": "mid",
+     "cables": 6,
+     "keep": 1,
+     "gap": 74,
+     "rw": 27,
+     "hang": true,
+     "pose": "stand",
+     "mood": "calm",
+     "look": [
+      0,
+      -1
+     ],
+     "cue": {
+      "snap": [
+       "4:four",
+       "4:four+0.2",
+       "4:eight",
+       "4:eight+0.2",
+       "4:one-0.15"
+      ]
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "4 TO 8 CABLES",
+     "on": "4:four",
+     "out": "4:one-0.3",
+     "y": 0.12
+    },
+    {
+     "t": "1 IS ENOUGH",
+     "on": "4:one",
+     "y": 0.12
+    }
+   ]
+  },
+  {
+   "at": "5",
+   "set": "rays",
+   "mood": "storm",
+   "cam": "push",
+   "wipe": "tear",
+   "actors": [
+    {
+     "what": "tower",
+     "x": 0,
+     "y": 0.93,
+     "h": 0.76,
+     "z": "mid",
+     "cue": {
+      "plane": "5:floors",
+      "hit": "5:hit",
+      "fall": "5:cut"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "75 FLOORS",
+     "on": "5:seventy",
+     "y": 0.08
+    }
+   ]
+  },
+  {
+   "at": "6",
+   "set": "rays",
+   "mood": "dusk",
+   "cam": "hold",
+   "wipe": "whipup",
+   "actors": [
+    {
+     "what": "lift",
+     "x": 0,
+     "y": 0.32,
+     "h": 0.42,
+     "z": "mid",
+     "old": true,
+     "gone": true,
+     "coil": true,
+     "air": true,
+     "wear": "operator",
+     "pose": "brace",
+     "mood": "fear",
+     "cue": {
+      "fall": "6",
+      "land": "6:car+0.25"
+     },
+     "v0": 1000,
+     "vmax": 1000
+    }
+   ]
+  },
+  {
+   "at": "7",
+   "set": "rays",
+   "mood": "night",
+   "cam": "push",
+   "wipe": "cut",
+   "actors": [
+    {
+     "what": "lift",
+     "x": 0,
+     "y": 0.45,
+     "h": 0.56,
+     "z": "mid",
+     "old": true,
+     "gone": true,
+     "coil": true,
+     "landed": true,
+     "wear": "operator",
+     "pose": "sit",
+     "moods": [
+      "strain",
+      "startled"
+     ],
+     "cue": {
+      "pins": [
+       "7:neck",
+       "7:back",
+       "7:pelvis"
+      ],
+      "beam": "7:pelvis+0.5",
+      "turn": "7:pelvis+0.5"
+     },
+     "look": [
+      0,
+      -1
+     ]
+    }
+   ],
+   "text": [
+    {
+     "t": "SHE LIVED",
+     "on": "7:pelvis+0.5",
+     "y": 0.085
+    }
+   ]
+  },
+  {
+   "at": "8",
+   "set": "rays",
+   "mood": "day",
+   "cam": "push",
+   "wipe": "tear",
+   "actors": [
+    {
+     "what": "lift",
+     "x": 0,
+     "y": 0.52,
+     "h": 0.5,
+     "z": "mid",
+     "old": true,
+     "ride": -420,
+     "wear": "operator",
+     "pose": "stand",
+     "mood": "calm",
+     "look": [
+      0,
+      -1
+     ]
+    }
+   ],
+   "text": [
+    {
+     "t": "5 MONTHS LATER",
+     "on": "8:five",
+     "y": 0.11
+    }
+   ]
+  },
+  {
+   "at": "8:would",
+   "loop": true,
+   "wipe": "iris",
+   "text": [
+    {
+     "t": "WOULD YOU?",
+     "on": "8:would",
+     "y": 0.14
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "fx": "ping",
+   "on": "0",
+   "vol": 0.35,
+   "args": {
+    "f": 900
+   }
+  },
+  {
+   "fx": "rumble",
+   "on": "1",
+   "vol": 0.5,
+   "args": {
+    "d": 3
+   }
+  },
+  {
+   "fx": "creak",
+   "on": "3:jaws",
+   "vol": 0.6
+  },
+  {
+   "fx": "ping",
+   "on": "3:bite",
+   "vol": 0.5,
+   "args": {
+    "f": 700
+   }
+  },
+  {
+   "fx": "thud",
+   "on": "3:stop",
+   "vol": 0.7
+  },
+  {
+   "fx": "ping",
+   "on": "2:timing",
+   "vol": 0.2
+  },
+  {
+   "fx": "boom",
+   "on": "5:hit",
+   "vol": 0.7
+  },
+  {
+   "fx": "rumble",
+   "on": "6",
+   "vol": 0.5,
+   "args": {
+    "d": 4
+   }
+  },
+  {
+   "fx": "boom",
+   "on": "6:car+0.25",
+   "vol": 0.8
+  },
+  {
+   "fx": "chime",
+   "on": "7:lived",
+   "vol": 0.25
+  }
+ ]
+}

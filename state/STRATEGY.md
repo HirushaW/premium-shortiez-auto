@@ -1,5 +1,5 @@
 # Strategy (rewritten by the daily brain from state/stats.json)
-Updated 28 Dec 2026 (YouTube numbers from 28 Dec 04:21 UTC; Facebook and Instagram still from 23 Dec 15:08 UTC). Facebook and Instagram give no view counts, only likes: too few to rank finely.
+Updated 29 Dec 2026 (YouTube numbers from 29 Dec 04:58 UTC; Facebook and Instagram still from 23 Dec 15:08 UTC). Facebook and Instagram give no view counts, only likes: too few to rank finely.
 
 ## What the numbers say
 - NEW and strong, all under 4 days old: all the ice melted 1,091 (series, WI), see-through fish 1,071 (series), sailor in 1740 1,055 with 18 likes in 13 h (series, "you" in the past), the Moon is leaving us 1,027 (WI, new look), unicorn horns 940 (series, myth with a real answer), dragon skull 771 in 4 h (series, myth). Then the syrup wave 370, orphan tsunami 240, year without summer 49.
@@ -11,7 +11,9 @@ Updated 28 Dec 2026 (YouTube numbers from 28 Dec 04:21 UTC; Facebook and Instagr
 - Instagram has a signal now (reel analytics, 27 Dec): sailor in 1740 1,838 views and all the ice melted 1,841, against about 120 normally. They are the only two watched past half on average (57% and 52%). Reels of 40 s or more were watched only 9 to 27%.
 - YouTube, 28 days: 43.5% stayed to watch, 56.5% swiped away. Best: sailor 68.6%, orphan tsunami 65.7%, Moon 57.9%.
 - Many YouTube rows show 0 views because the video is still private and waiting for its slot: leave them out of medians.
-- WATCH, 28 Dec: the four newest are far behind. Fell 3 km 58 views in 18 h, Pacific sound 6 in 13 h, rice fire 7 in 9 h, raft 0 in 4 h, while the dragon had 771 in its first 4 h. Four in a row on different topics points at reach, not at one story, but none is 48 h old. Judge on 29 and 30 Dec before changing anything.
+- WATCH, 29 Dec: reach may be coming back. The barber's chair ("you" in the brutal past) got 1,033 views and 15 likes in 10 h. Before it, six in a row since 27 Dec 10:00 UTC stayed at 0 to 82, on many different topics, so that was reach and not the stories: leave them out of comparisons. The tallest wave (29 Dec 00:00) had 3 after 5 h, so it is not settled.
+- Watched on average, YouTube since 24 Dec: orphan tsunami 74%, Moon 73%, sailor 73%, ice melted 70%, syrup wave 70%, unicorn 68%, see-through fish 63%, dragon 54%. The weak ones on views (tsunami, syrup wave) were watched as well as the hits.
+- Niche scan, 29 Dec: small channels break out now with "you in danger, and the obvious move is wrong" (fell through ice 26x, stranded in a safari park 9x, a wolf pack 8x) and one lift-cable Short reached 350,000 views. s149 and s150 are of this kind.
 
 ## Mix
 WI 35 / FS 30 / HU 25 / free 10. Unchanged: one hit per series is not proof. The animated series (s501 to s560) takes all slots 25 Dec to 13 Jan.

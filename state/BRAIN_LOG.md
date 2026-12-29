@@ -36,3 +36,9 @@
 - Comments: one waiting, just "No", so no reply. Designed posts: 32 with a fixed slot, 6 in reserve, none written.
 - YouTube: the four newest Shorts have 0 to 58 views after 4 to 18 h, against 771 in 4 h the day before. Noted in STRATEGY.md, too early for a verdict. No niche scan: vidIQ credits return 29 Dec.
 - Workflows all green; Meta still refuses the key.
+2026-12-29 brain run 8:
+- Wrote 1 Short, on purpose (quality rule; 36 series and 12 new-look Shorts wait): s150 every elevator cable snaps, "you" in danger, 39.6 s. New in cast.js: lift, governor, tower, two outfits, three poses. Full test renders of s150 and s149 fine.
+- Fact notes: accounts differ on which cables piled up in the pit in 1945, so the Short only says "piled cable". No name is used. The caption sources say this is about cable elevators.
+- Comments: 1 reply drafted (what the blue in the barber pole is for), the other was just "No". Designed posts: 30 with a fixed slot, 6 in reserve, none written.
+- STRATEGY.md: YouTube reach may be back (barber 1,033 in 10 h after six Shorts at 0 to 82). Watched-on-average numbers added. Niche scan done with free vidIQ credits (7 left, renewed tonight); 2 ideas in niche.md.
+- Workflows all green; Meta still refuses the key. New look against old look: verdict due 30 Dec.
