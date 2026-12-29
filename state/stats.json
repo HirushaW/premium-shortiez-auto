@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T15:08Z",
+ "at": "2026-12-29T19:12Z",
  "facebook": [
   {
    "id": "1492927868925309",
@@ -567,12 +567,23 @@
  ],
  "youtube": [
   {
+   "id": "r3egCYx1oHk",
+   "short": null,
+   "when": "2026-12-29T17:00:06Z",
+   "caption": "The Woman Who Painted Her Own Skin",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
+  },
+  {
    "id": "P3fpPkO7WKE",
    "short": null,
    "when": "2026-12-29T15:00:34Z",
    "caption": "The Kraken Was Probably Based on a Real Animal #shorts",
-   "views": 0,
-   "likes": 0,
+   "views": 229,
+   "likes": 3,
    "comments": 0,
    "privacyStatus": "public",
    "uploadStatus": "processed"
@@ -629,7 +640,7 @@
    "short": null,
    "when": "2026-12-28T19:06:07Z",
    "caption": "Why Barbers Used to Pull Teeth and Drain Blood #shorts",
-   "views": 1043,
+   "views": 1040,
    "likes": 15,
    "comments": 2,
    "privacyStatus": "public",
@@ -640,7 +651,7 @@
    "short": null,
    "when": "2026-12-28T15:00:26Z",
    "caption": "What If Every Human Vanished Right Now? #shorts",
-   "views": 124,
+   "views": 137,
    "likes": 0,
    "comments": 0,
    "privacyStatus": "public",
@@ -748,18 +759,6 @@
    "uploadStatus": "processed"
   },
   {
-   "id": "r3egCYx1oHk",
-   "short": null,
-   "when": "2026-12-26T19:21:45Z",
-   "caption": "The Woman Who Painted Her Own Skin",
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "privacyStatus": "private",
-   "uploadStatus": "processed",
-   "publishAt": "2026-12-29T17:00:00Z"
-  },
-  {
    "id": "WUxXrbd-_x8",
    "short": null,
    "when": "2026-12-26T15:04:38Z",
@@ -841,7 +840,7 @@
    "short": null,
    "when": "2026-12-24T00:00:28Z",
    "caption": "The Year There Was No Summer #shorts",
-   "views": 49,
+   "views": 50,
    "likes": 0,
    "comments": 0,
    "privacyStatus": "public",
@@ -852,7 +851,7 @@
    "short": null,
    "when": "2026-12-23T00:00:27Z",
    "caption": "The 2,000-Year-Old Computer Found in a Shipwreck #shorts",
-   "views": 1,
+   "views": 2,
    "likes": 1,
    "comments": 0,
    "privacyStatus": "public",
@@ -898,7 +897,7 @@
    "short": null,
    "when": "2026-12-22T00:00:18Z",
    "caption": "The Tomb Nobody Believed Existed #shorts",
-   "views": 1,
+   "views": 2,
    "likes": 1,
    "comments": 0,
    "privacyStatus": "public",
@@ -1050,7 +1049,7 @@
    "short": null,
    "when": "2026-12-18T00:00:09Z",
    "caption": "Napoleon Wasn't Actually Short #shorts",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "privacyStatus": "public",
@@ -1466,10 +1465,10 @@
   }
  ],
  "youtube_channel": {
-  "viewCount": "15139",
-  "subscriberCount": "9",
+  "viewCount": "15257",
+  "subscriberCount": "10",
   "hiddenSubscriberCount": false,
-  "videoCount": "58"
+  "videoCount": "59"
  },
  "facebook_followers": 22,
  "facebook_posts": [
