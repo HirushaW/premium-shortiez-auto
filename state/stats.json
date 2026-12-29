@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T15:09Z",
+ "at": "2026-12-29T00:08Z",
  "facebook": [
   {
    "id": "1492927868925309",
@@ -567,11 +567,33 @@
  ],
  "youtube": [
   {
+   "id": "ElCjWw0wvK8",
+   "short": null,
+   "when": "2026-12-29T00:00:01Z",
+   "caption": "The Wave That Climbed Higher Than the Empire State Building #shorts",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
+  },
+  {
+   "id": "WjxWt9RN6X0",
+   "short": null,
+   "when": "2026-12-28T19:06:07Z",
+   "caption": "Why Barbers Used to Pull Teeth and Drain Blood #shorts",
+   "views": 975,
+   "likes": 15,
+   "comments": 1,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
+  },
+  {
    "id": "gwHuuIQXBlY",
    "short": null,
    "when": "2026-12-28T15:00:26Z",
    "caption": "What If Every Human Vanished Right Now? #shorts",
-   "views": 2,
+   "views": 48,
    "likes": 0,
    "comments": 0,
    "privacyStatus": "public",
@@ -641,7 +663,7 @@
    "short": null,
    "when": "2026-12-27T19:04:47Z",
    "caption": "He Set Fire to the Rice to Save His Village #shorts",
-   "views": 8,
+   "views": 9,
    "likes": 1,
    "comments": 0,
    "privacyStatus": "public",
@@ -663,31 +685,19 @@
    "short": null,
    "when": "2026-12-27T15:00:08Z",
    "caption": "Nobody Can Explain This Sound From the Pacific #shorts",
-   "views": 7,
+   "views": 8,
    "likes": 0,
    "comments": 0,
    "privacyStatus": "public",
    "uploadStatus": "processed"
   },
   {
-   "id": "ElCjWw0wvK8",
-   "short": null,
-   "when": "2026-12-27T12:23:12Z",
-   "caption": "The Wave That Climbed Higher Than the Empire State Building #shorts",
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "privacyStatus": "private",
-   "uploadStatus": "processed",
-   "publishAt": "2026-12-29T00:00:00Z"
-  },
-  {
    "id": "NuRjkz4GVdA",
    "short": null,
    "when": "2026-12-27T10:00:39Z",
    "caption": "She Fell 3 Kilometres From a Plane and Lived #shorts",
-   "views": 59,
-   "likes": 2,
+   "views": 71,
+   "likes": 3,
    "comments": 0,
    "privacyStatus": "public",
    "uploadStatus": "processed"
@@ -697,7 +707,7 @@
    "short": null,
    "when": "2026-12-27T00:00:17Z",
    "caption": "This Dragon Has the Skull of a Real Animal #shorts",
-   "views": 1010,
+   "views": 1012,
    "likes": 6,
    "comments": 0,
    "privacyStatus": "public",
@@ -720,7 +730,7 @@
    "short": null,
    "when": "2026-12-26T15:04:38Z",
    "caption": "You're a Sailor in 1740. Your Old Scars Are Opening #shorts",
-   "views": 1070,
+   "views": 1068,
    "likes": 18,
    "comments": 0,
    "privacyStatus": "public",
@@ -731,7 +741,7 @@
    "short": null,
    "when": "2026-12-26T00:00:12Z",
    "caption": "What If All the Ice on Earth Melted? #shorts",
-   "views": 1094,
+   "views": 1095,
    "likes": 9,
    "comments": 3,
    "privacyStatus": "public",
@@ -742,7 +752,7 @@
    "short": null,
    "when": "2026-12-25T19:00:39Z",
    "caption": "Unicorn Horns Were Real. Just Not From Unicorns #shorts",
-   "views": 1026,
+   "views": 1025,
    "likes": 8,
    "comments": 0,
    "privacyStatus": "public",
@@ -764,7 +774,7 @@
    "short": null,
    "when": "2026-12-25T00:00:19Z",
    "caption": "This Fish Has a See-Through Head #shorts",
-   "views": 1077,
+   "views": 1078,
    "likes": 13,
    "comments": 0,
    "privacyStatus": "public",
@@ -1122,24 +1132,13 @@
    "privacyStatus": "private",
    "uploadStatus": "processed",
    "publishAt": "2027-01-20T00:00:00Z"
-  },
-  {
-   "id": "itMI2EonLH8",
-   "short": null,
-   "when": "2026-12-10T00:00:11Z",
-   "caption": "The King Found Under a Car Park #shorts",
-   "views": 82,
-   "likes": 1,
-   "comments": 0,
-   "privacyStatus": "public",
-   "uploadStatus": "processed"
   }
  ],
  "youtube_channel": {
-  "viewCount": "13969",
+  "viewCount": "14057",
   "subscriberCount": "9",
   "hiddenSubscriberCount": false,
-  "videoCount": "55"
+  "videoCount": "57"
  },
  "facebook_followers": 22,
  "facebook_posts": [
