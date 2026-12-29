@@ -8,6 +8,7 @@ Claymation in Blender Cycles, all in Python. Same clay style as before, better m
 - `plague/` third film (16 shots, London 1665). `london.py` its kit: clothes of the 1660s, hats, a house front with a door, a candle-lit room, dog, cat, rat, horse and cart, shrouds, printed notices.
 - `green/` fourth film: tiny worlds instead of people. `tiny.py` its kit: blocks of ground with grass, trees, rain and clouds; elephant, giraffe, hippo, camel; relief maps and a globe from measured heights (`green/dem.npz`, AWS Terrain Tiles). Lake outlines are real: the land below a given height, not drawn by hand.
 - Stills: `python shots.py stills 1.0,7.4 out%06d.jpg 30 12` (percent of 1080x1920, samples).
+- Do not start a full film in the half hour before 00:00, 04:00, 15:00, 17:00 or 19:00 UTC: the daily jobs need machines then.
 - Whole film: change `clay/film.txt` (percent, samples, pictures a second, film folder, and if only some shots changed their seconds: `80 16 30 dentist 5.4-9.5,31-33`) on a `claude/` branch and push: 16 machines film it and put the pictures in the release `clay-work`. Then `comp.py` adds words and sound.
 
 Film it small first (`36 6 10 dentist`, about 10 minutes): movement, timing and holes in the hair show there, not in single stills. `jump.py` lists sudden changes between pictures.
