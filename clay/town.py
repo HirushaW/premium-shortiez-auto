@@ -22,14 +22,14 @@ def house(par, w=26, seed=0, lit=1, h1=16, h2=14):
                 for j in range(4): beam(par, (a + .9 + (b - a - 1.6) * (j + .3) / 4, y - .35, 0), (a + .9 + (b - a - 1.6) * (j + .3) / 4, y - .35, 11.5), (b - a - 1.6) / 4 * .97, .3, mat('wood', wood_mat), j)
             else: s = 1 if i < n / 2 else -1; beam(par, (a if s > 0 else b, y - .08, z0 + h * .05), (b if s > 0 else a, y - .08, z0 + h * .5), .95, .6, O, R.randint(99), 8)
     y = -2.6; H = h1 + h2; v = np.array([(-w / 2 - 1.5, y - 2, H - 1), (w / 2 + 1.5, y - 2, H - 1), (w / 2 + 1.5, 9, H + 13), (-w / 2 - 1.5, 9, H + 13)], float); obj('roof', v, np.array([[0, 1, 2, 3]]), mat('roof', rooft), parent=par)
-def cobbles(par, x0, x1, y0, y1, seed=0, s=1.05, gap=None):
+def cobbles(par, x0, x1, y0, y1, seed=0, s=1.05, gap=None, dip=.30):
     def cm(): m = Mat('cob', rough=.5, attr=True); m.mul(m.ramp(m.noise(.28, 6, .7), [(.36, (.50, .36, .22)), (.62, (1.15, 1.1, 1.0))]), .9); m.rough(m.ramp(m.noise(.35, 5), [(.42, (.30,) * 3), (.60, (.85,) * 3)])); m.bump(m.noise(3, 7, .7), .5, .05); return m.m
     R = np.random.RandomState(seed); b, f = ico(1, 2); V, F_, C = [], [], []; k = 0
     for j, y in enumerate(np.arange(y0, y1, s * .86)):
         for x in np.arange(x0, x1, s): 
             p = np.array([x + (j % 2) * s / 2 + R.normal(0, .08), y + R.normal(0, .08), 0]); 
             if gap and abs(p[0] - gap[0]) < gap[2] and abs(p[1] - gap[1]) < gap[3]: continue
-            d = -.30 * np.exp(-((p[0]) / 1.5) ** 2); v = b * (s * .53 * R.uniform(.88, 1.08), s * .47 * R.uniform(.88, 1.08), .34 * R.uniform(.8, 1.2)); v = v * (1 + .07 * noise3(v, 3, k % 50))[:, None]; V.append(v + p + (0, 0, d)); F_.append(f + k * len(b)); C.append(np.tile(np.array((.085, .076, .068)) * R.uniform(.55, 1.3), (len(b), 1))); k += 1
+            d = -dip * np.exp(-((p[0]) / 1.5) ** 2); v = b * (s * .53 * R.uniform(.88, 1.08), s * .47 * R.uniform(.88, 1.08), .34 * R.uniform(.8, 1.2)); v = v * (1 + .07 * noise3(v, 3, k % 50))[:, None]; V.append(v + p + (0, 0, d)); F_.append(f + k * len(b)); C.append(np.tile(np.array((.085, .076, .068)) * R.uniform(.55, 1.3), (len(b), 1))); k += 1
     obj('cob', np.concatenate(V), np.concatenate(F_), mat('cob', cm), np.concatenate(C), parent=par); w = x1 - x0; d = y1 - y0; v, f = block((w + 2, d + 2, .4), 1, 20, .01, .05); obj('earth', v + ((x0 + x1) / 2, (y0 + y1) / 2, -.24), f, mat('earth', lambda: Mat('earth', (.018, .013, .009), rough=.6).m), parent=par)
 def sky(par, day):
     w = bpy.context.scene.world.node_tree.nodes['Background'].inputs
