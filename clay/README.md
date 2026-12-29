@@ -5,6 +5,8 @@ Claymation in Blender Cycles, all in Python. Same clay style as before, better m
 - `sdf.py` shapes that melt together; `people.py` heads that act (`MOOD`), hoods, hands with joints, bodies; `man.py` puts a person together; `pit.py`, `town.py` sets and props; `stage.py` materials, light, camera.
 - `gong/` one film: `shots.py` (every shot has `set()` once and `act(u, t)` per picture), `plan.json` (word times the shots are planned on), `timeline.json` (word times of the voice in use; same words, `retime()` fits the shots to it), `voice.json` (script and sounds).
 - `dentist/` second film (15 shots). `film.py` helpers every film shares and the `main()` that films it; `stone.py` Stone Age kit: hair, beards, fur, fire, flint, teeth, bow drill, goats, mud-brick houses. Headings for the words on screen are in `<film>/heads.py`.
+- `plague/` third film (16 shots, London 1665). `london.py` its kit: clothes of the 1660s, hats, a house front with a door, a candle-lit room, dog, cat, rat, horse and cart, shrouds, printed notices.
+- `green/` fourth film: tiny worlds instead of people. `tiny.py` its kit: blocks of ground with grass, trees, rain and clouds; elephant, giraffe, hippo, camel; relief maps and a globe from measured heights (`green/dem.npz`, AWS Terrain Tiles). Lake outlines are real: the land below a given height, not drawn by hand.
 - Stills: `python shots.py stills 1.0,7.4 out%06d.jpg 30 12` (percent of 1080x1920, samples).
 - Whole film: change `clay/film.txt` (percent, samples, pictures a second, film folder, and if only some shots changed their seconds: `80 16 30 dentist 5.4-9.5,31-33`) on a `claude/` branch and push: 16 machines film it and put the pictures in the release `clay-work`. Then `comp.py` adds words and sound.
 
