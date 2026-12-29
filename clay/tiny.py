@@ -62,14 +62,15 @@ def jungle_geo(seed, h=3.6):
     return join(T), leaves(np.concatenate(P_), np.concatenate(D), .19, .052, seed, (.9, .9, .9), (1.6, 1.5, 1.3), .3)
 def jungle(par, seed=1, s=1, col=(.055, .135, .022), h=3.6):
     (a, b), (v, f, c) = geo(('jungle', seed, h), lambda: jungle_geo(seed, h)); g = empty(par); g.scale = (s,) * 3; obj('trunk', a, b, mat('bark', barkm), parent=g); return g, v, f, c * np.array(col)
-def cotton(par, seed=1, s=1, c=(.78, .80, .83)):
+def cotton(par, seed=1, s=1, c=(.78, .80, .83), fuzz=1):
     """A cloud of cotton wool"""
     def go():
         R = np.random.RandomState(seed); f = P.Field([-3.1, -1.7, -1.1], [3.1, 1.7, 1.7], .07); f.add(f.ell((0, 0, 0), (2.0, .95, .55)), .1, (.8, .8, .8))
         for i in range(13): x = R.uniform(-1.9, 1.9); r = R.uniform(.42, .85) * (1.15 - abs(x) / 3.6); f.add(f.ell((x, R.uniform(-.5, .5), R.uniform(0, .55) * (1.2 - abs(x) / 2.4)), (r, r * .95, r * .9)), .16)
         v, q, _ = f.mesh(); v = v + (.09 * noise3(v, 2.6, seed) + .05 * noise3(v, 6, seed))[:, None] * unit(v); return (v, q), pelt(v, q, lambda p: p[:, 2] > -9, 9000, .22, .0055, seed, (0, 0, 0))
     (v, f), (a, b) = geo(('cotton', seed), go); g = empty(par); g.scale = (s,) * 3; k = tuple(round(q, 2) for q in c); M_ = mat('cotton%s' % (k,), lambda: Mat('cotton', k, rough=1).m); 
-    for o in (obj('cloud', v, f, M_, parent=g), obj('fuzz', a, b, M_, parent=g)): pass
+    obj('cloud', v, f, M_, parent=g)
+    if fuzz: obj('fuzz', a, b, M_, parent=g)
     return g
 def rain(par, x0, x1, y0, y1, z0, z1, t, n=420, a=1, seed=5):
     if a <= .01: return

@@ -26,7 +26,7 @@ class B:   # rain, grass, trees
         e = empty(r, (0, 0, -1.3), (0, 0, 30 - 3 * u)); k = ss(.0, .75, u); off = ss(3.4, 4.3, u); wet = ss(.7, 1.8, u) * (1 - .5 * off); gr = lerp(0, 9.5, ss(1.9, 3.4, u)); H = rip(DUNE); P0 = np.array([(-3, 1), (2.5, -2.5), (1.5, 3.4)]); dd = lambda x, y: np.minimum.reduce([np.hypot(x - a, y - b) for a, b in P0]) + .4 * np.sin(x * 1.7) * np.sin(y * 1.9); G = lambda x, y: smooth(.9, -.9, dd(x, y) - gr + 1.2) if gr > 0 else 0 * x
         slab(e, H, lambda x, y, z: mix_(sandc(x, y) * (1 - .42 * wet), GRASS, G(x, y)), S, 2.0); grass(e, H, G, 34000, S - .06, .40, wind=t); trees(e, H, TA, lambda x, y, i: pop(3.5 + i * .075, 4.05 + i * .075, u))
         dk = 1 - .42 * k * (1 - off); cc = tuple(np.array((.78, .80, .83)) * dk); rise = 5.5 * off
-        for i, (x, y, z, sz) in enumerate(((-3.0, 0, 6.6, 1.0), (2.6, 1.2, 7.2, 1.05), (.2, -1.6, 7.7, .95), (-.4, 3.0, 6.4, 1.0))): cotton(empty(r, (x + (1 - k) * (-11 if x < 0 else 11) + (-1 if x < 0 else 1) * rise * 1.6 + .15 * math.sin(t + i), y, z + rise * .15), (0, 0, i * 50)), i % 3 + 1, sz, cc)
+        for i, (x, y, z, sz) in enumerate(((-3.0, 0, 6.6, 1.0), (2.6, 1.2, 7.2, 1.05), (.2, -1.6, 7.7, .95), (-.4, 3.0, 6.4, 1.0))): cotton(empty(r, (x + (1 - k) * (-11 if x < 0 else 11) + (-1 if x < 0 else 1) * rise * 1.6 + .15 * math.sin(t + i), y, z + rise * .15), (0, 0, i * 50)), i % 3 + 1, sz, cc, 0)
         rain(r, -4.6, 4.6, -4.4, 4.4, -.7, 6.4, t, 900, ss(.55, 1.1, u) * (1 - ss(3.0, 3.5, u))); light('AREA', (0, -16, 14), (0, 0, 0), 500 * (1 - off), (.62, .76, 1), 6).parent = r; cam((0, lerp(-33, -31, u / 4.6), 13.2), (0, 0, 1.35), 48, 2.6, (0, -2, .5))
 VAL = lambda x, y: 1.9 * smooth(1.1, 3.4, np.abs(x + .9 * np.sin(y * .55))) + .22 * n2(x, y, .8, 3) + .10 * n2(x, y, 2.4, 5) - .55
 class C:   # dry valleys turn into rivers
@@ -39,9 +39,9 @@ class C:   # dry valleys turn into rivers
         TV = [('p', -3.5, -2.5, 1, 2.4), ('a', 3.3, 2.6, 2, 2.5), ('p', 2.7, -3.2, 3, 2.3), ('a', -4.0, 2.0, 1, 2.4), ('p', 4.2, -.4, 4, 2.0), ('p', -2.9, 4.2, 5, 2.1)]; trees(e, H, TV, lambda x, y, i: pop(1.35 + i * .09, 1.85 + i * .09, u)); cotton(empty(r, (3 - .3 * u, 6, 7.2)), 1, .7); cam((0, lerp(-32, -30, u / 2.3), 15.4), (0, 0, .5), 50, 2.6, (0, -2, .5))
 class D:   # Lake Chad fills up, almost the size of the Caspian Sea
     d = (8.95, 13.75)
-    def set(s, r): studio(r, sun=4.0, at=(-10, 9, 13)); back(r, y=40, z0=-30, z1=30); s.m = empty(r); s.xy = relief(s.m, -19, 53, -36, 38, .165, .55, 1, 'af'); sea(s.m, 11.9, 12.2)
+    def set(s, r): studio(r, sun=4.0, at=(-10, 9, 13)); back(r, y=40, z0=-30, z1=30); s.r = empty(r); sea(s.r, 11.9, 12.2)
     def act(s, r, u, t):
-        k = ss(.75, 2.3, u); lk = s.xy(15.5, 14.3); m = empty(r); lake(m, s.xy, (8, 24, 8, 20), (14.4, 13.0), lerp(277, 325, k), .19)
+        k = ss(.75, 2.3, u); m = empty(r); s.xy = relief(m, -19, 53, -36, 38, .165, lerp(.10, .95, ss(.2, 2.6, u)), 1, 'af'); lk = s.xy(15.5, 14.3); lake(m, s.xy, (8, 24, 8, 20), (14.4, 13.0), lerp(277, 325, k), .19)
         j = ss(2.55, 3.35, u); cz = .20 + 2.2 * (1 - j) ** 2
         if j > 0:   # the Caspian Sea at the same scale: degrees of longitude shrink with the latitude
             cx, cy = lk[0] + 1.95, lk[1] - .05; at = lambda o, p: (cx + (o - 50.7) * .165 * .747 / .97, cy + (p - 41.7) * .165); lake(empty(m, ((1 - j) * 3.0, 0, 0)), None, (45, 56, 36, 48), (51, 40), -27.5, cz, key='casp', at=at, m=mat('casp', lambda: waterm((.42, .16, .035), 6)))
