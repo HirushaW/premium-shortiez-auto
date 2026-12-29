@@ -6,7 +6,7 @@ on:
     branches: ["claude/**"]
     paths: ["clay/film.txt"]
 permissions: { contents: write }
-concurrency: { group: clay-film, cancel-in-progress: true }
+concurrency: { group: 'clay-film-${{ github.sha }}', cancel-in-progress: false }
 jobs:
   film:
     runs-on: ubuntu-latest
@@ -21,5 +21,5 @@ jobs:
         with: { python-version: "3.13", cache: pip, cache-dependency-path: clay/requirements.txt }
       - run: pip install -q -r clay/requirements.txt && sudo apt-get install -yq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libsm6 libxkbcommon0 > /dev/null
       - run: mkdir out && read P S F D T < clay/film.txt && python clay/$D/shots.py film ${{ matrix.part }} 16 out $P $S $F $T | grep -E 'jpg [0-9]+s|Error' 
-      - run: read P S F D T < clay/film.txt && tar cf $D-${{ matrix.part }}.tar -C out . && (gh release view clay-work > /dev/null 2>&1 || gh release create clay-work --prerelease -t "Work files of the clay films" -n "Pictures on their way to a film; safe to delete." || true) && gh release upload clay-work $D-${{ matrix.part }}.tar --clobber
+      - run: read P S F D T < clay/film.txt; N=${T:+fix-}$D-${{ matrix.part }}.tar; tar cf $N -C out . && (gh release view clay-work > /dev/null 2>&1 || gh release create clay-work --prerelease -t "Work files of the clay films" -n "Pictures on their way to a film; safe to delete." || true) && gh release upload clay-work $N --clobber
         env: { GH_TOKEN: "${{ github.token }}" }
