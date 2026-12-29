@@ -6,8 +6,8 @@ YOU = dict(who=dict(nose=1.05, age=.35, chin=1.05), hair=(1.75, .16, .034, 1500)
 BRO = dict(who=dict(nose=.92, nosew=1.05, age=.15, jaw=.92, chin=.92), hair=(1.45, .22, .033, 1500), hcol=(.20, .105, .038), cloth=(.27, .155, .045), hose=(.12, .09, .06), iris=(.13, .20, .11), seed=2)
 MUM = dict(who=dict(nose=.95, jaw=.82, chin=.85, age=1.15), coif=1, hair=None, cloth=(.17, .045, .042), skirt=1, iris=(.10, .17, .20), seed=3)
 SIS = dict(who=dict(nose=.50, nosew=.80, jaw=.55, chin=.55, age=.0, fat=.32), coif=0, hair=(2.1, .07, .032, 1500), hcol=(.13, .062, .024), cloth=(.075, .125, .070), skirt=1, iris=(.12, .16, .08), seed=4)
-DAY = dict(who=dict(nose=1.2, nosew=1.2, jaw=1.15, age=.8), hair=(1.5, .12, .034, 1300), hcol=(.030, .017, .010), brd=(.34, 1700, 5, 1, .018), cloth=(.105, .070, .042), hose=(.055, .045, .038), hat_=dict(c=(.030, .024, .020)), seed=5, iris=(.13, .10, .05))
-NIGHT = dict(who=dict(nose=1.35, nosew=1.0, jaw=.95, age=1.25, chin=1.1), hair=(1.9, .10, .034, 1300), hcol=(.22, .20, .175), brd=(.16, 1500, 6, 1, .016), cloth=(.070, .030, .028), hose=(.05, .045, .045), hat_=dict(c=(.055, .034, .020), tall=1.45, brim=1.85), seed=6, iris=(.12, .20, .24))
+DAY = dict(who=dict(nose=1.2, nosew=1.2, jaw=1.15, age=.8), hair=(1.5, .12, .034, 1300), hcol=(.030, .017, .010), brd=(.34, 2600, 5, 1, .012), cloth=(.105, .070, .042), hose=(.055, .045, .038), hat_=dict(c=(.030, .024, .020)), seed=5, iris=(.13, .10, .05))
+NIGHT = dict(who=dict(nose=1.35, nosew=1.0, jaw=.95, age=1.25, chin=1.1), hair=(1.9, .10, .034, 1300), hcol=(.22, .20, .175), brd=(.18, 2800, 6, 1, .0085), cloth=(.070, .030, .028), hose=(.05, .045, .045), hat_=dict(c=(.055, .034, .020), tall=1.45, brim=1.85), seed=6, iris=(.12, .20, .24))
 OLD = dict(who=dict(nose=1.4, nosew=1.05, jaw=.95, age=2.1, chin=1.25, cheek=.8), coif=1, hair=None, hcol=(.34, .32, .29), cloth=(.055, .052, .062), skirt=1, iris=(.16, .20, .20), seed=7)
 SIT = [((-.75, -2.3, -7.2), (0, -1, .9)), ((.75, -2.3, -7.2), (0, -1, .9))]; STAND = [((-.62, 0, -10.2), (0, -1, 0)), ((.62, 0, -10.2), (0, -1, 0))]
 def world(c, k): w = bpy.context.scene.world.node_tree.nodes['Background'].inputs; w[0].default_value = (*c, 1); w[1].default_value = k
@@ -37,11 +37,9 @@ class B:   # a lump on his neck
     def act(s, r, u, t):
         k = ss(.1, .85, u); j = ss(1.0, 1.5, u); m = empty(r, (0, 0, 7.5), (0, 0, -24)); g = londoner(m, blink(M('dread', F('dread', open=.35), .35 * j), u, (.7, 2.0)), [((-1.6, -.8, -4.4), (-1, .4, -.5)), (V3((.98, -1.55, -2.55), (.86, -1.42, -2.32), k), (1, .3, -.9))], [(REST, aim((0, -.5, -1), (1, 0, 0))), (dict(curl=(.55, .60, .66, .72), thumb=.85), aim((-.42, .42, .80), (-.35, .85, -.35)))], SIT, headkw=dict(rot=(-6 * k, -15 * k, -14 * k), gaze=(12 * k, -8 * k)), **dict(BRO, band=0)); bubo(g); sweat(g, 20)
         candle(empty(r, (-2.6, -3.4, 4.6)), t, 1.3, 300, sh=.4); light('AREA', (2.0, -5.0, 7.6), (.3, 0, 6.8), 60 * flick(t), (1, .62, .34), 1.0).parent = r; cam((.75, lerp(-8.8, -6.0, ss(.5, 1.7, u)), lerp(7.0, 6.7, ss(.5, 1.7, u))), (.12, 0, lerp(7.05, 6.62, ss(.5, 1.7, u))), 47, 1.8, (.25, -.5, 6.4))
-def darkin(r):   # nothing but darkness behind the door
-    D = mat('dark', lambda: Mat('dark', (.008, .006, .005), rough=1).m); v, f = block((9, .3, 16), 1, 4, 0, .01); obj('bk', v + (0, 9, 7), f, D, parent=r); [obj('bk', *((lambda a: (a[0] + (x, 5, 7), a[1]))(block((.3, 9, 16), 1, 4, 0, .01))), D, parent=r) for x in (-4.3, 4.3)]; v, f = block((9, 9, .3), 1, 4, 0, .01); obj('bk', v + (0, 5, 12.6), f, D, parent=r); obj('bk', v + (0, 5, -.05), f, D, parent=r)
 class C:   # they lock the door
     d = (5.65, 7.90)
-    def set(s, r): world((.42, .50, .60), .60); light('SUN', (-12, -16, 20), (0, 0, 4), 2.4, (1, .88, .72), .15).parent = r; s.g = front(r, cross=0, paper=0, lock=0); darkin(r)
+    def set(s, r): world((.42, .50, .60), .60); light('SUN', (-12, -16, 20), (0, 0, 4), 2.4, (1, .88, .72), .15).parent = r; s.g = front(r, cross=0, paper=0, lock=0)
     def act(s, r, u, t):
         if u < .46: m = empty(r, (1.0 + .4 * ss(.05, .3, u), 2.3 + 4.2 * ss(.04, .32, u), 10.3), (3, 0, 6)); londoner(m, F('dread'), [((-1.5, -.8, -4.2), (-1, .4, -.5)), ((1.1, -1.9, -1.9), (1, .3, -.7))], [(REST, aim((0, -.4, -1), (1, 0, 0))), (OPEN, aim((0, -.1, 1), (0, -1, 0)))], STAND, headkw=dict(gaze=(-2, 0)), **YOU)
         s.g.rotation_euler[2] = math.radians(62 * (1 - ss(.06, .46, u)) + 1.2 * math.sin(max(0, u - .46) * 40) * math.exp(-max(0, u - .46) * 14) * (u > .46)); e = empty(s.g, (4.85, -.34, 4.55)); v, f = block((1.5, .12, .34), 8, 10, .04, .012); obj('hasp', v + (4.85, -.08, 4.35), f, ironm2(), parent=s.g)
@@ -51,7 +49,7 @@ class C:   # they lock the door
         k = ss(.3, 1.05, u); cam((lerp(-.6, 1.2, k), lerp(-14.5, -8.4, k), lerp(9.2, 5.4, k)), (lerp(.35, 2.15, k), 0, lerp(8.6, 4.0, k)), 46, 2.8, V3((1, 1.4, 9.8), (2.2, -.6, 3.8), k))
 class D:   # with all of you inside
     d = (7.90, 9.60)
-    def set(s, r): inside(r, 0, 3.0, w=17); world((.10, .15, .26), .30); light('AREA', (6, -1, 12), (0, 0, 8), 330, (.42, .58, 1), 2).parent = r
+    def set(s, r): inside(r, 0, 3.0, w=17); world((.10, .15, .26), .30); light('AREA', (6, -1, 12), (0, 0, 8), 330, (.42, .58, 1), 2).parent = r; light('AREA', (-5, -12, 10), (0, 0, 8), 260, (.46, .62, 1), 3).parent = r
     def act(s, r, u, t):
         k = ss(.05, 1.15, u); w = lerp(3.4, .02, k); sn = light('SUN', (1.5, -30, 15), (0, 0, 7), 5.0, (1, .86, .66), .01); sn.parent = r; B_ = mat('dark', lambda: Mat('dark', (.02, .016, .012)).m)
         for s_ in (-1, 1): v, f = block((30, .3, 40), 1, 4, 0, .01); obj('blk', v + (s_ * (15 + w) + .7, -19, 10), f, B_, parent=r)
@@ -94,17 +92,17 @@ def tally(r, wipe, t):
             x0, z0 = -1.95 + grp * 2.1, 10.3 - row * 1.55
             for i in range(5):
                 a, b = ((x0 + i * .34 + R.normal(0, .02), z0 + .5), (x0 + i * .34 + R.normal(0, .03), z0 - .5)) if i < 4 else ((x0 - .22, z0 - .30), (x0 + 1.26, z0 + .30)); q = np.linspace(0, 1, 40); pts = np.stack([a[0] + (b[0] - a[0]) * q + .015 * np.sin(q * 9 + i), 0 * q - .012, a[1] + (b[1] - a[1]) * q], 1); keep = pts[:, 0] > wipe + .10 * np.sin(pts[:, 2] * 7)
-                if keep.sum() > 9: v, f = tubes(pts[keep][None], (.050 * (1 - .35 * q) * (1 + .22 * np.sin(q * 60 + i)))[keep][None], 8); obj('mark', v * (1, .5, 1), f, mat('coal', charcoal), parent=r)
+                if keep.sum() > 9: v, f = tubes(pts[keep][None], (.046 * (1 - .30 * q) * (1 + .16 * np.sin(q * 23 + i * 2) * np.sin(q * 41 + i)))[keep][None], 8); obj('mark', v * (1, .35, 1), f, mat('coal', charcoal), parent=r)
 def smudgem():
     m = Mat('smudge', (.035, .032, .03), rough=1); r = m.ramp(m.noise(1.3, 6, .75, stretch=(.35, 1, 2.2)), [(.40, (0,) * 3), (.72, (.62,) * 3)]); at = m.n.new('ShaderNodeAttribute'); at.attribute_name = 'Col'; x = m.n.new('ShaderNodeMath'); x.operation = 'MULTIPLY'; m.l.new(r, x.inputs[0]); m.l.new(at.outputs['Color'], x.inputs[1]); m.l.new(x.outputs[0], m.b.inputs['Alpha']); return m.m
 class G:   # the count starts again
     d = (14.90, 18.40)
     def set(s, r): inside(r, 5.2, .28, w=19); world((.10, .15, .25), .32); light('AREA', (-6, -8, 12), (0, 0, 8.6), 620, (.50, .64, 1), 2).parent = r; light('AREA', (5, -7, 6), (0, -1, 8), 620, (1, .62, .34), 1.4).parent = r
     def act(s, r, u, t):
-        k = ss(1.95, 3.0, u); wx = lerp(-2.9, 2.5, k); y = 0 if u > 1.90 else 1; tally(r, wx if k > 0 else -9, t)
+        k = ss(1.95, 3.0, u); wx = lerp(-2.9, 2.5, k); y = 0 if u > 1.90 else 1; r_ = r; r = empty(r, (0, .235, 0)); tally(r, wx if k > 0 else -9, t)
         if k > 0: n = 60; x = np.linspace(-2.5, max(-2.49, wx), n); z = np.linspace(8.0, 10.95, 30); X, Z = np.meshgrid(x, z, indexing='ij'); i = np.arange(n * 30).reshape(n, 30); q = np.clip((X + 2.5) / .6, 0, 1) * np.clip((max(-2.49, wx) - X) / .25 + .3, 0, 1) * np.clip((1.40 - np.abs(Z - 9.5) + .22 * np.sin(X * 3) + .12 * np.sin(X * 7 + 1)) / .55, 0, 1); obj('smudge', np.stack([X, 0 * X - .008, Z], 2).reshape(-1, 3), np.stack([i[:-1, :-1], i[1:, :-1], i[1:, 1:], i[:-1, 1:]], -1).reshape(-1, 4), mat('smudge', smudgem), np.repeat(q.reshape(-1, 1), 3, 1), parent=r)
-        ap = ss(1.5, 1.95, u)
-        if ap > 0: p = np.array((lerp(-6, -2.75, ap) if k == 0 else wx - .1, -.42, 9.5 + .45 * math.sin(k * 11))); h = empty(r, tuple(p + np.array((-.75, -.12, -.35)))); v, f, c = P.hand(curl=(.08, .05, .07, .12), thumb=.15, spread=.10, side=1, h=.014, dirt=.8); e = empty(h); e.rotation_euler = aim((.88, .10, .46), (0, 1, 0)).to_euler(); obj('hand', v, f, mat('skin', skin_mat), c, parent=e); cloth_arm(h, (-.34, -.03, -.18), (-3.6, -1.0, -1.6), .33, .56, YOU['cloth'])
+        r = r_; ap = ss(1.5, 1.95, u)
+        if ap > 0: p = np.array((lerp(-6, -2.75, ap) if k == 0 else wx - .1, -.18, 9.5 + .45 * math.sin(k * 11))); h = empty(r, tuple(p + np.array((-.75, -.12, -.35)))); v, f, c = P.hand(curl=(.08, .05, .07, .12), thumb=.15, spread=.10, side=1, h=.014, dirt=.8); e = empty(h); e.rotation_euler = aim((.88, .10, .46), (0, 1, 0)).to_euler(); obj('hand', v, f, mat('skin', skin_mat), c, parent=e); cloth_arm(h, (-.34, -.03, -.18), (-3.6, -1.0, -1.6), .33, .56, YOU['cloth'])
         c_ = math.exp(-((u - .75) / .10) ** 2) + math.exp(-((u - 1.05) / .10) ** 2); m = empty(r, (.75, -3.4, 7.05 - .10 * c_ + .02 * math.sin(t * 3)), (7 + 7 * c_, 0, -8)); m.scale = (.80,) * 3; g = londoner(m, M(blink(F('tired', brow_in=.13, open=.10, lid_up=.35), u, (.4, 1.7, 2.6)), F('gag', open=.45), min(1, c_)), [((-1.25, -1.5, -3.9), (-1, .4, -.5)), (V3((.75, -1.45, -2.6), (.34, -1.35, -1.55), ss(.3, .6, u) * (1 - ss(1.5, 1.9, u))), (1, .3, -.9))], [(REST, aim((.4, -.5, -.9), (.6, .6, 0))), (dict(curl=(.62, .66, .70, .74), thumb=.75), aim((-.75, .1, .55), (-.2, .95, .1)))], SIT, headkw=dict(rot=(6 + 5 * c_, 5, -4), gaze=(0, -5)), **SIS); sweat(g, 22, 4); bubo(g, (-.40, .0, -1.30), .8)
         cam((-.1, lerp(-13.4, -12.2, u / 3.5), 8.6), (0, 0, 8.25), 45, 2.8, (0, -1.6, 8.6))
 def blanket(r, xe, hand, k):
@@ -152,9 +150,9 @@ class K:   # the city is killing its dogs and cats
     d = (29.45, 32.55)
     def set(s, r): world((.42, .50, .60), .55); s.k = 0; front(r)
     def act(s, r, u, t):
-        light('SUN', (-3.4, -30, 17), (0, 0, 2.5), 3.4, (1, .82, .60), .02).parent = r; k = ss(1.4, 2.5, u); sc = empty(r, (lerp(-15, -3.4, k), -21, 10.6), (0, 0, 180)); w = math.sin(u * 7) * (1 - ss(2.3, 2.6, u)); o = londoner(sc, 'neutral', [((-1.9, -1.4, -2.9), (-1, .4, -.5)), ((1.6, -.8, -4.2), (1, .4, -.5))], [(GRIP, aim((0, -1, .1), (0, 0, -1))), (REST, aim((0, -.3, -1), (-1, 0, 0)))], [((-.6, -1.2 * w, -10.2), (0, -1, 0)), ((.6, 1.2 * w, -10.2), (0, -1, 0))], **DAY); beam(empty(sc, (-1.9, -1.9, -2.7), (0, -28, 0)), (0, 0, -.8), (0, 0, 4.2), .34, m=mat('oak', oak), n=10)
+        light('SUN', (-3.2, -30, 8.2), (0, 0, 2.5), 3.4, (1, .80, .56), .02).parent = r; k = ss(1.4, 2.5, u); sc = empty(r, (lerp(-15, -2.7, k), -21, 8.5), (0, 0, 180)); sc.scale = (.8,) * 3; w = math.sin(u * 7) * (1 - ss(2.3, 2.6, u)); o = londoner(sc, 'neutral', [((-1.9, -1.4, -2.9), (-1, .4, -.5)), ((1.6, -.8, -4.2), (1, .4, -.5))], [(GRIP, aim((0, -1, .1), (0, 0, -1))), (REST, aim((0, -.3, -1), (-1, 0, 0)))], [((-.6, -1.2 * w, -10.2), (0, -1, 0)), ((.6, 1.2 * w, -10.2), (0, -1, 0))], **DAY); beam(empty(sc, (-1.9, -1.9, -2.7), (0, -28, 0)), (0, 0, -.8), (0, 0, 4.2), .34, m=mat('oak', oak), n=10)
         fr = ss(1.7, 2.2, u); dog(empty(r, (-1.35, -4.6, 0), (0, 0, 10)), .2 + .6 * fr, (lerp(16, -14, fr) + 3 * math.sin(t * 2), 8 * math.sin(u * 2.2) * (1 - fr) - 6 * fr)); cat(empty(r, (1.45, -4.3, 0), (0, 0, -16)), (lerp(-12, 10, fr), -4 * fr), .8 * fr)
-        cam((0, lerp(-15.6, -14.2, u / 3.1), 3.4), (0, -4, 2.5), 45, 3.2, (0, -5, 2.4))
+        cam((0, lerp(-17.6, -16.0, u / 3.1), 4.2), (0, -4, 3.35), 43, 3.2, (0, -5, 2.4))
 class L_:   # the very animals that catch the rats
     d = (32.55, 35.05)
     def set(s, r): world((.10, .15, .27), .5); light('AREA', (-9, -11, 14), (0, -3, 0), 1700, (.44, .60, 1), 5).parent = r; light('AREA', (7, -9, 5), (0, -4, 1), 760, (1, .60, .32), 1.4).parent = r; light('AREA', (-5, -13, 7), (0, -5, .5), 520, (.62, .72, 1), 2).parent = r; front(r)
@@ -187,9 +185,9 @@ class N:   # more than seven thousand in one week
         cam((0, lerp(-9, -15, ss(0, 3.75, u)), lerp(7.5, 15.5, ss(0, 3.75, u))), (0, lerp(16, 34, ss(0, 3.75, u)), 0), 34, 6, (0, 18, 1))
 class O:   # one morning they open the door
     d = (42.30, 46.80)
-    def set(s, r): world((.45, .52, .62), .60); light('SUN', (-9, -20, 17), (0, 0, 7), 2.8, (1, .82, .60), .12).parent = r; s.g = front(r, lock=0, runs=1); darkin(r)
+    def set(s, r): world((.45, .52, .62), .60); light('SUN', (-9, -20, 17), (0, 0, 7), 2.8, (1, .82, .60), .12).parent = r; s.g = front(r, lock=0, runs=1)
     def act(s, r, u, t):
-        s.g.rotation_euler[2] = math.radians(74 * ss(1.0, 2.15, u)); k = ss(2.35, 3.3, u); hk = ss(2.15, 2.5, u); m = empty(r, (lerp(1.7, .85, k), lerp(4.2, 1.35, k), 10.25 + .02 * math.sin(t * 2)), (6, 0, lerp(-24, -6, k))); mi = m.rotation_euler.to_matrix().transposed(); lo = lambda p: tuple(mi @ Vector(tuple(np.array(p) - np.array(m.location)))); hd = lo((2.42, -.25 + .5 * (1 - hk), 8.1)); PALE = (.44, .30, .225); sq = ss(3.05, 3.35, u) * (1 - ss(3.7, 4.2, u)); g = londoner(m, blink(M(F('tired', brow_in=.12, lid_up=.45), F('tired', brow_in=.10, squint=.7, lid_up=.12), sq), u, (3.0, 4.05)), [((-1.6, -.6, -4.4), (-1, .4, -.5)), (hd if hk > 0 and k > .25 else (1.3, -1.6, -2.6), (1, .3, -.7))], [(REST, aim((0, -.4, -1), (1, 0, 0))), (dict(curl=(.35, .38, .42, .46), thumb=.3), aim((.25, -.55, .75), (.95, .1, -.2)))], STAND, headkw=dict(rot=(4, -4 * k, 4), gaze=(0, 1)), **dict(YOU, skin=PALE, who=dict(YOU['who'], age=.9, cheek=.8), brd=(.22, 1500, 5, 1, .016)))
+        s.g.rotation_euler[2] = math.radians(74 * ss(1.0, 2.15, u)); k = ss(2.25, 3.2, u); hk = ss(2.7, 3.1, u); m = empty(r, (lerp(5.2, .85, k), lerp(2.6, 1.35, k), 10.25 + .02 * math.sin(t * 2)), (6, 0, lerp(-50, -6, k))); mi = m.rotation_euler.to_matrix().transposed(); lo = lambda p: tuple(mi @ Vector(tuple(np.array(p) - np.array(m.location)))); hd = lo((2.42, -.25 + .5 * (1 - hk), 8.1)); PALE = (.44, .30, .225); sq = ss(3.05, 3.35, u) * (1 - ss(3.7, 4.2, u)); g = londoner(m, blink(M(F('tired', brow_in=.12, lid_up=.45), F('tired', brow_in=.10, squint=.7, lid_up=.12), sq), u, (3.0, 4.05)), [((-1.6, -.6, -4.4), (-1, .4, -.5)), (hd if hk > 0 else (1.3, -1.6, -2.6), (1, .3, -.7))], [(REST, aim((0, -.4, -1), (1, 0, 0))), (dict(curl=(.35, .38, .42, .46), thumb=.3), aim((.25, -.55, .75), (.95, .1, -.2)))], STAND, headkw=dict(rot=(4, -4 * k, 4), gaze=(0, 1)), **dict(YOU, skin=PALE, who=dict(YOU['who'], age=.9, cheek=.8), brd=(.17, 2800, 5, 1, .0085)))
         cam((lerp(-.3, .25, ss(2, 4.4, u)), lerp(-17.5, -9.2, ss(1.6, 4.4, u)), lerp(7.6, 10.1, ss(1.6, 4.4, u))), (lerp(0, .75, ss(1.6, 4.4, u)), 0, lerp(7.4, 9.7, ss(1.6, 4.4, u))), 45, 2.6, V3((0, 0, 7.4), (.8, .5, 10.1), ss(1.6, 3.2, u)))
 SHOTS = [A, B, C, D, E, F1, F2, G, H, I, J, K, L_, M_, N, O]
 if __name__ == '__main__': main(SHOTS, os.path.dirname(os.path.abspath(__file__)))

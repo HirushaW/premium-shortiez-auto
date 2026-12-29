@@ -14,6 +14,7 @@ def hat(par, c=(.030, .024, .020), tall=1.75, brim=1.72, tilt=(-4, 0, 0), feathe
     v, f = lathe([(1.045, .20), (1.075, .22), (1.045, .50), (1.02, .52)], 72); obj('band', v * (1, 1.10, 1), f, mat('ribbon', lambda: Mat('ribbon', (.010, .009, .010), rough=.35).m), parent=g)
     for a, b in (((-.17, .20), (.17, .20)), ((.17, .20), (.17, .52)), ((.17, .52), (-.17, .52)), ((-.17, .52), (-.17, .20))): beam(g, (a[0], -1.17 + .05 * (a[1] - .2), a[1]), (b[0], -1.17 + .05 * (b[1] - .2), b[1]), .05, m=mat('brass', brass), n=5)
     return g
+def darkm(): m = Mat('dark', (.001, .0008, .0006), rough=1); m.b.inputs['Specular IOR Level'].default_value = 0; return m.m
 def brass(): m = Mat('brass', (.62, .42, .14), rough=.32, metal=1); m.mul(m.ramp(m.noise(6, 5, .7), [(.36, (.45, .36, .24)), (.6, (1, 1, 1))])); m.bump(m.noise(18, 4), .3, .006); return m.m
 def gown(par, col, hem=-10.45, seed=0):
     def go():
@@ -33,10 +34,14 @@ def londoner(par, mood, arms, hands, legs=None, who={}, hair=(1.7, .10, .032, 15
     if cuffs:
         for s, (w, hint), (kw, _) in zip((-1, 1), arms, hands):
             if kw is None: continue
-            S = np.array([s * 1.22 * (1 + .35 * fat), .15, -2.25]); w = np.array(w, float); e = P.elbow(S, w, hint); u = unit(w - e); c = w - u * .30; v, f = lathe([(.22, .20), (.29, .21), (.42, .10), (.475, -.30), (.47, -.38), (.42, -.38), (.36, -.05), (.24, .14)], 40); v = np.array(v, float); a = np.arctan2(v[:, 1], v[:, 0]); v[:, :2] *= (1 + .035 * np.sin(a * 9))[:, None]; q = empty(par, tuple(c)); q.rotation_mode = 'QUATERNION'; q.rotation_quaternion = Vector(tuple(u)).to_track_quat('Z', 'X'); obj('cuff', v, f, L, parent=q)
+            S = np.array([s * 1.22 * (1 + .35 * fat), .15, -2.25]); w = np.array(w, float); e = P.elbow(S, w, hint); u = unit(w - e); c = w - u * .30; v, f = lathe([(.24, .24), (.36, .25), (.47, .14), (.555, -.30), (.56, -.38), (.50, -.39), (.38, -.05), (.24, .14)], 40); v = np.array(v, float); a = np.arctan2(v[:, 1], v[:, 0]); v[:, :2] *= (1 + .035 * np.sin(a * 9))[:, None]; q = empty(par, tuple(c)); q.rotation_mode = 'QUATERNION'; q.rotation_quaternion = Vector(tuple(u)).to_track_quat('Z', 'X'); obj('cuff', v, f, L, parent=q)
     if buttons:
-        bm = [o for o in par.children if o.name.startswith('body')][-1].data; tv = np.empty(len(bm.vertices) * 3, np.float32); bm.vertices.foreach_get('co', tv); tv = tv.reshape(-1, 3); tv = tv[np.abs(tv[:, 0]) < .10]; bv, bf = ico(.075, 3)
+        bm = [o for o in par.children if o.name.startswith('body')][-1].data; tv = np.empty(len(bm.vertices) * 3, np.float32); bm.vertices.foreach_get('co', tv); tv = tv.reshape(-1, 3); tv = tv[(np.abs(tv[:, 0]) < .10) & (tv[:, 1] > -1.12)]; bv, bf = ico(.075, 3)
         for z in np.arange(-2.78, -4.25, -.27): q = tv[np.abs(tv[:, 2] - z) < .08]; y = q[:, 1].min() if len(q) else -.7; o = obj('button', bv * (1, .7, 1), bf, mat('brass', brass), parent=par); o.location = (0, y - .02, z)
+    if legs and not skirt:   # leather shoes
+        me = [o for o in par.children if o.name.startswith('body')][-1].data; n = len(me.vertices); v = np.empty(n * 3, np.float32); me.vertices.foreach_get('co', v); v = v.reshape(-1, 3); at = me.color_attributes[0]; c = np.empty(n * 4, np.float32); at.data.foreach_get('color', c); c = c.reshape(-1, 4)
+        for q, _ in legs: w = (v[:, 2] < q[2] + .62 + .05 * np.sin(v[:, 0] * 9)) & (np.linalg.norm(v - np.array(q), axis=1) < 1.6); c[w, :3] = (.032, .020, .013)
+        at.data.foreach_set('color', c.ravel())
     if skirt: gown(par, skirt if isinstance(skirt, tuple) else cloth, seed=seed)
     if hat_ is not None: hat(g, **hat_)
     return g
@@ -62,7 +67,7 @@ def door(par, ang=0, cross=1, paper=1, lock=1, W=5.2, H=11.6, runs=1, ring=1):
     """Hinged at the left post; ang > 0 opens inwards. Planks, straps, nails; the cross is a foot long"""
     g = empty(par, (-W / 2, 0, 0), (0, 0, ang)); n = 5; D = mat('door', lambda: wood_mat('door', (.105, .058, .030), .75, (9, 9, .7)))
     for i in range(n): beam(g, ((i + .5) * W / n, .2, .12), ((i + .5) * W / n, .2, H), W / n * .975, .36, D, i, 16)
-    v = np.array([(.05, .34, .1), (W - .05, .34, .1), (W - .05, .34, H), (.05, .34, H)], float); obj('back', v, np.array([[0, 1, 2, 3]]), mat('dark', lambda: Mat('dark', (.008, .006, .005), rough=.9).m), parent=g)
+    v = np.array([(.05, .34, .1), (W - .05, .34, .1), (W - .05, .34, H), (.05, .34, H)], float); obj('back', v, np.array([[0, 1, 2, 3]]), mat('dark', lambda: darkm()), parent=g)
     for z in (H * .16, H * .86):
         v, f = block((W * .86, .10, .46), 5, 12, .04, .015); obj('strap', v + (W * .43, -.03, z), f, ironm2(), parent=g)
         for i in range(n): v, f = ico(.105, 3); obj('nail', v * (1, .7, 1) + ((i + .5) * W / n - .02, -.10, z), f, ironm2(), parent=g)
@@ -95,6 +100,7 @@ def lattice(par, w, h, lit=0, y=-.12):
             if len(L) > 1: beam(par, (a[0] + s * L[0], -.02, -h / 2 + L[0]), (a[0] + s * L[-1], -.02, -h / 2 + L[-1]), .05, m=I, n=3)
 def front(par, lit=0, ang=0, W=5.2, H=11.6, **kw):
     """House front with the door at x = 0: oak frame, plaster, a window, a step, cobbles"""
+    r = par; D = mat('dark', lambda: darkm()); v, f = block((9, .3, 16), 1, 4, 0, .01); obj('bk', v + (0, 9, 7), f, D, parent=r); [obj('bk', *((lambda a: (a[0] + (x, 5, 7), a[1]))(block((.3, 9, 16), 1, 4, 0, .01))), D, parent=r) for x in (-4.3, 4.3)]; v, f = block((9, 9, .3), 1, 4, 0, .01); obj('bk', v + (0, 5, 12.6), f, D, parent=r); obj('bk', v + (0, 5, -.05), f, D, parent=r)
     O = mat('oak', oak); pm = mat('plaster', lambda: plaster(0))
     for x0, x1, z0, z1, k in ((-16, -W / 2 - .5, 0, 19, 1), (W / 2 + .5, 16, 0, 19, 2), (-W / 2 - .5, W / 2 + .5, H + .6, 19, 3)): v, f = block((x1 - x0, 1.2, z1 - z0), k, 30, .05, .10); obj('pl', v + ((x0 + x1) / 2, .75, (z0 + z1) / 2), f, pm, parent=par)
     for s in (-1, 1): beam(par, (s * (W / 2 + .48), .05, 0), (s * (W / 2 + .48), .05, 19), 1.0, .9, O, 3 + s, 24)
@@ -104,7 +110,7 @@ def front(par, lit=0, ang=0, W=5.2, H=11.6, **kw):
     lattice(empty(par, (-5.85, .10, 9.0)), 3.3, 4.6, lit); 
     for x in (-7.6, -4.1): beam(par, (x, -.02, 6.5), (x, -.02, 11.5), .45, .5, O, 5, 10)
     for z in (6.55, 11.4): beam(par, (-7.9, -.05, z), (-3.8, -.05, z), .45, .6, O, 6, 10)
-    v, f = block((W + 2.6, 2.6, .8), 41, 22, .16, .07); obj('step', v + (0, -1.0, .1), f, mat('stone', stone_mat), np.tile((.17, .155, .135), (len(v), 1)), parent=par); v, f = block((60, 40, .4), 3, 12, .01, .05); obj('earth2', v + (0, -14, -.30), f, mat('earth', lambda: Mat('earth', (.018, .013, .009), rough=.6).m), parent=par); cobbles(par, -15, 15, -16, -1.0, 5, dip=0); return door(par, ang, W=W, H=H, **kw)
+    v, f = block((W + 2.6, 2.6, .8), 41, 22, .16, .07); obj('step', v + (0, -1.0, .1), f, mat('stone', stone_mat), np.tile((.17, .155, .135), (len(v), 1)), parent=par); v, f = block((60, 40, .4), 3, 12, .01, .05); obj('earth2', v + (0, -14, -.30), f, mat('earth', lambda: Mat('earth', (.018, .013, .009), rough=.6).m), parent=par); cobbles(par, -15, 15, -16, -1.0, 5, dip=0, sub=3); return door(par, ang, W=W, H=H, **kw)
 # ---------------------------------------------------------------- the room
 def room(par, w=20, d=16, h=15, shutter=1):
     """Inside: floorboards, plaster between posts, a low ceiling with beams. Back wall at y = 0, open to the front"""
