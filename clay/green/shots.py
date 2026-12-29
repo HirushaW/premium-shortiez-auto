@@ -18,7 +18,7 @@ class A:   # what if the Sahara turned green
     def act(s, r, u, t):
         e = empty(r, (0, 0, -1.3), (0, 0, 33 - 5 * u)); fr = lerp(-7.5, 8.5, ss(.30, 1.75, u)); H = rip(DUNE); wv = lambda x, y: x + .55 * np.sin(y * 1.1) + .30 * np.sin(y * 2.7 + 1); G = lambda x, y: smooth(1.1, -1.1, wv(x, y) - fr); slab(e, H, lambda x, y, z: mix_(sandc(x, y), GRASS, G(x, y)), S, 2.0); grass(e, H, G, 34000, S - .06, .40, wind=t); trees(e, H, TA[:8], lambda x, y, i: pop(0, 2.6, fr - (x + .55 * math.sin(y * 1.1))))
         c = empty(e, (1.9, -1.2, float(H(np.array([1.9]), np.array([-1.2]))[0]) - .02), (0, 0, -62)); c.scale = (.40,) * 3; camel(c, .6)
-        cotton(empty(r, (-3.2 + .3 * u, 5, 6.8)), 1, .75); cotton(empty(r, (3.4 + .2 * u, 7, 7.6)), 2, .62); cam((0, lerp(-32.5, -31, u / 2), 13.6), (0, 0, .75), 50, 2.6, (0, -2, .5))
+        cotton(empty(r, (-3.2 + .3 * u, 5, 5.0)), 1, .75); cotton(empty(r, (3.4 + .2 * u, 7, 5.9)), 2, .62); cam((0, lerp(-32.5, -31, u / 2), 13.6), (0, 0, .75), 50, 2.6, (0, -2, .5))
 class B:   # rain, grass, trees
     d = (2.0, 6.65)
     def set(s, r): studio(r, sun=3.4); back(r); s.r = r
@@ -54,10 +54,10 @@ class E:   # elephants, giraffes, hippos
     def act(s, r, u, t):
         e = empty(r, (0, 0, -1.4), (0, 0, 22 - 2.5 * u)); H = SAV; wet = lambda x, y: np.hypot((x - POND[0]) / 1.75, (y - POND[1]) / 1.45); G = lambda x, y: smooth(.92, 1.15, wet(x, y)); slab(e, H, lambda x, y, z: mix_(np.tile(np.array((.16, .10, .05)), x.shape + (1,)), GRASS, G(x, y)), S, 2.0); grass(e, H, G, 34000, S - .06, .36, wind=t); trees(e, H, s.TS, lambda x, y, i: 1); a = np.linspace(0, 2 * np.pi, 90, endpoint=False); v = np.concatenate([[(*POND, .13)], np.stack([POND[0] + 1.80 * np.cos(a), POND[1] + 1.48 * np.sin(a), 0 * a + .13], 1)]); obj('pond', v, np.stack([0 * a.astype(int), 1 + np.arange(90), 1 + (np.arange(90) + 1) % 90], 1), mat('water', waterm), parent=e)
         hz = lambda x, y: float(H(np.array([x]), np.array([y]))[0])
-        w = min(1, max(0, (u - .05) / 1.55)); w = w * (2 - w) * .55 + w * .45; x, y = lerp(-7.6, -1.6, w), lerp(-1.8, -1.6, w); g = empty(e, (x, y, max(hz(max(x, -S), y), -.2) - .04 + .7 * (1 - ss(-7.4, -4.6, x)) * 0), (0, 0, 78 + 18 * w)); g.scale = (.45,) * 3
-        if x > -5.6 or True: elephant(g, 6.0 * w * (1 if w < 1 else 0) + .6, t * 2.2, t * 3)
+        w = min(1, max(0, (u - .05) / 1.55)); w = w * (2 - w) * .55 + w * .45; x, y = lerp(-3.5, -1.3, w), lerp(-2.2, -1.6, w); g = empty(e, (x, y, max(hz(max(x, -S), y), -.2) - .04 + .7 * (1 - ss(-7.4, -4.6, x)) * 0), (0, 0, 78 + 18 * w)); g.scale = (.45 * max(.02, pop(-.25, .30, u)),) * 3
+        if x > -5.6 or True: elephant(g, 2.6 * w * (1 if w < 1 else 0) + .6, t * 2.2, t * 3)
         w2 = min(1, max(0, (u - 1.15) / 1.3)); w2 = w2 * (2 - w2)
-        if w2 > 0: x, y = lerp(7.4, .9, w2), lerp(2.3, 1.7, w2); g = empty(e, (x, y, hz(min(x, S), y) - .04), (0, 0, -80 - 10 * w2)); g.scale = (.43,) * 3; giraffe(g, 5.2 * w2 + .7)
+        if w2 > 0: x, y = lerp(3.0, .9, w2), lerp(2.0, 1.7, w2); g = empty(e, (x, y, hz(min(x, S), y) - .04), (0, 0, -80 - 10 * w2)); g.scale = (.43 * max(.02, pop(1.15, 1.6, u)),) * 3; giraffe(g, 2.6 * w2 + .7)
         h = ss(2.25, 2.75, u); hp = empty(e, (POND[0] - .15, POND[1] + .1, lerp(-1.55, -.42, h) + .02 * math.sin(t * 3)), (0, 0, -28)); hp.scale = (.42,) * 3
         if h > 0: hippo(hp, 0, ss(2.65, 2.95, u) * (1 - .35 * ss(3.2, 3.5, u)))
         cotton(empty(r, (-3 + .2 * u, 6, 7.4)), 2, .72); cotton(empty(r, (3.6 + .1 * u, 7, 6.6)), 1, .55); cam((0, lerp(-32.5, -30.5, u / 3.5), 12.0), (0, 0, .95), 50, 2.8, (0, -2, .5))
@@ -116,7 +116,7 @@ class H_:   # nine thousand years ago the Sahara really was green
             v, f = block((9.0, 2.2, 5.6), 2, 90, .55, 0); n = v / (np.abs(v).max(0) + 1e-6); p = v.copy(); d = .50 * noise3(p, .45, 1) + .26 * noise3(p, 1.2, 4) + .08 * noise3(p, 3.3, 6); q = np.where(v[:, 1:2] < -.9, .16, 1.0); v = v + np.c_[d * .7, d * .55, d * .5] * q; v[:, 2] += .5 * np.sin(v[:, 0] * .8 + 1) * smooth(-.6, 2.4, v[:, 2]); return v, f
         v, f = rock(); g = np.clip((v[:, 2] + 2.8) / 5.6, 0, 1); st = .10 * np.sin(v[:, 2] * 7 + .8 * np.sin(v[:, 0])); s.rk = obj('rock', v + (0, 3.1, 3.05), f, mat('rockt', lambda: Mat('rockt', rough=.95, attr=True).mul(Mat.ramp.__get__(0) if 0 else None).m if 0 else rockt()), np.array((.50, .265, .125)) * (1 + st)[:, None], parent=s.e)
     def act(s, r, u, t):
-        e = s.e; e.rotation_euler[2] = math.radians(lerp(17, 5, ss(0, 8.2, u))); e = empty(e); gk = ss(2.25, 3.9, u); fr = lerp(-7.5, 8.5, gk); H = lambda x, y: .20 + .10 * np.sin(x * .7) + .06 * np.sin(y * 1.1 + x) + .012 * np.sin(8 * x + 3 * y); wv = lambda x, y: x + .5 * np.sin(y * 1.1); G = lambda x, y: smooth(1, -1, wv(x, y) - fr) if gk > 0 else 0 * x; slab(e, H, lambda x, y, z: mix_(sandc(x, y), GRASS, G(x, y)), S, 2.0); grass(e, H, G, 30000, S - .06, .34, wind=t); trees(e, H, [('a', 4.4, -.4, 2, 2.7), ('p', 4.4, -3.6, 4, 2.0), ('a', -4.4, -3.9, 3, 1.7)], lambda x, y, i: pop(0, 2.2, fr - x))
+        e = s.e; e.rotation_euler[2] = math.radians(lerp(17, 5, ss(0, 8.2, u))); e = empty(e); gk = ss(2.25, 3.9, u); fr = lerp(-7.5, 8.5, gk); H = lambda x, y: .20 + .10 * np.sin(x * .7) + .06 * np.sin(y * 1.1 + x) + .012 * np.sin(8 * x + 3 * y); wv = lambda x, y: x + .5 * np.sin(y * 1.1); G = lambda x, y: smooth(1, -1, wv(x, y) - fr) if gk > 0 else 0 * x; slab(e, H, lambda x, y, z: mix_(sandc(x, y), GRASS, G(x, y)), S, 2.0); grass(e, H, G, 30000, S - .06, .34, wind=t); trees(e, H, [('a', 4.4, -.4, 2, 2.7), ('p', 4.4, -3.6, 4, 2.0), ('a', -4.7, -4.6, 3, 1.4)], lambda x, y, i: pop(0, 2.2, fr - x))
         w = empty(e, (0, 1.93, .05)); old = 1 - ss(2.2, 2.7, u)
         if old > .02:
             for x, kd, z, sc, fc, c in WALL: silh(w, kd, x, z, sc, fc, 1, round(.55 * old, 1), c)
@@ -124,9 +124,9 @@ class H_:   # nine thousand years ago the Sahara really was green
         else:
             for i, (x, kd, z, sc, fc, c) in enumerate(WALL): a = 5.75 + i * .30; silh(w, kd, x, z, sc, fc, ss(a, a + .42, u), .92, c)
             for i in range(3): man_(w, 1.85 + i * .62, .95, .50, ss(7.35 + i * .1, 7.6 + i * .1, u), .92, i < 2)
-        pk = ss(4.5, 5.4, u)
+        pk = min(1, max(0, (u - 3.75) / 1.7)); pk = pk * (1.6 - .6 * pk)
         if pk > 0:   # the painter walks up to the rock, and paints
-            x, y = lerp(-6.4, -3.75, pk), lerp(-1.8, .35, pk); ph = pk * 13; wk = math.sin(ph) * (1 - ss(.9, 1, pk)); pt = ss(5.5, 5.8, u); m = empty(e, (x, y, 2.90), (3, 0, lerp(100, 158, ss(.6, 1, pk)))); m.scale = (.262,) * 3; sw = .45 * math.sin(u * 6.5) * pt; LG = lambda k: ((k * .5, -1.2 * wk * -k, -10.2 + .5 * max(0, math.cos(ph) * k) * (1 - ss(.9, 1, pk))), (0, -1, 0)); caveman(m, 'neutral', [((-1.5, -.7, -4.0), (-1, .5, -.5)), (V3((1.6, -.9, -3.9), (1.15 + sw, -2.75, -.35 + .4 * sw), pt), (1, .4, -.7))], [(REST, aim((0, -.4, -1), (1, 0, 0))), (dict(curl=(.35, .5, .6, .65), thumb=.8), aim((-.1, -1, .35), (-.3, 0, -1)))], [LG(-1), LG(1)], who=dict(nose=.95, nosew=1.3), skin=(.115, .055, .030), iris=(.05, .025, .012), hair=(.75, .22, .030, 2600), hcol=(.010, .008, .007), cloth=(.33, .17, .07), furc=(.27, .15, .07))
+            x, y = lerp(-1.9, -3.75, pk), lerp(-4.3, .35, pk); ph = pk * 13; wk = math.sin(ph) * (1 - ss(.9, 1, pk)); pt = ss(5.5, 5.8, u); m = empty(e, (x, y, 2.90), (3, 0, lerp(202, 158, ss(.7, 1, pk)))); m.scale = (.262 * max(.02, pop(3.75, 4.1, u)),) * 3; sw = .45 * math.sin(u * 6.5) * pt; LG = lambda k: ((k * .5, -1.2 * wk * -k, -10.2 + .5 * max(0, math.cos(ph) * k) * (1 - ss(.9, 1, pk))), (0, -1, 0)); caveman(m, 'neutral', [((-1.5, -.7, -4.0), (-1, .5, -.5)), (V3((1.6, -.9, -3.9), (1.15 + sw, -2.75, -.35 + .4 * sw), pt), (1, .4, -.7))], [(REST, aim((0, -.4, -1), (1, 0, 0))), (dict(curl=(.35, .5, .6, .65), thumb=.8), aim((-.1, -1, .35), (-.3, 0, -1)))], [LG(-1), LG(1)], who=dict(nose=.95, nosew=1.3), skin=(.115, .055, .030), iris=(.05, .025, .012), hair=(.75, .22, .030, 2600), hcol=(.010, .008, .007), cloth=(.33, .17, .07), furc=(.27, .15, .07))
             if pt > 0: woodstick(m, (1.15 + sw, -3.2, -.25 + .4 * sw), (1.05 + sw, -4.6, .25 + .4 * sw), .09, .07, key='stick')
         q = ss(0, 2.0, u); q2 = ss(5.0, 6.6, u); D_ = lerp(lerp(25, 29.5, ss(1.7, 3.2, u)), 21.5, q2); cam((lerp(-.35, -.4, q2), -D_, lerp(4.8, 8.6, ss(1.7, 3.2, u)) - 2.6 * q2), (lerp(-.35, -.2, q2), 0, lerp(lerp(1.7, 1.0, ss(1.7, 3.2, u)), 1.5, q2)), 50, 2.8, (0, 0, 1.2))
 def rockt(): m = Mat('rockt', rough=.95, attr=True); m.mul(m.ramp(m.noise(1.1, 6, .72), [(.32, (.62, .58, .54)), (.66, (1.18, 1.14, 1.08))])); m.bump(m.noise(1.8, 6, .72), .8, .16); m.bump(m.noise(9, 5, .7), .7, .04); m.bump(m.noise(48, 3), .4, .008); return m.m

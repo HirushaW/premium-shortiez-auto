@@ -179,4 +179,4 @@ def fillw(par, H, lv, S, m, w=.02):
         h = H(np.clip(X, -S, S), np.clip(Y, -S, S)); L = lv(X, Y) if callable(lv) else 0 * q + lv; V = np.concatenate([np.stack([X, Y, L], 1), np.stack([X, Y, np.minimum(h, L) - .03], 1)]); i = np.where((h[:-1] < L[:-1]) | (h[1:] < L[1:]))[0]
         if len(i): obj('side', V, np.stack([i, i + 1, i + 161, i + 160], 1), m, parent=par)
 
-def labm(c): m = Mat('lab', c, rough=.6); m.b.inputs['Emission Color'].default_value = (*c, 1); m.b.inputs['Emission Strength'].default_value = .55; return m.m
+def labm(c): m = Mat('lab', c, rough=.6); m.b.inputs['Emission Color'].default_value = (*c, 1); m.b.inputs['Emission Strength'].default_value = 1.5; return m.m
