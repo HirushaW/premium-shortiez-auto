@@ -8,4 +8,4 @@ Generated 2026-12-29. Score: YouTube views; FB/IG likes+3*comments. Flag = 2x pl
   - 1029 (2.8x) 'The Moon Is Leaving Us (Right Now) #shorts'
   - 1026 (2.8x) 'Unicorn Horns Were Real. Just Not From Unicorns #shorts'
 - facebook: median 0.5, 6 posts: too small to tell a winner from chance, no verdict
-- instagram: median 0, 29 posts: too small to tell a winner from chance, no verdict
+- instagram: median 0.0, 28 posts: too small to tell a winner from chance, no verdict
