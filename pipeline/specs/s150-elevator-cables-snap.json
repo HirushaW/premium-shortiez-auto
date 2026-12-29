@@ -1,0 +1,56 @@
+{
+ "id": "s150-elevator-cables-snap",
+ "series": "WI",
+ "format": "9:16",
+ "style": "v2",
+ "stations": [
+  {
+   "say": "Every cable on your elevator just snapped. And you're probably fine.",
+   "pic": "rope",
+   "words": [
+    "EVERY CABLE",
+    "!SNAPPED"
+   ]
+  },
+  {
+   "say": "The floor drops away. You fall, faster and faster.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "But high above, a wheel is timing you.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Too fast, and it grabs a rope. Steel jaws bite the rails. You stop.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "And that's the backup. Of four to eight cables, one can hold the car.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "So how did one woman fall seventy-five floors? A plane hit the Empire State Building, and cut the cables, and that rope too.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Nothing to catch her. Just piled cable, and trapped air under the car.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "It broke her neck, back and pelvis. She lived.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Five months later, she rode an elevator there again. Would you?",
+   "pic": "",
+   "words": []
+  }
+ ]
+}
