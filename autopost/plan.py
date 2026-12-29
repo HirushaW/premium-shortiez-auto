@@ -21,7 +21,7 @@ def swaps(P, start, end):
     to a free time after the series (yt-move, no upload needed), never deleted."""
     Y = P['youtube']; held = {parse(v['when']): i for i, v in Y.items()}
     with open(f'{ROOT}/state/yt_schedule.json') as f: vid = {parse(x['publishAt']): x['videoId'] for x in json.load(f)}
-    late = parse(SLOTS['series_from']) + dt.timedelta(days=27); out = []   # 21 Jan 2027, a week after the last series Short
+    late = parse(SLOTS['series_from']) + dt.timedelta(days=21); out = []   # 15 Jan 2027, right after the last series Short: these need no upload, which leaves uploads for the long stories
     for fid in spec_ids():
         if spec(fid).get('style') != 'series' or fid in Y: continue
         s = series_slot(fid); old = held.get(s)
