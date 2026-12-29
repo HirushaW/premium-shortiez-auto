@@ -18,9 +18,13 @@ def get(path, h, **params):
 def main():
     h = {'Authorization': f'Bearer {yt_access_token()}'}
     uploads = get('channels', h, part='contentDetails', mine='true')['items'][0]['contentDetails']['relatedPlaylists']['uploads']
-    items = get('playlistItems', h, part='contentDetails', playlistId=uploads, maxResults=50)['items']
-    ids = [i['contentDetails']['videoId'] for i in items]
-    videos = get('videos', h, part='snippet,status', id=','.join(ids))['items']
+    ids, page = [], {}      # 50 a page: videos uploaded long ago and still waiting are on the later ones
+    for _ in range(20):
+        r = get('playlistItems', h, part='contentDetails', playlistId=uploads, maxResults=50, **page)
+        ids += [i['contentDetails']['videoId'] for i in r['items']]
+        if not r.get('nextPageToken'): break
+        page = {'pageToken': r['nextPageToken']}
+    videos = [v for k in range(0, len(ids), 50) for v in get('videos', h, part='snippet,status', id=','.join(ids[k:k + 50]))['items']]
     waiting = [{'publishAt': v['status']['publishAt'], 'videoId': v['id'], 'title': v['snippet']['title']}
                for v in videos if v['status'].get('publishAt') and v['status']['privacyStatus'] == 'private']
     waiting.sort(key=lambda v: v['publishAt'])

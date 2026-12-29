@@ -136,5 +136,7 @@
   "book_from": "2026-12-28T12:00Z",
   "note": "the long stories (long/README.md). Their list is schedule.json in the private repo premium-shortiez-long. book_from = before this the long-video thread still books them itself, so nothing is booked twice"
  },
- "vidiq_youtube_uploads_per_day": 3
+ "vidiq_youtube_uploads_per_day": 3,
+ "buffer_youtube": false,
+ "_buffer_youtube": "false = Buffer's free plan refuses new automatic YouTube posts (seen 29 Dec 2026), so vidIQ takes the 19:00 UTC Shorts too. true again if Buffer takes them"
 }

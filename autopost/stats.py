@@ -50,8 +50,13 @@ if E.get('YT_REFRESH_TOKEN'):
         ch = get('https://www.googleapis.com/youtube/v3/channels', headers=h, params={'part': 'contentDetails,statistics', 'mine': 'true'})
         out['youtube_channel'] = ch['items'][0]['statistics']
         up = ch['items'][0]['contentDetails']['relatedPlaylists']['uploads']
-        ids = [i['contentDetails']['videoId'] for i in get('https://www.googleapis.com/youtube/v3/playlistItems', headers=h, params={'part': 'contentDetails', 'playlistId': up, 'maxResults': 50}).get('items', [])]
-        for v in get('https://www.googleapis.com/youtube/v3/videos', headers=h, params={'part': 'snippet,statistics,status', 'id': ','.join(ids)}).get('items', []):
+        ids, page = [], None    # 50 a page: videos uploaded long ago and still waiting for their slot are on the later ones
+        for _ in range(6):
+            j = get('https://www.googleapis.com/youtube/v3/playlistItems', headers=h, params={'part': 'contentDetails', 'playlistId': up, 'maxResults': 50, **({'pageToken': page} if page else {})})
+            ids += [i['contentDetails']['videoId'] for i in j.get('items', [])]; page = j.get('nextPageToken')
+            if not page: break
+        vids = [v for k in range(0, len(ids), 50) for v in get('https://www.googleapis.com/youtube/v3/videos', headers=h, params={'part': 'snippet,statistics,status', 'id': ','.join(ids[k:k + 50])}).get('items', [])]
+        for v in vids:
             s = v['statistics']; out['youtube'].append({'id': v['id'], 'short': short_for('youtube', v['id']), 'when': v['snippet']['publishedAt'], 'caption': v['snippet']['title'], 'views': int(s.get('viewCount', 0)), 'likes': int(s.get('likeCount', 0)), 'comments': int(s.get('commentCount', 0)),
                                    **{k: v['status'][k] for k in ('privacyStatus', 'uploadStatus', 'rejectionReason', 'publishAt') if k in v.get('status', {})}})  # private = still waiting for its slot, leave it out of averages
     except Exception as e: out['youtube_error'] = str(e)

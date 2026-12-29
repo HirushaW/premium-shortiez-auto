@@ -15,7 +15,7 @@ It prints everything to book and to check today, both kinds of video. Do what it
 
 | | YouTube | Facebook | Instagram |
 |---|---|---|---|
-| Shorts | vidIQ; Buffer for the 19:00 UTC slots | `publish` posts them; Buffer while Meta refuses our key | `publish` posts them; vidIQ while Meta refuses our key |
+| Shorts | vidIQ (Buffer for the 19:00 UTC slots only while `buffer_youtube` in `pipeline/ops/slots.json` is true) | `publish` posts them; Buffer while Meta refuses our key | `publish` posts them; vidIQ while Meta refuses our key |
 | Picture posts | not possible | the same | the same; `paused_on` in `slots.json` = skip |
 | Long stories | vidIQ, 17:00 UTC | Buffer, type `post`, 21:30 UTC | vidIQ, 21:30 UTC |
 
@@ -30,6 +30,8 @@ It prints everything to book and to check today, both kinds of video. Do what it
 ## 3. Never forget
 - **Before publishing a vidIQ draft, look at `scheduledFor`.** Without the right time there, the video goes public at once.
 - vidIQ takes 3 YouTube uploads from 08:00 to 08:00 UTC, both kinds together. Not right after 08:00 UTC: on 27 Dec 2026 YouTube answered "rateLimitExceeded" for more than ten minutes, and vidIQ got it through by itself on the sixth try. Never make a second draft while one is still trying. Instagram files up to 104,857,600 bytes. Buffer: files up to 100 MB, 10 waiting per channel, one YouTube Short per day. Its day is not the Sri Lankan one: on 26 Dec 2026 a post at 15:00 UTC went out and the one at 19:00 UTC was refused ("daily posting limit"). So never two Buffer YouTube posts on one UTC day.
+- Since 29 Dec 2026 Buffer's free plan refuses new automatic YouTube posts ("not available on the Free plan right now"). Facebook still works. So vidIQ takes all three YouTube Shorts of a day, and the long stories are uploaded on days when an older Short already holds a slot (`bookOn` in `schedule.json`). Never upgrade. Try one again now and then; if it is taken, set `buffer_youtube` to true.
+- A saved vidIQ draft can lose its time (seen 29 Dec 2026): read `scheduledFor` again right before publishing, and if it is empty set `publishAt` once more.
 - A post can be live although vidIQ or Buffer reports an error (it happened twice on Instagram). Look at the account first, never post again blindly.
 - To move or change a vidIQ booking, send text and media again with it, or the booking is lost. A YouTube video that is already uploaded is moved with `yt-move.yml`. To put a better version in its place (only one Hirusha said yes to): upload the new one first, then `vidiq_social_post_draft_update` on the old post with `replaceScheduled`, `publishAt` null and private. The old video stays, private and without a time. On 29 Dec 2026 vidIQ said "temporarilyUnavailable" once and did it on the second try; never publish that draft, and check `state/yt_schedule.json` after `stats`.
 - Reels given directly to Facebook (`facebook-schedule` in `state/posted.json`) are not booked anywhere else. Add one in Buffer only after its time has passed and it did not appear.

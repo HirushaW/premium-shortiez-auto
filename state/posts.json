@@ -68,5 +68,15 @@
   "facebook": "buffer:6b3254fc2947d604205d13ac",
   "tries": 1,
   "when": "2026-12-29T17:00Z"
+ },
+ "p020-ada-blackjack": {
+  "facebook": "buffer:6b33a62d3dd7e557e41ae1d7",
+  "tries": 1,
+  "when": "2026-12-30T04:00Z"
+ },
+ "p021-pull-the-plug-on-the-ocean": {
+  "facebook": "buffer:6b33a62d08b98c8bb3fcad1d",
+  "tries": 1,
+  "when": "2026-12-30T17:00Z"
  }
 }
