@@ -11,6 +11,8 @@ Claymation in Blender Cycles, all in Python. Same clay style as before, better m
 - Do not start a full film in the half hour before 00:00, 04:00, 15:00, 17:00 or 19:00 UTC: the daily jobs need machines then.
 - Whole film: change `clay/film.txt` (percent, samples, pictures a second, film folder, and if only some shots changed their seconds: `80 16 30 dentist 5.4-9.5,31-33`) on a `claude/` branch and push: 16 machines film it and put the pictures in the release `clay-work`. Then `comp.py` adds words and sound.
 
+Colours: `GRADE=1.35,1.12` before `comp.py` gives more colour and contrast (used for `green`).
+
 Film it small first (`36 6 10 dentist`, about 10 minutes): movement, timing and holes in the hair show there, not in single stills. `jump.py` lists sudden changes between pictures.
 
 Before a film goes out, look at every shot at full size: feet on the ground, wrists joined, teeth, fingers, nothing cut off, no jumps between two pictures, and the picture shows what the voice says.

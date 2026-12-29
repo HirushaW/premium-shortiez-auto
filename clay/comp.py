@@ -1,10 +1,11 @@
 """Pictures + words -> film. comp.py <frames folder> <timeline> <audio> <out.mp4> [fps]"""
 import json, math, os, subprocess, sys
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+from PIL import Image, ImageDraw, ImageEnhance, ImageFont, ImageFilter
 from multiprocessing import Pool
 FD, TLF, AU, OUT = sys.argv[1:5]; FPS = int(sys.argv[5]) if len(sys.argv) > 5 else 30; W, H = 1080, 1920
 TL = json.load(open(TLF)); FT = os.environ.get('FONTS', '/tmp/w/fonts'); BIG = f'{FT}/Rozha.ttf'; CAP = f'{FT}/InterDisplay-Black.otf'
+GR = [float(x) for x in os.environ.get('GRADE', '').split(',') if x]   # colour, contrast: GRADE=1.25,1.10
 def at(l, w, n=0): return [x['t0'] for x in TL['words'] if x['line'] == l and x['w'].lower().strip('.,?!').startswith(w)][n]
 L = [x[0] for x in TL['lines']]
 import importlib.util; _s = importlib.util.spec_from_file_location('heads', os.path.join(os.path.dirname(os.path.abspath(TLF)), 'heads.py')); _m = importlib.util.module_from_spec(_s); _s.loader.exec_module(_m); HEAD = _m.heads(at, L)   # headings live next to the timeline
@@ -30,6 +31,7 @@ VI = Image.fromarray((VG * 255).astype(np.uint8)).resize((W, H), Image.BICUBIC)
 def frame(i, cover=False):
     t = i / FPS; im = Image.open(f'{FD}/f_{i:05d}.jpg').convert('RGB')
     if im.size != (W, H): im = im.resize((W, H), Image.LANCZOS); im = im.filter(ImageFilter.UnsharpMask(1.4, 55, 2))
+    if GR: im = ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(GR[0])).enhance(GR[1])
     im = Image.composite(im, Image.new('RGB', (W, H), (6, 4, 6)), VI)
     for a, b, s1, s2 in HEAD:
         if a <= t < b:
