@@ -148,9 +148,9 @@ class Q:   # about 8,000 years ago
     d = (33.95, 36.25)
     def set(s, r): pr(fold=0, far=900); sun(r, 3.4, (-9, 5, 14)); nmap(r, -23)
     def act(s, r, u, t):
-        k = ss(.5, 2.2, u); lab(r, 'NORWAY', 7.6, 60.2, .85, z=1.4, k=pop(1.0, 1.35, u)); lab(r, 'LAST OF THE LAND', 3.6, 53.1, .62, z=1.4, k=pop(.1, .4, u) * (1 - ss(1.5, 1.9, u))); a = pop(1.55, 1.9, u); q = np.linspace(0, 2 * np.pi, 50)
+        k = ss(.5, 2.2, u); lab(r, 'NORWAY', 7.6, 60.2, .85, z=1.4, k=pop(1.0, 1.35, u)); lab(r, 'LAST OF THE LAND', 3.6, 55.75, .62, z=1.4, k=pop(.1, .4, u) * (1 - ss(.95, 1.25, u))); a = pop(1.55, 1.9, u); q = np.linspace(0, 2 * np.pi, 50)
         if a > .02: lit(lines(r, [np.stack([SX + 2.4 * a * np.cos(q), SY + 1.35 * a * np.sin(q), 0 * q + .5], 1)], .11, glow(RED, 1)))
-        cam((lerp(.4, 1.8, k), lerp(-19, 1.0, k), lerp(25, 28, k)), (lerp(.6, 1.8, k), lerp(-2.4, 11.6, k), 0), 50)
+        cam((lerp(.4, 1.8, k), lerp(-19, .2, k), lerp(25, 28, k)), (lerp(.6, 1.8, k), lerp(-2.4, 10.8, k), 0), 50)
 def slope(x, h): return 7.0 - 19 * smooth(h, h - 46, x)
 class R_:   # a giant slope of seabed slid off Norway
     d = (36.25, 38.95)
