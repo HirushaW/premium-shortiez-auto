@@ -160,6 +160,7 @@ def body(arms, legs=None, shirt=0, h=.045, col=(.11, .12, .075), lean=(0, 0, 0),
     X, Y, Z = f.x, f.y, f.z; a = np.arctan2(X, -Y); r = .045 * np.sin(a * 8 + seed + .8 * np.sin(Z * 1.4)) * np.clip((-4.3 - Z), 0, 1) + .030 * np.sin(Z * 6.5 + 2.2 * np.sin(X * 2.1 + seed)) * np.exp(-((Z + 4.0) / .55) ** 2) + .012 * np.sin(Z * 5 + 3 * np.sin(X * 1.7 + seed) + 2 * Y)
     f.d = (f.d + r).astype(np.float32)
     if skirt: f.cut(f.z + 6.62 + .07 * np.sin(a * 5 + seed) + .04 * np.sin(a * 11), .05); f.cut(C((0, .12, -7.3), (0, .12, -7.9), 1.12 * W, 1.2 * W), .05)   # hem, open below
+    if not skirt and legs: f.tint(np.maximum(f.z + 4.42, np.hypot(f.x, f.y - .1) - 1.05 * W), hose, .03)   # no shirt showing below the waistband
     t = np.linspace(0, 2 * np.pi, 19); f.add(f.path([(1.08 * W * np.sin(q), .12 - 1.03 * W * np.cos(q), -4.45 + .04 * np.sin(q * 2)) for q in t], [.13] * 19), .03, belt)
     for (px, pz, sx, sz, cc) in ((.55, -3.55, .34, .30, (.16, .11, .065)), (-.50, -5.45, .38, .42, (.07, .085, .10))):
         q = np.maximum(np.abs(X - px + .1 * (Z - pz)) - sx, np.abs(Z - pz) - sz); on = (Y < 0); f.d = np.where(on, f.d - .022 * np.clip(-q / .04, 0, 1), f.d).astype(np.float32); t_ = (np.clip(-q / .03, 0, 1) * on)[..., None] if patches else 0; f.c += (np.array(cc, np.float32) - f.c) * t_
