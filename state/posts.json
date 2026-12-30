@@ -78,5 +78,15 @@
   "facebook": "buffer:6b33a62d08b98c8bb3fcad1d",
   "tries": 1,
   "when": "2026-12-30T17:00Z"
+ },
+ "p022-giant-silver-spiral": {
+  "facebook": "buffer:6b34f7a898eccc947cb0e6b2",
+  "tries": 1,
+  "when": "2026-12-31T04:00Z"
+ },
+ "p023-columbus-and-the-mermaids": {
+  "facebook": "buffer:6b34f7a96fcef7f14cf319b3",
+  "tries": 1,
+  "when": "2026-12-31T17:00Z"
  }
 }

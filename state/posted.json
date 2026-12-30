@@ -553,7 +553,7 @@
   "s133-fast-radio-burst": {
    "postId": "397af2c9-769f-4137-b58f-ae98d406248d",
    "src": "seed",
-   "when": "2026-12-31T00:00Z"
+   "when": "2027-01-15T00:00Z"
   },
   "s134-roman-concrete-heals": {
    "postId": "058dd9c2-45ae-4676-a76d-f137d47ab829",
@@ -720,10 +720,24 @@
    "videoId": "QUnoQ3ImSkg",
    "when": "2026-12-30T15:00Z"
   },
+  "s519-giant-silver-spiral": {
+   "postId": "706e2be5-d28f-47ef-a4fe-52122f6d5a91",
+   "src": "vidiq",
+   "up": "2026-12-30",
+   "videoId": "4Zh85OPdDFg",
+   "when": "2026-12-31T00:00Z"
+  },
   "s52-great-wall-space": {
    "postId": "70a308d5-10b9-48a6-8962-65cdce434a1e",
    "src": "seed",
    "when": "2026-12-16T14:30Z"
+  },
+  "s520-lost-mongol-fleet": {
+   "postId": "ec76b303-07a8-4888-80c6-54b88b0dff22",
+   "src": "vidiq",
+   "up": "2026-12-30",
+   "videoId": "TbF7xPIEqGY",
+   "when": "2026-12-31T15:00Z"
   },
   "s524-soldier-who-kept-fighting": {
    "postId": "6b2b8f8bb205fc5c2e3020da",
