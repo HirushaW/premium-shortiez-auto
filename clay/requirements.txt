@@ -5,3 +5,4 @@ scikit-image
 pillow
 opencv-python-headless
 numba
+OpenEXR

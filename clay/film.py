@@ -14,6 +14,8 @@ def plant(p, a, dy=0, dz=0):
 def flick(t): return 1 + .10 * math.sin(t * 11) + .07 * math.sin(t * 23 + 1)
 def oil(p, seed):   # the picture painted over in oil; the same strokes all through a shot, so that only what moves is painted anew
     import cv2; from oil import paint; im = cv2.imread(p)[..., ::-1]; cv2.imwrite(p, paint(im, seed=seed + 1, sc=im.shape[1] / 864)[..., ::-1], [1, 95])
+def neonshot(p):   # the picture as glowing lines (neon.py): needs the shapes behind the picture, not only its colours
+    import neon; s = bpy.context.scene; vl = s.view_layers[0]; vl.use_pass_normal = vl.use_pass_diffuse_color = vl.use_pass_z = vl.use_pass_emit = True; i = s.render.image_settings; i.media_type = 'MULTI_LAYER_IMAGE'; i.file_format = 'OPEN_EXR_MULTILAYER'; i.color_depth = '16'; i.exr_codec = 'ZIPS'; s.render.filepath = q = p + '.exr'; bpy.ops.render.render(write_still=True); neon.file(q, p, **getattr(sys.modules['__main__'], 'NEONKW', {})); os.remove(q); print(p, '0s', flush=True)
 def run(SHOTS, times, name, pct=100, spp=16):
     """times: list of (number for the file name, second in the shot plan)"""
     cur = None
@@ -24,7 +26,7 @@ def run(SHOTS, times, name, pct=100, spp=16):
         for o in dyn: bpy.data.objects.remove(o)
         for b in (bpy.data.meshes, bpy.data.lights, bpy.data.cameras):
             for q in [q for q in b if q.users == 0]: b.remove(q)
-        old = set(bpy.data.objects); r = empty(); sh.act(r, t - sh.d[0], t); dyn = [o for o in bpy.data.objects if o not in old]; render(name % n)
+        old = set(bpy.data.objects); r = empty(); sh.act(r, t - sh.d[0], t); dyn = [o for o in bpy.data.objects if o not in old]; (neonshot if getattr(sys.modules['__main__'], 'NEON', 0) else render)(name % n)
         if getattr(sys.modules['__main__'], 'PAINT', 0) and sys.argv[1] == 'film': oil(name % n, i)
 def retime(here):
     """The shots are planned on plan.json; the voice may be another one: same words, other times"""
