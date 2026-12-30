@@ -28,19 +28,37 @@ def words(im, parts, cy, f, maxw=950):
     for x, t, c in P: d.text((x, cy), t, font=f, fill=c, anchor='lm', stroke_width=2, stroke_fill=(24, 13, 8))
 yy, xx = np.mgrid[0:H // 4, 0:W // 4]; VG = 1 - .30 * np.clip(np.hypot((xx - W / 8) / (W / 8), (yy - H / 8) / (H / 8)) - .55, 0, 1) ** 1.5
 VI = Image.fromarray((VG * 255).astype(np.uint8)).resize((W, H), Image.BICUBIC)
+LABEL = os.environ.get('LABEL')   # words on paper labels, as on a woodblock print
+def plate(im, rows, cy, k=1.):
+    """rows = [([(text, colour)], font)] on one slip of paper with a carved edge"""
+    out = []
+    for parts, f in rows:
+        while sum(f.getlength(t) for t, _ in parts) + f.size * .27 * (len(parts) - 1) > 850: f = font(f.path, f.size - 3)
+        out.append((parts, f))
+    wd = [sum(f.getlength(t) for t, _ in p) + f.size * .27 * (len(p) - 1) for p, f in out]; hs = [f.size * 1.16 for _, f in out]; bw, bh = max(wd) / 2 + 40, sum(hs) / 2 + 20; q = Image.new('RGBA', (W, int(bh * 2 + 30)), 0); d = ImageDraw.Draw(q); m = q.size[1] / 2; X0, X1, Y0, Y1 = W / 2 - bw, W / 2 + bw, m - bh, m + bh
+    d.polygon([(X0 - 3, Y0 + 2), (W / 2, Y0 - 2), (X1 + 2, Y0 + 1), (X1 - 1, Y1 - 2), (W / 2, Y1 + 2), (X0 + 1, Y1)], fill=(240, 228, 197, 255), outline=(24, 25, 38, 255), width=5); d.rectangle((X0 + 11, Y0 + 11, X1 - 11, Y1 - 11), outline=(24, 25, 38, 255), width=2); y = Y0 + 20
+    for (p, f), w, h in zip(out, wd, hs):
+        x = (W - w) / 2
+        for t, c in p: d.text((x, y + h / 2), t, font=f, fill=(*c, 255), anchor='lm'); x += f.getlength(t) + f.size * .27
+        y += h
+    if k < 1: q.putalpha(q.getchannel('A').point(lambda v: int(v * k)))
+    im.paste(q, (0, int(cy - m)), q)
 def frame(i, cover=False):
     t = i / FPS; im = Image.open(f'{FD}/f_{i:05d}.jpg').convert('RGB')
     if im.size != (W, H): im = im.resize((W, H), Image.LANCZOS); im = im.filter(ImageFilter.UnsharpMask(1.4, 55, 2))
     if GR: im = ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(GR[0])).enhance(GR[1])
     if len(GR) > 2: im = im.point([min(255, round(255 * (1 - (1 - (v / 255) ** (1 / GR[2])) * 1)))for v in range(256)] * 3)   # third number: lighter middle tones
-    im = Image.composite(im, Image.new('RGB', (W, H), (6, 4, 6)), VI)
+    if not LABEL: im = Image.composite(im, Image.new('RGB', (W, H), (6, 4, 6)), VI)
     for a, b, s1, s2 in HEAD:
         if a <= t < b:
-            k = min(1, (t - a) / .18) if a > 0 else 1; y = 222 - int(26 * (1 - k) ** 2); words(im, [(s1, (255, 240, 214))], y, font(BIG, 104)); 
+            k = min(1, (t - a) / .18) if a > 0 else 1; y = 222 - int(26 * (1 - k) ** 2)
+            if LABEL: plate(im, [([(s1, (24, 25, 38))], font(BIG, 92))] + ([([(s2, (190, 38, 22))], font(BIG, 92))] if s2 else []), y + (52 if s2 else 0), k); continue
+            words(im, [(s1, (255, 240, 214))], y, font(BIG, 104)); 
             if s2: words(im, [(s2, (255, 196, 66))], y + 128, font(BIG, 104))
     if not cover:
         c = next((q for j, q in enumerate(CH) if t >= q[0]['t0'] - .06 and (j + 1 == len(CH) or t < CH[j + 1][0]['t0'] - .06)), None)
-        if c and t < c[-1]['t1'] + .5: words(im, [(w['w'], (190, 178, 165) if t < w['t0'] - .03 else (255, 205, 84) if t < w['t1'] + .06 else (255, 255, 255)) for w in c], 1500, font(CAP, 66))
+        if LABEL and c and t < c[-1]['t1'] + .5: plate(im, [([(w['w'], (172, 160, 136) if t < w['t0'] - .03 else (198, 40, 22) if t < w['t1'] + .06 else (24, 25, 38)) for w in c], font(CAP, 60))], 1500)
+        elif c and t < c[-1]['t1'] + .5: words(im, [(w['w'], (190, 178, 165) if t < w['t0'] - .03 else (255, 205, 84) if t < w['t1'] + .06 else (255, 255, 255)) for w in c], 1500, font(CAP, 66))
     return im
 def raw(i): return frame(i).tobytes()
 if __name__ == '__main__':
