@@ -32,6 +32,7 @@ def frame(i, cover=False):
     t = i / FPS; im = Image.open(f'{FD}/f_{i:05d}.jpg').convert('RGB')
     if im.size != (W, H): im = im.resize((W, H), Image.LANCZOS); im = im.filter(ImageFilter.UnsharpMask(1.4, 55, 2))
     if GR: im = ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(GR[0])).enhance(GR[1])
+    if len(GR) > 2: im = im.point([min(255, round(255 * (1 - (1 - (v / 255) ** (1 / GR[2])) * 1)))for v in range(256)] * 3)   # third number: lighter middle tones
     im = Image.composite(im, Image.new('RGB', (W, H), (6, 4, 6)), VI)
     for a, b, s1, s2 in HEAD:
         if a <= t < b:

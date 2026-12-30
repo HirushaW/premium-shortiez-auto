@@ -158,15 +158,17 @@ def plesioskel(par, grow_=1, k=1):
 def ichthyo(par, t=0, key='ich', c0=(.045, .070, .095), c1=(.46, .43, .36), open_=.10):
     """The living animal: snout towards -x, 13 long, swims with its tail like a fish"""
     def go():
-        f = P.Field([-6.6, -2.4, -2.9], [7.6, 2.4, 2.9], .07); f.add(f.path([(-3.2, 0, .1), (-1.4, 0, .1), (1.0, 0, .05), (3.4, 0, 0), (5.2, 0, -.1)], [.92, 1.28, 1.22, .70, .30]), .5, c0); f.add(f.path([(-3.0, 0, .05), (-4.4, 0, -.05), (-6.2, 0, -.18)], [.66, .28, .10]), .35, c0); f.add(f.path([(-2.7, 0, -.45), (-4.3, 0, -.42 - open_), (-6.0, 0, -.48 - open_ * 2.4)], [.42, .20, .07]), .10, c1)
+        f = P.Field([-6.6, -2.7, -2.9], [7.6, 2.7, 2.9], .055); f.add(f.path([(-3.2, 0, .1), (-1.4, 0, .1), (1.0, 0, .05), (3.4, 0, 0), (5.2, 0, -.1)], [.92, 1.28, 1.22, .70, .30]), .5, c0); f.add(f.path([(-3.0, 0, .05), (-4.4, 0, -.05), (-6.2, 0, -.18)], [.66, .28, .10]), .35, c0); f.add(f.path([(-2.7, 0, -.45), (-4.3, 0, -.42 - open_), (-6.0, 0, -.48 - open_ * 2.4)], [.42, .20, .07]), .10, c1)
         w = f.path([(-.4, 0, 1.1), (.35, 0, 2.0), (.95, 0, 2.35)], [.55, .32, .10]); f.add(np.maximum(w, np.abs(f.y) - .13).astype(np.float32), .16, c0)
         for z, x1 in ((2.5, 7.0), (-2.6, 7.2)): w = f.path([(5.0, 0, -.1), (6.1, 0, z * .55), (x1, 0, z)], [.42, .40, .10]); f.add(np.maximum(w, np.abs(f.y) - .12).astype(np.float32), .14, c0)
+        f.tint(np.maximum(f.z + .35 + .12 * np.sin(f.x * 2.1), -9).astype(np.float32), c1, .35)
         for s in (-1, 1): 
-            for x, L, W in ((-1.7, 2.0, .42), (2.6, 1.05, .25)): w = f.path([(x, s * .72, -.72), (x + .65 * L, s * (.72 + .52 * L), -.72 - .50 * L), (x + 1.05 * L, s * (.72 + .72 * L), -.72 - .72 * L)], [W * .8, W, W * .25]); f.add(w, .12, c0)
-            f.cut(f.ell((-3.0, s * .72, .28), (.42, .2, .40)), .06, (.012, .012, .014))
-        f.tint(np.maximum(f.z + .35 + .12 * np.sin(f.x * 2.1), -9).astype(np.float32), c1, .35); f.cut(f.path([(-6.1, 0, -.33 - open_), (-4.2, 0, -.24), (-2.6, 0, -.30)], [.05, .04, .02]), .05, (.10, .03, .03)); return f.mesh()
-    v, q, c = geo((key, open_), go); k = np.clip((v[:, 0] + 1.5) / 8, 0, 1) ** 1.6; dy = 1.15 * k * np.sin(t * 4.2 - v[:, 0] * .55) - .10 * np.clip(-v[:, 0] - 2, 0, 5) * np.sin(t * 4.2 + .8) * .5; v = v + np.stack([0 * dy, dy, 0 * dy], 1); obj(key, v, q, attrm('hidei', .35, (3, .25, .03), (16, .2, .01), .5), c, parent=par); b, f = ico(.36, 4)
-    for s in (-1, 1): ec = np.where((np.abs(b[:, 1] * s + 0) > .325)[:, None], (.004, .004, .005), (.62, .42, .10)); obj('eye', b + (-3.0, s * .60, .26), f, attrm('wet', .08, (3, 0, 0), (9, 0, 0), 1, var=1), ec, parent=par)
+            for x, L, W in ((-1.7, 2.1, .56), (2.6, 1.15, .34)):
+                d_ = np.array((.80, s * .62, -.60)); d_ /= np.linalg.norm(d_); ch = np.array((1., 0, 0)) - d_ * d_[0]; nn = np.cross(d_, ch); nn /= np.linalg.norm(nn); p0 = np.array((x, s * .72, -.62)); w = f.path([tuple(p0 + d_ * L * q + (.16 * L * q * q, 0, 0)) for q in (0, .35, .7, 1.05, 1.35)], [W * .75, W, W * .92, W * .62, W * .16]); f.add(np.maximum(w, np.abs((f.x - p0[0]) * nn[0] + (f.y - p0[1]) * nn[1] + (f.z - p0[2]) * nn[2]) - .13).astype(np.float32), .16, c0)
+            f.add(f.ell((-3.0, s * .74, .30), (.50, .20, .46)), .14, tuple(np.array(c0) * .8))
+        f.cut(f.path([(-6.1, 0, -.33 - open_), (-4.2, 0, -.24), (-2.6, 0, -.30)], [.05, .04, .02]), .05, (.10, .03, .03)); return f.mesh()
+    v, q, c = geo((key, open_), go); k = np.clip((v[:, 0] + 1.5) / 8, 0, 1) ** 1.6; dy = 1.15 * k * np.sin(t * 4.2 - v[:, 0] * .55) - .10 * np.clip(-v[:, 0] - 2, 0, 5) * np.sin(t * 4.2 + .8) * .5; v = v + np.stack([0 * dy, dy, 0 * dy], 1); obj(key, v, q, attrm('hidei', .35, (3, .25, .03), (16, .2, .01), .5), c, parent=par); b, f = ico(.36, 5); b = b / np.linalg.norm(b, axis=1)[:, None]
+    for s in (-1, 1): an = np.degrees(np.arccos(np.clip(b[:, 1] * s * .97 - b[:, 0] * .22, -1, 1))); ec = np.where((an < 25)[:, None], (.003, .003, .004), np.where((an < 58)[:, None], np.array((.34, .19, .045)) * (.6 + .5 * np.abs(np.sin(np.arctan2(b[:, 2], b[:, 0]) * 14)))[:, None], (.05, .05, .055))); obj('eye', b * .36 + (-3.02, s * .70, .30), f, attrm('wet', .08, (3, 0, 0), (9, 0, 0), 1, var=1), ec, parent=par)
 def ammonite(par, R_=1.0, c=(.42, .30, .17), turns=3.6, seed=0):
     """A coiled shell with ribs, flat in the xz plane"""
     def go():
