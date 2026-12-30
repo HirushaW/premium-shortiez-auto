@@ -149,7 +149,7 @@ def body(arms, legs=None, shirt=0, h=.045, col=(.11, .12, .075), lean=(0, 0, 0),
     P += [elbow(np.array([s * 1.22 * (1 + .35 * fat), .15, -2.25]), a[0], a[1]) for s, a in zip((-1, 1), arms)]
     for q in P: lo = np.minimum(lo, q - .8); hi = np.maximum(hi, q + .8)
     if legs:
-        for a in legs: lo = np.minimum(lo, np.array(a[0]) - .8); hi = np.maximum(hi, np.array(a[0]) + .8); kn = elbow(np.array([0, .12, -5.0]), a[0], a[1], 2.75, 2.65); lo = np.minimum(lo, kn - 1.3); hi = np.maximum(hi, kn + 1.3)
+        for a in legs: lo = np.minimum(lo, np.array(a[0]) - (.8, 1.2, .8)); hi = np.maximum(hi, np.array(a[0]) + .8); kn = elbow(np.array([0, .12, -5.0]), a[0], a[1], 2.75, 2.65); lo = np.minimum(lo, kn - 1.3); hi = np.maximum(hi, kn + 1.3)
     lo = np.minimum(lo, [-2.6, -1.6, -7]); hi = np.maximum(hi, [2.6, 1.6, -1.2])
     f = Field(lo, hi, h); E, C = f.ell, f.cap; W = 1 + .35 * fat; f.has = False
     f.add(E((0, .15, -2.75), (1.28 * W, .82 * W, 1.05)), .1, col); f.add(E((0, .10, -3.9), (1.05 * W, .74 * W + .3 * fat, 1.1)), .4)
