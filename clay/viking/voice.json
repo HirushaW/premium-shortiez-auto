@@ -1,0 +1,18 @@
+{"id":"viking2","series":"WF","tail":0.6,"captions":{},"lines":[
+{"say":"You wake up in a Viking winter. And a cow, is looking at you.","gap":0.4},
+{"say":"There are no windows. No chimney. Just a fire on the floor, and a hole in the roof.","gap":0.35},
+{"say":"So the smoke stays in, with you. Scientists lit fires in rebuilt Viking houses. The air was far worse, than today's safe limit.","gap":0.4},
+{"say":"At the other end of the house, live the cows. They keep warm. You keep the smell.","gap":0.4},
+{"say":"Before winter, you counted the hay. Not enough for every cow? Then the weakest one, became dinner.","gap":0.4},
+{"say":"Now your head itches. Lice. That's why you never lose your comb.","gap":0.4},
+{"say":"And your stomach hurts. Worms. Their eggs were found, in a Viking toilet.","gap":0.4},
+{"say":"But hold on. Tomorrow is Saturday. In Old Norse, that meant washing day. Hot water. Clean hair. One good day. And then... back to the cow.","gap":0.4}],
+"drops":[{"on":"0:cow"},{"on":"7:saturday"}],
+"sfx":[{"fx":"wind","on":"0","vol":0.45,"dt":0,"args":{"d":3}},{"fx":"thud","on":"0:cow","vol":0.4,"dt":0,"args":{}},
+{"fx":"thud","on":"1:windows","vol":0.35,"dt":0,"args":{}},{"fx":"thud","on":"1:chimney","vol":0.35,"dt":0,"args":{}},{"fx":"ticks","on":"1:fire","vol":0.35,"dt":0,"args":{"d":1.4,"n":18}},{"fx":"wind","on":"1:hole","vol":0.4,"dt":0,"args":{"d":2}},
+{"fx":"whoosh","on":"2:smoke","vol":0.35,"dt":0,"args":{"d":1.2}},{"fx":"ping","on":"2:limit","vol":0.28,"dt":-0.3,"args":{}},{"fx":"boom","on":"2:worse","vol":0.35,"dt":0,"args":{}},
+{"fx":"creak","on":"3:other","vol":0.35,"dt":0,"args":{}},{"fx":"gloop","on":"3:smell","vol":0.4,"dt":0,"args":{}},
+{"fx":"ticks","on":"4:counted","vol":0.35,"dt":0,"args":{"d":0.9,"n":7}},{"fx":"thud","on":"4:dinner","vol":0.45,"dt":0,"args":{}},
+{"fx":"ticks","on":"5:itches","vol":0.4,"dt":0,"args":{"d":0.7,"n":14}},{"fx":"gloop","on":"5:lice","vol":0.35,"dt":0,"args":{}},{"fx":"creak","on":"5:comb","vol":0.3,"dt":-0.2,"args":{}},
+{"fx":"rumble","on":"6:stomach","vol":0.35,"dt":0,"args":{"d":1.2,"rise":0.2}},{"fx":"gloop","on":"6:worms","vol":0.45,"dt":0,"args":{}},{"fx":"boom","on":"6:toilet","vol":0.3,"dt":0,"args":{}},
+{"fx":"chime","on":"7:saturday","vol":0.24,"dt":0,"args":{"f":659}},{"fx":"slosh","on":"7:hot","vol":0.45,"dt":0,"args":{"d":1.6}},{"fx":"chime","on":"7:good","vol":0.22,"dt":0,"args":{"f":784}},{"fx":"thud","on":"7:cow","vol":0.45,"dt":0,"args":{}}]}
