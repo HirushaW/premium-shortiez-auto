@@ -53,16 +53,16 @@ class C:   # just a fire on the floor, and a hole in the roof
     d = (6.38, 9.1)
     def set(s, r): home(r, cows=0); lamps(r, 1.5, .8)
     def act(s, r, u, t):
-        hearth(empty(r, (0, 6, .05)), t, k=1.15, e=2100); plume(empty(r, (0, 6, 1.6)), t, 19, .85, 28, s1=2.6); flakes(r, t, 150, 1.6, (3.2, 8.4), (3, 24), .055, 2.6); haze(r, t, 11, 15, 10, a=.6)
+        hearth(empty(r, (0, 6, .05)), t, k=1.15, e=2100); plume(empty(r, (0, 6, 1.6)), t, 19, .85, 28, s1=2.6); flakes(r, t, 60, 1.5, (3.4, 8.2), (13.5, 24), .05, 2.6); haze(r, t, 11, 15, 10, a=.6)
         z = ss(.85, 1.95, u); cam((lerp(-2.6, -.5, z), lerp(-6.5, 1.0, z), lerp(4.6, 3.0, z)), (0, lerp(6, 5.9, z), lerp(2.3, 17.5, z)), lerp(38, 30, z), 5, (0, 6, lerp(2, 16, z)))
 class D:   # so the smoke stays in, with you
     d = (9.1, 11.2)
-    def set(s, r): home(r, cows=0); lamps(r, .7, 1.0, .5)
+    def set(s, r): home(r, cows=0); lamps(r, .7, 2.0, .7)
     def act(s, r, u, t):
         co = max(0, math.sin((u - .9) * 11)) * (u > .9) * (1 - ss(1.85, 2.05, u)); k = ss(.7, .95, u); m = empty(r, (0, 1.0, 10.45 - .10 * co), (3 + 8 * co, 0, 4)); wv = math.sin(u * 9)
-        you(m, M(F('tired', lid_up=.45, squint=.5, open=.05), F('effort', open=.30 + .25 * co, squint=.75, lid_up=.25, brow_in=.02), k), u, arms=[((-1.0 + .7 * wv, -1.85, -1.45), (-1, .3, -.8)), ((.30, -1.62, -2.2), (1, .2, -.8))], hands=[(OPEN, aim((-.15 + .45 * wv, -.15, 1), (0, -1, .1))), (FIST, aim((-.5, .1, .8), (0, 1, 0)))], rot=(6 + 6 * co, 0, 0), gaze=(0, -6))
+        you(m, M(F('tired', lid_up=.45, squint=.5, open=.05), F('effort', open=.30 + .25 * co, squint=.75, lid_up=.25, brow_in=.02), k), u, arms=[((-2.35 + .45 * wv, -1.7, -.9), (-1, .3, -.8)), ((.42, -1.72, -1.95), (1, .2, -.8))], hands=[(OPEN, aim((-.15 + .45 * wv, -.15, 1), (0, -1, .1))), (FIST, aim((-.5, .1, .8), (0, 1, 0)))], rot=(6 + 6 * co, 0, 0), gaze=(0, -6))
         hearth(empty(r, (2.9, 4.4, .05)), t); R = np.random.RandomState(5)
-        for i in range(34): q = R.rand(5); x = ((q[0] * 13 + t * (.5 + .5 * q[4])) % 13) - 6.5; puff(r, (x, -4.5 + 9 * q[1], 6.2 + 7 * q[2] + .3 * math.sin(t + i)), 1.4 + 1.5 * q[3], (.16 + .14 * ss(0, 1, u)) * min(1, (6.5 - abs(x)) / 1.5), i, t)
+        for i in range(34): q = R.rand(5); x = ((q[0] * 13 + t * (.5 + .5 * q[4])) % 13) - 6.5; puff(r, (x, -4.5 + 9 * q[1], 6.2 + 7 * q[2] + .3 * math.sin(t + i)), 1.4 + 1.5 * q[3], (.15 + .10 * ss(0, 1, u)) * (.35 + .65 * min(1, abs(x) / 3.2) if q[1] < .55 else 1) * min(1, (6.5 - abs(x)) / 1.5), i, t)
         cam((lerp(.5, 0, u / 2), lerp(-13.4, -12.2, u / 2), 10.1), (0, 0, 9.3), 44, 3.4, (0, 0, 10))
 GRN, RD = (.10, .62, .22), (1, .10, .04)
 def meter(par, u, rise=0, big=0):
@@ -95,7 +95,7 @@ class G:   # at the other end of the house live the cows
     def set(s, r): home(r); lamps(r, 1, .9)
     def act(s, r, u, t):
         hearth(empty(r, (0, 6, .05)), t); plume(empty(r, (0, 6, 1.4)), t, 15, .8, 22); haze(r, t, 12, 15, 9, y=(2, 13), a=.7); herd(r, t, up=(.75, .9, .7), bl=(19.6,)); z = ss(.1, 1.9, u); light('AREA', (0, 17, 12), (0, 27, 7), 900, (1, .80, .58), 3).parent = r
-        cam((lerp(3.4, .6, z), lerp(-9, 11.5, z), lerp(6.4, 8.2, z)), (lerp(0, .3, z), 26, lerp(6.6, 6.9, z)), lerp(30, 36, z), 5, (0, lerp(12, 25, z), 7))
+        cam((lerp(3.4, .6, z), lerp(-9, 11.5, z), lerp(6.4, 8.2, z)), (lerp(0, .3, z), 26, lerp(6.6, 6.9, z)), lerp(30, 32, z), 5, (0, lerp(12, 25, z), 7))
 class H_:   # they keep warm, you keep the smell
     d = (20.42, 22.62)
     def set(s, r):
@@ -119,10 +119,10 @@ class J_:   # then the weakest one became dinner
     d = (26.36, 28.58)
     def set(s, r): home(r); lamps(r, .8, 1.2); light('AREA', (-4, -1, 9), (0, 6, 4.5), 420, (1, .78, .5), 1.6).parent = r
     def act(s, r, u, t):
-        hearth(empty(r, (0, 6, .05)), t, k=.95, e=1700); c = cauldron(empty(r, (0, 6, 3.4)), t, 1.35, 1, 11); steam(empty(r, (0, 6, 5.3)), t, 18, 1.6, 6, 1.0, (.4, 1.6)); haze(r, t, 12, 15, 9, y=(6, 26)); herd(r, t, 3, (.75, .0, .75), bl=(27.5,)) if 0 else None
+        hearth(empty(r, (0, 6, .05)), t, k=.95, e=1700); c = cauldron(empty(r, (0, 6, 2.5)), t, 1.35, 1, 11); steam(empty(r, (0, 6, 4.4)), t, 18, 1.6, 6, 1.0, (.4, 1.6)); haze(r, t, 12, 15, 9, y=(6, 26)); herd(r, t, 3, (.75, .0, .75), bl=(27.5,)) if 0 else None
         for i, (x, cc, kk) in enumerate(((-3.3, (.235, .092, .034), 'vc'), (3.3, (.42, .27, .13), 'vy'))): vcow(sc_(r, (x, 24.4, .04 * math.sin(t * 2 + i)), 1.45, (0, 0, -x * 4)), t, col=cc, dark=tuple(np.array(cc) * .36), key=kk, up=.7, blink_=max(0, 1 - abs(u - 1.35 - .3 * i) / .13))
-        light('AREA', (0, 12, 12), (0, 21, 7), 1100, (1, .80, .58), 3).parent = r; a = u * 3.2; sp = empty(r, (.55 * math.cos(a), 6 + .55 * math.sin(a), 5.0), (18 * math.sin(a) - 8, 14 + 10 * math.cos(a), 0)); beam(sp, (0, 0, -.3), (0, 0, 4.6), .20, m=mat('ladle', lambda: wood_mat('ladle', (.34, .20, .10), .55, (8, 8, .6))), n=10)
-        cam((lerp(2.0, .6, u / 2.2), lerp(-6.2, -5.0, u / 2.2), lerp(9.2, 8.8, u / 2.2)), (.0, 8, 6.0), 36, 4.5, (0, 5, 5))
+        light('AREA', (0, 12, 12), (0, 21, 7), 1100, (1, .80, .58), 3).parent = r; a = .5; sp = empty(r, (.55 * math.cos(a), 6 + .55 * math.sin(a), 4.1), (18 * math.sin(a) - 8, 14 + 10 * math.cos(a), 0)); beam(sp, (0, 0, -.3), (0, 0, 4.6), .20, m=mat('ladle', lambda: wood_mat('ladle', (.34, .20, .10), .55, (8, 8, .6))), n=10)
+        cam((lerp(2.0, .6, u / 2.2), lerp(-6.2, -5.0, u / 2.2), lerp(8.0, 7.6, u / 2.2)), (.0, 8, 5.2), 36, 4.5, (0, 5, 5))
 class K_:   # now your head itches
     d = (28.58, 30.08)
     def set(s, r): home(r, cows=0); lamps(r, .8, 2.8)
@@ -175,7 +175,17 @@ class P_:   # their eggs were found
         a = np.linspace(0, 2 * np.pi, 160, endpoint=False); q = np.stack([np.cos(a), 0 * a, np.sin(a)], 1); V = np.concatenate([q * 2.62 + (0, -5, 0), q * 16 + (0, -5, 0)]); n = 160; F0 = np.array([(i, (i + 1) % n, n + (i + 1) % n, n + i) for i in range(n)]); obj('tube', V, F0, mat('dark', darkm), parent=r)   # the round field of a microscope
     def act(s, r, u, t):
         for i, (x, y, z, k, a) in enumerate(((-.75, 0, .5, 1.35, 28), (1.35, .8, 2.2, 1.0, -40), (1.0, 1.0, -2.5, 1.1, 75))): whipegg(empty(r, (x + .08 * math.sin(t * 2 + i), y, z + .10 * math.sin(t * 1.6 + i * 2)), (0, a + 6 * math.sin(t * 1.5 + i), 0)), k)
-        roundegg(empty(r, (-1.9, .9, -1.8), (0, 20 + 5 * t, 0)), 1.15); roundegg(empty(r, (2.0, .4, -.2), (0, -30, 0)), 1.05); cam((0, lerp(-16, -15, u), 0), (0, 0, 0), 46)
+        roundegg(empty(r, (-1.9, .9, -1.8), (0, 20 + 5 * t, 0)), 1.15); roundegg(empty(r, (2.0, .4, -.2), (0, -30, 0)), 1.05); cam((0, lerp(-16.8, -15.8, u), 0), (0, 0, 0), 46)
+def village(e, w, h, i):
+    """A longhouse from outside: bowed ridge, thatch under thick snow, planks, a bare rim where the smoke comes out"""
+    A = np.linspace(-1, 1, 90); B = np.linspace(-1, 1, 70); X, Y = np.meshgrid(A, B, indexing='ij'); n = X.size; ix = np.arange(n).reshape(X.shape); q = np.stack([ix[:-1, :-1], ix[1:, :-1], ix[1:, 1:], ix[:-1, 1:]], -1).reshape(-1, 4)
+    ry = 5.4 - .9 * X ** 2; top = h - .8 * X ** 2; z = 3.2 + (top - 3.2) * (1 - np.abs(Y) ** 1.08); P0 = np.stack([(X * (w / 2 + .9)).ravel(), (Y * ry).ravel(), z.ravel()], 1)
+    v = P0.copy(); v[:, 2] += .10 * noise3(P0 * (3, 1, 1), 1.4, 5); obj('th', v, q, mat('vth', lambda: strawm('vth', (.17, .12, .07), .38)), parent=e)
+    ed = np.minimum(1 - np.abs(X), 1.03 - np.abs(Y)).ravel(); hole = np.exp(-(((P0[:, 0] - w * .12) / 1.1) ** 2 + (P0[:, 1] / 1.2) ** 2) ** 2); no = noise3(P0, .55, 3 + i); th_ = .62 * np.clip(ed * 9 + .55 * no, 0, 1) ** .6 * (1 - hole) + .16 * no + .07 * noise3(P0, 1.6, 8) - .12 - .4 * hole; v = P0.copy(); v[:, 2] += th_; v[:, 1] += np.sign(P0[:, 1]) * .25 * np.clip(th_, 0, 1); obj('sn', v, q, mat('snow', snowm), parent=e)
+    W = [timber((x, s * 4.4, -1), (x, s * 4.4, 4.0), 1.1, .3, k + i * 9, 8) for s in (-1, 1) for k, x in enumerate(np.arange(-w / 2 + .5, w / 2, 1.15))] + [timber((s * (w / 2 - .2), y, -1), (s * (w / 2 - .2), y, 3.4 + (h - 4.6) * (1 - abs(y) / 5)), .3, 1.1, k + 40, 8) for s in (-1, 1) for k, y in enumerate(np.arange(-4.3, 4.5, 1.15))]
+    many(e, 'vw', W, mat('vwall', lambda: wood_mat('vwall', (.17, .105, .06), .75, (6, 6, .6)))); [beam(e, (s * (w / 2 + .75), 5.0 * k, 3.0), (s * (w / 2 + .75), -1.0 * k, h + .75), .34, m=mat('vwall', lambda: 0), n=10) for s in (-1, 1) for k in (-1, 1)]
+    s_ = w / 2 - .02; [beam(e, (k * s_, -1.0, 0), (k * s_, -1.0, 3.9), .3, m=mat('vdoor', lambda: wood_mat('vdoor', (.09, .055, .032), .8, (6, 6, .6))), n=8) or beam(e, (k * s_, 1.0, 0), (k * s_, 1.0, 3.9), .3, m=mat('vdoor', lambda: 0), n=8) for k in (-1, 1)]
+    e['smoke'] = w * .12
 class Q_:   # in a Viking toilet
     d = (36.16, 37.68)
     def set(s, r):
@@ -183,9 +193,10 @@ class Q_:   # in a Viking toilet
         land(r, 70, 70, lambda p: .30 * noise3(p, .12, 1) + .08 * noise3(p, .6, 2) - 1.6 * np.exp(-((np.hypot(p[:, 0] / 1.55, p[:, 1] - .6) / 1.35) ** 6)), 420, mat('snow', snowm)); wattle(empty(r, (0, 3.2, 0)), 9, 5.4, 1); wattle(empty(r, (-4.5, .6, 0), (0, 0, 90)), 5.4, 5.4, 2); wattle(empty(r, (4.5, .6, 0), (0, 0, 90)), 5.4, 5.4, 3); [obj('cap', *tubes(np.stack([np.linspace(-4.6, 4.6, 40), 3.2 + 0 * np.linspace(0, 1, 40), 5.45 + .06 * np.sin(np.linspace(0, 20, 40))], 1)[None], (.26 + .06 * np.sin(np.linspace(0, 17, 40)))[None], 12), mat('snow', snowm), parent=r)]
         f = P.Field([-3.2, -1.0, 2.3], [3.2, 1.0, 3.0], .035); f.add(box(f, (0, 0, 2.62), (2.95, .92, .17), .06), .02, (1, 1, 1)); f.cut((np.hypot(f.x, f.y * 1.0) - .62).astype(np.float32), .06); v, q, c = f.mesh(); obj('seat', v + (0, .6, 0), q, mat('seatw', lambda: wood_mat('seatw', (.30, .19, .10), .6, (.6, 6, 6))), parent=r)
         for s_ in (-1, 1): v, q = timber((s_ * 2.45, .6, -.4), (s_ * 2.45, .6, 2.5), .75, 1.5, 4 + s_, 10); obj('leg', v, q, mat('seatw', lambda: 0), parent=r)
-        for i, (x, y, w_, h_) in enumerate(((-8.5, 30, 13, 9.5), (9, 37, 15, 10))): e = empty(r, (x, y, 1.6), (0, 0, 12 - 26 * i)); plume(empty(e, (0, -.6, h_ - .4)), i * 2., 9, .9, 16, s0=.5, s1=2.6, dx=1.2); v, q = block((w_, 9, 4.2), i, 20, .1, .05); obj('hw', v + (0, 0, 2), q, mat('soot0', lambda: sootw(0)), parent=e); R_ = np.array([(-w_ / 2 - .8, -5.6, 3.6), (w_ / 2 + .8, -5.6, 3.6), (w_ / 2 + .2, 0, h_), (-w_ / 2 - .2, 0, h_), (-w_ / 2 - .8, 5.6, 3.6), (w_ / 2 + .8, 5.6, 3.6)], float); obj('rf', R_, np.array([[0, 1, 2, 3], [3, 2, 5, 4]]), mat('snow', snowm), smooth=False, parent=e); obj('ga', np.array([(-w_ / 2, -5, 3.6), (-w_ / 2, 5, 3.6), (-w_ / 2, 0, h_ - .3), (w_ / 2, -5, 3.6), (w_ / 2, 5, 3.6), (w_ / 2, 0, h_ - .3)], float), np.array([[0, 1, 2], [3, 4, 5]]), mat('soot1', lambda: sootw(1)), smooth=False, parent=e)
+        for i, (x, y, w_, h_, a) in enumerate(((-9.5, 27, 15, 9.6, 34), (10.5, 36, 17, 10.4, -38))): village(empty(r, (x, y, 1.0), (0, 0, a)), w_, h_, i)
         obj('pit', *(lambda a: (a[0] * (1.9, 1.15, 1) + (0, .6, -1.35), a[1]))(lathe([(.001, 0), (1, 0)], 40)), mat('muck', muck_mat), parent=r); s.r = r
     def act(s, r, u, t):
+        for i, (x, y, a, d_, h_) in enumerate(((-9.5, 27, 34, 1.8, 9.2), (10.5, 36, -38, 2.04, 10))): plume(empty(empty(r, (x, y, 1.0), (0, 0, a)), (d_, 0, h_)), t + i * 2, 9, .9, 16, s0=.5, s1=2.6, dx=1.2)
         flakes(r, t, 420, 9, (-9, 10), (-1, 16), .055, 2.4, 3); steam(empty(r, (0, .6, 2.9)), t, 12, .6, 3.6, .9, (.25, .9)); z = ss(0, 1.5, u); cam((lerp(3.2, 1.6, z), lerp(-17.5, -14.2, z), lerp(8.0, 7.4, z)), (0, .6, lerp(5.0, 4.5, z)), 40, 6, (0, 0, 3))
 class R_:   # but hold on, tomorrow is Saturday
     d = (37.68, 39.72)

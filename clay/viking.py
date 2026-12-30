@@ -48,6 +48,7 @@ def longhouse(r, y0=-14, y1=38, near=0, hole=HOLE, skye=1.5, snow=0):
         if hole: c = p[f].mean(1); jag = .22 * np.sin(c[:, 1] * 3.1 + s) + .18 * np.sin(c[:, 0] * 5); f = f[~((np.abs(c[:, 0]) < 1.7 + jag) & (c[:, 1] > hole[0] + jag) & (c[:, 1] < hole[1] + jag))]
         obj('thatch', p, f, TH, parent=r)
     if hole:
+        for y in (hole[0] - .22, hole[1] - .05): v, f = timber((-2.3, y, RZ - .75), (2.3, y, RZ - .75), .5, .9, 9, 10, (0, 0, 1)); obj('trim', v, f, mat('soot9', lambda: wood_mat('soot9', (.045, .028, .018), .9, (.6, 6, 6))), parent=r)   # beams that frame the opening
         v = np.array([(-9, hole[0] - 8, RZ + 6), (9, hole[0] - 8, RZ + 6), (9, hole[1] + 8, RZ + 6), (-9, hole[1] + 8, RZ + 6)], float); m = mat('holesky', lambda: labm((.42, .66, 1), skye)); o = obj('sky', v, np.array([[0, 1, 2, 3]]), m, parent=r); o.visible_shadow = False
         R2 = np.random.RandomState(2)
         if snow:   # snow on the rim of the opening
@@ -79,7 +80,17 @@ def grid2(w, d, n, fn): x, y = np.meshgrid(np.linspace(-w / 2, w / 2, n), np.lin
 def flames(par, t, s=1, e=700):
     """The fire of stone.py without its ring of stones"""
     n0 = set(bpy.data.objects); fire(par, t, s, e)
-    for o in [o for o in bpy.data.objects if o not in n0 and o.name.startswith('ring')]: bpy.data.objects.remove(o)
+    for o in [o for o in bpy.data.objects if o not in n0 and o.name.startswith(('ring', 'flame'))]: bpy.data.objects.remove(o)
+    for o in bpy.data.objects:
+        if o.name.startswith('ember') and o.data.materials: o.data.materials[0].node_tree.nodes['Principled BSDF'].inputs['Emission Strength'].default_value = 3; o.data.materials[0].node_tree.nodes['Principled BSDF'].inputs['Emission Color'].default_value = (1, .20, .01, 1)
+    if s < .1: return
+    R = np.random.RandomState(11); q = np.linspace(0, 1, 26); S_ = np.array([(1, .66, .16), (1, .42, .045), (1, .20, .006), (.80, .075, .001)])
+    for i in range(22):   # soft tongues of fire: pale yellow at the heart, red at the tips, they grow, lean and tear off
+        a, p, b, c, d = R.rand(5); a *= 6.283; o_ = (i % 11) / 11; life = (t * (1.25 + .5 * b) + p) % 1; h = s * (2.15 - 1.15 * o_) * (.75 + .3 * c) * (.55 + .75 * math.sin(math.pi * life) ** .7); w = s * (.27 - .07 * o_) * (.8 + .4 * d); sw = .16 * s
+        x = math.cos(a) * s * .52 * o_ * (1 - .75 * q) + sw * q * np.sin(q * 5 - t * 10 + i * 2.1); y = math.sin(a) * s * .52 * o_ * (1 - .75 * q) + sw * .8 * q * np.cos(q * 4.3 - t * 9 + i * 1.7); W = w * np.interp(q, [0, .10, .30, .62, .85, 1], [.45, .85, 1, .62, .26, .01]) + .002
+        v, f = tubes(np.stack([x, y, .12 * s + h * q], 1)[None], W[None], 16); hh = np.clip((v[:, 2] - .1) / (2.3 * s) + .22 * o_, 0, 1); col = np.stack([np.interp(hh, [0, .22, .55, 1], S_[:, j]) for j in range(3)], 1); o = obj('flame', v, f, mat('softfl', softfl), col, parent=par); o.visible_shadow = False
+def softfl():
+    m = Mat('softfl', (0, 0, 0), rough=1); m.b.inputs['Specular IOR Level'].default_value = 0; c = m.n.new('ShaderNodeVertexColor'); c.layer_name = 'Col'; m.l.new(c.outputs[0], m.b.inputs['Emission Color']); m.b.inputs['Emission Strength'].default_value = 1.15; lw = m.n.new('ShaderNodeLayerWeight'); lw.inputs['Blend'].default_value = .5; m.l.new(m.ramp(lw.outputs['Facing'], [(.05, (.62,) * 3), (.45, (.34,) * 3), (.92, (0,) * 3)]), m.b.inputs['Alpha']); return m.m
 def softm():
     m = Mat('soft', (.74, .72, .70), rough=1); lw = m.n.new('ShaderNodeLayerWeight'); lw.inputs['Blend'].default_value = .5; r = m.ramp(lw.outputs['Facing'], [(.0, (.30,) * 3), (.22, (.19,) * 3), (.48, (.065,) * 3), (.78, (0,) * 3)]); at = m.n.new('ShaderNodeObjectInfo'); q = m.ramp(m.noise(1.3, 5, .65, .6), [(.34, (.15,) * 3), (.66, (1.5,) * 3)]); x = m.n.new('ShaderNodeMath'); x.operation = 'MULTIPLY'; m.l.new(r, x.inputs[0]); m.l.new(at.outputs['Alpha'], x.inputs[1]); y = m.n.new('ShaderNodeMath'); y.operation = 'MULTIPLY'; m.l.new(x.outputs[0], y.inputs[0]); m.l.new(q, y.inputs[1]); m.l.new(y.outputs[0], m.b.inputs['Alpha']); m.b.inputs['Specular IOR Level'].default_value = 0; m.b.inputs['Emission Color'].default_value = (.5, .45, .40, 1); m.b.inputs['Emission Strength'].default_value = .10; return m.m
 def puff(par, p, s, a=1, seed=0, t=0):
