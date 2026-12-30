@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T21:46Z",
+ "at": "2026-12-30T04:20Z",
  "facebook": [
   {
    "id": "1492927868925309",
@@ -567,6 +567,17 @@
  ],
  "youtube": [
   {
+   "id": "qKc2csOYi8A",
+   "short": null,
+   "when": "2026-12-30T00:00:10Z",
+   "caption": "The Worst Night Shift in Medieval London #shorts",
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
+  },
+  {
    "id": "r3egCYx1oHk",
    "short": null,
    "when": "2026-12-29T17:00:06Z",
@@ -613,18 +624,6 @@
    "publishAt": "2027-01-05T17:00:00Z"
   },
   {
-   "id": "qKc2csOYi8A",
-   "short": null,
-   "when": "2026-12-29T09:06:02Z",
-   "caption": "The Worst Night Shift in Medieval London #shorts",
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "privacyStatus": "private",
-   "uploadStatus": "processed",
-   "publishAt": "2026-12-30T00:00:00Z"
-  },
-  {
    "id": "ElCjWw0wvK8",
    "short": null,
    "when": "2026-12-29T00:00:01Z",
@@ -640,7 +639,7 @@
    "short": null,
    "when": "2026-12-28T19:06:07Z",
    "caption": "Why Barbers Used to Pull Teeth and Drain Blood #shorts",
-   "views": 1040,
+   "views": 1042,
    "likes": 15,
    "comments": 2,
    "privacyStatus": "public",
@@ -651,7 +650,7 @@
    "short": null,
    "when": "2026-12-28T15:00:26Z",
    "caption": "What If Every Human Vanished Right Now? #shorts",
-   "views": 147,
+   "views": 181,
    "likes": 0,
    "comments": 0,
    "privacyStatus": "public",
@@ -785,7 +784,7 @@
    "short": null,
    "when": "2026-12-25T19:00:39Z",
    "caption": "Unicorn Horns Were Real. Just Not From Unicorns #shorts",
-   "views": 1026,
+   "views": 1027,
    "likes": 8,
    "comments": 0,
    "privacyStatus": "public",
@@ -1465,10 +1464,10 @@
   }
  ],
  "youtube_channel": {
-  "viewCount": "15257",
+  "viewCount": "15527",
   "subscriberCount": "10",
   "hiddenSubscriberCount": false,
-  "videoCount": "59"
+  "videoCount": "60"
  },
  "facebook_followers": 22,
  "facebook_posts": [
