@@ -67,10 +67,11 @@ def problems(spec, others=()):
             else: known(n, ACTORS, w + ' actor')
             if n in ('man', 'runner'): known(a.get('era'), ERAS, v + ' era')
             for x in aslist(a.get('animals')): known(x, ANIMALS, v + ' animals')
+            for c in ('on', 'end'): when((a.get('watch') or {}).get(c), v + ' watch')
             for c in (a.get('cue') or {}).values():
                 for x in aslist(c): when(x, v + ' cue')
-            if n in ('mire', 'lift'):
-                known(a.get('pose', 'hold'), POSES, v + ' pose')
+            if n in ('mire', 'lift', 'thinice'):
+                for x in a.get('poses', [a.get('pose', 'hold')]): known(x, POSES, v + ' pose')
                 for x in a.get('moods', [a.get('mood', 'calm')]): known(x, FACES, v + ' mood')
             if a.get('in'): known(a['in'], ENTER, v + ' in')
             for x in aslist(a.get('act')): known(x, ACTS, v + ' act')

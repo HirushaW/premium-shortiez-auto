@@ -42,3 +42,9 @@
 - Comments: 1 reply drafted (what the blue in the barber pole is for), the other was just "No". Designed posts: 30 with a fixed slot, 6 in reserve, none written.
 - STRATEGY.md: YouTube reach may be back (barber 1,033 in 10 h after six Shorts at 0 to 82). Watched-on-average numbers added. Niche scan done with free vidIQ credits (7 left, renewed tonight); 2 ideas in niche.md.
 - Workflows all green; Meta still refuses the key. New look against old look: verdict due 30 Dec.
+2026-12-30 brain run 9:
+- Wrote 1 Short, on purpose (quality rule; 29 to 40 series and 13 new-look Shorts wait): s151 you fell through the ice, "you" in danger, 40 s. New in cast.js: thinice (lake cut open), icetop (from above), iceslide (from the side), outfit winter (wool hat, gloves), poses edge and slip. Full test render of s151 and preview of s149 fine.
+- Fact notes: one minute, ten minutes, one hour is Giesbrecht's rule of thumb; Minnesota Sea Grant gives shorter times to exhaustion near freezing, so the Short says "about" and "can". Sleeves freezing on works only in hard frost, and the Short says so.
+- Comments: one waiting, just "No", so no reply. Designed posts: 28 with a fixed slot, 6 in reserve, none written.
+- STRATEGY.md: new look against old look closed without a clean verdict; reach on YouTube is still uneven. vidIQ credits renewed (152 left). Next niche scan about 1 Jan.
+- render plan failed once at 00:15 UTC because the Ubuntu package mirror hung (three tries); not a code bug. Meta still refuses the key.

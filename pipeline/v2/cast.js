@@ -1,6 +1,6 @@
 /* People with real proportions and faces that act, and the sets built around them. Loaded after actors.js; every name here is a moving actor (LIVE).
    figure(o) draws one adult, about 7 heads tall: feet at (0, 0), head top at y = -905, one drawing unit = 1/900 of the height. */
-const SKIN = { base: '#D99B73', lit: '#EDB98F', dark: '#A8643F', line: '#5A2A1C' };
+const SKIN = { base: '#D99B73', lit: '#EDB98F', dark: '#A8643F', line: '#5A2A1C' }, SKIN0 = SKIN;
 const grad = (g, x0, y0, x1, y1, ...c) => { const q = g.createLinearGradient(x0, y0, x1, y1); c.forEach((k, i) => q.addColorStop(i / (c.length - 1), k)); return q; };
 const trace = (g, pts) => { g.beginPath(); pts.forEach((p, i) => i ? (p.length === 2 ? g.lineTo(...p) : p.length === 4 ? g.quadraticCurveTo(...p) : g.bezierCurveTo(...p)) : g.moveTo(...p)); };
 const stroke = (g, pts, w, c) => { trace(g, pts); g.lineCap = g.lineJoin = 'round'; g.lineWidth = w; g.strokeStyle = c; g.stroke(); };
@@ -11,7 +11,7 @@ function limb(g, pts, widths, fill, shade) { // a tapered arm or leg through its
   for (const [k, c] of [[1, fill], [-1, shade]]) { const A = side(k === 1 ? 1 : -.25), B = side(k === 1 ? -1 : -1).reverse(); g.fillStyle = c; form(A); B.forEach((p, i) => { if (!i) g.lineTo(...p); else if (i < B.length - 1) g.quadraticCurveTo(...p, (p[0] + B[i + 1][0]) / 2, (p[1] + B[i + 1][1]) / 2); else g.lineTo(...p); }); g.closePath(); g.fill(); }
   pts.forEach((p, i) => { if (i && i < pts.length - 1) return; disc(g, ...p, widths[i], fill); });
 }
-function hand(g, x, y, a, open) { // the wrist is at x, y and the fingers point along angle a
+function hand(g, x, y, a, open, SKIN = SKIN0) { // the wrist is at x, y and the fingers point along angle a
   g.save(); g.translate(x, y); g.rotate(a); g.lineCap = 'round';
   if (open) for (const [r, l, w] of [[-.42, 58, 14], [-.14, 67, 15], [.13, 64, 15], [.4, 52, 13]]) { const e = [22 + l * Math.cos(r), l * Math.sin(r) * .95], b = [24, 24 * Math.sin(r)]; stroke(g, [b, e], w + 3, SKIN.dark); stroke(g, [b, e], w, SKIN.lit); }
   if (open) { stroke(g, [[12, 13], [30, 38], [46, 46]], 17, SKIN.dark); stroke(g, [[12, 12], [30, 36], [46, 44]], 14, SKIN.lit); }
@@ -25,7 +25,7 @@ function face(g, mood, look = [0, 0], blink = 0, style = '') {
   // hair behind, ears, neck
   if (style === 'bob') blob(g, [[-84, -100], [-30, -146], [38, -144], [86, -98], [98, -10], [92, 46], [60, 62], [40, 30], [-40, 30], [-60, 62], [-94, 46], [-98, -10]], '#3A1C12');
   blob(g, [[-74, -96], [-30, -140], [38, -138], [76, -92], [78, -20], [60, 30], [-58, 32], [-78, -18]], '#2A1510');
-  g.fillStyle = grad(g, 0, 10, 0, 92, SKIN.dark, SKIN.base); g.beginPath(); g.moveTo(-31, 20); g.lineTo(31, 20); g.quadraticCurveTo(32, 66, 52, 92); g.lineTo(-52, 92); g.quadraticCurveTo(-32, 66, -31, 20); g.fill();
+  g.fillStyle = grad(g, 0, 10, 0, 92, SKIN.dark, SKIN.base); g.beginPath(); g.moveTo(-31, 20); g.lineTo(31, 20); g.quadraticCurveTo(32, 60, 36, 84); g.lineTo(-36, 84); g.quadraticCurveTo(-32, 60, -31, 20); g.fill();
   for (const s of [-1, 1]) { g.fillStyle = s < 0 ? SKIN.base : SKIN.dark; g.beginPath(); g.ellipse(s * 60, -34, 12, 20, s * .15, 0, TAU); g.fill(); stroke(g, [[s * 60, -45], [s * 66, -36, s * 60, -26]], 3, SKIN.line); }
   // head
   const head = [[-59, -72], [-62, -20, -52, 8], [-40, 38 + open, -15, 48 + open], [0, 53 + open, 15, 48 + open], [40, 38 + open, 52, 8], [62, -20, 59, -72], [48, -122, 0, -124], [-48, -122, -59, -72]];
@@ -48,11 +48,19 @@ function face(g, mood, look = [0, 0], blink = 0, style = '') {
   trace(g, [[-68, -30], [-74, -92, -40, -126], [0, -150, 42, -128], [76, -98, 68, -30], [60, -60, 52, -82], [26, -88, 6, -106], [-16, -82, -52, -76], [-62, -58, -68, -30]]); g.fillStyle = grad(g, -60, -140, 60, -40, '#6A3D28', hair, '#24110C'); g.fill();
   for (let i = 0; i < 9; i++) stroke(g, [[-4 + i * 2, -134 + i], [-36 + i * 11, -126 + i * 2, -56 + i * 14, -82 + 6 * Math.sin(i * 2)]], 2.4, i % 2 ? 'rgba(20,8,5,.5)' : 'rgba(190,125,85,.42)');
   if (style === 'bob') { for (const s of [-1, 1]) { trace(g, [[s * 56, -86], [s * 84, -40, s * 78, 6], [s * 80, 44, s * 58, 48], [s * 48, 20, s * 58, -20], [s * 60, -56, s * 56, -86]]); g.fillStyle = grad(g, s * 48, -80, s * 86, 40, '#6A3D28', '#2A1510'); g.fill(); } trace(g, [[-52, -116], [-46, -168, 4, -170], [56, -168, 60, -114], [4, -132, -52, -116]]); g.fillStyle = grad(g, -50, -170, 50, -110, '#C24A48', '#7A2028'); g.fill(); stroke(g, [[-50, -118], [4, -134, 58, -116]], 9, '#D9A23B'); }
+  if (style === 'beanie') beanie(g);
 }
-/* wear: hiker (default), office, operator (a 1940s lift operator: jacket, skirt, cap, bobbed hair) */
+function beanie(g) {
+  trace(g, [[-72, -78], [-82, -178, 0, -184], [82, -178, 72, -78], [0, -100, -72, -78]]); g.fillStyle = grad(g, -70, -180, 70, -80, '#E4573F', '#C2351C', '#7E1C12'); g.fill();
+  for (let i = -3; i < 4; i++) stroke(g, [[i * 19, -104], [i * 19, -150, i * 9, -176]], 3.5, 'rgba(70,10,5,.35)');
+  trace(g, [[-78, -62], [-82, -104], [0, -128, 82, -104], [78, -62], [0, -86, -78, -62]]); g.fillStyle = grad(g, -80, -110, 80, -60, '#FBF1DC', '#D9C7A4'); g.fill(); for (let i = -6; i < 7; i++) stroke(g, [[i * 12, -112 + Math.abs(i) * 1.6], [i * 12, -80 + Math.abs(i) * 2]], 3, 'rgba(110,80,50,.32)');
+  disc(g, 0, -190, 25, '#FBF1DC'); for (let i = 0; i < 14; i++) stroke(g, [[0, -190], [26 * Math.cos(i * .45), -190 + 26 * Math.sin(i * .45)]], 3, i % 2 ? 'rgba(150,120,80,.4)' : '#FFFFFF');
+}
+/* wear: hiker (default), winter (parka, wool hat, gloves), office, operator (a 1940s lift operator: jacket, skirt, cap, bobbed hair) */
 const WEAR = {
   hiker: { coat: ['#F0803A', '#D9571E', '#A33A12'], leg: ['#3C5C86', '#2B466B', '#1C3150'], trim: ['#F79A58', '#B8431A'], zip: '#6A230C', teeth: '#F2C48E', cuff: '#7A2A0E', pack: 1, boots: 1 },
   office: { coat: ['#A9C9DC', '#7FA6C0', '#557A95'], leg: ['#4A4A58', '#363644', '#22222E'], trim: ['#C8DEEA', '#7FA6C0'], zip: '#5E8098', teeth: '#F4F8FA', cuff: '#4E7189', tie: '#C2351C' },
+  winter: { coat: ['#F8CB52', '#E3A02A', '#A9691A'], leg: ['#5B4A6E', '#43345A', '#2A1F3E'], trim: ['#FBE3A0', '#C9861F'], zip: '#7A4510', teeth: '#FFF1C8', cuff: '#7A4510', boots: 1, hair: 'beanie', glove: { base: '#C2351C', lit: '#DE5238', dark: '#7E1C12', line: '#5A1208' } },
   operator: { coat: ['#B23A3C', '#8E2A30', '#5E1820'], leg: ['#D9A27E', '#C48A66', '#9C6647'], trim: ['#D9A23B', '#A87420'], zip: '#5E1820', teeth: '#F2C75A', cuff: '#D9A23B', skirt: 1, hair: 'bob' },
 };
 /* pose = { l: [elbow, wrist], r: [elbow, wrist], legs: [[knee, ankle], [knee, ankle]], open, tilt, nod }: points in figure units */
@@ -64,6 +72,8 @@ const POSES = {
   stand: { l: [[-124, -610], [-118, -486]], r: [[126, -612], [122, -488]], legs: [[[-48, -262], [-50, -30]], [[50, -262], [54, -30]]], tilt: 0 },
   sit: { l: [[-140, -610], [-168, -468]], r: [[142, -612], [170, -470]], legs: [[[-120, -452], [-232, -424]], [[120, -452], [236, -424]]], tilt: .13, nod: 14, sit: 1 },
   brace: { l: [[-190, -650], [-296, -610]], r: [[192, -652], [298, -612]], legs: [[[-86, -280], [-104, -34]], [[90, -280], [110, -34]]], open: 1, tilt: 0 },
+  edge: { l: [[-236, -712], [-372, -694]], r: [[236, -712], [372, -694]], legs: [[[-74, -268], [-112, -50]], [[66, -272], [58, -44]]], open: 1, tilt: 0 },
+  slip: { l: [[-222, -690], [-326, -640]], r: [[206, -640], [286, -548]], legs: [[[-60, -262], [-70, -36]], [[56, -262], [62, -34]]], open: 1, tilt: .17, nod: 16 },
   lie: { l: [[-172, -830], [-206, -950]], r: [[186, -640], [262, -536]], legs: [[[-56, -262], [-80, -34]], [[62, -262], [88, -34]]], open: 1, tilt: 0 },
 };
 function figure(name, mood, o = {}) {
@@ -77,13 +87,13 @@ function figure(name, mood, o = {}) {
     if (C.pack) { g.fillStyle = grad(g, -130, -760, 130, -480, '#4E8A78', '#2C5A50'); g.beginPath(); g.roundRect(-124, -768, 248, 262, 44); g.fill(); }
     // coat
     trace(g, [[-44, -776], [-104, -762, -122, -716], [-112, -600, -92, -540], [-98, -484, -100, -446], [0, -424, 102, -446], [100, -490, 94, -540], [112, -600, 122, -716], [104, -762, 44, -776], [0, -752, -44, -776]]); g.fillStyle = grad(g, -120, -760, 120, -460, ...coat); g.fill();
-    g.save(); g.clip(); g.fillStyle = C.pack ? 'rgba(90,20,5,.28)' : 'rgba(20,20,40,.2)'; trace(g, [[50, -780], [30, -600, 56, -420], [150, -420], [150, -780]]); g.fill(); for (const q of [[[-92, -640], [-50, -620, -24, -634]], [[-88, -548], [-40, -528, -14, -540]], [[94, -610], [58, -590, 26, -606]], [[88, -520], [50, -500, 20, -512]]]) stroke(g, q, 6, C.pack ? 'rgba(90,25,5,.35)' : 'rgba(20,25,45,.28)'); rr(g, -4, -760, 8, 330, C.zip); if (C.pack) for (let y = -740; y < -440; y += 16) rr(g, -6, y, 12, 5, C.teeth); else for (let y = -690; y < -450; y += 54) for (const x of C.skirt ? [-26, 26] : [0]) disc(g, x, y, C.skirt ? 9 : 5, C.teeth); for (const x of [-72, 40]) { rr(g, x, -522, 34, 9, C.cuff); } rr(g, -110, -462, 220, C.pack ? 10 : 20, C.pack ? 'rgba(90,20,5,.45)' : '#241A1C'); g.restore();
+    g.save(); g.clip(); g.fillStyle = C.pack ? 'rgba(90,20,5,.28)' : 'rgba(20,20,40,.2)'; trace(g, [[50, -780], [30, -600, 56, -420], [150, -420], [150, -780]]); g.fill(); for (const q of [[[-92, -640], [-50, -620, -24, -634]], [[-88, -548], [-40, -528, -14, -540]], [[94, -610], [58, -590, 26, -606]], [[88, -520], [50, -500, 20, -512]]]) stroke(g, q, 6, C.pack ? 'rgba(90,25,5,.35)' : 'rgba(20,25,45,.28)'); if (o.back) stroke(g, [[-96, -690], [0, -664, 96, -690]], 6, 'rgba(90,50,5,.4)'); else rr(g, -4, -760, 8, 330, C.zip); if (o.back); else if (C.pack) for (let y = -740; y < -440; y += 16) rr(g, -6, y, 12, 5, C.teeth); else for (let y = -690; y < -450; y += 54) for (const x of C.skirt ? [-26, 26] : [0]) disc(g, x, y, C.skirt ? 9 : 5, C.teeth); for (const x of [-72, 40]) { rr(g, x, -522, 34, 9, C.cuff); } rr(g, -110, -462, 220, C.pack ? 10 : 20, C.pack ? 'rgba(90,20,5,.45)' : '#241A1C'); g.restore();
     if (C.pack) for (const d of [-1, 1]) stroke(g, [[d * 60, -764], [d * 84, -690, d * 76, -600]], 20, '#2C5A50'), stroke(g, [[d * 57, -764], [d * 80, -690, d * 72, -600]], 5, '#7DB3A0');
     // head and collar
-    g.save(); g.translate(0, -828 + (P.nod || 0)); g.rotate((P.tilt || 0) + (o.tilt || 0)); face(g, mood, o.look, o.blink, C.hair); g.restore();
+    g.save(); g.translate(0, -828 + (P.nod || 0)); g.rotate((P.tilt || 0) + (o.tilt || 0)); face(g, mood, o.look, o.blink, C.hair); if (o.back) { blob(g, [[-70, -90], [0, -120], [70, -90], [70, -10], [44, 34], [-44, 34], [-70, -10]], '#3B2018'); for (let i = -4; i < 5; i++) stroke(g, [[i * 13, -86], [i * 15, -20, i * 11, 26]], 3, 'rgba(190,125,85,.35)'); beanie(g); } g.restore();
     trace(g, [[-66, -768], [-46, -796, -34, -790], [0, -742, 34, -790], [48, -796, 68, -766], [36, -724, 0, -718], [-36, -724, -66, -768]]); g.fillStyle = grad(g, -60, -790, 60, -720, ...C.trim); g.fill(); stroke(g, [[-60, -764], [-30, -732, 0, -728], [30, -732, 60, -764]], 4, 'rgba(40,20,15,.45)'); if (C.tie) { trace(g, [[-15, -742], [15, -742], [11, -716], [24, -560], [0, -528], [-24, -560], [-11, -716]]); g.fillStyle = grad(g, -20, -740, 20, -530, C.tie, '#7E1C12'); g.fill(); }
     // arms in front
-    [['l', -1], ['r', 1]].forEach(([k, d]) => { const [e, w] = P[k], ee = add(e, 0, s * d * 14), ww = add(w, s * d * 10, s * d * 26); limb(g, [[d * 98, -722], ee, ww], [38, 32, 25], d < 0 ? coat[0] : coat[1], coat[2]); const a = Math.atan2(ww[1] - ee[1], ww[0] - ee[0]); g.save(); g.translate(...ww); g.rotate(a); rr(g, -14, -27, 17, 54, C.cuff); g.restore(); hand(g, ww[0] + 4 * Math.cos(a), ww[1] + 4 * Math.sin(a), a, P.open); });
+    [['l', -1], ['r', 1]].forEach(([k, d]) => { const [e, w] = P[k], ee = add(e, 0, s * d * 14), ww = add(w, s * d * 10, s * d * 26); limb(g, [[d * 98, -722], ee, ww], [38, 32, 25], d < 0 ? coat[0] : coat[1], coat[2]); const a = Math.atan2(ww[1] - ee[1], ww[0] - ee[0]); g.save(); g.translate(...ww); g.rotate(a); rr(g, -14, -27, 17, 54, C.cuff); g.restore(); hand(g, ww[0] + 4 * Math.cos(a), ww[1] + 4 * Math.sin(a), a, P.open, C.glove); });
   }, { rim: 7, res: o.res || 1, shadow: 24, grain: .3, light: .12 });
 }
 const _fig = {}, fig = (name, mood, o = {}) => _fig[name + mood + JSON.stringify(o)] ||= figure(name, mood, o);
@@ -225,5 +235,92 @@ Object.assign(LIVE, {
     if (t < hit) { const p = clamp((t - pl) / Math.max(.2, (hit < 1e9 ? hit : pl + 2) - pl)), x = lerp(-820, -190, p), y = hy + lerp(-40, 0, p) + 8 * Math.sin(T * 5), P = once('b25', () => paper(420, 190, g => { trace(g, [[8, 84], [30, 60, 90, 58], [280, 58], [360, 60, 408, 88], [412, 108, 380, 116], [120, 122], [30, 112, 8, 84]]); g.fillStyle = grad(g, 0, 56, 0, 124, '#8D9A78', '#5B6A4C'); g.fill(); trace(g, [[6, 88], [2, 18], [48, 18], [78, 76]]); g.fillStyle = '#6E7D5A'; g.fill(); trace(g, [[366, 66], [398, 74, 408, 90], [366, 92]]); g.fillStyle = '#DCEFF0'; g.fill(); trace(g, [[276, 58], [300, 38, 338, 60]]); g.fill(); g.fillStyle = grad(g, 0, 96, 0, 140, '#A3AF8C', '#4B5A3E'); trace(g, [[150, 92], [262, 92], [226, 128], [128, 128]]); g.fill(); g.beginPath(); g.roundRect(170, 98, 140, 46, 22); g.fill(); rr(g, 312, 74, 7, 94, 'rgba(30,25,20,.6)'); }, { rim: 5, shadow: 16 })); put(g, P, x, y, { ay: .5, sc: .72, rot: -.02 }); }
     // fog drifting in front
     for (let i = 0; i < 6; i++) { const m = once('fog' + i % 3, () => paper(1000, 170, g => { g.fillStyle = '#D9D8D2'; g.beginPath(); for (let n = 0; n < 9; n++) { const w = 130 + 90 * rnd(n + i * 7), x = 170 + n * 82; g.moveTo(x + w, 85); g.ellipse(x, 85 + 26 * (rnd(n + i) - .5), w, 24 + 26 * rnd(n + i * 3), 0, 0, TAU); } g.fill(); }, { rim: 0, shadow: 14, light: .1, blur: 5 })); put(g, m, ((rnd(i) * 1900 + t * (16 + 8 * i)) % 1900) - 950, [-1390, -960, -640, -350, -140, 60][i], { ay: .5, sc: 1.15, a: [.6, .4, .6, .65, .7, .8][i], sh: .12 }); }
+  },
+});
+/* ---------- a frozen lake: used by the Short about falling through the ice ----------
+   thinice: the lake cut open, seen from the front. Origin = the water in the hole, 1 unit = 1 screen pixel at h 0.47 and z mid.
+     from, to = how deep the feet hang (668 = arms rest on the ice, 800 = mouth at the water); pose or poses, mood or moods, with cue.turn; breath: [puffs a second before, after cue.turn];
+     bubbles: true; frost: true grows ice on the sleeves with k (or from cue.frost); out: true = passed out, eyes shut; still: true = barely moves; snow: true = snowfall above the water only; watch: { min, x, y, on, end } = an hour dial with that many minutes coloured in
+   icetop: the same lake from straight above, fills the picture. turn: true = looks round to the footprints with k; roll: true = lies flat and rolls away from the hole with k
+   iceslide: from the side: kicks the legs up flat, then slides out to the left (k 0 to 1) */
+const ICE = { top: '#F7FAF6', lit: '#DDF0F2', mid: '#A9D3DC', deep: '#5FA3B5' };
+const fir = i => once('fir' + i, () => paper(150, 260, g => { rr(g, 68, 220, 14, 40, '#4A2F22'); for (let r = 0; r < 5; r++) { const y = 20 + r * 42, w = 24 + r * 13; trace(g, [[75, y - 24], [75 + w, y + 48], [75 + w * .4, y + 38], [75, y + 52], [75 - w * .5, y + 38], [75 - w, y + 48]]); g.fillStyle = ['#2F5A58', '#28504F', '#3A6A62'][i % 3]; g.fill(); trace(g, [[75, y - 24], [75 + w * .62, y + 20], [80, y + 6], [75 - w * .5, y + 22]]); g.fillStyle = '#EEF5F2'; g.fill(); } }, { rim: 4, shadow: 10 }));
+const frost = (g, x0, x1, y, k, seed) => { for (let i = 0; i < 130; i++) { const q = clamp(k * 1.6 - rnd(i + seed) * .6); if (q <= 0) continue; const u = rnd(i + seed + 3), x = lerp(x0, x1, u), yy = y + 60 * (rnd(i + seed + 6) - .35), r = (5 + 11 * rnd(i + seed + 9)) * outBack(q); g.fillStyle = i % 3 ? 'rgba(247,252,252,.95)' : 'rgba(170,216,228,.95)'; g.beginPath(); for (let n = 0; n < 6; n++) { const a = n * TAU / 6 + i, b = a + TAU / 12; g.lineTo(x + r * Math.cos(a), yy + r * Math.sin(a)); g.lineTo(x + r * .45 * Math.cos(b), yy + r * .45 * Math.sin(b)); } g.closePath(); g.fill(); } };
+const lakeWater = (g, hx, hw) => { // the dark water under the ice, with light falling through the hole
+  g.fillStyle = grad(g, 0, 0, 0, 1100, '#2F8CA0', '#17566E', '#0A2C42', '#061B2C'); g.fillRect(-1500, -10, 3000, 2200);
+  g.save(); g.globalCompositeOperation = 'lighter'; for (const [w, a] of [[1, .13], [.55, .12]]) { const q = g.createLinearGradient(0, 0, 0, 900); q.addColorStop(0, `rgba(170,235,240,${a})`); q.addColorStop(1, 'rgba(170,235,240,0)'); g.fillStyle = q; g.beginPath(); g.moveTo(hx - hw * w, 0); g.lineTo(hx + hw * w, 0); g.lineTo(hx + hw * 1.9 * w, 900); g.lineTo(hx - hw * 1.9 * w, 900); g.fill(); } g.restore();
+};
+const slab = (key, w, o = {}) => once('slab' + key, () => paper(w, 128, g => { // a cut edge of lake ice: snow on top, bubbles and cracks inside. The broken end is on the right
+  trace(g, [[0, 14], [w - 40, 12], [w - 8, 30], [w - 22, 52], [w, 74], [w - 34, 96], [w - 58, 118], [0, 124]]); g.fillStyle = grad(g, 0, 10, 0, 124, ICE.lit, ICE.mid, ICE.deep); g.fill(); g.save(); g.clip();
+  for (let i = 0; i < w / 12; i++) { const x = rnd(i) * w, y = 38 + 76 * rnd(i + 5); g.fillStyle = i % 2 ? 'rgba(255,255,255,.5)' : 'rgba(40,110,130,.22)'; g.beginPath(); g.ellipse(x, y, 3 + 5 * rnd(i + 2), 6 + 9 * rnd(i + 4), 0, 0, TAU); g.fill(); }
+  for (let i = 0; i < 9; i++) { const x = w - 30 - 95 * i * (1 + rnd(i)); stroke(g, [[x, 26], [x - 18 + 34 * rnd(i), 66], [x + 24 * (rnd(i + 3) - .5), 116]], 3.5, 'rgba(255,255,255,.8)'); } g.restore();
+  g.beginPath(); g.moveTo(0, 0); for (let x = 0; x < w - 26; x += 20) g.lineTo(x, 4 + 5 * Math.sin(x * .03)); g.lineTo(w - 22, 22); for (let x = w - 30; x > 0; x -= 26) g.lineTo(x, 27 + 7 * rnd(x)); g.closePath(); g.fillStyle = ICE.top; g.fill();
+}, { rim: 5, shadow: 16, light: .1 }));
+const shard = i => once('shard' + i, () => paper(150, 74, g => { trace(g, [[[8, 40], [50, 8], [138, 22], [142, 48], [88, 68], [22, 62]], [[6, 30], [70, 6], [140, 34], [110, 66], [30, 64]], [[10, 46], [36, 14], [112, 10], [144, 44], [70, 70]]][i % 3]); g.fillStyle = grad(g, 0, 0, 0, 74, ICE.top, ICE.mid); g.fill(); stroke(g, [[34, 34], [84, 28]], 4, '#FFFFFF'); }, { rim: 5, shadow: 12 }));
+const puff = () => once('breath', () => paper(150, 110, g => { for (const [x, y, r] of [[44, 62, 32], [78, 46, 38], [108, 64, 30], [74, 74, 30]]) disc(g, x, y, r, '#FFFFFF'); }, { rim: 0, shadow: 8, blur: 5, light: .05, grain: .2 }));
+const farShore = g => { g.fillStyle = grad(g, 0, -120, 0, 0, '#C9DDE2', '#E9F2F1', '#FBFCF8'); g.fillRect(-1500, -120, 3000, 124); for (let i = 0; i < 26; i++) put(g, fir(i), -1130 + i * 92 + 34 * rnd(i), -112 + 10 * rnd(i + 4), { sc: .5 + .42 * rnd(i + 8), sh: .25 }); for (let i = 0; i < 16; i++) stroke(g, [[-900 + 1800 * rnd(i), -96 + 80 * rnd(i + 3)], [-780 + 1800 * rnd(i), -94 + 80 * rnd(i + 3)]], 4, 'rgba(120,165,180,.28)'); };
+const icePrints = (g, n, fn) => { for (let i = 0; i < n; i++) { const [x, y, a] = fn(i); g.save(); g.translate(x, y); g.rotate(a); g.translate(i % 2 ? 26 : -26, 0); for (const [c, d] of [['rgba(255,255,255,.95)', 4], ['#7FAFC0', 0]]) { g.fillStyle = c; g.beginPath(); g.ellipse(d, -16 + d, 17, 28, 0, 0, TAU); g.fill(); g.beginPath(); g.ellipse(d, 30 + d, 13, 16, 0, 0, TAU); g.fill(); } g.restore(); } };
+const HOLE = Array.from({ length: 18 }, (_, i) => { const a = i / 18 * TAU, r = 205 * (.86 + .3 * rnd(i + 12)); return [r * Math.cos(a), r * .95 * Math.sin(a)]; });
+const iceField = () => once('field', () => paper(1800, 2700, g => {
+  g.translate(900, 1350); g.fillStyle = grad(g, -900, -1350, 900, 1350, '#D6ECEF', '#BFE0E7', '#93C4D1'); g.fillRect(-900, -1350, 1800, 2700);
+  for (let i = 0; i < 46; i++) { g.fillStyle = i % 3 ? 'rgba(255,255,255,.42)' : 'rgba(70,140,160,.13)'; const x = 1800 * rnd(i) - 900, y = 2700 * rnd(i + 30) - 1350; blob(g, [[-1, -.3], [-.3, -.8], [.6, -.6], [1, .1], [.4, .7], [-.6, .6]], g.fillStyle, 60 + 150 * rnd(i + 9), x, y); }
+  icePrints(g, 10, i => [16 * Math.sin(i * 1.3), 300 + i * 118, 0]);
+  for (let i = 0; i < 13; i++) { const a = i / 13 * TAU + .3 * rnd(i); let r = 190, x = r * Math.cos(a), y = r * Math.sin(a); const P = [[x, y]]; for (let n = 0; n < 4 + 3 * rnd(i + 5); n++) { r += 55 + 60 * rnd(i * 7 + n); const b = a + .22 * (rnd(i * 5 + n) - .5); P.push([r * Math.cos(b), r * Math.sin(b)]); } stroke(g, P, 10, 'rgba(60,130,150,.35)'); stroke(g, P, 4.5, '#FFFFFF'); }
+  trace(g, HOLE.map(([x, y]) => [x * 1.1, y * 1.1])); g.closePath(); g.fillStyle = ICE.top; g.fill(); trace(g, HOLE); g.closePath(); g.fillStyle = '#4E94A8'; g.fill(); trace(g, HOLE.map(([x, y]) => [x * .95 + 5, y * .95 + 13])); g.closePath(); const q = g.createRadialGradient(0, 0, 20, 0, 0, 210); q.addColorStop(0, '#0A2C42'); q.addColorStop(1, '#17566E'); g.fillStyle = q; g.fill();
+}, { rim: 0, shadow: 0, light: .1, res: .8 }));
+const swimTop = () => once('swimtop', () => paper(420, 440, g => { // head, shoulders and arms from straight above, reaching up the picture
+  g.translate(210, 270); const C = WEAR.winter; for (const s of [-1, 1]) { limb(g, [[s * 100, 6], [s * 128, -92], [s * 92, -186]], [44, 36, 29], C.coat[s < 0 ? 0 : 1], C.coat[2]); g.save(); g.translate(s * 92, -186); g.rotate(-Math.PI / 2 - s * .2); rr(g, -8, -30, 18, 60, C.cuff); g.restore(); hand(g, s * 91, -190, -Math.PI / 2 - s * .12, 1, C.glove); }
+  g.fillStyle = grad(g, -150, 0, 150, 60, ...C.coat); g.beginPath(); g.ellipse(0, 22, 148, 70, 0, 0, TAU); g.fill(); stroke(g, [[-96, 48], [0, 74, 96, 48]], 6, 'rgba(90,50,5,.4)'); g.fillStyle = C.trim[0]; g.beginPath(); g.ellipse(0, 6, 78, 58, 0, 0, TAU); g.fill();
+  disc(g, 0, -12, 74, '#F3E6CB'); disc(g, 0, -10, 62, '#C2351C'); for (let i = 0; i < 12; i++) stroke(g, [[22 * Math.cos(i * TAU / 12), -10 + 22 * Math.sin(i * TAU / 12)], [60 * Math.cos(i * TAU / 12), -10 + 60 * Math.sin(i * TAU / 12)]], 4, 'rgba(70,10,5,.35)'); disc(g, 0, -10, 24, '#FBF1DC'); g.fillStyle = SKIN.lit; g.beginPath(); g.ellipse(0, -88, 13, 9, 0, 0, TAU); g.fill();
+}, { rim: 7, shadow: 22 }));
+function sidePose(q, kick, mood) { // q 0 = hanging in the hole, 1 = flat. Origin = the shoulder, the head is to the left
+  return once(`side${q}|${kick}|${mood}`, () => paper(1160, 1000, g => {
+    g.translate(330, 260); const C = WEAR.winter, a = lerp(1.12, .03, q), hip = [250 * Math.cos(a), 250 * Math.sin(a)], leg = (f, s) => { const b = a + .1 * (1 - q) + f, kn = [hip[0] + 212 * Math.cos(b), hip[1] + 212 * Math.sin(b)], c = b + s, an = [kn[0] + 222 * Math.cos(c), kn[1] + 222 * Math.sin(c)]; return [hip, kn, an, c]; };
+    const drawLeg = (L, near) => { limb(g, L.slice(0, 3), [62, 47, 35], C.leg[near ? 0 : 1], C.leg[2]); g.save(); g.translate(...L[2]); g.rotate(L[3] - .25); trace(g, [[-26, -36], [26, -36], [40, -18, 50, 34], [52, 78, 24, 82], [2, 66, -26, 40], [-30, 0, -26, -36]]); g.fillStyle = grad(g, -20, -30, 40, 70, '#8A5A34', '#5B3420'); g.fill(); rr(g, -30, -40, 17, 78, '#D8CDB8'); stroke(g, [[46, 30], [54, 74, 26, 80]], 12, '#2A1812'); g.restore(); };
+    drawLeg(leg(kick * .17, -kick * .12), 0); limb(g, [[4, -6], [-126, 18], [-262, 6]], [36, 30, 24], C.coat[1], C.coat[2]); hand(g, -264, 6, Math.PI, 1, C.glove); drawLeg(leg(-kick * .17, kick * .12), 1);
+    const m = [hip[0] * .5, hip[1] * .5 - 8]; limb(g, [[-6, -8], m, [hip[0] * 1.08, hip[1] * 1.08]], [78, 86, 74], C.coat[0], C.coat[2]); stroke(g, [[m[0] - 20, m[1] - 60], [m[0] + 8, m[1], m[0] - 10, m[1] + 60]], 6, 'rgba(90,50,5,.32)');
+    g.save(); g.translate(-96, -72); g.rotate(-.16); g.scale(.94, .94); face(g, mood, [-.8, 0], 0, 'beanie'); g.restore(); stroke(g, [[-104, 20], [-52, 38, -14, -52]], 34, C.trim[1]); stroke(g, [[-104, 17], [-52, 34, -16, -52]], 24, C.trim[0]);
+    limb(g, [[14, 14], [-92, 62], [-226, 42]], [42, 34, 27], C.coat[0], C.coat[2]); rr(g, -232, 12, 18, 58, C.cuff); hand(g, -228, 41, Math.PI, 1, C.glove);
+  }, { rim: 7, shadow: 22, light: .1, grain: .3 }));
+}
+Object.assign(LIVE, {
+  thinice: (g, t, k, o) => {
+    const T = twos(t), turned = t >= _cue(o, 'turn'), d = lerp(o.from ?? 668, o.to ?? 668, k) + 7 * Math.sin(T * 2.6), pose = o.poses ? o.poses[+turned] : o.pose || 'edge', mood = o.moods ? o.moods[+turned] : o.mood || 'fear', rate = [].concat(o.breath || [2.2])[turned ? 1 : 0] ?? [].concat(o.breath || [2.2])[0];
+    farShore(g); lakeWater(g, 0, 300); g.fillStyle = grad(g, 0, -84, 0, 0, '#0F3A50', '#1C6078', '#2F8CA0'); g.beginPath(); g.moveTo(-330, 6); [[-300, -34], [-215, -62], [-90, -80], [40, -76], [190, -66], [286, -40], [330, 6]].forEach(p => g.lineTo(...p)); g.fill(); stroke(g, [[-306, -32], [-215, -62], [-90, -80], [40, -76], [190, -66], [290, -36]], 9, '#FFFFFF');
+    const gasp = rate > 1.4 ? 6 * Math.abs(Math.sin(T * rate * Math.PI)) : 0, F = fig(pose, mood, { wear: 'winter', look: o.look || [0, 0], blink: o.out || (T * 12 | 0) % 41 === 5 ? 1 : 0, swing: [0, .6, 1, .6, 0, -.6, -1, -.6][Math.floor(T * (o.still ? 1.5 : 5)) % 8] * (o.still ? .3 : .6) }), jx = mood === 'fear' || mood === 'strain' ? (rnd(T * 12) - .5) * 6 : 0;
+    // floating ice behind, then the body: clear above the water, dim below it
+    put(g, shard(1), -205, -34 + 5 * Math.sin(T * 2), { ay: .5, sc: .8, rot: .1 * Math.sin(T * 1.7) }); put(g, F, jx, d + 70 - gasp, { ay: 1, sh: .35 });
+    g.save(); g.beginPath(); g.rect(-1500, 0, 3000, 2200); g.clip(); g.fillStyle = grad(g, 0, 0, 0, 900, 'rgba(40,130,150,.34)', 'rgba(10,50,74,.72)'); g.fillRect(-1500, 0, 3000, 2200); g.restore();
+    for (let i = 0; i < 34; i++) { const u = (rnd(i) + T * (.1 + .14 * rnd(i + 4)) * (o.bubbles ? 2.4 : 1)) % 1, big = o.bubbles && i % 2, x = big ? (rnd(i + 2) - .5) * 210 : (i % 2 ? 1 : -1) * (120 + 330 * rnd(i + 6)), y = (big ? 260 : 800) * (1 - u) + 20, r = big ? 9 + 15 * rnd(i + 8) : 4 + 6 * rnd(i + 8); g.strokeStyle = 'rgba(225,248,250,.85)'; g.lineWidth = 3; g.fillStyle = 'rgba(190,235,240,.28)'; g.beginPath(); g.arc(x + 9 * Math.sin(T * 4 + i), y, r, 0, TAU); g.fill(); g.stroke(); disc(g, x - r * .3 + 9 * Math.sin(T * 4 + i), y - r * .3, r * .25, '#FFFFFF'); }
+    // the water line in the hole
+    const wave = x => 4 + 7 * Math.sin(x * .03 + T * 4) + 4 * Math.sin(x * .07 - T * 6); g.beginPath(); for (let x = -300; x <= 300; x += 12) g.lineTo(x, wave(x)); for (let x = 300; x >= -300; x -= 12) g.lineTo(x, wave(x) + 34); g.closePath(); g.fillStyle = 'rgba(120,205,216,.55)'; g.fill(); g.beginPath(); for (let x = -300; x <= 300; x += 12) g.lineTo(x, wave(x)); g.strokeStyle = '#F4FBFA'; g.lineWidth = 7; g.stroke();
+    for (const s of [-1, 1]) { g.save(); g.scale(s, 1); put(g, slab('A', 1300), -268 - 1300, -34, { ax: 0, ay: 0, sh: .4 }); g.restore(); } // mirrored: both broken ends face the hole
+    if (pose === 'edge') { g.save(); g.beginPath(); g.rect(-520, -400, 1040, 400 - 34 + 26); g.clip(); g.beginPath(); g.rect(-520, -400, 230, 420); g.rect(290, -400, 230, 420); g.clip(); put(g, F, jx, d + 70 - gasp, { ay: 1, sh: .3 }); g.restore(); }
+    if (o.frost) { const q = o.cue?.frost != null ? inOut(clamp((t - _cue(o, 'frost')) / 2.2)) : k; for (const s of [-1, 1]) frost(g, s * 235, s * 395, d - 676, q, s > 0 ? 1 : 200); }
+    put(g, shard(0), 206, 4 + 6 * Math.sin(T * 2.3 + 1), { ay: .5, sc: .9, rot: -.08 + .08 * Math.sin(T * 1.9) }); put(g, shard(2), -196, 12 + 6 * Math.sin(T * 2.1), { ay: .5, sc: .74, rot: .1 * Math.sin(T * 2.4) });
+    if (!o.bubbles) for (let i = 0; i < 3; i++) { const u = ((T * rate + i / 3 * 1) % 1 + 1) % 1; if (rate > 0) put(g, puff(), 78 + i * 22 + 150 * u, d - 806 - 50 * u - i * 12, { ay: .5, sc: .3 + .8 * u, a: .85 * (1 - u), sh: .12 }); }
+    if (o.snow) { g.save(); g.beginPath(); g.rect(-1500, -2000, 3000, 1960); g.clip(); g.translate(-660, -1500); g.scale(1.2, 1); flakes(g, t, 60, { speed: 90 }); g.restore(); }
+    if (o.watch) { const w = o.watch, p = outBack(clamp((T - _at(w.on)) / .3)); if (p > 0) { g.save(); g.translate(w.x || 0, w.y || -500); g.scale(p * (w.size || 1), p * (w.size || 1)); put(g, once('hourdial', () => paper(330, 330, g => { disc(g, 165, 165, 165, '#8E5A1E'); disc(g, 165, 165, 152, '#E9BE5C'); disc(g, 165, 165, 136, '#FFF9EA'); for (let i = 0; i < 60; i++) { const a = i / 60 * TAU, r = i % 5 ? 122 : 112; stroke(g, [[165 + r * Math.sin(a), 165 - r * Math.cos(a)], [165 + 131 * Math.sin(a), 165 - 131 * Math.cos(a)]], i % 5 ? 3 : 7, '#231512'); } }, { rim: 6, shadow: 24, light: .1 })), 0, 0, { ay: .5 });
+      const m = w.min * inOut(prog(t, _at(w.on) + .2, _at(w.end, _at(w.on) + 1.6))), a = m / 60 * TAU; g.fillStyle = 'rgba(217,56,30,.85)'; g.beginPath(); g.moveTo(0, 0); g.arc(0, 0, 108, -Math.PI / 2, -Math.PI / 2 + a); g.fill(); stroke(g, [[0, 0], [104 * Math.sin(a), -104 * Math.cos(a)]], 9, '#231512'); disc(g, 0, 0, 13, '#231512'); g.restore(); } }
+  },
+  icetop: (g, t, k, o) => {
+    const T = twos(t); put(g, iceField(), 0, 0, { ay: .5, sh: 0 });
+    for (let i = 0; i < 4; i++) put(g, shard(i), 150 * Math.cos(i * 1.7 + .4), 150 * Math.sin(i * 1.7 + .4) + 4 * Math.sin(T * 2 + i), { ay: .5, sc: .5, rot: i * 1.3 + .06 * Math.sin(T * 2 + i), sh: .3 });
+    if (o.turn) { const a = Math.PI * k; for (let i = 0; i < 3; i++) { g.strokeStyle = `rgba(200,240,244,${.5 - i * .13})`; g.lineWidth = 6; g.beginPath(); g.ellipse(0, 0, 130 + i * 26 + 7 * Math.sin(T * 4 + i), 110 + i * 24, 0, 0, TAU); g.stroke(); } g.save(); g.rotate(a); put(g, swimTop(), 0, 0 - 24, { ay: .6, ax: .5, sh: .5, rot: .03 * Math.sin(T * 7) }); g.restore();
+      const q = clamp((k - .75) / .25); if (q > 0) { g.save(); g.translate(150, 210); g.globalAlpha = q; const L = 265 + 24 * Math.sin(T * 5), P = new Path2D(); P.moveTo(-22, 0); P.lineTo(-22, L - 90); P.lineTo(-62, L - 90); P.lineTo(0, L); P.lineTo(62, L - 90); P.lineTo(22, L - 90); P.lineTo(22, 0); P.closePath(); cut(g, P, '#2F8F5B', { rim: 7 }); g.restore(); } }
+    if (o.roll) { // the body lies across the picture and turns over and over, front and back in turn, down the line of footprints
+      const y = lerp(190, 440, k), c = Math.cos((y - 190) / 118), F = fig('stand', o.mood || 'strain', { wear: 'winter', back: c < 0 }), w = .45 + .55 * Math.abs(c), sc = .8; g.save(); g.translate(0, y); g.rotate(-Math.PI / 2); g.fillStyle = 'rgba(20,60,80,.3)'; g.beginPath(); g.ellipse(-26, 0, 118 * w, 400, 0, 0, TAU); g.fill(); g.scale(sc * w * (c < 0 ? -1 : 1), sc); put(g, F, 0, 480 + 70, { ay: 1, sh: 0 }); g.restore();
+      if (k > .02 && k < .98) for (let i = 0; i < 4; i++) { const x = -270 + i * 180, u = (T * 1.6 + i / 4) % 1; stroke(g, [[x - 40, y - 150 - 50 * u], [x, y - 172 - 50 * u, x + 40, y - 150 - 50 * u]], 10 * (1 - u) + 1, 'rgba(255,255,255,.95)'); } }
+  },
+  iceslide: (g, t, k, o) => {
+    const T = twos(t), up = inOut(clamp(k / .5)), sl = inOut(clamp((k - .45) / .55)), kick = [0, .7, 1, .7, 0, -.7, -1, -.7][Math.floor(T * 14) % 8] * (sl > .85 ? 0 : 1), x = lerp(50, -215, sl), y = lerp(-20, -96, Math.max(up * .75, sl)), q = Math.round(up * 24) / 24, S = sidePose(q, kick, sl > .85 ? 'relief' : 'strain');
+    farShore(g); lakeWater(g, 260, 280); g.fillStyle = '#1C6078'; g.beginPath(); g.moveTo(-40, 6); [[0, -34], [130, -60], [330, -58], [500, -36], [570, 6]].forEach(p => g.lineTo(...p)); g.fill(); stroke(g, [[-6, -32], [130, -60], [330, -58], [506, -34]], 9, '#FFFFFF');
+    const body = () => put(g, S, x, y, { ax: 330 / 1160, ay: .26, sc: .84, sh: .4 });
+    body(); g.save(); g.beginPath(); g.rect(0, 0, 1500, 2200); g.clip(); g.fillStyle = grad(g, 0, 0, 0, 900, 'rgba(40,130,150,.38)', 'rgba(10,50,74,.72)'); g.fillRect(-1500, 0, 3000, 2200); g.restore();
+    const wave = u => 4 + 9 * Math.sin(u * .03 + T * 5) + 5 * Math.sin(u * .07 - T * 7); g.beginPath(); for (let u = 0; u <= 540; u += 12) g.lineTo(u, wave(u)); for (let u = 540; u >= 0; u -= 12) g.lineTo(u, wave(u) + 34); g.closePath(); g.fillStyle = 'rgba(120,205,216,.55)'; g.fill(); g.beginPath(); for (let u = 0; u <= 540; u += 12) g.lineTo(u, wave(u)); g.strokeStyle = '#F4FBFA'; g.lineWidth = 7; g.stroke();
+    put(g, slab('A', 1300), 34 - 1300, -34, { ax: 0, ay: 0, sh: .4 }); g.save(); g.scale(-1, 1); put(g, slab('A', 1300), -508 - 1300, -34, { ax: 0, ay: 0, sh: .4 }); g.restore();
+    g.save(); g.beginPath(); g.rect(-1500, -900, 1530, 900 - 14); g.clip(); body(); g.restore(); // on the ice, not in it
+    if (up > .5 && sl < .8) for (let i = 0; i < 26; i++) { const u = (rnd(i) + T * 2.3) % 1, a = -Math.PI * (.15 + .7 * rnd(i + 4)), r = 210 * u, px = 420 + (rnd(i + 7) - .5) * 160 + r * Math.cos(a), py = r * Math.sin(a) * 1.1 + 190 * u * u; disc(g, px, py, 11 * (1 - u) + 2, i % 3 ? '#D6F0F3' : '#FFFFFF'); }
+    put(g, shard(2), 470, 6 + 6 * Math.sin(T * 2.3), { ay: .5, sc: .7, rot: .1 * Math.sin(T * 2) }); for (let i = 0; i < 2; i++) { const u = (T * 1.3 + i / 2) % 1; put(g, puff(), x - 150 - 130 * u, y - 60 - 36 * u, { ay: .5, sc: .3 + .7 * u, a: .8 * (1 - u), sh: .12 }); }
   },
 });

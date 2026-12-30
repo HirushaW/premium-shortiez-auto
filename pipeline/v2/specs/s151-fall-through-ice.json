@@ -1,0 +1,422 @@
+{
+ "id": "s151-fall-through-ice",
+ "series": "WI",
+ "voice": "velvet",
+ "lines": [
+  {
+   "say": "You just fell through the ice. Don't climb out yet.",
+   "gap": 0.15
+  },
+  {
+   "say": "The cold makes you gasp. With your mouth underwater, you drown."
+  },
+  {
+   "say": "So hold the edge and breathe. In about a minute, the gasping eases."
+  },
+  {
+   "say": "Then hurry. In about ten minutes, your arms and legs stop working."
+  },
+  {
+   "say": "Don't go forward. Turn around. The ice behind you held your weight."
+  },
+  {
+   "say": "Kick your legs up flat, and slide out like a seal."
+  },
+  {
+   "say": "Don't stand up. Roll away, or it can break again."
+  },
+  {
+   "say": "Can't get out? Lay your arms on the ice. In hard frost, wet sleeves can freeze on, and hold you up after you pass out."
+  },
+  {
+   "say": "That can take an hour. Drowning can take one breath.",
+   "gap": 0.1
+  }
+ ],
+ "captions": {
+  "about ten minutes,": "about 10 minutes,",
+  "a minute,": "1 minute,",
+  "an hour.": "1 hour."
+ },
+ "shots": [
+  {
+   "set": "mountains",
+   "mood": "dusk",
+   "cam": "push",
+   "actors": [
+    {
+     "what": "thinice",
+     "x": 0,
+     "y": 0.55,
+     "h": 0.64,
+     "z": 1150,
+     "from": 640,
+     "to": 655,
+     "pose": "up",
+     "mood": "fear",
+     "breath": 2.4
+    }
+   ],
+   "text": [
+    {
+     "t": "YOU FELL IN",
+     "on": "start",
+     "y": 0.1
+    },
+    {
+     "t": "DON'T CLIMB YET",
+     "on": "start",
+     "y": 0.19
+    }
+   ]
+  },
+  {
+   "at": "1",
+   "set": "rays",
+   "mood": "night",
+   "cam": "push",
+   "wipe": "whipup",
+   "actors": [
+    {
+     "what": "thinice",
+     "x": 0,
+     "y": 0.5,
+     "h": 0.78,
+     "z": 1150,
+     "from": 700,
+     "to": 845,
+     "k": {
+      "on": "1:mouth-0.2",
+      "end": "1:underwater"
+     },
+     "pose": "up",
+     "moods": [
+      "startled",
+      "fear"
+     ],
+     "cue": {
+      "turn": "1:mouth"
+     },
+     "bubbles": true
+    }
+   ],
+   "text": [
+    {
+     "t": "GASP",
+     "on": "1:gasp",
+     "y": 0.13
+    }
+   ]
+  },
+  {
+   "at": "2",
+   "set": "mountains",
+   "mood": "snow",
+   "cam": "hold",
+   "wipe": "tear",
+   "actors": [
+    {
+     "what": "thinice",
+     "x": 0,
+     "y": 0.64,
+     "h": 0.5,
+     "z": 1150,
+     "pose": "edge",
+     "moods": [
+      "fear",
+      "calm"
+     ],
+     "cue": {
+      "turn": "2:gasping"
+     },
+     "breath": [
+      2.4,
+      0.6
+     ],
+     "watch": {
+      "min": 1,
+      "x": 0,
+      "y": -590,
+      "on": "2:about",
+      "end": "2:minute+0.3",
+      "size": 1.05
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "1 MINUTE",
+     "on": "2:minute",
+     "y": 0.13
+    }
+   ]
+  },
+  {
+   "at": "3",
+   "set": "rays",
+   "mood": "storm",
+   "cam": "hold",
+   "wipe": "whip",
+   "actors": [
+    {
+     "what": "thinice",
+     "x": 0,
+     "y": 0.64,
+     "h": 0.5,
+     "z": 1150,
+     "from": 668,
+     "to": 712,
+     "k": {
+      "on": "3:arms",
+      "end": "3:working"
+     },
+     "poses": [
+      "edge",
+      "slip"
+     ],
+     "moods": [
+      "strain",
+      "fear"
+     ],
+     "cue": {
+      "turn": "3:stop"
+     },
+     "breath": [
+      1.2,
+      1.2
+     ],
+     "watch": {
+      "min": 10,
+      "x": 0,
+      "y": -590,
+      "on": "3",
+      "end": "3:minutes",
+      "size": 1.05
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "10 MINUTES",
+     "on": "3:ten",
+     "y": 0.13
+    }
+   ]
+  },
+  {
+   "at": "4",
+   "set": "rays",
+   "mood": "snow",
+   "cam": "hold",
+   "wipe": "iris",
+   "actors": [
+    {
+     "what": "icetop",
+     "x": 0,
+     "y": 0.4,
+     "h": 0.56,
+     "z": 1150,
+     "turn": true,
+     "k": {
+      "on": "4:turn",
+      "end": "4:around+0.4"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "TURN AROUND",
+     "on": "4:turn",
+     "y": 0.12
+    }
+   ]
+  },
+  {
+   "at": "5",
+   "set": "mountains",
+   "mood": "green",
+   "cam": "push",
+   "wipe": "tear",
+   "actors": [
+    {
+     "what": "iceslide",
+     "x": 0,
+     "y": 0.6,
+     "h": 0.47,
+     "z": 1150,
+     "k": {
+      "on": "5",
+      "end": "5:seal+0.3"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "KICK FLAT",
+     "on": "5:flat",
+     "y": 0.12
+    },
+    {
+     "t": "SLIDE OUT",
+     "on": "5:slide",
+     "y": 0.21
+    }
+   ]
+  },
+  {
+   "at": "6",
+   "set": "rays",
+   "mood": "dusk",
+   "cam": "hold",
+   "wipe": "whip",
+   "actors": [
+    {
+     "what": "icetop",
+     "x": 0,
+     "y": 0.36,
+     "h": 0.52,
+     "z": 1150,
+     "roll": true,
+     "k": {
+      "on": "6:roll",
+      "end": "6:again+0.3"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "DON'T STAND",
+     "on": "6:stand",
+     "y": 0.12
+    },
+    {
+     "t": "ROLL",
+     "on": "6:roll",
+     "y": 0.21
+    }
+   ]
+  },
+  {
+   "at": "7",
+   "set": "rays",
+   "mood": "night",
+   "cam": "push",
+   "wipe": "whipup",
+   "actors": [
+    {
+     "what": "thinice",
+     "x": 0,
+     "y": 0.58,
+     "h": 0.5,
+     "z": 1150,
+     "pose": "edge",
+     "snow": true,
+     "still": true,
+     "cue": {
+      "frost": "7:sleeves"
+     },
+     "breath": [
+      0.6,
+      0.6
+     ],
+     "frost": true,
+     "mood": "strain"
+    }
+   ],
+   "text": [
+    {
+     "t": "FROZEN SLEEVES",
+     "on": "7:sleeves",
+     "y": 0.12
+    }
+   ]
+  },
+  {
+   "at": "7:hold",
+   "set": "mountains",
+   "mood": "dusk",
+   "cam": "push",
+   "wipe": "tear",
+   "actors": [
+    {
+     "what": "thinice",
+     "x": 0,
+     "y": 0.58,
+     "h": 0.6,
+     "z": 1150,
+     "pose": "edge",
+     "still": true,
+     "out": true,
+     "mood": "calm",
+     "breath": 0.5,
+     "frost": true,
+     "k": {
+      "on": "6",
+      "end": "7"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "HOLD YOU UP",
+     "on": "7:hold",
+     "y": 0.12
+    }
+   ]
+  },
+  {
+   "at": "8",
+   "loop": true,
+   "wipe": "iris",
+   "text": [
+    {
+     "t": "ONE BREATH",
+     "on": "8:one",
+     "y": 0.12
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "fx": "creak",
+   "on": "0",
+   "vol": 0.6
+  },
+  {
+   "fx": "slosh",
+   "on": "0",
+   "vol": 0.5
+  },
+  {
+   "fx": "slosh",
+   "on": "1:underwater",
+   "vol": 0.5
+  },
+  {
+   "fx": "ticks",
+   "on": "3",
+   "vol": 0.3
+  },
+  {
+   "fx": "creak",
+   "on": "4",
+   "vol": 0.35
+  },
+  {
+   "fx": "slosh",
+   "on": "5:kick",
+   "vol": 0.5
+  },
+  {
+   "fx": "creak",
+   "on": "6:break",
+   "vol": 0.55
+  },
+  {
+   "fx": "wind",
+   "on": "7",
+   "vol": 0.4
+  }
+ ]
+}

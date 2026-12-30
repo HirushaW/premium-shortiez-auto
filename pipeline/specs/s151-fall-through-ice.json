@@ -1,0 +1,56 @@
+{
+ "id": "s151-fall-through-ice",
+ "series": "WI",
+ "format": "9:16",
+ "style": "v2",
+ "stations": [
+  {
+   "say": "You just fell through the ice. Don't climb out yet.",
+   "pic": "ice_hiker",
+   "words": [
+    "YOU FELL",
+    "!THROUGH ICE"
+   ]
+  },
+  {
+   "say": "The cold makes you gasp. With your mouth underwater, you drown.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "So hold the edge and breathe. In about a minute, the gasping eases.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Then hurry. In about ten minutes, your arms and legs stop working.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Don't go forward. Turn around. The ice behind you held your weight.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Kick your legs up flat, and slide out like a seal.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Don't stand up. Roll away, or it can break again.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Can't get out? Lay your arms on the ice. In hard frost, wet sleeves can freeze on, and hold you up after you pass out.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "That can take an hour. Drowning can take one breath.",
+   "pic": "",
+   "words": []
+  }
+ ]
+}
