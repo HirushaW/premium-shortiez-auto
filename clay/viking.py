@@ -48,7 +48,7 @@ def longhouse(r, y0=-14, y1=38, near=0, hole=HOLE, skye=1.5, snow=0):
         if hole: c = p[f].mean(1); jag = .22 * np.sin(c[:, 1] * 3.1 + s) + .18 * np.sin(c[:, 0] * 5); f = f[~((np.abs(c[:, 0]) < 1.7 + jag) & (c[:, 1] > hole[0] + jag) & (c[:, 1] < hole[1] + jag))]
         obj('thatch', p, f, TH, parent=r)
     if hole:
-        for y in (hole[0] - .22, hole[1] - .05): v, f = timber((-2.3, y, RZ - .75), (2.3, y, RZ - .75), .5, .9, 9, 10, (0, 0, 1)); obj('trim', v, f, mat('soot9', lambda: wood_mat('soot9', (.045, .028, .018), .9, (.6, 6, 6))), parent=r)   # beams that frame the opening
+        for y in (hole[0] - .22, hole[1] - .05): v, f = timber((-2.3, y, RZ - .75), (2.3, y, RZ - .75), .5, .9, 9, 10, (0, 0, 1)); obj('trim', v, f, mat('soot9', lambda: wood_mat('soot9', (.006, .004, .003), .9, (.6, 6, 6))), parent=r)   # beams that frame the opening
         v = np.array([(-9, hole[0] - 8, RZ + 6), (9, hole[0] - 8, RZ + 6), (9, hole[1] + 8, RZ + 6), (-9, hole[1] + 8, RZ + 6)], float); m = mat('holesky', lambda: labm((.42, .66, 1), skye)); o = obj('sky', v, np.array([[0, 1, 2, 3]]), m, parent=r); o.visible_shadow = False
         R2 = np.random.RandomState(2)
         if snow:   # snow on the rim of the opening
