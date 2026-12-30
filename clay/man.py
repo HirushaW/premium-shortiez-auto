@@ -16,11 +16,12 @@ def head(par, mood, gaze=(0, 0), rot=(0, 0, 0), who=None, hair=(.030, .017, .010
     piv = empty(par, (loc[0], loc[1] + .16, loc[2] - 1.25), rot); g = empty(piv, (0, -.16, 1.25)); v, f, c = P.head(p, who, dirt=dirt); obj('head', v, f, mat('skin', skin_mat), c, parent=g); H = mat('hair%s' % (hair,), lambda: Mat('hair', hair, rough=.55).m)
     for s in (-1, 1): eye(P.EYE(s), P.ER, gaze, g, iris)
     if stubble: bristles(roots(v, f, lambda q: (q[:, 1] < .15) & (q[:, 2] < -.40 - .25 * np.clip(.3 - np.abs(q[:, 0]), 0, 1)) & (q[:, 2] > -1.45) & ~((np.abs(q[:, 0]) < .33 + .06 * p['wide']) & (np.abs(q[:, 2] + .64 + p['open'] * .13) < .10 + .26 * p['open']) & (q[:, 1] < -.6)) & ~((np.abs(q[:, 0]) < .2) & (q[:, 2] > -.45)), stubble, 3), .046, .0030, H, g, seed=3)
+    bw = (who or {}).get('brow', 1)
     def brow(s):
         a = p['asym'] * (s > 0) * .06
-        def m(q): x = np.abs(q[:, 0]); L = .275 + a + p['brow_in'] + (p['brow_out'] - p['brow_in']) * (x - .1) / .46 - .45 * (x - .33) ** 2; return (q[:, 0] * s > .09) & (x < .58) & (np.abs(q[:, 2] - L) < .05 * np.clip((x - .06) / .09, .25, 1) - .03 * np.clip((x - .35) / .2, 0, 1)) & (q[:, 1] < -.4)
+        def m(q): x = np.abs(q[:, 0]); L = .275 + a + p['brow_in'] + (p['brow_out'] - p['brow_in']) * (x - .1) / .46 - .45 * (x - .33) ** 2; return (q[:, 0] * s > .09) & (x < .58) & (np.abs(q[:, 2] - L) < .05 * bw * np.clip((x - .06) / .09, .25, 1) - .03 * np.clip((x - .35) / .2, 0, 1)) & (q[:, 1] < -.4)
         return m
-    for s in (-1, 1): bristles(roots(v, f, brow(s), 1300, 5), .095, .0042, H, g, seed=5, grav=(s * 1.0, .12, .16), bend=2.6, var=.18)
+    for s in (-1, 1): bristles(roots(v, f, brow(s), int(1300 * bw), 5), .095 * (.5 + .5 * bw), .0042, H, g, seed=5, grav=(s * 1.0, .12, .16), bend=2.6, var=.18)
     if coif: v, f, c = P.coif(); obj('coif', v, f, mat('linen', lambda: cloth_mat('linen', (.40, .34, .25), 70, .8)), parent=g)
     if hood: v, f, c = P.hood(up=hoodup, jd=p['open'] * .24); obj('hood', v, f, mat('hood%s' % (hoodc,), lambda: cloth_mat('hood', hoodc)), parent=g if hoodup else par)
     return g

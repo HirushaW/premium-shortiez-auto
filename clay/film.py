@@ -12,6 +12,8 @@ def plant(p, a, dy=0, dz=0):
     """Where a foot is, seen from a body that leans a degrees forward: the foot stays on the ground"""
     a = math.radians(a); y, z = p[1] - dy, p[2] - dz; return (p[0], y * math.cos(a) + z * math.sin(a), -y * math.sin(a) + z * math.cos(a))
 def flick(t): return 1 + .10 * math.sin(t * 11) + .07 * math.sin(t * 23 + 1)
+def oil(p, seed):   # the picture painted over in oil; the same strokes all through a shot, so that only what moves is painted anew
+    import cv2; from oil import paint; im = cv2.imread(p)[..., ::-1]; cv2.imwrite(p, paint(im, seed=seed + 1, sc=im.shape[1] / 864)[..., ::-1], [1, 95])
 def run(SHOTS, times, name, pct=100, spp=16):
     """times: list of (number for the file name, second in the shot plan)"""
     cur = None
@@ -23,6 +25,7 @@ def run(SHOTS, times, name, pct=100, spp=16):
         for b in (bpy.data.meshes, bpy.data.lights, bpy.data.cameras):
             for q in [q for q in b if q.users == 0]: b.remove(q)
         old = set(bpy.data.objects); r = empty(); sh.act(r, t - sh.d[0], t); dyn = [o for o in bpy.data.objects if o not in old]; render(name % n)
+        if getattr(sys.modules['__main__'], 'PAINT', 0) and sys.argv[1] == 'film': oil(name % n, i)
 def retime(here):
     """The shots are planned on plan.json; the voice may be another one: same words, other times"""
     import json; a, b = (json.load(open(f'{here}/{f}.json')) for f in ('plan', 'timeline')); wa, wb = a['words'], b['words']; assert [w['w'] for w in wa] == [w['w'] for w in wb]

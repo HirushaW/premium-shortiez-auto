@@ -163,7 +163,8 @@ class K:   # in Australia it could lie there for months, even years
             if all(math.hypot(x - a, y - b) > (k + q) * 1.08 for a, b, q, _, _ in L) and math.hypot(x - 2.9, y - 2.6) > .8 and math.hypot(x + 3.2, y - 3.4) > .7: L.append((x, y, k, len(L) % 6 + 1, 2.1 + .15 * len(L)))
         return L
     def act(s, r, u, t):
-        k = ss(2.6, 5.6, u); day = 2.6 * max(0, u - 1.9) + .30; q = (day % 1.0); nt = ss(.0, .07, q) * (1 - ss(.93, 1, q)); sun = math.pi * (.14 + .72 * q); light('SUN', (-14 * math.cos(sun), -7, 16 * math.sin(sun)), (0, 0, 0), 4.6 * nt * min(1, math.sin(sun) * 1.5) + .3, (1, .80 + .1 * math.sin(sun), .52 + .25 * math.sin(sun)), .05).parent = r
+        k = ss(2.6, 5.6, u); day = .9 * max(0, u - 1.9) + .40
+        for h_ in (0, .5): q = (day + h_) % 1.0; sun = math.pi * (.14 + .72 * q); light('SUN', (-14 * math.cos(sun), -7, 16 * math.sin(sun)), (0, 0, 0), .15 + 4.0 * math.sin(math.pi * q) ** 2, (1, .80 + .1 * math.sin(sun), .52 + .25 * math.sin(sun)), .05).parent = r   # two suns that take turns: the days race by without flashes
         L = s.pats(); e = empty(r, (0, 0, -1.3), (0, 0, 20 - 2 * u)); H = MEAD; GG = lambda x, y: np.minimum.reduce([smooth(a[2] * .95, a[2] * 1.25, np.hypot(x - a[0], y - a[1])) if u > a[4] else 0 * x + 1 for a in L]) * (.16 + .62 * smooth(.0, .5, n2(x, y, .7, 3) + .1)); slab(e, H, lambda x, y, z: RED_ * (1 + .12 * np.sin(x * 2 + y * 3))[..., None], S, 2.0); g = np.array((.24, .20, .055)); grass(e, H, GG, 26000, S - .06, .40, wind=t, c0=tuple(lerp(np.array((.12, .15, .03)), g * .7, k)), c1=tuple(lerp(np.array((.36, .38, .08)), g * 2.1, k)))
         for a, b, sz, sd, T in L:
             if u > T: z = pop(T, T + .3, u) if T > 0 else 1; age = (0 if u < 1.9 else ss(1.9, 4.2, u)) if T < 0 else ss(T + .2, T + 2.0, u); dy = round(age * 12) / 12; mk = 'pat%d' % round(dy * 12); pat(sc_(e, (a, b, hz(H, a, b) - .03), z, (0, 0, sd * 50)), sz, dy, sd)
