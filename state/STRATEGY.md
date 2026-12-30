@@ -8,7 +8,9 @@ Updated 30 Dec 2026 (YouTube numbers from 30 Dec 04:20 UTC; Facebook and Instagr
 - YouTube best before that: Ancient Rome day 1,341 (HU, F2), Easter Island statues 612 (FS, F1), Sun vanished 599 (WI, F5), Deepest hole 557 (record), space animals 495, the Bloop 443 (sound mystery).
 - YouTube weakest: company stories, codes, wars and disasters by date: Halifax 38, Emu war 39, Zodiac code 51, black hole Sun 54.
 - Facebook: only two posts moved: the Bloop 21 likes, Tunguska 17. Both are unexplained natural events. Company stories: 0.
-- Instagram has a signal now (reel analytics, 27 Dec): sailor in 1740 1,838 views and all the ice melted 1,841, against about 120 normally. They are the only two watched past half on average (57% and 52%). Reels of 40 s or more were watched only 9 to 27%.
+- Instagram, 30 Dec 14:12 UTC, views and average share watched: sailor 1,850 (57%), ice melted 1,843 (52%), barber 1,686 (50%), gong farmer 1,541 after 14 h (46.5%), sleeping whales 503 (42%), humans vanished 220 (37%), rice fire 210 (29%), upsweep 198 (41%), Lituya 173 (24%), Kraken 143 (28%), Koepcke 118 (19%), raft 108 (10%). Every one above 46% took off, none at 42% or less did: aim for 46% or more (12 Shorts, so a guide, not a law).
+- "You" in the brutal past (F2) is 3 for 3 on Instagram: sailor, barber, gong farmer. The barber is also the only YouTube Short since 27 Dec to pass 1,000.
+- YouTube at 00:00 UTC: the last three got 1, 10 and 2 views, against 199 and 229 at 15:00. May be YouTube's fault or the topics: check on 16 January, no change now.
 - YouTube, 28 days: 43.5% stayed to watch, 56.5% swiped away. Best: sailor 68.6%, orphan tsunami 65.7%, Moon 57.9%.
 - Many YouTube rows show 0 views because the video is still private and waiting for its slot: leave them out of medians.
 - WATCH, 30 Dec: reach is still uneven. Since 27 Dec 10:00 UTC: barber's chair 1,042 (15 likes), Kraken 229 in 13 h, humans vanished 181, and seven others 0 to 82, on many topics. The gong farmer (30 Dec 00:00) had 1 after 4 h. Leave this stretch out of comparisons.
@@ -16,10 +18,10 @@ Updated 30 Dec 2026 (YouTube numbers from 30 Dec 04:20 UTC; Facebook and Instagr
 - Niche scan, 29 Dec: small channels break out now with "you in danger, and the obvious move is wrong" (fell through ice 26x, stranded in a safari park 9x, a wolf pack 8x) and one lift-cable Short reached 350,000 views. s149, s150 and s151 (fell through the ice) are of this kind; none is posted yet.
 
 ## Mix
-WI 35 / FS 30 / HU 25 / free 10. Unchanged: one hit per series is not proof. The animated series (s501 to s560) takes all slots 25 Dec to 13 Jan.
+HU 35 / WI 30 / FS 25 / free 10, for new Shorts from 14 January (HU up 10, the most allowed in a week, because F2 is 3 for 3 on Instagram). Write dated true stories as "you" stories where the facts allow it. The animated series (s501 to s560) keeps all slots 25 Dec to 13 Jan.
 
 ## Hooks to copy
-0. Line 1 continues the danger or question of line 0, no restart with a date or place. 90 to 110 words, 28 to 37 s. Both from 27 Dec, from watch data; still to be proven: compare on 10 January. s149 (quicksand) is the first written fully this way.
+0. Line 1 continues the danger or question of line 0, no restart with a date or place. 90 to 110 words, 28 to 37 s. Both from 27 Dec, from watch data; compare on 10 January. First support: the four that restart with a date or place in line 2 (raft, Koepcke, Lituya, rice fire) were all watched under 30% on Instagram; topic and length are mixed in. s149 (quicksand) is the first written fully this way.
 1. "You" dropped into a place or time that would beat you (Ancient Rome).
 2. An old legend or a strange event with a real answer (Easter Island, the Bloop, Tunguska).
 3. One extreme record with a number on frame 1 (deepest hole, tallest volcano).
