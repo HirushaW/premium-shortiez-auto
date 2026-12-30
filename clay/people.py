@@ -141,7 +141,7 @@ def hand(curl=(.3, .3, .35, .4), thumb=.3, spread=.12, side=1, skin=SKIN, h=.020
     v, F_, c = f.mesh(); return v * scale, F_, c
 def elbow(s, w, hint, L1=1.95, L2=1.75):
     s, w, hint = map(lambda q: np.array(q, float), (s, w, hint)); d = w - s; n = np.linalg.norm(d); n2 = min(n, (L1 + L2) * .995); u = d / n; a = (L1 ** 2 - L2 ** 2 + n2 ** 2) / (2 * n2); k = np.sqrt(max(L1 ** 2 - a * a, 0)); hint = hint - u * (hint @ u); hint = hint / np.linalg.norm(hint); return s + u * a + hint * k
-def body(arms, legs=None, shirt=0, h=.045, col=(.11, .12, .075), lean=(0, 0, 0), sleeve=.55, seed=2, skirt=1, belt=(.07, .035, .018), hose=(.12, .075, .045), fat=0, patches=1, soak=None, skin=SKIN, purse=1):
+def body(arms, legs=None, shirt=0, h=.045, col=(.11, .12, .075), lean=(0, 0, 0), sleeve=.55, seed=2, skirt=1, belt=(.07, .035, .018), hose=(.12, .075, .045), fat=0, patches=1, soak=None, skin=SKIN, purse=1, thigh=.56, lap=0):
     """arms: [(wrist, elbow hint), ...] in body space (neck at 0,.15,-1.6). legs: [(ankle, knee hint), ...]"""
     lo = np.array([-2.0, -1.4, -6.8]); hi = np.array([2.0, 1.5, -1.3]); P = [np.array(a[0]) for a in arms]
     P += [elbow(np.array([s * 1.22 * (1 + .35 * fat), .15, -2.25]), a[0], a[1]) for s, a in zip((-1, 1), arms)]
@@ -171,8 +171,12 @@ def body(arms, legs=None, shirt=0, h=.045, col=(.11, .12, .075), lean=(0, 0, 0),
         f.add(f.path([m - u * .3, w], [.24, .165]), .025, skin)
     if legs:
         for s, (an, hint) in zip((-1, 1), legs):
-            H = np.array([s * .55, .12, -5.0]); kn = elbow(H, an, hint, 2.75, 2.65); an = np.array(an); th = H + (kn - H) * .56; f.add(f.path([th, kn, an], [.44, .41, .30]), .04, hose); f.add(f.path([H, th], [.58, .53]), .06, col if skirt else hose);   # the tunic lies over the thigh
+            H = np.array([s * .55, .12, -5.0]); kn = elbow(H, an, hint, 2.75, 2.65); an = np.array(an); th = H + (kn - H) * thigh; f.add(f.path([H + (kn - H) * min(thigh, .9), kn, an], [.44, .41, .30]), .04, hose); f.add(f.path([H, th], [.58, .53]), .06, col if skirt else hose);   # the tunic lies over the thigh
             f.add(E(an + (0, -.38, -.18), (.33, .66, .25)), .12, (.05, .028, .016)); f.add(C(an + (0, 0, .25), an + (0, 0, -.1), .36, .33), .06, (.05, .028, .016))
+    if legs and lap:   # the tunic stretches from thigh to thigh
+        L_, R_ = ([(np.array([k * .55, .12, -5.0]), elbow(np.array([k * .55, .12, -5.0]), a_[0], a_[1], 2.75, 2.65)) for k, a_ in zip((-1, 1), legs)])
+        for q in np.linspace(.1, thigh - .02, 7): f.add(C(L_[0] + (L_[1] - L_[0]) * q + (0, 0, .10), R_[0] + (R_[1] - R_[0]) * q + (0, 0, .10), .30), .22, col)
+        q_ = np.exp(-((Z + 4.6) / .9) ** 2); f.d = (f.d + .022 * np.sin(Y * 7 + 2.5 * np.sin(X * 1.9 + seed) + 1.5 * np.sin(X * 4)) * q_ * (Y < -.9)).astype(np.float32)
     if soak is not None:   # wet to just above the muck, and dirty over that
         e_ = Z - soak - .62 - .10 * np.sin(a * 3 + seed) - .07 * np.sin(a * 8 + 2 * Z) - .03 * np.sin(a * 21)
         f.c += (np.array((.050, .027, .010), np.float32) - f.c) * np.clip(np.clip(1 - (e_ - .16) / .10, 0, 1) * .93 + np.clip(1 - e_ / 1.1, 0, 1) * .38, 0, .95)[..., None].astype(np.float32)

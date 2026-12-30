@@ -1,0 +1,196 @@
+{
+ "id": "rome2",
+ "series": "VF",
+ "tail": 0.6,
+ "captions": {},
+ "lines": [
+  {
+   "say": "You're in ancient Rome. And you need the toilet. Right now.",
+   "gap": 0.35
+  },
+  {
+   "say": "Good news: there's one around the corner. Bad news: everyone's already in it.",
+   "gap": 0.4
+  },
+  {
+   "say": "One long marble bench. Twenty seats. No doors. No walls. You sit down between two strangers.",
+   "gap": 0.35
+  },
+  {
+   "say": "Your tunic is your only privacy.",
+   "gap": 0.4
+  },
+  {
+   "say": "There's no paper. Just a sponge, on a stick. And you're probably sharing it, with everyone here.",
+   "gap": 0.35
+  },
+  {
+   "say": "Some experts say it was only the toilet brush. Let's hope they're right.",
+   "gap": 0.4
+  },
+  {
+   "say": "Then something moves below you. Rats live down there. One Roman writer even told of an octopus that climbed up a sewer, to steal fish.",
+   "gap": 0.35
+  },
+  {
+   "say": "Sometimes, gas builds up under the bench, and flames shoot out of the hole.",
+   "gap": 0.4
+  },
+  {
+   "say": "So people painted the goddess of luck on the wall. You'll need her. So, is this seat taken?",
+   "gap": 0.35
+  }
+ ],
+ "drops": [
+  {
+   "on": "1:everyone"
+  },
+  {
+   "on": "7:flames"
+  }
+ ],
+ "sfx": [
+  {
+   "fx": "thud",
+   "on": "0",
+   "vol": 0.4,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "gloop",
+   "on": "0:toilet",
+   "vol": 0.45,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "chime",
+   "on": "1:good",
+   "vol": 0.25,
+   "dt": 0,
+   "args": {
+    "f": 523
+   }
+  },
+  {
+   "fx": "thud",
+   "on": "1:everyone",
+   "vol": 0.45,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "ticks",
+   "on": "2:twenty",
+   "vol": 0.3,
+   "dt": 0,
+   "args": {
+    "d": 0.7,
+    "n": 8
+   }
+  },
+  {
+   "fx": "gloop",
+   "on": "2:strangers",
+   "vol": 0.4,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "whoosh",
+   "on": "3:tunic",
+   "vol": 0.35,
+   "dt": 0,
+   "args": {
+    "d": 0.9
+   }
+  },
+  {
+   "fx": "slosh",
+   "on": "4:sponge",
+   "vol": 0.45,
+   "dt": 0,
+   "args": {
+    "d": 1.6
+   }
+  },
+  {
+   "fx": "gloop",
+   "on": "4:sharing",
+   "vol": 0.4,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "slosh",
+   "on": "5:brush",
+   "vol": 0.35,
+   "dt": 0,
+   "args": {
+    "d": 1.2
+   }
+  },
+  {
+   "fx": "creak",
+   "on": "6:moves",
+   "vol": 0.35,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "ticks",
+   "on": "6:rats",
+   "vol": 0.35,
+   "dt": 0,
+   "args": {
+    "d": 0.9,
+    "n": 10
+   }
+  },
+  {
+   "fx": "slosh",
+   "on": "6:octopus",
+   "vol": 0.45,
+   "dt": 0,
+   "args": {
+    "d": 2
+   }
+  },
+  {
+   "fx": "rumble",
+   "on": "7:gas",
+   "vol": 0.5,
+   "dt": 0,
+   "args": {
+    "d": 2.4,
+    "rise": 0.4
+   }
+  },
+  {
+   "fx": "boom",
+   "on": "7:flames",
+   "vol": 0.65,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "chime",
+   "on": "8:goddess",
+   "vol": 0.28,
+   "dt": 0,
+   "args": {
+    "f": 659
+   }
+  },
+  {
+   "fx": "chime",
+   "on": "8:taken",
+   "vol": 0.22,
+   "dt": 0,
+   "args": {
+    "f": 523
+   }
+  }
+ ]
+}
