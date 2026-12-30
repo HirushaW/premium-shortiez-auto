@@ -28,3 +28,5 @@ Colours: `GRADE=1.35,1.12` before `comp.py` gives more colour and contrast (used
 Film it small first (`36 6 10 dentist`, about 10 minutes): movement, timing and holes in the hair show there, not in single stills. `jump.py` lists sudden changes between pictures.
 
 Before a film goes out, look at every shot at full size: feet on the ground, wrists joined, teeth, fingers, nothing cut off, no jumps between two pictures, and the picture shows what the voice says.
+- Words may be cut after the shots are planned: change the voice, copy the new `timeline.json`, and list the shots to skip in `<film>/cuts.json` ([[from, to], ...] in plan times). `warp.py` moves pictures and headings with it.
+- Line 2 never restarts with a date or a place (watch data, 30 Dec 2026): the date goes in the heading.

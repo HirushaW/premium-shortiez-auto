@@ -8,7 +8,9 @@ TL = json.load(open(TLF)); FT = os.environ.get('FONTS', '/tmp/w/fonts'); BIG = f
 GR = [float(x) for x in os.environ.get('GRADE', '').split(',') if x]   # colour, contrast: GRADE=1.25,1.10
 def at(l, w, n=0): return [x['t0'] for x in TL['words'] if x['line'] == l and x['w'].lower().strip('.,?!').startswith(w)][n]
 L = [x[0] for x in TL['lines']]
-import importlib.util; _s = importlib.util.spec_from_file_location('heads', os.path.join(os.path.dirname(os.path.abspath(TLF)), 'heads.py')); _m = importlib.util.module_from_spec(_s); _s.loader.exec_module(_m); HEAD = _m.heads(at, L)   # headings live next to the timeline
+import importlib.util; _s = importlib.util.spec_from_file_location('heads', os.path.join(os.path.dirname(os.path.abspath(TLF)), 'heads.py')); _m = importlib.util.module_from_spec(_s); _s.loader.exec_module(_m); HEAD = _m.heads(at, L); _c = os.path.join(os.path.dirname(os.path.abspath(TLF)), 'cuts.json')   # headings live next to the timeline
+if os.path.exists(_c) and not hasattr(_m, 'VOICE'):   # headings in plan times, some shots left out
+    from warp import warp; _c = json.load(open(_c)); _X, _Y = warp(json.load(open(TLF.replace('timeline', 'plan'))), TL, _c); _i = lambda t: t if t < 0 or t > 90 else float(np.interp(t, _Y, _X)); HEAD = [(_i(a), _i(b), *r) for a, b, *r in HEAD if not any(p <= a and b <= q for p, q in _c)]
 def chunks(caps):
     C, q = [], []
     for w in caps:

@@ -53,7 +53,7 @@ class F_:   # peat like this grows in marshes
         lines(r, L, .05, flat('bits', (.52, .38, .17)), 4)
     def act(s, r, u, t):
         X, Y = np.meshgrid(np.linspace(-24, 24, 80), np.linspace(-5, 40, 60), indexing='ij'); q = np.sin(Y * 1.1 + .4 * np.sin(X * .4 + t)) + .4 * np.sin(X * .25 - t * .5); C = np.where((q > .95)[..., None], (.52, .55, .42), np.where((q > -.3)[..., None], (.20, .37, .36), (.12, .27, .29))); v, f = grid(X, Y, 0 * X - .28 + .02 * np.sin(X + t)); obj('pool', v, f, vcol('wsea', .9), C.reshape(-1, 3), parent=r)
-        reeds(r, [(-8.2, -3.6, -.3, 1.25, 26), (7.6, -3.2, -.3, 1.4, 28), (-5.6, 3, -.3, 1.2, 18), (9, 6, -.3, 1.3, 20), (-11, 12, -.3, 1.4, 26), (11.5, 20, -.2, 1.2, 20)], t); pads(r, [(-3.4, -2.2, -.2, 1.3), (-1.2, -.2, -.2, 1.0), (3.6, -2.6, -.2, 1.4), (1.6, 3.6, -.2, 1.5), (-3.6, 6.5, -.2, 1.6), (5, 9, -.2, 1.6)]); e = empty(r, (2.0, 30, .6), (0, 0, 8)); deer(e, 0, .5 + .5 * math.sin(t * 1.4), 0, 1); label_(r, 'PEAT', (0, -5.3, -7.7), 1.7, k=pop(.55, .95, u)); cam((lerp(-1.5, 1.0, u / 2.52), -29, 5.0), (0, 0, lerp(2.2, 1.4, u / 2.52)), 35)
+        reeds(r, [(-8.2, -3.6, -.3, 1.25, 26), (7.6, -3.2, -.3, 1.4, 28), (-5.6, 3, -.3, 1.2, 18), (9, 6, -.3, 1.3, 20), (-11, 12, -.3, 1.4, 26), (11.5, 20, -.2, 1.2, 20)], t); pads(r, [(-3.4, -2.2, -.2, 1.3), (-1.2, -.2, -.2, 1.0), (3.6, -2.6, -.2, 1.4), (1.6, 3.6, -.2, 1.5), (-3.6, 6.5, -.2, 1.6), (5, 9, -.2, 1.6)]); e = empty(r, (2.0, 30, .6), (0, 0, 8)); deer(e, 0, .5 + .5 * math.sin(t * 1.4), 0, 1); label_(r, 'PEAT', (0, -5.3, -3.35), 1.25, k=pop(.55, .95, u)); cam((lerp(-1.5, 1.0, u / 2.52), -29, 5.0), (0, 0, lerp(2.2, 1.4, u / 2.52)), 35)
 def bed(x, y): return .5 * np.sin(x * .16 + y * .10) + .35 * np.sin(x * .07 - y * .19 + 1)
 def sandc(X, Y, Z): q = np.sin(Y * 1.3 + 1.2 * np.sin(X * .30) + .5 * np.sin(X * .9)); return np.where((q > .72)[..., None], (.50, .43, .25), np.where((q > -.5)[..., None], (.38, .34, .21), (.29, .28, .19)))
 SEAB = [(0, (.115, .33, .38)), (.35, (.060, .22, .31)), (1, (.026, .105, .20))]
@@ -86,7 +86,7 @@ class I_:   # you could walk from England to Denmark
     def set(s, r): pr(fold=0, far=900); sun(r, 3.4, (-9, 5, 14)); nmap(r, -48)
     def act(s, r, u, t):
         k = ss(1.35, 3.6, u); q = np.linspace(0, 1, 34); w = np.linspace(0, 1, len(WAY)); lo, la = np.interp(q, w, WAY[:, 0]), np.interp(q, w, WAY[:, 1]) + .10 * np.sin(q * 9); x, y = MX(lo, la); b, f = ico(1, 2); D = [(b * (.13, .13, .05) + (a, c, .36), f) for a, c, p in zip(x, y, q) if p <= k]; D and lit(many(r, 'dots', D, glow(RED, 1.0)))
-        px, py = float(np.interp(k, q, x)), float(np.interp(k, q, y)); g = empty(r, (px, py, .3 + 10.2 * .20), (-38, 0, 0)); g.location = (px, py - .1, .35); g2 = empty(g, (0, 0, 10.2 * .22), (0, 0, 62)); g2.scale = (.22,) * 3; ph = u * 9; folk(g2, mo('neutral', u, ()), legs=walk_legs(ph) if 0 < k < 1 else 1); lab(r, 'ENGLAND', .5, 52.4, .85, z=1.4, k=pop(2.1, 2.45, u)); lab(r, 'DENMARK', 7.6, 57.1, .80, z=1.4, k=pop(2.75, 3.1, u)); lab(r, 'NORWAY', 7.5, 58.95, .72, z=1.4); e = ss(0, 4.1, u); cam((lerp(-.4, .5, e), lerp(-20, -18, e), lerp(30, 26, e)), (lerp(.3, .8, e), lerp(-.8, -1.2, e), 0), 50)
+        px, py = float(np.interp(k, q, x)), float(np.interp(k, q, y)); g = empty(r, (px, py, .3 + 10.2 * .20), (-38, 0, 0)); g.location = (px, py - .1, .35); g2 = empty(g, (0, 0, 10.2 * .22), (0, 0, 62)); g2.scale = (.22,) * 3; ph = u * 9; folk(g2, mo('neutral', u, ()), legs=walk_legs(ph) if 0 < k < 1 else 1); lab(r, 'ENGLAND', .5, 52.4, .85, z=1.4, k=pop(2.1, 2.45, u)); lab(r, 'DENMARK', 7.0, 57.0, .74, z=1.4, k=pop(2.75, 3.1, u)); lab(r, 'NORWAY', 7.0, 58.35, .68, z=1.4); e = ss(0, 4.1, u); cam((lerp(-.4, .5, e), lerp(-20, -18, e), lerp(30, 26, e)), (lerp(.3, .8, e), lerp(-.8, -1.2, e), 0), 50)
 class J:   # past rivers
     d = (22.02, 23.2)
     def set(s, r): pr(fog=((.62, .64, .50), 45, 160, .75)); sun(r, 3.6); sky(r, DAY, 0, 60); cloud(r, [(-18, 34, 24, 1.9), (14, 40, 30, 1.9), (20, 30, 20, 1.4)]); country(r); reeds(r, [(-.5, 2, -.8, 1.0, 20), (8, 8, -.6, 1.0, 20), (6.8, -3, -.8, 1.1, 22)], 0)
@@ -148,7 +148,7 @@ class Q:   # about 8,000 years ago
     d = (33.95, 36.25)
     def set(s, r): pr(fold=0, far=900); sun(r, 3.4, (-9, 5, 14)); nmap(r, -23)
     def act(s, r, u, t):
-        k = ss(.5, 2.2, u); lab(r, 'NORWAY', 7.2, 61.4, .95, z=1.4, k=pop(1.0, 1.35, u)); lab(r, 'LAST OF THE LAND', 3.6, 53.1, .62, z=1.4, k=pop(.1, .4, u) * (1 - ss(1.5, 1.9, u))); a = pop(1.55, 1.9, u); q = np.linspace(0, 2 * np.pi, 50)
+        k = ss(.5, 2.2, u); lab(r, 'NORWAY', 7.6, 60.2, .85, z=1.4, k=pop(1.0, 1.35, u)); lab(r, 'LAST OF THE LAND', 3.6, 53.1, .62, z=1.4, k=pop(.1, .4, u) * (1 - ss(1.5, 1.9, u))); a = pop(1.55, 1.9, u); q = np.linspace(0, 2 * np.pi, 50)
         if a > .02: lit(lines(r, [np.stack([SX + 2.4 * a * np.cos(q), SY + 1.35 * a * np.sin(q), 0 * q + .5], 1)], .11, glow(RED, 1)))
         cam((lerp(.4, 1.8, k), lerp(-19, 1.0, k), lerp(25, 28, k)), (lerp(.6, 1.8, k), lerp(-2.4, 11.6, k), 0), 50)
 def slope(x, h): return 7.0 - 19 * smooth(h, h - 46, x)
@@ -206,7 +206,7 @@ class X_:   # we call it Doggerland
     def act(s, r, u, t):
         a = ss(.15, .8, u)
         def ov(C, d, X, Y): g = (d < 0) & (d > -47) & (Y < 3.4) & (X > -5.2) & (Y > -9.6); st = ((X + Y) * 2.2) % 1 < .62; return np.where((g & st)[..., None], C * (1 - a) + np.array((.62, .42, .15)) * a, C)
-        nmap(r, 0, over=ov); lab(r, 'DOGGERLAND', 3.4, 54.6, 1.15, bg=RED, c=(.86, .78, .58), z=1.6, k=pop(.30, .65, u)); lab(r, 'BRITAIN', .1, 52.6, .72, z=1.4); lab(r, 'NORWAY', 7.6, 60.4, .72, z=1.4); lab(r, 'DENMARK', 8.0, 56.6, .60, z=1.4); e = u / 1.69; cam((.4, lerp(-20, -18, e), lerp(30, 26, e)), (.7, lerp(-.6, -1.2, e), 0), 50)
+        nmap(r, 0, over=ov); lab(r, 'DOGGERLAND', 3.4, 54.6, 1.15, bg=RED, c=(.86, .78, .58), z=1.6, k=pop(.30, .65, u)); lab(r, 'BRITAIN', .1, 52.6, .72, z=1.4); lab(r, 'NORWAY', 7.3, 59.0, .68, z=1.4); lab(r, 'DENMARK', 7.5, 56.6, .58, z=1.4); e = u / 1.69; cam((.4, lerp(-20, -18, e), lerp(30, 26, e)), (.7, lerp(-.6, -1.2, e), 0), 50)
 class Y:   # fishing nets still bring up its mammoth teeth
     d = (50.02, 52.95)
     def set(s, r):

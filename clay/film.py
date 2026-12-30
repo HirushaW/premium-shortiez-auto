@@ -44,10 +44,10 @@ def run(SHOTS, times, name, pct=100, spp=16):
             for q in [q for q in b if q.users == 0]: b.remove(q)
         old = set(bpy.data.objects); r = empty(); sh.act(r, t - sh.d[0], t); dyn = [o for o in bpy.data.objects if o not in old]; (folkshot if getattr(sys.modules['__main__'], 'FOLK', 0) else neonshot if getattr(sys.modules['__main__'], 'NEON', 0) or getattr(sys.modules['__main__'], 'WOOD', 0) else render)(name % n)
         if getattr(sys.modules['__main__'], 'PAINT', 0) and sys.argv[1] == 'film': oil(name % n, i)
+from warp import warp
 def retime(here):
-    """The shots are planned on plan.json; the voice may be another one: same words, other times"""
-    import json; a, b = (json.load(open(f'{here}/{f}.json')) for f in ('plan', 'timeline')); wa, wb = a['words'], b['words']; assert [w['w'] for w in wa] == [w['w'] for w in wb]
-    X = [0] + [w['t0'] for w in wb] + [wb[-1]['t1'], b['duration']]; Y = [0] + [w['t0'] for w in wa] + [wa[-1]['t1'], a['duration']]; return b, lambda t: float(np.interp(t, X, Y))
+    """The shots are planned on plan.json; the voice may be another one (other times), and may leave words out. cuts.json = the shots that go with those words, [[from, to], ...] in plan times: they are skipped"""
+    import json; a, b = (json.load(open(f'{here}/{f}.json')) for f in ('plan', 'timeline')); X, Y = warp(a, b, json.load(open(f'{here}/cuts.json')) if os.path.exists(f'{here}/cuts.json') else []); return b, lambda t: float(np.interp(t, X, Y))
 def main(SHOTS, here):   # shots.py stills 1.0,2.5 out%06d.jpg pct spp   |   shots.py film <part> <parts> <folder> pct spp fps [seconds to film again, 5.4-9.5,31-33]
     if sys.argv[1] == 'stills': run(SHOTS, [(round(float(x) * 1000), float(x)) for x in sys.argv[2].split(',')], sys.argv[3], int(sys.argv[4]), int(sys.argv[5]))
     else:
