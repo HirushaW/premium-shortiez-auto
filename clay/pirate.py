@@ -289,12 +289,12 @@ def bottle(par, h=1.5, r=.26, c=(.045, .13, .070), fill=.7, cork=1):
     v, f = lathe([(.001, .03), (r * .9, 0), (r, .08), (r, h * .58), (r * .75, h * .72), (r * .36, h * .80), (r * .34, h * .94), (r * .48, h * .96), (r * .48, h), (r * .30, h)], 30); obj('bottle', v, f, mat('gl%s' % (c,), gm), parent=par); cork and obj('cork', *lathe([(r * .30, h - .05), (r * .32, h + .13), (.001, h + .14)], 16), flatm('cork', (.36, .22, .10)), parent=par)
 def medchest(par, open_=1):
     """A surgeon's chest: bottles in their places, pewter jars, a drawer of tools"""
-    chest_ = empty(par); W = wm('mc', (.27, .13, .055), .45, (.6, 6, 6)); w, d, h = 5.0, 2.8, 2.3; T = []
+    chest_ = empty(par); W = wm('mc', (.27, .13, .055), .45, (.6, 6, 6)); w, d, h = 5.0, 2.8, 2.5; T = []
     for s in (-1, 1): T.append(timber((-w / 2, s * d / 2, h / 2), (w / 2, s * d / 2, h / 2), .16, h, 3 + s, 14, (0, 0, 1))); T.append(timber((s * w / 2, -d / 2, h / 2), (s * w / 2, d / 2, h / 2), .16, h, 6 + s, 9, (0, 0, 1)))
     T.append(timber((-w / 2, 0, .65), (w / 2, 0, .65), d, .12, 2, 9, (0, 0, 1))); [T.append(timber((x, -d / 2, 1.2), (x, d / 2, 1.2), .07, 1.1, 2, 6, (0, 0, 1))) for x in (-1.5, -.5, .5, 1.5)]; T.append(timber((-w / 2, 0, 1.2), (w / 2, 0, 1.2), .07, 1.1, 2, 9, (0, 0, 1))); many(chest_, 'mc', T, W); g = empty(par, (0, d / 2, h), (-100 * open_, 0, 0)); many(g, 'mlid', [timber((-w / 2, -d / 2, .10), (w / 2, -d / 2, .10), d + .16, .2, 7, 14, (0, 0, 1))], W); C_ = ((.045, .13, .070), (.03, .07, .16), (.20, .085, .020), (.40, .42, .38), (.09, .035, .012)); k = 0
     for j, y in enumerate((-.68, .68)):
         for i, x in enumerate((-2.0, -1.0, 0, 1.0, 2.0)):
-            e = empty(chest_, (x, y, .72)); k += 1
+            e = empty(chest_, (x, y, .72)); e.scale = (.92, .92, .75); k += 1
             if (i + 2 * j) % 4 == 3: v, f = lathe([(.001, 0), (.34, 0), (.36, .1), (.32, .5), (.36, 1.2), (.30, 1.35), (.36, 1.45), (.34, 1.55), (.001, 1.6)], 30); obj('jar', v, f, attrm('delft', .2, (3, .1, .01), (20, .1, .003), .5, var=.95), np.where((np.abs(v[:, 2:3] - .85) < .17) | (np.abs(v[:, 2:3] - .15) < .05), np.array((.05, .10, .33)), np.array((.66, .68, .66))), parent=e)
             else: bottle(e, 1.95 + .2 * ((i * 3 + j) % 3) / 2, .34, C_[(i * 2 + j) % 5]); v, f = grid(*np.broadcast_arrays(.345 * np.sin(np.linspace(-.8, .8, 9))[:, None], -.352 * np.cos(np.linspace(-.8, .8, 9))[:, None], np.linspace(.42, .88, 4)[None])); obj('label', v, f, mat('paper', paperm), parent=e)
 def sandm(): m = Mat('sand', (.56, .43, .25), rough=.95); m.mul(m.ramp(m.noise(.7, 5, .7), [(.32, (.78, .72, .66)), (.62, (1.1, 1.08, 1.05))])); m.bump(m.noise(18, 4, .8), .4, .02); m.bump(m.noise(80, 2), .4, .005); return m.m
