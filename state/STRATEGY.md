@@ -1,5 +1,5 @@
 # Strategy (rewritten by the daily brain from state/stats.json)
-Updated 30 Dec 2026 (YouTube numbers from 30 Dec 04:20 UTC; Facebook and Instagram still from 23 Dec 15:08 UTC). Facebook and Instagram give no view counts, only likes: too few to rank finely.
+Updated 31 Dec 2026 (YouTube numbers from 31 Dec 04:20 UTC; Facebook and Instagram still from 23 Dec 15:08 UTC). Facebook and Instagram give no view counts, only likes: too few to rank finely.
 
 ## What the numbers say
 - NEW and strong, all under 4 days old: all the ice melted 1,091 (series, WI), see-through fish 1,071 (series), sailor in 1740 1,055 with 18 likes in 13 h (series, "you" in the past), the Moon is leaving us 1,027 (WI, new look), unicorn horns 940 (series, myth with a real answer), dragon skull 771 in 4 h (series, myth). Then the syrup wave 370, orphan tsunami 240, year without summer 49.
@@ -13,9 +13,9 @@ Updated 30 Dec 2026 (YouTube numbers from 30 Dec 04:20 UTC; Facebook and Instagr
 - YouTube at 00:00 UTC: the last three got 1, 10 and 2 views, against 199 and 229 at 15:00. May be YouTube's fault or the topics: check on 16 January, no change now.
 - YouTube, 28 days: 43.5% stayed to watch, 56.5% swiped away. Best: sailor 68.6%, orphan tsunami 65.7%, Moon 57.9%.
 - Many YouTube rows show 0 views because the video is still private and waiting for its slot: leave them out of medians.
-- WATCH, 30 Dec: reach is still uneven. Since 27 Dec 10:00 UTC: barber's chair 1,042 (15 likes), Kraken 229 in 13 h, humans vanished 181, and seven others 0 to 82, on many topics. The gong farmer (30 Dec 00:00) had 1 after 4 h. Leave this stretch out of comparisons.
+- WATCH, 30 Dec: reach is still uneven. Since 27 Dec 10:00 UTC: barber's chair 1,042 (15 likes), Kraken 229 in 13 h, humans vanished 181, and seven others 0 to 82, on many topics. The gong farmer (30 Dec 00:00) still had 1 after 28 h although Instagram liked it, Ada Blackjack (30 Dec 15:00) 0 after 13 h, the giant spiral (31 Dec 00:00) 66 after 4 h. So it is YouTube's reach, not the story. Leave this stretch out of comparisons.
 - Watched on average, YouTube since 24 Dec: orphan tsunami 74%, Moon 73%, sailor 73%, ice melted 70%, syrup wave 70%, unicorn 68%, see-through fish 63%, dragon 54%. The weak ones on views (tsunami, syrup wave) were watched as well as the hits.
-- Niche scan, 29 Dec: small channels break out now with "you in danger, and the obvious move is wrong" (fell through ice 26x, stranded in a safari park 9x, a wolf pack 8x) and one lift-cable Short reached 350,000 views. s149, s150 and s151 (fell through the ice) are of this kind; none is posted yet.
+- Niche scan, 29 Dec: small channels break out now with "you in danger, and the obvious move is wrong" (fell through ice 26x, stranded in a safari park 9x, a wolf pack 8x) and one lift-cable Short reached 350,000 views. s149, s150 and s151 (fell through the ice) are of this kind; none is posted yet. s152 (Inca skull surgery) puts the same shape in the brutal past: it sounds like death, and you probably live.
 
 ## Mix
 HU 35 / WI 30 / FS 25 / free 10, for new Shorts from 14 January (HU up 10, the most allowed in a week, because F2 is 3 for 3 on Instagram). Write dated true stories as "you" stories where the facts allow it. The animated series (s501 to s560) keeps all slots 25 Dec to 13 Jan.
@@ -35,4 +35,4 @@ Company origin stories, code-breaking, war and disaster anniversaries without a 
 
 ## Experiment of the week
 CLOSED 30 Dec, new look against old look: no clean verdict. New look 1,029, 370 and 50 (median 370, 3 videos); old look 10 to 23 Dec median about 28 (16 videos). But YouTube's reach rose for everything on 24 Dec and no old-look Short was posted after it, so the look cannot be told apart from that rise. Keep the new look.
-NEXT, from 14 Jan when the new-look Shorts go out: "you in danger, the obvious move is wrong" (s149, s150, s151) against the nature and mystery ones (s144 to s148). Compare watched-on-average and stayed-to-watch at 48 h, not views.
+NEXT, from 14 Jan when the new-look Shorts go out: "you in danger, the obvious move is wrong" (s149, s150, s151, s152) against the nature and mystery ones (s144 to s148). Compare watched-on-average and stayed-to-watch at 48 h, not views.

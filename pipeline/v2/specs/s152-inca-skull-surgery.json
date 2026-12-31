@@ -1,0 +1,376 @@
+{
+ "id": "s152-inca-skull-surgery",
+ "series": "HU",
+ "voice": "deep",
+ "lines": [
+  {
+   "say": "They're about to scrape a hole in your skull. You'll probably live.",
+   "gap": 0.15
+  },
+  {
+   "say": "A war club just cracked your head. Loose bone has to come out."
+  },
+  {
+   "say": "No modern anesthetic. Maybe coca leaves. Maybe maize beer."
+  },
+  {
+   "say": "Cutting your scalp hurts most. The bone itself has very few nerves."
+  },
+  {
+   "say": "So the surgeon scrapes, slowly, and stops at the membrane around your brain."
+  },
+  {
+   "say": "How do we know? On the dead, the hole stays ragged. Yours healed smooth."
+  },
+  {
+   "say": "In Inca Peru, about eight in ten patients survived."
+  },
+  {
+   "say": "Centuries later, in the American Civil War, only about half did."
+  },
+  {
+   "say": "One Inca skull has seven holes. So hold still. This is only your first.",
+   "gap": 0.1
+  }
+ ],
+ "captions": {
+  "eight in ten": "8 in 10",
+  "seven holes.": "7 holes."
+ },
+ "shots": [
+  {
+   "set": "town",
+   "mood": "dusk",
+   "cam": "hold",
+   "actors": [
+    {
+     "what": "trepan",
+     "x": 0,
+     "z": 1150,
+     "y": 0.84,
+     "h": 0.55,
+     "mood": "fear",
+     "look": [
+      0.5,
+      -1
+     ],
+     "k": {
+      "on": "0",
+      "end": "1"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "HOLE IN YOUR",
+     "on": "start",
+     "y": 0.075
+    },
+    {
+     "t": "SKULL",
+     "on": "start",
+     "y": 0.15
+    }
+   ]
+  },
+  {
+   "at": "1",
+   "set": "mountains",
+   "mood": "green",
+   "cam": "hold",
+   "wipe": "whip",
+   "actors": [
+    {
+     "what": "trepan",
+     "x": 0,
+     "z": 1150,
+     "y": 0.74,
+     "h": 0.5,
+     "mode": "club",
+     "cue": {
+      "hit": "1:cracked"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "CRACK",
+     "on": "1:cracked",
+     "y": 0.12
+    }
+   ]
+  },
+  {
+   "at": "2",
+   "set": "town",
+   "mood": "night",
+   "cam": "push",
+   "wipe": "tear",
+   "actors": [
+    {
+     "what": "trepan",
+     "x": 0,
+     "z": 1150,
+     "y": 0.72,
+     "h": 0.62,
+     "mode": "cup",
+     "moods": [
+      "fear",
+      "strain"
+     ],
+     "cue": {
+      "leaf": "2:coca",
+      "beer": "2:maize",
+      "turn": "2:beer"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "COCA LEAVES",
+     "on": "2:coca",
+     "out": "2:maize-0.25",
+     "y": 0.12
+    },
+    {
+     "t": "MAIZE BEER",
+     "on": "2:maize",
+     "y": 0.12
+    }
+   ]
+  },
+  {
+   "at": "3",
+   "set": "rays",
+   "mood": "storm",
+   "cam": "hold",
+   "wipe": "whipup",
+   "actors": [
+    {
+     "what": "bonecut",
+     "x": 0,
+     "z": 1150,
+     "y": 0.47,
+     "h": 0.47,
+     "cut": true,
+     "nerves": true,
+     "k": {
+      "on": "3:cutting",
+      "end": "3:most"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "THIS HURTS",
+     "on": "3:hurts",
+     "out": "3:bone-0.3",
+     "y": 0.12
+    },
+    {
+     "t": "FEW NERVES",
+     "on": "3:few",
+     "y": 0.12
+    }
+   ]
+  },
+  {
+   "at": "4",
+   "set": "rays",
+   "mood": "dusk",
+   "cam": "hold",
+   "wipe": "cut",
+   "actors": [
+    {
+     "what": "bonecut",
+     "x": 0,
+     "z": 1150,
+     "y": 0.47,
+     "h": 0.47,
+     "k": {
+      "on": "4:scrapes",
+      "end": "4:membrane"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "STOP HERE",
+     "on": "4:membrane",
+     "y": 0.12
+    }
+   ]
+  },
+  {
+   "at": "5",
+   "set": "rays",
+   "mood": "night",
+   "cam": "hold",
+   "wipe": "iris",
+   "actors": [
+    {
+     "what": "skulls",
+     "x": 0,
+     "z": 1150,
+     "y": 0.44,
+     "h": 0.47,
+     "pair": true,
+     "cue": {
+      "a": "5:how",
+      "b": "5:how+0.35",
+      "la": "5:dead",
+      "lb": "5:yours"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "THE HOLE TELLS",
+     "on": "5:hole",
+     "y": 0.12
+    }
+   ]
+  },
+  {
+   "at": "6",
+   "set": "mountains",
+   "mood": "day",
+   "cam": "hold",
+   "wipe": "tear",
+   "actors": [
+    {
+     "what": "trepan",
+     "x": 0,
+     "z": 1150,
+     "y": 0.46,
+     "h": 0.47,
+     "mode": "ten",
+     "who": "inca",
+     "die": 2,
+     "cue": {
+      "die": "6:eight"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "8 IN 10 LIVED",
+     "on": "6:eight",
+     "y": 0.13
+    }
+   ]
+  },
+  {
+   "at": "7",
+   "set": "plain",
+   "mood": "storm",
+   "cam": "hold",
+   "wipe": "whip",
+   "actors": [
+    {
+     "what": "trepan",
+     "x": 0,
+     "z": 1150,
+     "y": 0.46,
+     "h": 0.47,
+     "mode": "ten",
+     "who": "soldier",
+     "die": 5,
+     "cue": {
+      "die": "7:only"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "ABOUT HALF",
+     "on": "7:half",
+     "y": 0.13
+    }
+   ]
+  },
+  {
+   "at": "8",
+   "set": "rays",
+   "mood": "green",
+   "cam": "push",
+   "wipe": "iris",
+   "actors": [
+    {
+     "what": "skulls",
+     "x": 0,
+     "z": 1150,
+     "y": 0.45,
+     "h": 0.47,
+     "cue": {
+      "holes": [
+       "8:one",
+       "8:one+0.2",
+       "8:inca",
+       "8:skull",
+       "8:has",
+       "8:seven",
+       "8:holes"
+      ]
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "7 HOLES",
+     "on": "8:seven",
+     "y": 0.12
+    }
+   ]
+  },
+  {
+   "at": "8:so",
+   "loop": true,
+   "wipe": "whipup",
+   "text": [
+    {
+     "t": "HOLD STILL",
+     "on": "8:hold",
+     "y": 0.12
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "fx": "creak",
+   "on": "0:scrape",
+   "vol": 0.35
+  },
+  {
+   "fx": "thud",
+   "on": "1:cracked",
+   "vol": 0.8
+  },
+  {
+   "fx": "creak",
+   "on": "4:scrapes",
+   "vol": 0.35
+  },
+  {
+   "fx": "creak",
+   "on": "4:slowly",
+   "vol": 0.3
+  },
+  {
+   "fx": "chime",
+   "on": "5:healed",
+   "vol": 0.25
+  },
+  {
+   "fx": "chime",
+   "on": "6:eight",
+   "vol": 0.2
+  },
+  {
+   "fx": "ping",
+   "on": "8:seven",
+   "vol": 0.25
+  }
+ ]
+}

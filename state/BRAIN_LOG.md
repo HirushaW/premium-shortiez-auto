@@ -48,3 +48,9 @@
 - Comments: one waiting, just "No", so no reply. Designed posts: 28 with a fixed slot, 6 in reserve, none written.
 - STRATEGY.md: new look against old look closed without a clean verdict; reach on YouTube is still uneven. vidIQ credits renewed (152 left). Next niche scan about 1 Jan.
 - render plan failed once at 00:15 UTC because the Ubuntu package mirror hung (three tries); not a code bug. Meta still refuses the key.
+2026-12-31 brain run 10:
+- Wrote 1 Short, on purpose (quality rule; 41 series and 14 new-look Shorts wait): s152 Inca skull surgery, "you" in the brutal past, 40 s. New in cast.js: outfits inca, healer, soldier; poses tend, lap, chew, swing, reel; actors trepan, bonecut, skulls; cover picture inca_skull. Full test renders of s152 and s151 fine.
+- Fact notes: 75 to 83% lived in Inca times and 46 to 56% died in the American Civil War (World Neurosurgery 2018); the wounds differ, and the caption says so. Coca and maize beer are only "maybe". No surgeon's tool has been dug up with a patient, so the blade on screen is the traditional curved one (tumi).
+- Comments: one waiting, just "No", so no reply. Designed posts: 26 with a fixed slot, 6 in reserve, none written.
+- STRATEGY.md: YouTube's reach is still uneven (three newest 0, 1 and 66 views). Next niche scan 1 January.
+- Workflows all green; Meta still refuses the key.

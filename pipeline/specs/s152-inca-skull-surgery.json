@@ -1,0 +1,57 @@
+{
+ "id": "s152-inca-skull-surgery",
+ "series": "HU",
+ "format": "9:16",
+ "style": "v2",
+ "stations": [
+  {
+   "say": "They're about to scrape a hole in your skull. You'll probably live.",
+   "pic": "inca_skull",
+   "words": [
+    "SKULL SURGERY",
+    "!8 IN 10",
+    "LIVED"
+   ]
+  },
+  {
+   "say": "A war club just cracked your head. Loose bone has to come out.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "No modern anesthetic. Maybe coca leaves. Maybe maize beer.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Cutting your scalp hurts most. The bone itself has very few nerves.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "So the surgeon scrapes, slowly, and stops at the membrane around your brain.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "How do we know? On the dead, the hole stays ragged. Yours healed smooth.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "In Inca Peru, about eight in ten patients survived.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Centuries later, in the American Civil War, only about half did.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "One Inca skull has seven holes. So hold still. This is only your first.",
+   "pic": "",
+   "words": []
+  }
+ ]
+}
