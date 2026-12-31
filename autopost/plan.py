@@ -25,6 +25,7 @@ def swaps(P, start, end):
     for fid in spec_ids():
         if spec(fid).get('style') != 'series' or fid in Y: continue
         s = series_slot(fid); old = held.get(s)
+        if iso(s) in SLOTS.get('keep_older_youtube', []): continue   # the older one stays there, to save an upload; this one gets a later free slot
         if not start <= s <= end or not old or spec(old).get('style') == 'series': continue
         while late in held or late in vid: late += dt.timedelta(days=1)
         out.append((s, f'{iso(s)} {fid}  SWAP: book this one first, then yt-move {vid.get(s, "(id not in yt_schedule.json)")}={late:%Y-%m-%dT%H:%M:%SZ} ({old}) and correct its time in posted.json'))
