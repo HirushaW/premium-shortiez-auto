@@ -17,9 +17,9 @@ def cloud(r, L, c=(.80, .72, .56), y=140):
     lit(many(r, 'cloud', V, glow(c, 1.0)))
 # ---------------------------------------------------------------- water
 S1, S2, S3 = np.array((.020, .085, .165)), np.array((.035, .16, .25)), np.array((.115, .31, .36))
-def wsea(r, t, z=0, y0=-14, y1=140, w=110, rows=26, amp=.55, c=(S1, S2, S3), foam=FOAM, x0=0, n=520, seed=4, streak=1, cut=None):
+def wsea(r, t, z=0, y0=-14, y1=140, w=110, rows=26, amp=.55, c=(S1, S2, S3), foam=FOAM, x0=0, n=520, seed=4, streak=1, cut=None, shore=0):
     """The sea in three printed blues, with a cream line along the crests"""
-    def H(x, y): p = np.stack([np.ravel(x), np.ravel(y), 0 * np.ravel(x)], 1); return (amp * (.55 * np.sin(x * .33 + t * .9 + y * .21) + .40 * np.sin(x * .71 - t * 1.2 + y * .5)) + amp * .6 * noise3(p + (t * .5, 0, 0), .5, 3).reshape(np.shape(x))) * np.clip(1.3 - (y - y0) / 160, .35, 1)
+    def H(x, y): p = np.stack([np.ravel(x), np.ravel(y), 0 * np.ravel(x)], 1); return (amp * (.55 * np.sin(x * .33 + t * .9 + y * .21) + .40 * np.sin(x * .71 - t * 1.2 + y * .5)) + amp * .6 * noise3(p + (t * .5, 0, 0), .5, 3).reshape(np.shape(x))) * np.clip(1.3 - (y - y0) / 160, .35, 1) * (np.clip((y - y0 - .5) / shore, 0, 1) if shore else 1)
     yy = y0 + (y1 - y0) * np.linspace(0, 1, 620) ** 1.8; X, Y = np.meshgrid(np.linspace(-1, 1, n), yy, indexing='ij'); X = x0 + X * np.minimum(w, 13 + (Y - y0) * .85); Z = H(X, Y); q = Z / amp + .35 * noise3(np.stack([X.ravel() * .25, Y.ravel(), 0 * X.ravel()], 1), 1.1, 8).reshape(X.shape); C = np.where((q > .42)[..., None], c[2], np.where((q > -.18)[..., None], c[1], c[0])); v, f = grid(X, Y, z + Z); obj('sea', v, f, vcol('wsea', .9), C.reshape(-1, 3), parent=r)
     if streak:
         P_, R_ = [], []; rs = np.random.RandomState(seed)
@@ -163,16 +163,17 @@ def ghost(par, k):
     m = glow(tuple(round(float(q), 3) for q in lerp(np.array((.045, .17, .25)), np.array((.34, .55, .52)), k)), 1.0)
     for o in par.children_recursive:
         if o.type == 'MESH': o.data.materials.clear(); o.data.materials.append(m); o.data.polygons.foreach_set('material_index', np.zeros(len(o.data.polygons), np.int32)); lit(o)
-def bore(r, t, yf, H_=24, x=(-60, 60), seed=2):
+def bore(r, t, yf, H_=24, x=(-60, 60), seed=2, fs=1.):
     """The flood: a wall of water with a torn, foaming front that runs towards -y"""
     X, Q = np.meshgrid(np.linspace(*x, 900), np.concatenate([np.linspace(-1, 6, 220), np.linspace(6.3, 70, 50)]), indexing='ij'); p = np.stack([X.ravel(), Q.ravel() * 0 + t * 1.2, 0 * X.ravel()], 1); w = (3.0 * noise3(p, .10, seed) + 1.3 * noise3(p, .32, seed + 1)).reshape(X.shape); hh = H_ * (1 + .16 * noise3(p, .13, seed + 4).reshape(X.shape)); s_ = np.clip((Q + 1) / 7, 0, 1); Z = hh * np.where(s_ < 1, np.sin(s_ * np.pi / 2) ** .62, 1) - 1; Y = yf + w + Q * 1.0 - 2.6 * np.sin(s_ * np.pi) * (s_ > .3) * (s_ - .3) * 2; Z = Z + (Q > 6) * (.8 * np.sin(Q * .5 - t * 2 + X * .2))
     b = np.sin(s_ * 17 + 2.2 * noise3(np.stack([X.ravel() * .16, s_.ravel() * 2, 0 * X.ravel()], 1), 1.0, 9).reshape(X.shape) + X * .10 - t * 5); C = np.where((b > .62)[..., None], np.array(FOAM), np.where((b > -.15)[..., None], S3 * 1.05, np.where((b > -.72)[..., None], S2, S1 * 1.1))); C = np.where((Q > 6)[..., None], S2, C); v, f = grid(X, Y, Z); obj('bore', v, f, vcol('wsea', .9), C.reshape(-1, 3), parent=r)
-    R = np.random.RandomState(seed); b_, f_ = ico(1, 2); n = 420; xs = R.uniform(*x, n); p = np.stack([xs, 0 * xs + t * 1.2, 0 * xs], 1); yw = yf + 3.0 * noise3(p, .10, seed) + 1.3 * noise3(p, .32, seed + 1); hh = H_ * (1 + .16 * noise3(p, .13, seed + 4)); L = []
+    R = np.random.RandomState(seed); b_, f_ = ico(1, 2); n = int(420 / fs ** 1.6); xs = R.uniform(*x, n); p = np.stack([xs, 0 * xs + t * 1.2, 0 * xs], 1); yw = yf + 3.0 * noise3(p, .10, seed) + 1.3 * noise3(p, .32, seed + 1); hh = H_ * (1 + .16 * noise3(p, .13, seed + 4)); L = []
     for i in range(n):
+        if fs < 1 and i % 3 == 0: continue
         if i % 3 == 0: ph = (R.rand() + t * .9) % 1; q = (xs[i], yw[i] - 1 - 5.5 * ph, hh[i] * (.98 + .20 * ph - .55 * ph ** 2)); s = R.uniform(.35, .85) * (1 - .4 * ph)
         elif i % 3 == 1: q = (xs[i], yw[i] + R.uniform(1.0, 5.0), hh[i] * R.uniform(.90, 1.02)); s = R.uniform(.9, 2.0)
         else: q = (xs[i], yw[i] - 1.2 + R.uniform(-1.6, .8), R.uniform(0, 2.4)); s = R.uniform(.8, 1.8)
-        L.append((b_ * s * (1.15, 1, .85) + q, f_))
+        L.append((b_ * s * fs * (1.15, 1, .85) + q, f_))
     many(r, 'froth', L, flat('froth', FOAM, .9))
 # ---------------------------------------------------------------- the map: true heights and depths
 def nsea():

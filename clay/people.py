@@ -2,7 +2,7 @@
 import numpy as np
 from sdf import Field, smin, smax
 SKIN = (.62, .33, .215); RED = (.58, .20, .13); PALE = (.70, .43, .31); LIP = (.46, .17, .13); DIRT = (.135, .072, .036); INNER = (.10, .02, .015)
-NEUTRAL = dict(brow_in=0, brow_out=0, lid_up=.55, lid_lo=.35, squint=0, open=0, wide=0, smile=0, pout=0, sneer=0, cheeks=0, jaw=0, asym=0)
+NEUTRAL = dict(brow_in=0, brow_out=0, lid_up=.55, lid_lo=.35, squint=0, open=0, wide=0, smile=0, pout=0, sneer=0, cheeks=0, jaw=0, asym=0, shutL=0)   # shutL = how far the left eyelid hangs shut, 0 to 1
 MOOD = {   # what the face does; values add to NEUTRAL
     'tired':   dict(brow_in=.05, brow_out=-.05, lid_up=.28, lid_lo=.40, smile=-.35),
     'disgust': dict(brow_in=-.09, brow_out=.02, lid_up=.12, lid_lo=.12, squint=.7, smile=-.75, sneer=1, wide=.12, pout=.3, asym=.35),
@@ -84,7 +84,7 @@ def head(p, who=None, h=.022, dirt=.6):
     # eyelids wrap the eyeball
     for s in (-1, 1):
         e = EYE(s); f.cut(f.ell(e, (ER + .004,) * 3), .012, (.35, .10, .08)); a = p['asym'] * (s > 0) * .1
-        ua = np.radians(62 * min(1, p['lid_up'] + a) - 8); la = np.radians(-(50 * p['lid_lo'] + 4)); tilt = s * (.10 - 1.4 * (p['brow_in'] - p['brow_out']))
+        cl = p.get('shutL', 0) * (s > 0); ua = np.radians(62 * min(1, p['lid_up'] + a) * (1 - cl) - 8 - 6 * cl); la = np.radians(-(50 * p['lid_lo'] * (1 - .6 * cl) + 4)); tilt = s * (.10 - 1.4 * (p['brow_in'] - p['brow_out']))
         sh = f.ell(e, (ER + .040,) * 3); hol = f.ell(e, (ER + .004,) * 3)
         U = f.plane(e, (tilt * .5, -np.sin(ua), -np.cos(ua))); D = f.plane(e, (0, -np.sin(-la), np.cos(la)))
         bk = f.plane(e + np.array([0, -.03, 0]), (0, 1, 0))
@@ -161,7 +161,8 @@ def body(arms, legs=None, shirt=0, h=.045, col=(.11, .12, .075), lean=(0, 0, 0),
     f.d = (f.d + r).astype(np.float32)
     if skirt: f.cut(f.z + 6.62 + .07 * np.sin(a * 5 + seed) + .04 * np.sin(a * 11), .05); f.cut(C((0, .12, -7.3), (0, .12, -7.9), 1.12 * W, 1.2 * W), .05)   # hem, open below
     if not skirt and legs: f.tint(np.maximum(f.z + 4.42, np.hypot(f.x, f.y - .1) - 1.05 * W), hose, .03)   # no shirt showing below the waistband
-    t = np.linspace(0, 2 * np.pi, 19); f.add(f.path([(1.08 * W * np.sin(q), .12 - 1.03 * W * np.cos(q), -4.45 + .04 * np.sin(q * 2)) for q in t], [.13] * 19), .03, belt)
+    t = np.linspace(0, 2 * np.pi, 19)
+    if belt is not None: f.add(f.path([(1.08 * W * np.sin(q), .12 - 1.03 * W * np.cos(q), -4.45 + .04 * np.sin(q * 2)) for q in t], [.13] * 19), .03, belt)
     for (px, pz, sx, sz, cc) in ((.55, -3.55, .34, .30, (.16, .11, .065)), (-.50, -5.45, .38, .42, (.07, .085, .10))):
         q = np.maximum(np.abs(X - px + .1 * (Z - pz)) - sx, np.abs(Z - pz) - sz); on = (Y < 0); f.d = np.where(on, f.d - .022 * np.clip(-q / .04, 0, 1), f.d).astype(np.float32); t_ = (np.clip(-q / .03, 0, 1) * on)[..., None] if patches else 0; f.c += (np.array(cc, np.float32) - f.c) * t_
         st = (np.abs(q + .045) < .014) & on & (np.sin((X + Z) * 60) > 0); f.c = np.where(st[..., None] & bool(patches), np.float32(.35), f.c)
