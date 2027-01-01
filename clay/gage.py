@@ -175,7 +175,7 @@ def book(par, k=1., w=5.2, h=7.4, end=1):
     PG = mat('pg', lambda: Mat('pg', (.70, .62, .46), rough=.9).m); LT = plain('bkc', (.22, .035, .025), .6)
     for s in (-1, 1):
         if s > 0 and 0: pass
-        a = (1 - k) * (1 if s > 0 else 0) * math.pi; e = empty(par, (0, 0, 0), (0, -math.degrees(a), 0)); box(e, (s * w / 2, 0, -.10), (w + .3, h + .35, .14), LT, 2, .04); s > 0 and end and text(e, 'THE END', (w * .5, -h * .20, .36), .56, rot=(0, 0, 0))
+        a = (1 - k) * (1 if s > 0 else 0) * math.pi; up = .80 * math.sin(a / 2); e = empty(par, (0, 0, up), (0, -math.degrees(a), 0)); up > .05 and box(par, (.06, 0, up / 2 - .08), (.16, h + .35, up + .14), LT, 2, .04); box(e, (s * w / 2, 0, -.10), (w + .3, h + .35, .14), LT, 2, .04); s > 0 and end and text(e, 'THE END', (w * .5, -h * .20, .36), .56, rot=(0, 0, 0))
         x = np.linspace(0, 1, 40); X, Y = np.meshgrid(x, np.linspace(-.5, .5, 12), indexing='ij'); Z = .30 * np.sin((.12 + .80 * X) * np.pi) ** .6 + .04; obj('page', *grid(s * X * w, Y * h, Z), PG, parent=e)
         for i in range(13):
             if s < 0 and i > 11: break

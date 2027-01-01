@@ -93,7 +93,7 @@ class N_:   # most people end the story there
     d = (28.0, 30.15); op = (1, 0)
     def set(s, r): world((.10, .08, .07), .4); day(r, 2.6, (-8, -9, 12), (1, .78, .52), (.24, .20, .18), .5, .95); [beam(r, (-22, y, -.75), (22, y, -.75), 2.5, .5, wood2(), i, 24) for i, y in enumerate(np.arange(-11, 30, 2.55))]
     def act(s, r, u, t):
-        L = s.d[1] - s.d[0]; k = lerp(*s.op, ss(.9, 1.55, u) if L > 1.5 else ss(.05, .55, u)); e = empty(r, (0, 0, 0), (0, 0, -6)); book(e, k, end=s.op[0]); k > .25 and not s.op[0] and portrait(e)
+        L = s.d[1] - s.d[0]; k = lerp(*s.op, ss(.9, 1.55, u) if L > 1.5 else ss(.05, .55, u)); e = empty(r, (0, 0, 0), (0, 0, -6)); book(e, k, end=s.op[0]); k > .25 and not s.op[0] and portrait(empty(e, (0, 0, .80 * math.sin((1 - k) * math.pi / 2)), (0, -180 * (1 - k), 0)))
         candle(empty(r, (-5.6, 4.6, -.5)), t, 1.7, 420); z = u / L; cam((lerp(.8, .4, z), lerp(-10.5, -9.5, z), 15), (.5, -.1, 0), 36)
 def portrait(e):   # a small oval likeness on the right page
     portrait_(e); return
@@ -101,7 +101,7 @@ def portrait(e):   # a small oval likeness on the right page
 def portrait_(e):
     x0, y0 = 2.6, .25; a = np.linspace(0, 2 * np.pi, 60); v, f = tubes(np.stack([x0 + 1.75 * np.cos(a), y0 + 2.35 * np.sin(a), 0 * a + .52], 1)[None], np.full((1, 60), .10), 8); obj('ov', v, f, mat('brass', brass), parent=e); q = np.linspace(0, 1, 12); A, Q = np.meshgrid(a, q, indexing='ij'); obj('ovb', *grid(x0 + 1.75 * Q * np.cos(A), y0 + 2.35 * Q * np.sin(A), 0 * A + .50), plain('ovb', (.24, .20, .14), .9), parent=e)
     m = empty(e, (x0, y0 + .55, .56), (-90, 0, 0)); m.scale = (1.02, .22, 1.02); gage(m, 'neutral', look='after', legs=None); [bpy.data.objects.remove(o) for o in list(m.children_recursive) if o.name.startswith(('body', 'hand'))]
-    X, T_ = np.meshgrid(np.linspace(-1, 1, 50), np.linspace(0, 1, 30), indexing='ij'); W = 1.70 * np.sqrt(np.clip(1 - ((-.95 - 1.28 * T_) / 2.35) ** 2, 0, 1)) * np.clip(.42 + 1.6 * T_, 0, 1); obj('shd', *grid(x0 + X * W, y0 - .95 - 1.28 * T_, .56 + .20 * np.sqrt(np.clip(1 - X ** 2, 0, 1))), plain('coatp', COAT, .9), parent=e)
+    X, T_ = np.meshgrid(np.linspace(-1, 1, 50), np.linspace(0, 1, 30), indexing='ij'); W = 1.70 * np.sqrt(np.clip(1 - ((-.95 - 1.39 * T_) / 2.35) ** 2, 0, 1)) * np.clip(.42 + 1.6 * T_, 0, 1); obj('shd', *grid(x0 + X * W, y0 - .95 - 1.39 * T_, .56 + .20 * np.sqrt(np.clip(1 - X ** 2, 0, 1))), plain('coatp', COAT, .9), parent=e)
 class O_(N_):   # he didn't
     d = (30.15, 31.16); op = (0, 1)
 class P_:   # he moves to Chile
