@@ -24,6 +24,9 @@ def main():
         ids += [i['contentDetails']['videoId'] for i in r['items']]
         if not r.get('nextPageToken'): break
         page = {'pageToken': r['nextPageToken']}
+    # YouTube's list of uploads sometimes leaves one out (1 Jan 2027: a Short that was waiting as booked), so ask for our own bookings by id too
+    with open('state/posted.json') as f: booked = [b['videoId'] for b in json.load(f)['youtube'].values() if isinstance(b, dict) and b.get('videoId')]
+    ids = list(dict.fromkeys(ids + booked))
     videos = [v for k in range(0, len(ids), 50) for v in get('videos', h, part='snippet,status', id=','.join(ids[k:k + 50]))['items']]
     waiting = [{'publishAt': v['status']['publishAt'], 'videoId': v['id'], 'title': v['snippet']['title']}
                for v in videos if v['status'].get('publishAt') and v['status']['privacyStatus'] == 'private']
