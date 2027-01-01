@@ -21,7 +21,7 @@ Updated 31 Dec 2026 (YouTube numbers from 31 Dec 04:20 UTC; Facebook and Instagr
 HU 35 / WI 30 / FS 25 / free 10, for new Shorts from 14 January (HU up 10, the most allowed in a week, because F2 is 3 for 3 on Instagram). Write dated true stories as "you" stories where the facts allow it. The animated series (s501 to s560) keeps all slots 25 Dec to 13 Jan.
 
 ## Hooks to copy
-0. Line 1 continues the danger or question of line 0, no restart with a date or place. 90 to 110 words, 28 to 37 s. Both from 27 Dec, from watch data; compare on 10 January. First support: the four that restart with a date or place in line 2 (raft, Koepcke, Lituya, rice fire) were all watched under 30% on Instagram; topic and length are mixed in. s149 (quicksand) is the first written fully this way.
+0. Line 1 continues the danger or question of line 0, no restart with a date or place. 90 to 110 words, 28 to 37 s. Both from 27 Dec, from watch data; compare on 10 January. First support: the six that restart with a date or place in line 2 (raft, Koepcke, Lituya, rice fire, Mongol fleet, Ada Blackjack) were all watched under 30% on Instagram, the last two 16% and 14%; topic and length are mixed in. s149 (quicksand) is the first written fully this way.
 1. "You" dropped into a place or time that would beat you (Ancient Rome).
 2. An old legend or a strange event with a real answer (Easter Island, the Bloop, Tunguska).
 3. One extreme record with a number on frame 1 (deepest hole, tallest volcano).
