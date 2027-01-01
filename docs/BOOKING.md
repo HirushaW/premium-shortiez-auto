@@ -23,7 +23,7 @@ It prints everything to book and to check today, both kinds of video. Do what it
 
 **Shorts and pictures by Buffer.** `upload_asset` takes the same public links; pictures are in the release `posts-001` as `<id>.<n>.jpg`. YouTube: type `short`, public, category 27, not made for kids. Facebook: type `reel` for Shorts, `post` for pictures (caption = `cap`, empty line, `src`; `alt` as alt text).
 
-**Long stories.** `schedule.json` holds the ids of the video, cover and Buffer copy already waiting in vidIQ and Buffer; the texts are in `stories/<name>/meta.json` (YouTube) and `social.txt` (Facebook, Instagram). After the YouTube upload add the video to the playlist: workflow `yt-playlist.yml`, title `The World's Strangest Stories`, its id under `videos`.
+**Long stories.** `schedule.json` holds the ids of the video and cover already waiting in vidIQ. Buffer deletes files that no post uses after about a week (seen 1 Jan 2027: every `asset` id there was gone), so upload the Facebook copy on the day you book it: `<name>-small.mp4` from the release `videos` of the storeroom, `upload_asset` with `file` (name and exact size), then one `curl -X PUT --data-binary`; the texts are in `stories/<name>/meta.json` (YouTube) and `social.txt` (Facebook, Instagram). After the YouTube upload add the video to the playlist: workflow `yt-playlist.yml`, title `The World's Strangest Stories`, its id under `videos`.
 
 **A line with SWAP** means an older Short holds that slot. Book the new one first, and only when that worked start the `yt-move` it names, so the slot is never empty.
 

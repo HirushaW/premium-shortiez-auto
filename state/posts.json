@@ -88,5 +88,20 @@
   "facebook": "buffer:6b34f7a96fcef7f14cf319b3",
   "tries": 1,
   "when": "2026-12-31T17:00Z"
+ },
+ "p024-what-if-earth-had-rings": {
+  "facebook": "buffer:6b36ed481ce30ac4b7bf616c",
+  "tries": 1,
+  "when": "2027-01-01T04:00Z"
+ },
+ "p025-stone-age-dentist": {
+  "facebook": "buffer:6b36ed48392b2fb2d36a9960",
+  "tries": 1,
+  "when": "2027-01-01T17:00Z"
+ },
+ "p026-the-night-the-sea-lit-up": {
+  "facebook": "buffer:6b36ed4857624d7ef776dc48",
+  "tries": 1,
+  "when": "2027-01-02T04:00Z"
  }
 }
