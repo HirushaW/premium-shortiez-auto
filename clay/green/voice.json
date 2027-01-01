@@ -1,0 +1,230 @@
+{
+ "id": "green2",
+ "series": "WF",
+ "tail": 0.6,
+ "captions": {
+  "twenty seven million": "27 million",
+  "Nine thousand": "9,000",
+  "twenty thousand": "20,000"
+ },
+ "lines": [
+  {
+   "say": "What if the Sahara turned green?",
+   "gap": 0.4
+  },
+  {
+   "say": "First, the rain comes back. Grass spreads over the sand. And then, trees.",
+   "gap": 0.35
+  },
+  {
+   "say": "Dry valleys turn into rivers. And in Chad, a lake fills up, until it's almost the size of the Caspian Sea.",
+   "gap": 0.4
+  },
+  {
+   "say": "Elephants move in. Then giraffes. Then hippos.",
+   "gap": 0.35
+  },
+  {
+   "say": "But there's a catch. Dust from the Sahara feeds the Amazon. About twenty seven million tons of it, every year.",
+   "gap": 0.4
+  },
+  {
+   "say": "So with less dust, the rainforest could slowly lose some of its natural fertiliser.",
+   "gap": 0.35
+  },
+  {
+   "say": "And this isn't science fiction. Nine thousand years ago, the Sahara really was green. People painted the animals on the rocks.",
+   "gap": 0.4
+  },
+  {
+   "say": "The Earth wobbles, and the rain moves. It happens about every twenty thousand years. So one day, it could all come back.",
+   "gap": 0.35
+  }
+ ],
+ "drops": [
+  {
+   "on": "0:green"
+  },
+  {
+   "on": "6:nine"
+  }
+ ],
+ "sfx": [
+  {
+   "fx": "wind",
+   "on": "0",
+   "vol": 0.4,
+   "dt": 0,
+   "args": {
+    "d": 3
+   }
+  },
+  {
+   "fx": "chime",
+   "on": "0:green",
+   "vol": 0.22,
+   "dt": 0,
+   "args": {
+    "f": 523
+   }
+  },
+  {
+   "fx": "slosh",
+   "on": "1:rain",
+   "vol": 0.45,
+   "dt": 0,
+   "args": {
+    "d": 2
+   }
+  },
+  {
+   "fx": "gloop",
+   "on": "1:grass",
+   "vol": 0.4,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "gloop",
+   "on": "1:trees",
+   "vol": 0.4,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "slosh",
+   "on": "2:rivers",
+   "vol": 0.45,
+   "dt": 0,
+   "args": {
+    "d": 2
+   }
+  },
+  {
+   "fx": "slosh",
+   "on": "2:lake",
+   "vol": 0.45,
+   "dt": 0,
+   "args": {
+    "d": 2
+   }
+  },
+  {
+   "fx": "boom",
+   "on": "2:almost",
+   "vol": 0.4,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "thud",
+   "on": "3:elephants",
+   "vol": 0.45,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "thud",
+   "on": "3:giraffes",
+   "vol": 0.45,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "slosh",
+   "on": "3:hippos",
+   "vol": 0.45,
+   "dt": 0,
+   "args": {
+    "d": 2
+   }
+  },
+  {
+   "fx": "wind",
+   "on": "4:dust",
+   "vol": 0.4,
+   "dt": 0,
+   "args": {
+    "d": 3
+   }
+  },
+  {
+   "fx": "whoosh",
+   "on": "4:amazon",
+   "vol": 0.4,
+   "dt": 0,
+   "args": {
+    "d": 1.1
+   }
+  },
+  {
+   "fx": "ticks",
+   "on": "4:twenty",
+   "vol": 0.3,
+   "dt": 0,
+   "args": {
+    "d": 1.0,
+    "n": 9
+   }
+  },
+  {
+   "fx": "creak",
+   "on": "5:slowly",
+   "vol": 0.35,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "ping",
+   "on": "6:science",
+   "vol": 0.35,
+   "dt": 0,
+   "args": {
+    "f": 900
+   }
+  },
+  {
+   "fx": "boom",
+   "on": "6:nine",
+   "vol": 0.65,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "pluck",
+   "on": "6:painted",
+   "vol": 0.4,
+   "dt": 0,
+   "args": {
+    "f": 220
+   }
+  },
+  {
+   "fx": "whoosh",
+   "on": "7:wobbles",
+   "vol": 0.4,
+   "dt": 0,
+   "args": {
+    "d": 1.1
+   }
+  },
+  {
+   "fx": "slosh",
+   "on": "7:rain",
+   "vol": 0.45,
+   "dt": 0,
+   "args": {
+    "d": 2
+   }
+  },
+  {
+   "fx": "chime",
+   "on": "7:back",
+   "vol": 0.22,
+   "dt": 0,
+   "args": {
+    "f": 523
+   }
+  }
+ ]
+}

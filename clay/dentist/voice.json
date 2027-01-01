@@ -1,0 +1,197 @@
+{
+ "id": "dentist2",
+ "series": "DM",
+ "tail": 0.6,
+ "captions": {
+  "fourteen thousand": "14,000",
+  "A thousand years": "1,000 years",
+  "seven thousand": "7,000"
+ },
+ "lines": [
+  {
+   "say": "Your tooth is rotting. It's fourteen thousand years ago. And this is your dentist.",
+   "gap": 0.4
+  },
+  {
+   "say": "No drill. No injection. Just a sharp piece of stone.",
+   "gap": 0.35
+  },
+  {
+   "say": "He pushes the point into the hole, and scrapes out the rotten part. And you feel all of it.",
+   "gap": 0.4
+  },
+  {
+   "say": "We know, because the tooth was found, in Italy. The scratches are still inside.",
+   "gap": 0.35
+  },
+  {
+   "say": "About a thousand years later, someone cleaned out two front teeth. Then filled them, with natural tar.",
+   "gap": 0.4
+  },
+  {
+   "say": "And around seven thousand years ago, in what's now Pakistan, dentists got a drill. A tiny flint tip, probably spun by a bow.",
+   "gap": 0.35
+  },
+  {
+   "say": "Scientists tried it. It makes a hole in a tooth in less than a minute.",
+   "gap": 0.4
+  },
+  {
+   "say": "So next time you're scared of the dentist, remember this one.",
+   "gap": 0.35
+  }
+ ],
+ "drops": [
+  {
+   "on": "0:tooth"
+  },
+  {
+   "on": "5:drill"
+  }
+ ],
+ "sfx": [
+  {
+   "fx": "gloop",
+   "on": "0:rotting",
+   "vol": 0.4,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "wind",
+   "on": "0:fourteen",
+   "vol": 0.4,
+   "dt": 0,
+   "args": {
+    "d": 3
+   }
+  },
+  {
+   "fx": "thud",
+   "on": "0:dentist",
+   "vol": 0.45,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "thud",
+   "on": "1:drill",
+   "vol": 0.45,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "thud",
+   "on": "1:injection",
+   "vol": 0.45,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "ping",
+   "on": "1:sharp",
+   "vol": 0.35,
+   "dt": 0,
+   "args": {
+    "f": 900
+   }
+  },
+  {
+   "fx": "creak",
+   "on": "2:pushes",
+   "vol": 0.35,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "creak",
+   "on": "2:scrapes",
+   "vol": 0.35,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "boom",
+   "on": "2:feel",
+   "vol": 0.4,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "ping",
+   "on": "3:found",
+   "vol": 0.35,
+   "dt": 0,
+   "args": {
+    "f": 900
+   }
+  },
+  {
+   "fx": "ticks",
+   "on": "3:scratches",
+   "vol": 0.3,
+   "dt": 0,
+   "args": {
+    "d": 0.6,
+    "n": 5
+   }
+  },
+  {
+   "fx": "gloop",
+   "on": "4:filled",
+   "vol": 0.4,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "gloop",
+   "on": "4:tar",
+   "vol": 0.4,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "ticks",
+   "on": "5:drill",
+   "vol": 0.35,
+   "dt": 0,
+   "args": {
+    "d": 1.0,
+    "n": 14
+   }
+  },
+  {
+   "fx": "creak",
+   "on": "5:bow",
+   "vol": 0.35,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "ticks",
+   "on": "6:makes",
+   "vol": 0.35,
+   "dt": 0,
+   "args": {
+    "d": 1.2,
+    "n": 18
+   }
+  },
+  {
+   "fx": "chime",
+   "on": "6:minute",
+   "vol": 0.22,
+   "dt": 0,
+   "args": {
+    "f": 523
+   }
+  },
+  {
+   "fx": "creak",
+   "on": "7:scared",
+   "vol": 0.35,
+   "dt": 0,
+   "args": {}
+  }
+ ]
+}

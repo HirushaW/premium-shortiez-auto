@@ -1,0 +1,228 @@
+{
+ "id": "insect2",
+ "series": "DM",
+ "tail": 0.6,
+ "captions": {
+  "six thousand": "6,000"
+ },
+ "lines": [
+  {
+   "say": "It's midnight. And every insect on Earth, just died.",
+   "gap": 0.4
+  },
+  {
+   "say": "Good news first. No mosquitoes. So, no new malaria.",
+   "gap": 0.4
+  },
+  {
+   "say": "But then, morning comes. And the garden is silent. Most land birds raise their chicks on insects. One chickadee nest can need six thousand caterpillars. Today, there are none.",
+   "gap": 0.4
+  },
+  {
+   "say": "Spring comes. The flowers open. And nobody visits.",
+   "gap": 0.4
+  },
+  {
+   "say": "So, say goodbye to chocolate. Cocoa flowers need tiny flies, the size of a pinhead.",
+   "gap": 0.35
+  },
+  {
+   "say": "You wouldn't starve. Wheat, rice, and corn don't need insects.",
+   "gap": 0.35
+  },
+  {
+   "say": "But, look down. Cow dung. And nothing is cleaning it up. In Australia, before the right beetles arrived, it could lie there for months. Even years.",
+   "gap": 0.4
+  },
+  {
+   "say": "There are more than a billion insects, for every one of us. All of them working, for free. So next time one lands on you... maybe, say thank you.",
+   "gap": 0.4
+  }
+ ],
+ "drops": [
+  {
+   "on": "0:died"
+  },
+  {
+   "on": "7:billion"
+  }
+ ],
+ "sfx": [
+  {
+   "fx": "chime",
+   "on": "0",
+   "vol": 0.22,
+   "dt": 0,
+   "args": {
+    "f": 523
+   }
+  },
+  {
+   "fx": "thud",
+   "on": "0:died",
+   "vol": 0.5,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "boom",
+   "on": "0:died",
+   "vol": 0.35,
+   "dt": 0.1,
+   "args": {}
+  },
+  {
+   "fx": "ping",
+   "on": "1:mosquitoes",
+   "vol": 0.25,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "thud",
+   "on": "1:mosquitoes",
+   "vol": 0.35,
+   "dt": 0.35,
+   "args": {}
+  },
+  {
+   "fx": "wind",
+   "on": "2:morning",
+   "vol": 0.35,
+   "dt": 0,
+   "args": {
+    "d": 3
+   }
+  },
+  {
+   "fx": "gloop",
+   "on": "2:chicks",
+   "vol": 0.4,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "ticks",
+   "on": "2:six",
+   "vol": 0.4,
+   "dt": 0,
+   "args": {
+    "d": 1.3,
+    "n": 26
+   }
+  },
+  {
+   "fx": "whoosh",
+   "on": "2:today",
+   "vol": 0.45,
+   "dt": 0.05,
+   "args": {
+    "d": 0.7
+   }
+  },
+  {
+   "fx": "chime",
+   "on": "3:flowers",
+   "vol": 0.26,
+   "dt": 0,
+   "args": {
+    "f": 659
+   }
+  },
+  {
+   "fx": "gloop",
+   "on": "3:open",
+   "vol": 0.3,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "ticks",
+   "on": "4:goodbye",
+   "vol": 0.4,
+   "dt": 0,
+   "args": {
+    "d": 1.3,
+    "n": 18
+   }
+  },
+  {
+   "fx": "ping",
+   "on": "4:pinhead",
+   "vol": 0.28,
+   "dt": -0.25,
+   "args": {}
+  },
+  {
+   "fx": "whoosh",
+   "on": "5:wheat",
+   "vol": 0.3,
+   "dt": 0,
+   "args": {
+    "d": 0.7
+   }
+  },
+  {
+   "fx": "whoosh",
+   "on": "5:rice",
+   "vol": 0.3,
+   "dt": 0,
+   "args": {
+    "d": 0.6
+   }
+  },
+  {
+   "fx": "whoosh",
+   "on": "5:corn",
+   "vol": 0.3,
+   "dt": 0,
+   "args": {
+    "d": 0.7
+   }
+  },
+  {
+   "fx": "gloop",
+   "on": "6:dung",
+   "vol": 0.5,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "wind",
+   "on": "6:australia",
+   "vol": 0.35,
+   "dt": 0,
+   "args": {
+    "d": 4
+   }
+  },
+  {
+   "fx": "ticks",
+   "on": "6:months",
+   "vol": 0.35,
+   "dt": 0,
+   "args": {
+    "d": 1.4,
+    "n": 14
+   }
+  },
+  {
+   "fx": "upsweep",
+   "on": "7:billion",
+   "vol": 0.3,
+   "dt": 0,
+   "args": {
+    "d": 2.5
+   }
+  },
+  {
+   "fx": "chime",
+   "on": "7:thank",
+   "vol": 0.28,
+   "dt": 0,
+   "args": {
+    "f": 659
+   }
+  }
+ ]
+}

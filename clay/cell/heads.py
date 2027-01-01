@@ -1,0 +1,6 @@
+VOICE = 1   # times come from the finished voice, not from the plan
+def heads(at, L):
+    return [(-1, at(0, 'and') - .1, 'MARTINIQUE', '1902'), (at(0, 'and') - .1, L[1] - .15, 'HIS PRISON', 'WILL SAVE HIM'), (L[1] - .15, L[2] - .15, 'MOUNT PELÉE', 'IS WAKING UP'), (L[2] - .15, at(2, 'snakes') - .1, 'ASH EVERYWHERE', None), (at(2, 'snakes') - .1, L[3] - .15, 'THEN SNAKES', None), (L[3] - .15, L[4] - .15, '"NO DANGER"', '7 MAY 1902'),
+            (L[4] - .15, L[5] - .15, '8 MAY 1902', None), (L[5] - .15, at(5, "it's") - .1, 'NOT LAVA', None), (at(5, "it's") - .1, at(5, 'in') - .1, 'A BURNING', 'CLOUD'), (at(5, 'in') - .1, L[6] - .15, 'ABOUT', '1 MINUTE'), (L[6] - .15, L[7] - .15, '28,000', 'PEOPLE'),
+            (L[7] - .15, at(7, 'and') - .1, 'THICK', 'STONE WALLS'), (at(7, 'and') - .1, L[8] - .15, 'FACING', 'THE OTHER WAY'), (L[8] - .15, at(8, 'it') - .1, 'HOT ASH', 'BLOWS IN'), (at(8, 'it') - .1, at(8, 'and', 1) - .1, 'BADLY', 'BURNED'), (at(8, 'and', 1) - .1, L[9] - .15, 'SILENCE', None),
+            (L[9] - .15, at(9, 'until') - .1, 'ONLY', 'RAINWATER'), (at(9, 'until') - .1, L[10] - .15, 'DAYS LATER', None), (L[10] - .15, at(10, 'and') - .1, 'FREE', None), (at(10, 'and') - .1, at(10, 'as') - .1, 'IN THE', 'CIRCUS'), (L[11] - .15, 99, 'SAINT-PIERRE', 'TODAY')]

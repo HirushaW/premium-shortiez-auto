@@ -1,0 +1,203 @@
+{
+ "id": "gong2",
+ "series": "VF",
+ "tail": 0.6,
+ "captions": {
+  "thirteen twenties": "1320s",
+  "sixpence": "sixpence"
+ },
+ "lines": [
+  {
+   "say": "Your job tonight? Emptying the toilets of London. By hand.",
+   "gap": 0.4
+  },
+  {
+   "say": "You're a gong farmer. Gong means the toilet, and everything in it.",
+   "gap": 0.35
+  },
+  {
+   "say": "You may only work at night, from nine until five. So you climb down into the pit, and you dig.",
+   "gap": 0.35
+  },
+  {
+   "say": "It's up to your knees. Your waist. Sometimes, your neck.",
+   "gap": 0.4
+  },
+  {
+   "say": "The fumes can kill you. So can the pit. In the thirteen twenties, a man called Richard the Raker fell in, and drowned.",
+   "gap": 0.35
+  },
+  {
+   "say": "And don't cheat. One man poured his load down a drain. They put him in his own barrel, filled it up to his neck, and put him on show.",
+   "gap": 0.4
+  },
+  {
+   "say": "The pay? In Tudor times, sixpence a day. That was good money.",
+   "gap": 0.35
+  },
+  {
+   "say": "Would you take the job?",
+   "gap": 0.3
+  }
+ ],
+ "drops": [
+  {
+   "on": "0:hand"
+  },
+  {
+   "on": "5:neck"
+  }
+ ],
+ "sfx": [
+  {
+   "fx": "gloop",
+   "on": "0:toilets",
+   "vol": 0.6,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "gloop",
+   "on": "0:hand",
+   "vol": 0.5,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "thud",
+   "on": "1:gong",
+   "vol": 0.5,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "gloop",
+   "on": "1:everything",
+   "vol": 0.4,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "creak",
+   "on": "2:climb",
+   "vol": 0.5,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "gloop",
+   "on": "2:dig",
+   "vol": 0.5,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "gloop",
+   "on": "3:knees",
+   "vol": 0.4,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "gloop",
+   "on": "3:waist",
+   "vol": 0.5,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "gloop",
+   "on": "3:neck",
+   "vol": 0.65,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "wind",
+   "on": "4:fumes",
+   "vol": 0.35,
+   "dt": 0,
+   "args": {
+    "d": 2
+   }
+  },
+  {
+   "fx": "creak",
+   "on": "4:richard",
+   "vol": 0.35,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "tear",
+   "on": "4:fell",
+   "vol": 0.4,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "gloop",
+   "on": "4:drowned",
+   "vol": 0.7,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "slosh",
+   "on": "5:poured",
+   "vol": 0.5,
+   "dt": 0,
+   "args": {
+    "d": 2
+   }
+  },
+  {
+   "fx": "thud",
+   "on": "5:barrel",
+   "vol": 0.5,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "slosh",
+   "on": "5:filled",
+   "vol": 0.5,
+   "dt": 0,
+   "args": {
+    "d": 2
+   }
+  },
+  {
+   "fx": "boom",
+   "on": "5:show",
+   "vol": 0.5,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "chime",
+   "on": "6:sixpence",
+   "vol": 0.3,
+   "dt": 0,
+   "args": {
+    "f": 1046
+   }
+  },
+  {
+   "fx": "chime",
+   "on": "6:good",
+   "vol": 0.22,
+   "dt": 0,
+   "args": {
+    "f": 1318
+   }
+  },
+  {
+   "fx": "gloop",
+   "on": "7:job",
+   "vol": 0.45,
+   "dt": 0,
+   "args": {}
+  }
+ ]
+}

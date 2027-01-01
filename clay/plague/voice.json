@@ -1,0 +1,219 @@
+{
+ "id": "plague2",
+ "series": "BM",
+ "tail": 0.6,
+ "captions": {
+  "sixteen sixty five": "1665",
+  "Forty days": "40 days",
+  "seven thousand": "7,000"
+ },
+ "lines": [
+  {
+   "say": "It's sixteen sixty five. You live in London. And your brother just found a lump on his neck.",
+   "gap": 0.4
+  },
+  {
+   "say": "It's the plague. So they lock the door. With all of you inside.",
+   "gap": 0.35
+  },
+  {
+   "say": "Forty days. A red cross on the door. Two guards, one for the day, one for the night.",
+   "gap": 0.35
+  },
+  {
+   "say": "And if someone else gets sick, the count starts again.",
+   "gap": 0.4
+  },
+  {
+   "say": "When someone dies, a woman with a red stick comes to check the body. She gets paid for every one.",
+   "gap": 0.35
+  },
+  {
+   "say": "Your medicine? Tobacco. People really thought the smoke kept the plague away.",
+   "gap": 0.4
+  },
+  {
+   "say": "Outside, the city is killing its dogs and cats. The very animals that catch the rats.",
+   "gap": 0.35
+  },
+  {
+   "say": "And after dark, the cart comes. Bring out your dead.",
+   "gap": 0.4
+  },
+  {
+   "say": "In the worst week, more than seven thousand Londoners died of it. Then, one morning, they open the door. If anyone's left.",
+   "gap": 0.35
+  }
+ ],
+ "drops": [
+  {
+   "on": "0:lump"
+  },
+  {
+   "on": "7:cart"
+  }
+ ],
+ "sfx": [
+  {
+   "fx": "thud",
+   "on": "0",
+   "vol": 0.45,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "gloop",
+   "on": "0:lump",
+   "vol": 0.4,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "boom",
+   "on": "1:plague",
+   "vol": 0.6,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "thud",
+   "on": "1:lock",
+   "vol": 0.45,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "ticks",
+   "on": "2:forty",
+   "vol": 0.3,
+   "dt": 0,
+   "args": {
+    "d": 1.0,
+    "n": 8
+   }
+  },
+  {
+   "fx": "creak",
+   "on": "2:cross",
+   "vol": 0.35,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "thud",
+   "on": "2:guards",
+   "vol": 0.4,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "ticks",
+   "on": "3:count",
+   "vol": 0.3,
+   "dt": 0,
+   "args": {
+    "d": 0.8,
+    "n": 8
+   }
+  },
+  {
+   "fx": "boom",
+   "on": "3:again",
+   "vol": 0.4,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "creak",
+   "on": "4:woman",
+   "vol": 0.35,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "ping",
+   "on": "4:paid",
+   "vol": 0.3,
+   "dt": 0,
+   "args": {
+    "f": 1500
+   }
+  },
+  {
+   "fx": "whoosh",
+   "on": "5:smoke",
+   "vol": 0.35,
+   "dt": 0,
+   "args": {
+    "d": 1.1
+   }
+  },
+  {
+   "fx": "wind",
+   "on": "6:outside",
+   "vol": 0.4,
+   "dt": 0,
+   "args": {
+    "d": 3
+   }
+  },
+  {
+   "fx": "ticks",
+   "on": "6:rats",
+   "vol": 0.3,
+   "dt": 0,
+   "args": {
+    "d": 0.6,
+    "n": 8
+   }
+  },
+  {
+   "fx": "creak",
+   "on": "7:cart",
+   "vol": 0.35,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "chime",
+   "on": "7:bring",
+   "vol": 0.3,
+   "dt": 0,
+   "args": {
+    "f": 392
+   }
+  },
+  {
+   "fx": "chime",
+   "on": "7:dead",
+   "vol": 0.3,
+   "dt": 0,
+   "args": {
+    "f": 330
+   }
+  },
+  {
+   "fx": "boom",
+   "on": "8:seven",
+   "vol": 0.45,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "creak",
+   "on": "8:open",
+   "vol": 0.35,
+   "dt": 0,
+   "args": {}
+  },
+  {
+   "fx": "wind",
+   "on": "8:left",
+   "vol": 0.4,
+   "dt": 0,
+   "args": {
+    "d": 3
+   }
+  }
+ ]
+}
