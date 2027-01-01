@@ -1,0 +1,52 @@
+{
+ "id": "s153-bridge-caisson-bends",
+ "series": "HU",
+ "format": "9:16",
+ "style": "v2",
+ "stations": [
+  {
+   "say": "You're digging under a river. Going home is what can kill you.",
+   "pic": "sandhog",
+   "words": [
+    "GOING HOME",
+    "!CAN KILL",
+    "YOU"
+   ]
+  },
+  {
+   "say": "Seventy-eight feet down, pumped air is all that holds the river out.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "That pressure pushes nitrogen into your blood. You feel nothing.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Then you sit in the airlock, and the pressure drops in minutes.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Now your blood can fizz, like an opened soda bottle. It often starts in your knees.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Their doctor wrote: as if the flesh were being torn from the bones.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Under one Brooklyn Bridge tower, he counted a hundred and ten cases in five months. Three died.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Today's cure? Back under pressure, then out, slowly. So going home was fine. Just not that fast.",
+   "pic": "",
+   "words": []
+  }
+ ]
+}

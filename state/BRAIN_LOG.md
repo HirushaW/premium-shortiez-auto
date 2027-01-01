@@ -54,3 +54,10 @@
 - Comments: one waiting, just "No", so no reply. Designed posts: 26 with a fixed slot, 6 in reserve, none written.
 - STRATEGY.md: YouTube's reach is still uneven (three newest 0, 1 and 66 views). Next niche scan 1 January.
 - Workflows all green; Meta still refuses the key.
+
+2027-01-01 brain run 11:
+- Wrote 1 Short, on purpose (quality rule; 39 series and 15 new-look Shorts wait): s153 digging under the Brooklyn Bridge, where going home is the danger, 37 s. New in cast.js: outfits sandhog and sandhog2, poses dig and clutch, actors caisson, airlock, vein, knee; cover picture sandhog. Full test render and quality check of s153 pass, preview of s152 fine.
+- Fact notes: 110 cases, 3 deaths, January to May 1872, is the New York tower only, from its own doctor (Andrew H. Smith, 1873); totals for the whole bridge differ between books. Knees first is Smith's finding for these workers; divers today mostly feel it in elbows and shoulders.
+- Comments: 1 reply drafted (Columbus and the mermaids), the other was just "No". Designed posts: 23 with a fixed slot, 6 in reserve, none written.
+- STRATEGY.md and niche.md: niche scan done (5 free vidIQ credits), next about 4 January.
+- Workflows all green; Meta still refuses the key.

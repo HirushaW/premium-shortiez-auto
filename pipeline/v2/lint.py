@@ -70,7 +70,7 @@ def problems(spec, others=()):
             for c in ('on', 'end'): when((a.get('watch') or {}).get(c), v + ' watch')
             for c in (a.get('cue') or {}).values():
                 for x in aslist(c): when(x, v + ' cue')
-            if n in ('mire', 'lift', 'thinice', 'trepan'):
+            if n in ('mire', 'lift', 'thinice', 'trepan', 'caisson', 'airlock'):
                 for x in a.get('poses', [a.get('pose', 'hold')]): known(x, POSES, v + ' pose')
                 for x in a.get('moods', [a.get('mood', 'calm')]): known(x, FACES, v + ' mood')
             if a.get('in'): known(a['in'], ENTER, v + ' in')

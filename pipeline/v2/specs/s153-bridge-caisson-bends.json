@@ -1,0 +1,358 @@
+{
+ "id": "s153-bridge-caisson-bends",
+ "series": "HU",
+ "voice": "british",
+ "lines": [
+  {
+   "say": "You're digging under a river. Going home is what can kill you.",
+   "gap": 0.15
+  },
+  {
+   "say": "Seventy-eight feet down, pumped air is all that holds the river out."
+  },
+  {
+   "say": "That pressure pushes nitrogen into your blood. You feel nothing."
+  },
+  {
+   "say": "Then you sit in the airlock, and the pressure drops in minutes."
+  },
+  {
+   "say": "Now your blood can fizz, like an opened soda bottle. It often starts in your knees."
+  },
+  {
+   "say": "Their doctor wrote: as if the flesh were being torn from the bones."
+  },
+  {
+   "say": "Under one Brooklyn Bridge tower, he counted a hundred and ten cases in five months. Three died."
+  },
+  {
+   "say": "Today's cure? Back under pressure, then out, slowly. So going home was fine. Just not that fast.",
+   "gap": 0.1
+  }
+ ],
+ "captions": {
+  "Seventy-eight feet": "78 feet",
+  "a hundred and ten cases": "110 cases",
+  "five months.": "5 months.",
+  "Three died.": "3 died."
+ },
+ "shots": [
+  {
+   "set": "rays",
+   "mood": "dusk",
+   "cam": "hold",
+   "actors": [
+    {
+     "what": "caisson",
+     "x": 0,
+     "z": 1150,
+     "y": 0.5,
+     "h": 0.47,
+     "moods": [
+      "strain",
+      "fear"
+     ],
+     "cue": {
+      "turn": "0:going"
+     },
+     "look": [
+      0.5,
+      -0.6
+     ]
+    }
+   ],
+   "text": [
+    {
+     "t": "GOING HOME",
+     "on": "start",
+     "y": 0.085
+    },
+    {
+     "t": "CAN KILL YOU",
+     "on": "start",
+     "y": 0.165
+    }
+   ]
+  },
+  {
+   "at": "1",
+   "set": "underground",
+   "mood": "day",
+   "cam": "hold",
+   "wipe": "whipup",
+   "actors": [
+    {
+     "what": "caisson",
+     "mode": "wide",
+     "x": 0,
+     "z": 1150,
+     "y": 0.5,
+     "h": 0.47,
+     "k": {
+      "on": "1:pumped",
+      "end": "1:holds"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "78 FEET DOWN",
+     "on": "1",
+     "y": 0.1
+    }
+   ]
+  },
+  {
+   "at": "2",
+   "set": "deep",
+   "mood": "night",
+   "cam": "push",
+   "wipe": "tear",
+   "actors": [
+    {
+     "what": "vein",
+     "x": 0,
+     "z": 1150,
+     "y": 0.5,
+     "h": 0.47,
+     "k": {
+      "on": "2",
+      "end": "2:blood"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "NITROGEN",
+     "on": "2:nitrogen",
+     "y": 0.13
+    }
+   ]
+  },
+  {
+   "at": "3",
+   "set": "rays",
+   "mood": "night",
+   "cam": "hold",
+   "wipe": "whip",
+   "actors": [
+    {
+     "what": "airlock",
+     "x": 0,
+     "z": 1150,
+     "y": 0.5,
+     "h": 0.47,
+     "moods": [
+      "relief",
+      "startled"
+     ],
+     "cue": {
+      "turn": "3:minutes"
+     },
+     "k": {
+      "on": "3:pressure",
+      "end": "3:minutes+0.4"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "TOO FAST",
+     "on": "3:minutes",
+     "y": 0.1
+    }
+   ]
+  },
+  {
+   "at": "4",
+   "set": "deep",
+   "mood": "day",
+   "cam": "push",
+   "wipe": "cut",
+   "actors": [
+    {
+     "what": "vein",
+     "fizz": true,
+     "x": 0,
+     "z": 1150,
+     "y": 0.5,
+     "h": 0.47,
+     "k": {
+      "on": "4:blood",
+      "end": "4:opened"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "BLOOD FIZZES",
+     "on": "4:fizz",
+     "y": 0.13
+    }
+   ]
+  },
+  {
+   "at": "4:it",
+   "set": "rays",
+   "mood": "dusk",
+   "cam": "hold",
+   "wipe": "iris",
+   "actors": [
+    {
+     "what": "knee",
+     "x": 0,
+     "z": 1150,
+     "y": 0.5,
+     "h": 0.47,
+     "k": {
+      "on": "4:it",
+      "end": "4:knees"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "YOUR KNEES",
+     "on": "4:knees-0.2",
+     "y": 0.1
+    }
+   ]
+  },
+  {
+   "at": "5",
+   "set": "sea",
+   "mood": "dusk",
+   "cam": "push",
+   "wipe": "tear",
+   "actors": [
+    {
+     "what": "caisson",
+     "mode": "pain",
+     "mood": "strain",
+     "x": 0,
+     "z": 1150,
+     "y": 0.5,
+     "h": 0.47
+    }
+   ],
+   "text": [
+    {
+     "t": "THE BENDS",
+     "on": "5:flesh",
+     "y": 0.1
+    }
+   ]
+  },
+  {
+   "at": "6",
+   "set": "rays",
+   "mood": "storm",
+   "cam": "hold",
+   "wipe": "whip",
+   "actors": [
+    {
+     "what": "caisson",
+     "mode": "count",
+     "x": 0,
+     "z": 1150,
+     "y": 0.5,
+     "h": 0.47,
+     "k": {
+      "on": "6",
+      "end": "6:cases"
+     },
+     "cue": {
+      "die": "6:three"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "110 CASES",
+     "on": "6:hundred",
+     "out": "6:three-0.2",
+     "y": 0.1
+    },
+    {
+     "t": "3 DIED",
+     "on": "6:three",
+     "y": 0.1
+    }
+   ]
+  },
+  {
+   "at": "7",
+   "set": "deep",
+   "mood": "day",
+   "cam": "hold",
+   "wipe": "iris",
+   "actors": [
+    {
+     "what": "airlock",
+     "modern": true,
+     "x": 0,
+     "z": 1150,
+     "y": 0.5,
+     "h": 0.47,
+     "moods": [
+      "strain",
+      "relief"
+     ],
+     "cue": {
+      "turn": "7:pressure+0.3"
+     },
+     "k": {
+      "on": "7:back",
+      "end": "7:pressure"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "BACK UNDER",
+     "on": "7:back",
+     "y": 0.1
+    }
+   ]
+  },
+  {
+   "at": "7:so",
+   "loop": true,
+   "wipe": "whipup",
+   "text": [
+    {
+     "t": "NOT THAT FAST",
+     "on": "7:not",
+     "y": 0.1
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "fx": "thud",
+   "on": "0",
+   "vol": 0.4
+  },
+  {
+   "fx": "wind",
+   "on": "3:pressure",
+   "vol": 0.5
+  },
+  {
+   "fx": "slosh",
+   "on": "4:fizz",
+   "vol": 0.4
+  },
+  {
+   "fx": "thud",
+   "on": "6:three",
+   "vol": 0.5
+  },
+  {
+   "fx": "chime",
+   "on": "7:slowly",
+   "vol": 0.2
+  }
+ ]
+}
