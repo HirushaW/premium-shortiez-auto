@@ -1,0 +1,56 @@
+{
+ "id": "s154-random-day-earths-past",
+ "series": "WI",
+ "format": "9:16",
+ "style": "v2",
+ "stations": [
+  {
+   "say": "Drop into a random day in Earth's past. Within a minute, you're probably out cold.",
+   "pic": "timetraveller",
+   "words": [
+    "RANDOM DAY",
+    "!OUT COLD"
+   ]
+  },
+  {
+   "say": "Nothing bit you. The air has almost no oxygen.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Three billion years ago, you'd be out in about twenty seconds.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Skip two billion years. Still too thin to stay awake.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Three hundred million years ago, you can breathe. So can a dragonfly cousin, seventy centimeters across.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Fifty million years on, the tropics get so hot, the sea feels like a hot bath.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Then comes good air, and T. rex, with the hardest bite of any known land animal.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "Air like yours fills only about the last tenth of Earth's story.",
+   "pic": "",
+   "words": []
+  },
+  {
+   "say": "So breathe in. Most days, you couldn't.",
+   "pic": "",
+   "words": []
+  }
+ ]
+}

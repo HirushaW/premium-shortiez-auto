@@ -1,0 +1,344 @@
+{
+ "id": "s154-random-day-earths-past",
+ "series": "WI",
+ "voice": "warm",
+ "lines": [
+  {
+   "say": "Drop into a random day in Earth's past. Within a minute, you're probably out cold."
+  },
+  {
+   "say": "Nothing bit you. The air has almost no oxygen."
+  },
+  {
+   "say": "Three billion years ago, you'd be out in about twenty seconds.",
+   "gap": 0.45
+  },
+  {
+   "say": "Skip two billion years. Still too thin to stay awake."
+  },
+  {
+   "say": "Three hundred million years ago, you can breathe. So can a dragonfly cousin, seventy centimeters across."
+  },
+  {
+   "say": "Fifty million years on, the tropics get so hot, the sea feels like a hot bath."
+  },
+  {
+   "say": "Then comes good air, and T. rex, with the hardest bite of any known land animal."
+  },
+  {
+   "say": "Air like yours fills only about the last tenth of Earth's story."
+  },
+  {
+   "say": "So breathe in. Most days, you couldn't."
+  }
+ ],
+ "captions": {
+  "Three billion years": "3 billion years",
+  "twenty seconds.": "20 seconds.",
+  "two billion years.": "2 billion years.",
+  "Three hundred million years": "300 million years",
+  "seventy centimeters": "70 centimeters",
+  "Fifty million years": "50 million years"
+ },
+ "shots": [
+  {
+   "set": "rays",
+   "mood": "night",
+   "cam": "hold",
+   "actors": [
+    {
+     "what": "ages",
+     "mode": "gasp",
+     "x": 0,
+     "z": 1150,
+     "y": 0.5,
+     "h": 0.47,
+     "moods": [
+      "fear",
+      "fear"
+     ],
+     "cue": {
+      "fall": "0:cold-0.25"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "RANDOM DAY",
+     "on": "start",
+     "y": 0.085
+    },
+    {
+     "t": "OUT COLD?",
+     "on": "start",
+     "y": 0.165
+    }
+   ]
+  },
+  {
+   "at": "1",
+   "set": "deep",
+   "mood": "dusk",
+   "cam": "hold",
+   "wipe": "whipup",
+   "actors": [
+    {
+     "what": "ages",
+     "mode": "breath",
+     "x": 0,
+     "z": 1150,
+     "y": 0.5,
+     "h": 0.47,
+     "mood": "fear",
+     "cue": {
+      "a": "1:air",
+      "b": "1:almost"
+     }
+    }
+   ],
+   "text": []
+  },
+  {
+   "at": "2",
+   "set": "sea",
+   "mood": "dusk",
+   "cam": "hold",
+   "wipe": "tear",
+   "actors": [
+    {
+     "what": "ages",
+     "mode": "archean",
+     "x": 0,
+     "z": 1150,
+     "y": 0.5,
+     "h": 0.47,
+     "mood": "strain",
+     "k": {
+      "on": "2:you",
+      "end": "2:seconds"
+     },
+     "cue": {
+      "fall": "2:seconds"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "3 BILLION YRS AGO",
+     "on": "2",
+     "y": 0.1
+    }
+   ]
+  },
+  {
+   "at": "3",
+   "set": "desert",
+   "mood": "mars",
+   "cam": "hold",
+   "wipe": "whip",
+   "actors": [
+    {
+     "what": "ages",
+     "mode": "rust",
+     "x": 0,
+     "z": 1150,
+     "y": 0.5,
+     "h": 0.47,
+     "mood": "strain",
+     "cue": {
+      "a": "3:still"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "1 BILLION YRS AGO",
+     "on": "3:two",
+     "y": 0.1
+    }
+   ]
+  },
+  {
+   "at": "4",
+   "set": "plain",
+   "mood": "green",
+   "cam": "hold",
+   "wipe": "iris",
+   "actors": [
+    {
+     "what": "ages",
+     "mode": "coal",
+     "x": 0,
+     "z": 1150,
+     "y": 0.5,
+     "h": 0.47,
+     "moods": [
+      "relief",
+      "startled"
+     ],
+     "cue": {
+      "turn": "4:dragonfly",
+      "fly": "4:so",
+      "rule": "4:seventy"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "300 MILLION",
+     "on": "4",
+     "y": 0.1
+    }
+   ]
+  },
+  {
+   "at": "5",
+   "set": "desert",
+   "mood": "day",
+   "cam": "hold",
+   "wipe": "tear",
+   "actors": [
+    {
+     "what": "ages",
+     "mode": "hot",
+     "x": 0,
+     "z": 1150,
+     "y": 0.5,
+     "h": 0.47,
+     "mood": "strain",
+     "k": {
+      "on": "5:tropics",
+      "end": "5:bath"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "250 MILLION",
+     "on": "5",
+     "y": 0.1
+    }
+   ]
+  },
+  {
+   "at": "6",
+   "set": "mountains",
+   "mood": "green",
+   "cam": "hold",
+   "wipe": "whip",
+   "actors": [
+    {
+     "what": "ages",
+     "mode": "rex",
+     "x": 0,
+     "z": 1150,
+     "y": 0.5,
+     "h": 0.47,
+     "moods": [
+      "relief",
+      "fear"
+     ],
+     "cue": {
+      "turn": "6:rex",
+      "bite": "6:hardest"
+     },
+     "k": {
+      "on": "6:good",
+      "end": "6:rex+0.3"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "67 MILLION",
+     "on": "6",
+     "y": 0.1
+    }
+   ]
+  },
+  {
+   "at": "7",
+   "set": "space",
+   "cam": "hold",
+   "wipe": "whipup",
+   "actors": [
+    {
+     "what": "ages",
+     "mode": "stack",
+     "x": 0,
+     "z": 1150,
+     "y": 0.5,
+     "h": 0.47,
+     "k": {
+      "on": "7",
+      "end": "7:tenth"
+     }
+    }
+   ],
+   "text": [
+    {
+     "t": "THE LAST TENTH",
+     "on": "7:last",
+     "y": 0.1
+    }
+   ]
+  },
+  {
+   "at": "8",
+   "set": "plain",
+   "mood": "day",
+   "cam": "push",
+   "wipe": "iris",
+   "actors": [
+    {
+     "what": "ages",
+     "mode": "today",
+     "x": 0,
+     "z": 1150,
+     "y": 0.5,
+     "h": 0.47
+    }
+   ],
+   "text": [
+    {
+     "t": "BREATHE IN",
+     "on": "8:breathe",
+     "y": 0.1
+    }
+   ]
+  },
+  {
+   "at": "8:most",
+   "loop": true,
+   "wipe": "whip",
+   "text": []
+  }
+ ],
+ "sfx": [
+  {
+   "fx": "thud",
+   "on": "0:cold+0.25",
+   "vol": 0.5
+  },
+  {
+   "fx": "wind",
+   "on": "1",
+   "vol": 0.4
+  },
+  {
+   "fx": "thud",
+   "on": "2:seconds+0.5",
+   "vol": 0.5
+  },
+  {
+   "fx": "thud",
+   "on": "6:hardest",
+   "vol": 0.5
+  },
+  {
+   "fx": "chime",
+   "on": "8",
+   "vol": 0.2
+  }
+ ]
+}

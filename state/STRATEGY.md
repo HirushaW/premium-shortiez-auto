@@ -1,5 +1,5 @@
 # Strategy (rewritten by the daily brain from state/stats.json)
-Updated 1 Jan 2027 (YouTube numbers from 1 Jan 04:20 UTC; Facebook and Instagram still from 23 Dec 15:08 UTC). Facebook and Instagram give no view counts, only likes: too few to rank finely.
+Updated 2 Jan 2027 (YouTube numbers from 2 Jan 04:20 UTC; Facebook and Instagram still from 23 Dec 15:08 UTC). Facebook and Instagram give no view counts, only likes: too few to rank finely.
 
 ## What the numbers say
 - NEW and strong, all under 4 days old: all the ice melted 1,091 (series, WI), see-through fish 1,071 (series), sailor in 1740 1,055 with 18 likes in 13 h (series, "you" in the past), the Moon is leaving us 1,027 (WI, new look), unicorn horns 940 (series, myth with a real answer), dragon skull 771 in 4 h (series, myth). Then the syrup wave 370, orphan tsunami 240, year without summer 49.
@@ -12,6 +12,7 @@ Updated 1 Jan 2027 (YouTube numbers from 1 Jan 04:20 UTC; Facebook and Instagram
 - "You" in the brutal past (F2) is 3 for 3 on Instagram: sailor, barber, gong farmer. The barber is also the only YouTube Short since 27 Dec to pass 1,000.
 - YouTube at 00:00 UTC: the last three got 1, 10 and 2 views, against 199 and 229 at 15:00. May be YouTube's fault or the topics: check on 16 January, no change now.
 - YouTube, 1 January: Columbus and the mermaids (31 Dec 19:00) got 850 in 9 h, the Mongol fleet (15:00, a dated disaster) 38, three sinking ships (1 Jan 00:00) 4. Since 27 Dec the only two that reached YouTube's first audience, barber and mermaids, were both at 19:00 UTC; the rice fire at 19:00 got 13. Judge slots on 16 January.
+- YouTube, 2 January: reach almost gone again. Stone Age dentist (1 Jan 15:00) 3 views in 13 h, the soldier who kept fighting (19:00) 0 in 9 h, Roman concrete (2 Jan 00:00) 9 in 4 h; mermaids stands at 848. The dentist is a "you" story, so topic alone does not explain it.
 - YouTube, 28 days: 43.5% stayed to watch, 56.5% swiped away. Best: sailor 68.6%, orphan tsunami 65.7%, Moon 57.9%.
 - Many YouTube rows show 0 views because the video is still private and waiting for its slot: leave them out of medians.
 - WATCH, 30 Dec: reach is still uneven. Since 27 Dec 10:00 UTC: barber's chair 1,042 (15 likes), Kraken 229 in 13 h, humans vanished 181, and seven others 0 to 82, on many topics. The gong farmer (30 Dec 00:00) still had 1 after 28 h although Instagram liked it, Ada Blackjack (30 Dec 15:00) 0 after 13 h, the giant spiral (31 Dec 00:00) 66 after 4 h. So it is YouTube's reach, not the story. Leave this stretch out of comparisons.
@@ -19,6 +20,7 @@ Updated 1 Jan 2027 (YouTube numbers from 1 Jan 04:20 UTC; Facebook and Instagram
 - Niche scan, 29 Dec: small channels break out now with "you in danger, and the obvious move is wrong" (fell through ice 26x, stranded in a safari park 9x, a wolf pack 8x) and one lift-cable Short reached 350,000 views. s149, s150 and s151 (fell through the ice) are of this kind; none is posted yet. s152 (Inca skull surgery) puts the same shape in the brutal past: it sounds like death, and you probably live.
 
 - Niche scan, 1 January: "how long would you survive in each prehistoric era" made 610,000 views on a 746-subscriber channel (45x), and winter days in 1800 made 239x. A survival ladder with "you" is the shape to try next.
+- s154 (a random day in Earth's past, a ladder of ages) is the first "survival ladder"; compare it with s149 to s153 at 48 h.
 - s153 (digging under the Brooklyn Bridge, 1872) is "you" in the brutal past with the twist that the way home is the danger.
 
 ## Mix

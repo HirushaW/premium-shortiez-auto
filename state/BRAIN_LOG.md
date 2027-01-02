@@ -61,3 +61,11 @@
 - Comments: 1 reply drafted (Columbus and the mermaids), the other was just "No". Designed posts: 23 with a fixed slot, 6 in reserve, none written.
 - STRATEGY.md and niche.md: niche scan done (5 free vidIQ credits), next about 4 January.
 - Workflows all green; Meta still refuses the key.
+
+2027-01-02 brain run 12:
+- Wrote 1 Short, on purpose (quality rule; 36 series and 16 new-look Shorts wait): s154 a random day in Earth's past, the survival ladder from the 1 January niche scan, 41 s. New in cast.js: actor ages (nine full scenes), griffinfly and T. rex at true size beside an adult, poses gasp and wipe; cover picture timetraveller. Full render and quality check of s154 pass, preview of s152 fine.
+- Fact notes: 20 seconds is from people breathing pure nitrogen (Ernsting 1963: 17 to 20 s). Oxygen 1 billion years ago is an estimate (under 10% of today's, so up to 2% of the air); models for 800 to 540 million years swing between 1 and 50%, so the Short says "probably". The 40 C sea is the tropics only. No survival times were invented for the later ages.
+- Comments: one waiting, just "No", so no reply. Designed posts: 22 with a fixed slot, 6 in reserve, none written (section opens again 9 January).
+- STRATEGY.md: the three newest YouTube Shorts have 0 to 9 views; reach, not one topic. Next niche scan about 4 January.
+- Workflows all green; Meta still refuses the key.
+- TRAP: render.sh outside GitHub needs /mnt/project-files to be this repo; in a session, copy the repo to /tmp and change that path in thumbs.py and ledger.py to test cover and quality check.
