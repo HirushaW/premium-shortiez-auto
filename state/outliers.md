@@ -5,7 +5,7 @@ Generated 2027-01-02. Score: YouTube views; FB/IG likes+3*comments. Flag = 2x pl
   - 1096 (7.6x) 'What If All the Ice on Earth Melted? #shorts'
   - 1081 (7.5x) "You're a Sailor in 1740. Your Old Scars Are Opening #shorts"
   - 1079 (7.5x) 'This Fish Has a See-Through Head #shorts'
+  - 1052 (7.3x) 'Columbus Said He Saw Three Mermaids. He Really Saw Something #shorts'
   - 1045 (7.3x) 'Why Barbers Used to Pull Teeth and Drain Blood #shorts'
-  - 1032 (7.2x) 'Unicorn Horns Were Real. Just Not From Unicorns #shorts'
 - facebook: median 0.5, 6 posts: too small to tell a winner from chance, no verdict
-- instagram: median 0.0, 14 posts: too small to tell a winner from chance, no verdict
+- instagram: median 0, 13 posts: too small to tell a winner from chance, no verdict

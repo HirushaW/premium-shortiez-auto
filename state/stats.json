@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T04:20Z",
+ "at": "2027-01-02T11:20Z",
  "facebook": [
   {
    "id": "1492927868925309",
@@ -571,7 +571,7 @@
    "short": null,
    "when": "2027-01-02T00:00:34Z",
    "caption": "Roman Concrete Heals Its Own Cracks. Here's Why #shorts",
-   "views": 9,
+   "views": 17,
    "likes": 0,
    "comments": 0,
    "privacyStatus": "public",
@@ -604,8 +604,8 @@
    "short": null,
    "when": "2027-01-01T15:00:05Z",
    "caption": "Your Dentist 14,000 Years Ago Had One Tool: A Sharp Stone #shorts",
-   "views": 3,
-   "likes": 0,
+   "views": 5,
+   "likes": 1,
    "comments": 0,
    "privacyStatus": "public",
    "uploadStatus": "processed"
@@ -663,7 +663,7 @@
    "short": null,
    "when": "2027-01-01T00:00:15Z",
    "caption": "The Woman Who Survived Three Sinking Ships #shorts",
-   "views": 15,
+   "views": 20,
    "likes": 1,
    "comments": 0,
    "privacyStatus": "public",
@@ -674,8 +674,8 @@
    "short": null,
    "when": "2026-12-31T19:00:11Z",
    "caption": "Columbus Said He Saw Three Mermaids. He Really Saw Something #shorts",
-   "views": 848,
-   "likes": 5,
+   "views": 1052,
+   "likes": 7,
    "comments": 2,
    "privacyStatus": "public",
    "uploadStatus": "processed"
@@ -685,7 +685,7 @@
    "short": null,
    "when": "2026-12-31T15:00:31Z",
    "caption": "Kublai Khan Sent 4,400 Ships. Then Came the Wind #shorts",
-   "views": 49,
+   "views": 52,
    "likes": 0,
    "comments": 0,
    "privacyStatus": "public",
@@ -740,7 +740,7 @@
    "short": null,
    "when": "2026-12-29T15:00:34Z",
    "caption": "The Kraken Was Probably Based on a Real Animal #shorts",
-   "views": 228,
+   "views": 229,
    "likes": 3,
    "comments": 0,
    "privacyStatus": "public",
@@ -907,7 +907,7 @@
    "short": null,
    "when": "2026-12-25T19:00:39Z",
    "caption": "Unicorn Horns Were Real. Just Not From Unicorns #shorts",
-   "views": 1032,
+   "views": 1034,
    "likes": 8,
    "comments": 0,
    "privacyStatus": "public",
@@ -1562,7 +1562,7 @@
   }
  ],
  "youtube_channel": {
-  "viewCount": "16626",
+  "viewCount": "16631",
   "subscriberCount": "10",
   "hiddenSubscriberCount": false,
   "videoCount": "69"
