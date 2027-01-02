@@ -1,5 +1,5 @@
 {
- "at": "2027-01-01T21:39Z",
+ "at": "2027-01-02T04:20Z",
  "facebook": [
   {
    "id": "1492927868925309",
@@ -567,6 +567,17 @@
  ],
  "youtube": [
   {
+   "id": "E7OgYth54sQ",
+   "short": null,
+   "when": "2027-01-02T00:00:34Z",
+   "caption": "Roman Concrete Heals Its Own Cracks. Here's Why #shorts",
+   "views": 9,
+   "likes": 0,
+   "comments": 0,
+   "privacyStatus": "public",
+   "uploadStatus": "processed"
+  },
+  {
    "id": "f6yTWr-gOXg",
    "short": null,
    "when": "2027-01-01T19:00:36Z",
@@ -593,7 +604,7 @@
    "short": null,
    "when": "2027-01-01T15:00:05Z",
    "caption": "Your Dentist 14,000 Years Ago Had One Tool: A Sharp Stone #shorts",
-   "views": 0,
+   "views": 3,
    "likes": 0,
    "comments": 0,
    "privacyStatus": "public",
@@ -652,7 +663,7 @@
    "short": null,
    "when": "2027-01-01T00:00:15Z",
    "caption": "The Woman Who Survived Three Sinking Ships #shorts",
-   "views": 13,
+   "views": 15,
    "likes": 1,
    "comments": 0,
    "privacyStatus": "public",
@@ -663,7 +674,7 @@
    "short": null,
    "when": "2026-12-31T19:00:11Z",
    "caption": "Columbus Said He Saw Three Mermaids. He Really Saw Something #shorts",
-   "views": 847,
+   "views": 848,
    "likes": 5,
    "comments": 2,
    "privacyStatus": "public",
@@ -674,7 +685,7 @@
    "short": null,
    "when": "2026-12-31T15:00:31Z",
    "caption": "Kublai Khan Sent 4,400 Ships. Then Came the Wind #shorts",
-   "views": 45,
+   "views": 49,
    "likes": 0,
    "comments": 0,
    "privacyStatus": "public",
@@ -718,7 +729,7 @@
    "short": null,
    "when": "2026-12-29T17:00:06Z",
    "caption": "The Woman Who Painted Her Own Skin",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
    "privacyStatus": "public",
@@ -874,7 +885,7 @@
    "short": null,
    "when": "2026-12-26T15:04:38Z",
    "caption": "You're a Sailor in 1740. Your Old Scars Are Opening #shorts",
-   "views": 1079,
+   "views": 1081,
    "likes": 18,
    "comments": 0,
    "privacyStatus": "public",
@@ -896,7 +907,7 @@
    "short": null,
    "when": "2026-12-25T19:00:39Z",
    "caption": "Unicorn Horns Were Real. Just Not From Unicorns #shorts",
-   "views": 1030,
+   "views": 1032,
    "likes": 8,
    "comments": 0,
    "privacyStatus": "public",
@@ -990,18 +1001,6 @@
    "comments": 0,
    "privacyStatus": "private",
    "uploadStatus": "processed"
-  },
-  {
-   "id": "E7OgYth54sQ",
-   "short": null,
-   "when": "2026-12-22T09:58:52Z",
-   "caption": "Roman Concrete Heals Its Own Cracks. Here's Why #shorts",
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "privacyStatus": "private",
-   "uploadStatus": "processed",
-   "publishAt": "2027-01-02T00:00:00Z"
   },
   {
    "id": "qCKUYk9GZdc",
@@ -1566,7 +1565,7 @@
   "viewCount": "16626",
   "subscriberCount": "10",
   "hiddenSubscriberCount": false,
-  "videoCount": "68"
+  "videoCount": "69"
  },
  "facebook_followers": 22,
  "facebook_posts": [
